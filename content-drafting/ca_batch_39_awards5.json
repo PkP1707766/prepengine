@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Awards & Appointments",
+    "total_questions": 3,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fifth and final Awards & Appointments top-up batch (68 done across batches 7, 15, 20, 29; target 71). Covers the 68th Grammy Awards (2026), held at Crypto.com Arena, Los Angeles.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-awd5-001",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the 68th Grammy Awards (2026), Bad Bunny's 'DeBI TiRAR MaS FOToS' won Album of the Year, notable as:",
+      "options": [
+        { "body": "the first hip-hop album ever nominated in the category", "isCorrect": false },
+        { "body": "the first-ever Spanish-language album to win Album of the Year", "isCorrect": true },
+        { "body": "a repeat win for an artist who had won the same category the previous year", "isCorrect": false },
+        { "body": "the first album by a debut artist to win the category", "isCorrect": false }
+      ],
+      "explanation": "Bad Bunny's win made 'DeBI TiRAR MaS FOToS' the first-ever Spanish-language album to win Grammy Album of the Year -- a historic milestone for the category.",
+      "concept_group_id": "ca-awd5-grammy2026-badbunny-spanish-first",
+      "source_citation": "cross-verified: Rolling Stone / Billboard, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd5-002",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the 68th Grammy Awards, Kendrick Lamar was the top overall winner with five awards, a haul that made him:",
+      "options": [
+        { "body": "the first rapper ever to win a Grammy in any category", "isCorrect": false },
+        { "body": "the youngest-ever Grammy Album of the Year winner", "isCorrect": false },
+        { "body": "the rapper with the most Grammy wins ever, surpassing Jay-Z", "isCorrect": true },
+        { "body": "the first artist to win Album, Record and Song of the Year in the same ceremony", "isCorrect": false }
+      ],
+      "explanation": "Kendrick Lamar's five 2026 wins pushed his career total past Jay-Z's, making him the rapper with the most Grammy wins in history -- he did not personally win Album of the Year that year (Bad Bunny did), so the 'triple crown' claim is false.",
+      "concept_group_id": "ca-awd5-grammy2026-kendrick-most-wins",
+      "source_citation": "cross-verified: Rolling Stone, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd5-003",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "At the 68th Grammy Awards, Record of the Year went to Kendrick Lamar and SZA for 'luther,' while Best New Artist went to:",
+      "options": [
+        { "body": "Addison Rae", "isCorrect": false },
+        { "body": "Katseye", "isCorrect": false },
+        { "body": "Sombr", "isCorrect": false },
+        { "body": "Olivia Dean", "isCorrect": true }
+      ],
+      "explanation": "Olivia Dean won Best New Artist, beating out fellow nominees including Katseye, Addison Rae and Sombr -- distinct from the Record of the Year win for Lamar and SZA's 'luther.'",
+      "concept_group_id": "ca-awd5-grammy2026-olivia-dean-best-new",
+      "source_citation": "cross-verified: Rolling Stone, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

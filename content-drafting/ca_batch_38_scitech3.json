@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Science & Tech CA",
+    "total_questions": 2,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Third and final Science & Tech CA top-up batch (32 done across batches 9, 21; target 34). Covers ISRO Chairman V. Narayanan's within-window confirmation of the 2028 Chandrayaan-4/5 launch target -- distinct from the underlying Cabinet approval (18 September 2024), which predates the window.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "excluded_unverifiable": [
+      "The Union Cabinet's approval of Chandrayaan-4 (including its Rs 2,104 crore budget) -- excluded as pre-window: approval was granted on 18 September 2024, over a year before the window opens."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sci3-001",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 16 November 2025, ISRO Chairman V. Narayanan confirmed a target launch year for the already-approved Chandrayaan-4 lunar sample-return mission of:",
+      "options": [
+        { "body": "2027", "isCorrect": false },
+        { "body": "2028", "isCorrect": true },
+        { "body": "2030", "isCorrect": false },
+        { "body": "2026", "isCorrect": false }
+      ],
+      "explanation": "Narayanan confirmed a 2028 target launch year for Chandrayaan-4, describing it as India's most complex lunar mission yet -- a confirmation later reiterated on 12 December 2025.",
+      "concept_group_id": "ca-sci3-chandrayaan4-2028-target",
+      "source_citation": "cross-verified: ETV Bharat / Republic World, 16 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci3-002",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 12 December 2025, ISRO Chairman V. Narayanan confirmed that Chandrayaan-4's 2028 target launch window would be shared by which other approved mission?",
+      "options": [
+        { "body": "Gaganyaan-1 (uncrewed)", "isCorrect": false },
+        { "body": "the Venus Orbiter Mission", "isCorrect": false },
+        { "body": "Chandrayaan-5 mission", "isCorrect": true },
+        { "body": "the Indian Space Station's first module", "isCorrect": false }
+      ],
+      "explanation": "Narayanan confirmed both Chandrayaan-4 and Chandrayaan-5 are targeted for launch by 2028 -- Gaganyaan-1, the Venus Orbiter Mission, and the Space Station's first module are separate, genuinely approved ISRO projects with their own distinct timelines.",
+      "concept_group_id": "ca-sci3-chandrayaan5-shared-2028-target",
+      "source_citation": "cross-verified: general web corroboration, 12 Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

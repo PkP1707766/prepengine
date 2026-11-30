@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "batch": "Geography Batch 07 -- Economic Geography: Agriculture",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 7,
+    "target_cells": {
+      "Geography_Economic Geography -- Agriculture_easy_mcq": 2,
+      "Geography_Economic Geography -- Agriculture_medium_mcq": 5
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Smallest batch per the PYQ-derived target_cells -- this sub-topic was only 4.8% of the 83-row real Geography PYQ sample. No overlap risk vs. Bihar-Specific Geography -- Bihar's own agriculture rows are Bihar-specific crop-belt facts (Begusarai maize, Mokama lentils, Ahar-Pyne irrigation); this batch tests the national cropping-season framework and other states' leading-producer facts instead.",
+      "Leading-producer-state figures verified as current via web search before finalizing.",
+      "Options written at comparable length across all 4 choices per question; answer position and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-agri-001",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "'Kharif' crops in India are sown with the onset of the monsoon and harvested around which period?",
+      "options": [
+        {
+          "body": "March-April",
+          "isCorrect": false
+        },
+        {
+          "body": "December-January",
+          "isCorrect": false
+        },
+        {
+          "body": "September-October",
+          "isCorrect": true
+        },
+        {
+          "body": "June-July",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kharif crops -- such as rice, maize, and cotton -- are sown around June-July with the arrival of the south-west monsoon, and harvested around September-October, once the monsoon rains have supported their growth.",
+      "concept_group_id": "geo-agri-kharif-season-timing",
+      "source_citation": "NCERT Class X Contemporary India II",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-agri-002",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "'Rabi' crops in India are sown in winter and harvested around which period?",
+      "options": [
+        {
+          "body": "September-October",
+          "isCorrect": false
+        },
+        {
+          "body": "June-July",
+          "isCorrect": false
+        },
+        {
+          "body": "March-April",
+          "isCorrect": true
+        },
+        {
+          "body": "November-December",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rabi crops -- such as wheat, gram, and mustard -- are sown around October-December after the monsoon retreats, and harvested around March-April, relying substantially on winter rainfall from Western Disturbances and residual soil moisture.",
+      "concept_group_id": "geo-agri-rabi-season-timing",
+      "source_citation": "NCERT Class X Contemporary India II",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-agri-003",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Zaid' crops in India, including watermelon, cucumber, and muskmelon, are grown during which season?",
+      "options": [
+        {
+          "body": "The peak monsoon months of July and August",
+          "isCorrect": false
+        },
+        {
+          "body": "The coldest winter months of December and January",
+          "isCorrect": false
+        },
+        {
+          "body": "The post-monsoon retreat period of October and November",
+          "isCorrect": false
+        },
+        {
+          "body": "The short summer season between the rabi harvest and kharif sowing",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Zaid is a short cropping season falling between the rabi harvest and the kharif sowing (roughly March to June), used to grow quick-maturing, often irrigation-dependent crops such as watermelon, cucumber, and muskmelon, taking advantage of the otherwise idle land.",
+      "concept_group_id": "geo-agri-zaid-season-timing",
+      "source_citation": "NCERT Class X Contemporary India II",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-agri-004",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Cotton cultivation in India is most closely associated with which soil type?",
+      "options": [
+        {
+          "body": "Laterite soil",
+          "isCorrect": false
+        },
+        {
+          "body": "Black (regur) soil",
+          "isCorrect": true
+        },
+        {
+          "body": "Desert soil",
+          "isCorrect": false
+        },
+        {
+          "body": "Mountain (forest) soil",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Cotton cultivation is closely associated with black (regur) soil, found chiefly across the Deccan Plateau -- its excellent moisture-retention capacity, derived from the weathering of Deccan Trap basalt, suits cotton's water needs particularly well, which is why the crop is concentrated in Maharashtra, Gujarat, and Madhya Pradesh.",
+      "concept_group_id": "geo-agri-cotton-black-soil",
+      "source_citation": "NCERT Class X Contemporary India II",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-agri-005",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The high-yielding variety (HYV) seeds introduced during the Green Revolution had their most transformative impact on which two crops?",
+      "options": [
+        {
+          "body": "Wheat and rice",
+          "isCorrect": true
+        },
+        {
+          "body": "Cotton and jute",
+          "isCorrect": false
+        },
+        {
+          "body": "Sugarcane and tea",
+          "isCorrect": false
+        },
+        {
+          "body": "Pulses and oilseeds",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Green Revolution's high-yielding variety seeds had their most dramatic impact on wheat and rice production, substantially boosting India's foodgrain self-sufficiency -- pulses and oilseeds, by contrast, saw comparatively limited gains and have remained a recurring policy concern.",
+      "concept_group_id": "geo-agri-green-revolution-wheat-rice",
+      "source_citation": "NCERT Class X Contemporary India II",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-agri-006",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Jhum' cultivation, a form of shifting agriculture involving clearing and burning forest plots, is traditionally practised chiefly in which region of India?",
+      "options": [
+        {
+          "body": "The north-eastern hill states",
+          "isCorrect": true
+        },
+        {
+          "body": "The Thar Desert region of Rajasthan",
+          "isCorrect": false
+        },
+        {
+          "body": "The Deccan Plateau of central India",
+          "isCorrect": false
+        },
+        {
+          "body": "The Gangetic plains of Uttar Pradesh and Bihar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jhum cultivation, a traditional form of shifting agriculture involving clearing a forest plot, burning the vegetation, cultivating it for a few years, then abandoning it to regenerate, is practised chiefly in India's north-eastern hill states, including Nagaland, Mizoram, and Meghalaya.",
+      "concept_group_id": "geo-agri-jhum-cultivation-northeast",
+      "source_citation": "NCERT Class X Contemporary India II",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-agri-007",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Agriculture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state is currently India's leading producer of sugarcane?",
+      "options": [
+        {
+          "body": "Maharashtra",
+          "isCorrect": false
+        },
+        {
+          "body": "Uttar Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Tamil Nadu",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Uttar Pradesh is currently India's leading sugarcane-producing state by cultivated area and output, ahead of Maharashtra -- though Maharashtra's higher sugar recovery rate makes it a close competitor in terms of actual sugar production.",
+      "concept_group_id": "geo-agri-sugarcane-leading-producer-up",
+      "source_citation": "Ministry of Agriculture and Farmers Welfare, Agricultural Statistics at a Glance",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 01 -- Coding-Decoding",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 18,
+    "target_cells": {
+      "Reasoning & Aptitude_Coding-Decoding_medium_mcq": 13,
+      "Reasoning & Aptitude_Coding-Decoding_hard_mcq": 5
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "18 questions span 5 distinct coding mechanisms at medium tier (uniform shift, reverse+shift, mirror/opposite-letter, adjacent-pair swap, plain position-number, position-value sum, digit-reversed position, first/last swap, shift-then-reverse, vowel/consonant differential shift, symbol-table lookup, 2-clue sentence-coding logic, consonant-only shift) and 5 distinct mechanisms at hard tier (increasing positional shift, 3-clue sentence-coding chain, infer-substitution-from-two-pairs, vowel/consonant-diff-then-reverse, shift-then-mirror composite) so no two questions share the same underlying puzzle structure with only the letters/numbers changed.",
+      "Every numeric/cipher answer and every distractor was computed and cross-checked with a Python script (not hand arithmetic) before being written into this batch -- see build session notes.",
+      "13 medium + 5 hard = 18 mcq total; the 2 sentence-coding-logic questions (apt-cd-012 medium, apt-cd-015 hard) have no numeric/cipher component but are still plain mcq (4 options, 1 correct), not statement_based -- statement_based is reserved solely for the dedicated 'Statement & Argument-Based Logic' topic per Step 1."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-cd-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, MARKET is written as OCTMGV. How is GARDEN written in that code?",
+      "options": [
+        {
+          "body": "ICTFGP",
+          "isCorrect": true
+        },
+        {
+          "body": "EYPBCL",
+          "isCorrect": false
+        },
+        {
+          "body": "HBSEFO",
+          "isCorrect": false
+        },
+        {
+          "body": "IATFEP",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Compare MARKET -> OCTMGV letter by letter: M->O(+2), A->C(+2), R->T(+2), K->M(+2), E->G(+2), T->V(+2) -- every letter shifts forward by exactly 2. Applying the same +2 shift to GARDEN: G->I, A->C, R->T, D->F, E->G, N->P, giving ICTFGP. The wrong options reflect common mistakes: wrongly shifting by only +1 gives HBSEFO, wrongly shifting in the opposite direction (-2) gives EYPBCL, and the error of shifting only the consonants while leaving vowels unchanged gives IATFEP.",
+      "concept_group_id": "apt-cd-uniform-shift-market-garden",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, PLANT is written as UOBMQ. How is CRANE written in that code?",
+      "options": [
+        {
+          "body": "FOBSD",
+          "isCorrect": true
+        },
+        {
+          "body": "DSBOF",
+          "isCorrect": false
+        },
+        {
+          "body": "DMZQB",
+          "isCorrect": false
+        },
+        {
+          "body": "ENARC",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PLANT reversed is TNALP; shifting each letter of TNALP forward by 1 gives U-O-B-M-Q, matching the given code -- so the rule is 'reverse the word, then shift every letter forward by 1'. Applying this to CRANE: reversed is ENARC, then shift each letter +1: E->F, N->O, A->B, R->S, C->D, giving FOBSD. A student who shifts without reversing gets DSBOF; one who reverses but forgets to shift gets the plain reversal ENARC; one who reverses and shifts in the wrong direction (-1) gets DMZQB.",
+      "concept_group_id": "apt-cd-reverse-shift-plant-crane",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, GOLD is written as TLOW. How is HOUSE written in that code?",
+      "options": [
+        {
+          "body": "SLFVH",
+          "isCorrect": false
+        },
+        {
+          "body": "WOLT",
+          "isCorrect": false
+        },
+        {
+          "body": "IPVTF",
+          "isCorrect": false
+        },
+        {
+          "body": "SLFHV",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Each letter of GOLD is replaced by its 'opposite' letter in the alphabet (A<->Z, B<->Y, C<->X, i.e. position n pairs with position 27-n): G(7th)<->T(20th), O(15th)<->L(12th), L(12th)<->O(15th), D(4th)<->W(23rd), giving TLOW. Applying the same opposite-letter rule to HOUSE: H<->S, O<->L, U<->F, S<->H, E<->V, giving SLFHV. The error of wrongly applying an unrelated +1 shift cipher instead gives IPVTF; the mistake of simply reversing the given code's own letters gives WOLT; wrongly swapping the last two mapped letters by mis-ordering the pairs gives SLFVH.",
+      "concept_group_id": "apt-cd-mirror-opposite-gold-house",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, SILVER is written as ISVLRE. How is BRONZE written in that code?",
+      "options": [
+        {
+          "body": "RBNOEZ",
+          "isCorrect": true
+        },
+        {
+          "body": "CSPOAF",
+          "isCorrect": false
+        },
+        {
+          "body": "EZNORB",
+          "isCorrect": false
+        },
+        {
+          "body": "RBONZE",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "SILVER's letters are swapped in adjacent pairs: (S,I)->(I,S), (L,V)->(V,L), (E,R)->(R,E), giving ISVLRE. Applying the same adjacent-pair swap to BRONZE -- pairs (B,R), (O,N), (Z,E) -- gives (R,B),(N,O),(E,Z) = RBNOEZ. The mistake of reversing the whole word instead gives EZNORB; wrongly applying an unrelated +1 shift cipher gives CSPOAF; the error of swapping only the first pair and leaving the rest untouched gives RBONZE.",
+      "concept_group_id": "apt-cd-swap-pairs-silver-bronze",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, each letter of a word is replaced by its position number in the English alphabet (A=1, B=2, ... Z=26). If TRAIN is coded as 20-18-1-9-14, how is CHAIR coded?",
+      "options": [
+        {
+          "body": "3-8-1-9-81",
+          "isCorrect": false
+        },
+        {
+          "body": "2-7-1-9-18",
+          "isCorrect": false
+        },
+        {
+          "body": "3-8-1-9-19",
+          "isCorrect": false
+        },
+        {
+          "body": "3-8-1-9-18",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "C=3, H=8, A=1, I=9, R=18, so CHAIR codes to 3-8-1-9-18 by direct position lookup. A student who confuses this with a different digit-reversal rule (used in a related question type) might reverse R's two-digit position 18 to 81, giving 3-8-1-9-81; another might misremember R's position as the 19th letter, giving 3-8-1-9-19; another might shift every position down by 1 (an off-by-one alphabet-indexing error, treating A as 0), giving 2-7-1-9-18.",
+      "concept_group_id": "apt-cd-position-seq-train-chair",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, a word is coded as the sum of the alphabet-position values of its letters (A=1, ... Z=26). If WATER is coded as 67, what is the code for STONE?",
+      "options": [
+        {
+          "body": "72",
+          "isCorrect": false
+        },
+        {
+          "body": "73",
+          "isCorrect": true
+        },
+        {
+          "body": "78",
+          "isCorrect": false
+        },
+        {
+          "body": "68",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "W(23)+A(1)+T(20)+E(5)+R(18) = 67, confirming the rule. For STONE: S(19)+T(20)+O(15)+N(14)+E(5) = 73. A student who drops the last letter's value by mistake gets 19+20+15+14 = 68; one who mis-adds T as 19 instead of 20 gets 72; one who misreads O's position as 20 instead of 15 gets 19+20+20+14+5 = 78.",
+      "concept_group_id": "apt-cd-position-sum-water-stone",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, each letter is replaced by its alphabet-position number, and if that number has two digits, the digits are reversed (e.g. position 13 becomes 31). If MONEY is coded as 31-51-41-5-52, how is PRICE coded?",
+      "options": [
+        {
+          "body": "61-81-9-3-52",
+          "isCorrect": false
+        },
+        {
+          "body": "61-81-9-3-5",
+          "isCorrect": true
+        },
+        {
+          "body": "61-18-9-3-5",
+          "isCorrect": false
+        },
+        {
+          "body": "16-18-9-3-5",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "M=13->31, O=15->51, N=14->41, E=5 (single digit, unchanged), Y=25->52 -- confirming the rule. For PRICE: P=16->61, R=18->81, I=9 (unchanged), C=3 (unchanged), E=5 (unchanged), giving 61-81-9-3-5. A student who forgets the digit-reversal step entirely gets the plain positions 16-18-9-3-5; one who reverses P but not R gets 61-18-9-3-5; one who wrongly pads E's single digit into a two-digit reversal (confusing it with Y's earlier code) gets 61-81-9-3-52.",
+      "concept_group_id": "apt-cd-digit-reversal-money-price",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, only the first and last letters of a word are swapped and the middle letters stay in place. If CANDLE is coded as EANDLC, how is PENCIL coded?",
+      "options": [
+        {
+          "body": "PENCIL",
+          "isCorrect": false
+        },
+        {
+          "body": "LICNEP",
+          "isCorrect": false
+        },
+        {
+          "body": "LENCPI",
+          "isCorrect": false
+        },
+        {
+          "body": "LENCIP",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "CANDLE's first letter C and last letter E are swapped, giving EANDLC, while ANDL in the middle stays put. Applying the same rule to PENCIL: swap first letter P and last letter L, keeping ENCI in the middle, giving LENCIP. A student who instead reverses the whole word gets LICNEP; one who forgets to swap at all repeats PENCIL unchanged; one who swaps the first letter correctly but also swaps the last two middle letters by mistake gets LENCPI.",
+      "concept_group_id": "apt-cd-first-last-swap-candle-pencil",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-009",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, every letter of a word is first shifted forward by 2 places, and the resulting letters are then written in reverse order. If FRUIT is coded as VKWTH, how is GRAPE coded?",
+      "options": [
+        {
+          "body": "EPARG",
+          "isCorrect": false
+        },
+        {
+          "body": "GRCTI",
+          "isCorrect": true
+        },
+        {
+          "body": "HTWKV",
+          "isCorrect": false
+        },
+        {
+          "body": "ITCRG",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Shifting FRUIT forward by 2 gives HTWKV read forward as H-T-W-K-V; reversing that gives V-K-W-T-H, matching the given code -- so the rule is 'shift +2, then reverse'. For GRAPE: shifting +2 gives I-T-C-R-G (forward order), and reversing it gives GRCTI. A student who shifts but forgets to reverse stops at ITCRG; one who reverses first and forgets to shift gets the plain reversal EPARG; one who mixes up the two words and reverses FRUIT's own shifted form (HTWKV) instead ends up with HTWKV misapplied to GRAPE.",
+      "concept_group_id": "apt-cd-shift-reverse-fruit-grape",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-010",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, every vowel in a word is shifted forward by 1 place and every consonant is shifted forward by 2 places. If WINTER is coded as YJPVFT, how is SUMMER coded?",
+      "options": [
+        {
+          "body": "UVOOGT",
+          "isCorrect": false
+        },
+        {
+          "body": "UWOOGT",
+          "isCorrect": false
+        },
+        {
+          "body": "UVOOFT",
+          "isCorrect": true
+        },
+        {
+          "body": "TWNNGS",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In WINTER: W(consonant)+2=Y, I(vowel)+1=J, N(consonant)+2=P, T(consonant)+2=V, E(vowel)+1=F, R(consonant)+2=T, giving YJPVFT. For SUMMER: S+2=U, U+1=V, M+2=O, M+2=O, E+1=F, R+2=T, giving UVOOFT. A student who shifts every letter uniformly by +2 regardless of vowel/consonant gets UWOOGT; one who swaps the shift amounts (vowels+2, consonants+1) gets TWNNGS; one who gets every consonant right but mis-shifts the final vowel by +2 instead of +1 gets UVOOGT.",
+      "concept_group_id": "apt-cd-vowel-consonant-diff-winter-summer",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-011",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Using the code table A=%, C=$, D=&, E=@, I=*, K=#, N=!, O=?, R=^, T=+, what is the code for OCEAN?",
+      "options": [
+        {
+          "body": "!%@$?",
+          "isCorrect": false
+        },
+        {
+          "body": "?$@%*",
+          "isCorrect": false
+        },
+        {
+          "body": "?$@%!",
+          "isCorrect": true
+        },
+        {
+          "body": "?$@!%",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Reading OCEAN letter by letter against the table: O=?, C=$, E=@, A=%, N=!, giving ?$@%! in that exact order. A student who reverses the letter order before encoding gets !%@$?; one who mis-substitutes the last letter N with I's symbol (confusing similar-looking table rows) gets ?$@%*; one who swaps the last two symbols, mixing up A's and N's codes, gets ?$@!%.",
+      "concept_group_id": "apt-cd-symbol-table-ocean",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-012",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code language, 'sun mor tik' means 'birds fly high' and 'tik pal rono' means 'high mountains stand'. What is the code for 'high'?",
+      "options": [
+        {
+          "body": "pal",
+          "isCorrect": false
+        },
+        {
+          "body": "sun",
+          "isCorrect": false
+        },
+        {
+          "body": "tik",
+          "isCorrect": true
+        },
+        {
+          "body": "rono",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'High' is the only English word common to both given sentences. Comparing the two coded sentences, 'tik' is the only code-word common to both, so 'tik' must mean 'high'. The common mistake here is wrongly picking the code-word for 'birds' (sun), 'mountains' (pal), or 'stand' (rono) -- each is a word that appears in only one sentence, and picking any of them means the solver forgot to check which word is actually shared between the two.",
+      "concept_group_id": "apt-cd-sentence-logic-high-2clue",
+      "source_citation": "Standard coded-sentence elimination convention (R.S. Aggarwal, Verbal Reasoning)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-013",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a certain code, every consonant of a word is shifted forward by 2 places and every vowel is left unchanged. If FOREST is coded as HOTEUV, how is DESERT coded?",
+      "options": [
+        {
+          "body": "FEUERV",
+          "isCorrect": false
+        },
+        {
+          "body": "FEUETV",
+          "isCorrect": true
+        },
+        {
+          "body": "FESETV",
+          "isCorrect": false
+        },
+        {
+          "body": "FGUGTV",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In FOREST: F(consonant)+2=H, O(vowel, unchanged)=O, R(consonant)+2=T, E(vowel, unchanged)=E, S(consonant)+2=U, T(consonant)+2=V, giving HOTEUV. For DESERT: D+2=F, E unchanged=E, S+2=U, E unchanged=E, R+2=T, T+2=V, giving FEUETV. A student who shifts the vowels too (by mistake, +2 uniformly on every letter) gets FGUGTV; one who forgets to shift the final consonant T gets FEUERV (R unshifted at the end instead of the correct T+2); one who leaves the first S unshifted by mistake gets FESETV.",
+      "concept_group_id": "apt-cd-consonant-only-shift-forest-desert",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-014",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In a certain code, each letter of a word is shifted forward by a number of places equal to its position within the word (the 1st letter by 1, the 2nd letter by 2, the 3rd letter by 3, and so on). If LEMON is coded as MGPSS, how is TIGER coded?",
+      "options": [
+        {
+          "body": "UKJIW",
+          "isCorrect": true
+        },
+        {
+          "body": "TJIHV",
+          "isCorrect": false
+        },
+        {
+          "body": "UJHFS",
+          "isCorrect": false
+        },
+        {
+          "body": "YMJGS",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Check LEMON: L(1st letter)+1=M, E(2nd)+2=G, M(3rd)+3=P, O(4th)+4=S, N(5th)+5=S, giving MGPSS -- confirming the increasing-shift rule. For TIGER: T(1st)+1=U, I(2nd)+2=K, G(3rd)+3=J, E(4th)+4=I, R(5th)+5=W, giving UKJIW. A student who ignores the 'increasing' part and shifts every letter by a flat +1 gets UJHFS; one who starts the count at 0 instead of 1 (an off-by-one indexing error: 1st letter +0, 2nd +1, ...) gets TJIHV; one who applies the increasing shifts in reverse order (5,4,3,2,1 instead of 1,2,3,4,5) gets YMJGS.",
+      "concept_group_id": "apt-cd-increasing-positional-shift-lemon-tiger",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-015",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In a certain code language, 'pa ta ki' means 'cats like milk', 'ki lo mo' means 'milk is fresh', and 'mo ta su' means 'fresh cats run'. What is the code for 'like'?",
+      "options": [
+        {
+          "body": "ta",
+          "isCorrect": false
+        },
+        {
+          "body": "lo",
+          "isCorrect": false
+        },
+        {
+          "body": "ki",
+          "isCorrect": false
+        },
+        {
+          "body": "pa",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Chain the three sentences step by step. Sentences 1 and 2 share the code-word 'ki' and the English word 'milk', so ki=milk. Sentences 2 and 3 share 'mo' and 'fresh', so mo=fresh. Sentences 1 and 3 share 'ta' and 'cats', so ta=cats. Now go back to sentence 1 ('pa ta ki' = 'cats like milk'): with ta=cats and ki=milk already known, the one remaining word in each list must match: pa=like. A student who stops after finding ta=cats and mistakenly submits it as the answer to 'like' picks 'ta'; one who confuses sentence 2's leftover word (lo=is) with sentence 1's leftover picks 'lo'; one who re-submits an already-solved overlap word instead of doing the final elimination step picks 'ki'.",
+      "concept_group_id": "apt-cd-sentence-logic-3clue-like",
+      "source_citation": "Standard coded-sentence elimination convention (R.S. Aggarwal, Verbal Reasoning)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-016",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In a certain code, STAR is written as UWDV and MOON is written as ORRK. How would SOON be written in that code?",
+      "options": [
+        {
+          "body": "KRRU",
+          "isCorrect": false
+        },
+        {
+          "body": "URRK",
+          "isCorrect": true
+        },
+        {
+          "body": "URRN",
+          "isCorrect": false
+        },
+        {
+          "body": "WRRK",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "From STAR->UWDV: S->U, T->W, A->D, R->V. From MOON->ORRK: M->O, O->R, O->R, N->K. SOON uses S (known from STAR) plus O, O, N (known from MOON): S->U, O->R, O->R, N->K, giving URRK. A student who is unsure of S's own code and borrows the neighbouring letter T's code instead gets WRRK; one who correctly codes O and O but forgets to code N at all (leaving it as N) gets URRN; one who reverses SOON to NOOS before applying the table (confusing this with a different reverse-based cipher) gets KRRU.",
+      "concept_group_id": "apt-cd-infer-substitution-star-moon-soon",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-017",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In a certain code, every vowel of a word is shifted forward by 2 places, every consonant is shifted forward by 1 place, and the resulting letters are then written in reverse order. What is the code for CULTURE?",
+      "options": [
+        {
+          "body": "GSWUMDW",
+          "isCorrect": false
+        },
+        {
+          "body": "DWMUWSG",
+          "isCorrect": false
+        },
+        {
+          "body": "GSWUMWD",
+          "isCorrect": true
+        },
+        {
+          "body": "FTVVNVE",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "First shift CULTURE letter by letter: C(consonant)+1=D, U(vowel)+2=W, L(consonant)+1=M, T(consonant)+1=U, U(vowel)+2=W, R(consonant)+1=S, E(vowel)+2=G -- giving DWMUWSG read forward. Reversing that gives GSWUMWD. A student who does the vowel/consonant shifts correctly but forgets the final reverse step submits DWMUWSG itself; one who swaps the shift amounts (vowels+1, consonants+2) before reversing gets FTVVNVE; one who reverses correctly but swaps the last two letters while transcribing gets GSWUMDW.",
+      "concept_group_id": "apt-cd-vowel-consonant-reverse-culture",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cd-018",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Coding-Decoding",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In a certain code, every letter of a word is first shifted forward by 3 places, and each resulting letter is then replaced by its 'opposite' letter in the alphabet (A<->Z, B<->Y, and so on). What is the code for FLOWER?",
+      "options": [
+        {
+          "body": "RLIASF",
+          "isCorrect": true
+        },
+        {
+          "body": "RLIASE",
+          "isCorrect": false
+        },
+        {
+          "body": "UOLDVI",
+          "isCorrect": false
+        },
+        {
+          "body": "IORZHU",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "First shift FLOWER by +3: F->I, L->O, O->R, W->Z, E->H, R->U, giving IORZHU. Then replace each of those letters with its opposite (position n <-> position 27-n): I(9th)<->R(18th), O(15th)<->L(12th), R(18th)<->I(9th), Z(26th)<->A(1st), H(8th)<->S(19th), U(21st)<->F(6th), giving RLIASF. A student who shifts correctly but forgets the opposite-letter step submits IORZHU itself; one who applies the opposite-letter rule first and skips the shift gets UOLDVI (FLOWER's plain mirror with no shift); one who gets the whole sequence right but mistypes the last letter's opposite as E instead of F gets RLIASE.",
+      "concept_group_id": "apt-cd-shift-then-mirror-flower",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    }
+  ]
+}

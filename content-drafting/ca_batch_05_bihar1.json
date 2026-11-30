@@ -1,0 +1,1422 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Bihar Current Affairs",
+    "total_questions": 43,
+    "window": "13 Sept 2025 - Oct 2026 (this batch: facts dated Sept 2025 - Aug 2026)",
+    "target_cells_note": "First Bihar Current Affairs batch (target 108 total, a new bucket distinct from Bihar Special's static content). This section proved exceptionally well-covered by independent sources (Bihar-focused current-affairs coaching sites track it closely), unlike the harder-to-verify tail of the National Affairs section. Covers the change of Bihar CM (Nitish Kumar to Samrat Choudhary), cabinet expansion, EV policy, Sahyog Shivir/Portal, CGRM Portal, NIFTEM, Bihar T10 League, Budget/Economic Survey 2026, and several culture/infrastructure awards.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), Bihar Current Affairs pp.168-176. Secondary: web search, each fact independently cross-verified.",
+    "excluded_unverifiable": [
+      "\"Bihar's First Natural Elephant Corridor\" (Jamui-Jhajha-Chakai) -- the magazine presents this under current Bihar news, but cross-verification found the underlying identification is from the 'Elephant Corridors of India, 2023' report (released World Elephant Day, 12 Aug 2023) -- i.e. this is recycled 2023 content, not a genuine Sept 2025-Oct 2026 development. Excluded as failing the currency test even though independently verifiable as a fact."
+    ],
+    "flagged_for_extra_review": [
+      "ca-bihar1-024: the magazine dates the 'Police Didi' scheme's announcement to 20 February 2026 (as then-Deputy CM Samrat Choudhary). Independent web verification found the scheme's actual ROLLOUT -- with the specific fleet of ~4,700 scooters/motorcycles for women police personnel, under the name 'Police Didi (Abhaya Brigade)' -- took place in late August 2026, i.e. within the Jul-Oct 2026 web-research gap the magazine doesn't reach. Drafted the question around the August 2026 rollout's verified specifics rather than the magazine's vaguer February announcement, since that is the more precise, better-sourced, and more current framing of the same scheme."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-bihar1-001",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Samrat Choudhary was sworn in as the 24th Chief Minister of Bihar on 15 April 2026, becoming the first leader from which party to hold the post in the state's history?",
+      "options": [
+        {
+          "body": "Janata Dal (United)",
+          "isCorrect": false
+        },
+        {
+          "body": "Bharatiya Janata Party (BJP)",
+          "isCorrect": true
+        },
+        {
+          "body": "Lok Janshakti Party (Ram Vilas)",
+          "isCorrect": false
+        },
+        {
+          "body": "Rashtriya Janata Dal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Samrat Choudhary became Bihar's first-ever BJP Chief Minister, sworn in at Lok Bhawan, Patna by Governor Syed Ata Hasnain -- a historic first in the party's 46-year presence in the state.",
+      "concept_group_id": "ca-bihar1-samrat-choudhary-first-bjp-cm",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: Drishti IAS / Free Press Journal, 15 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-002",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Samrat Choudhary's swearing-in as Bihar's 24th CM followed the resignation of Nitish Kumar, who instead took oath on 10 April 2026 as a member of:",
+      "options": [
+        {
+          "body": "NITI Aayog's Governing Council",
+          "isCorrect": false
+        },
+        {
+          "body": "the Bihar Legislative Council",
+          "isCorrect": false
+        },
+        {
+          "body": "the Rajya Sabha (Upper House)",
+          "isCorrect": true
+        },
+        {
+          "body": "the Union Council of Ministers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Nitish Kumar took oath as a Rajya Sabha member on 10 April 2026, administered by Rajya Sabha Chairman C.P. Radhakrishnan in his chamber -- clearing the way for the NDA to install a new Bihar CM four days later.",
+      "concept_group_id": "ca-bihar1-nitish-rajya-sabha",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: Deccan Herald / Manorama Yearbook, 10 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-002b",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Nitish Kumar's oath as Rajya Sabha member on 10 April 2026 was administered by RS Chairman C.P. Radhakrishnan; among those present was Union Minister J.P. Nadda, in his capacity as:",
+      "options": [
+        {
+          "body": "Deputy Chairman, Rajya Sabha",
+          "isCorrect": false
+        },
+        {
+          "body": "Leader of the Opposition, Rajya Sabha",
+          "isCorrect": false
+        },
+        {
+          "body": "Leader of the House, Rajya Sabha",
+          "isCorrect": true
+        },
+        {
+          "body": "Union Minister for Parliamentary Affairs",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "J.P. Nadda attended in his capacity as Leader of the House in the Rajya Sabha, alongside Finance Minister Nirmala Sitharaman and Minister of State for Law and Justice Arjun Ram Meghwal.",
+      "concept_group_id": "ca-bihar1-nitish-rs-nadda-role",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: newsonair.gov.in, 10 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-003",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Samrat Choudhary was elected to the Bihar Assembly in the 2025 elections from which constituency?",
+      "options": [
+        {
+          "body": "Bhabua (Kaimur district)",
+          "isCorrect": false
+        },
+        {
+          "body": "Danapur (Patna district)",
+          "isCorrect": false
+        },
+        {
+          "body": "Tarapur (Munger district)",
+          "isCorrect": true
+        },
+        {
+          "body": "Chhapra (Saran district)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Samrat Choudhary was elected from the Tarapur constituency in Munger district in the 2025 Bihar Assembly elections.",
+      "concept_group_id": "ca-bihar1-samrat-tarapur-constituency",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: Wikipedia (Samrat Choudhary), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-004",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's NDA government expanded its cabinet at a grand ceremony at Gandhi Maidan, Patna on 7 May 2026, when 32 ministers took oath in the presence of PM Modi. How many of these 32 berths went to the BJP, as against the JD(U)?",
+      "options": [
+        {
+          "body": "18 BJP, 10 JD(U)",
+          "isCorrect": false
+        },
+        {
+          "body": "13 BJP, 15 JD(U)",
+          "isCorrect": false
+        },
+        {
+          "body": "15 BJP, 13 JD(U)",
+          "isCorrect": true
+        },
+        {
+          "body": "16 BJP, 12 JD(U)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Of the 32 new ministers, 15 berths went to the BJP and 13 to the JD(U), with the remaining 4 split between the LJP (Ram Vilas) (2) and other coalition partners.",
+      "concept_group_id": "ca-bihar1-cabinet-expansion-party-split",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168-169; cross-verified: Assam Tribune / The Shillong Times, 7 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-005",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 7 May 2026 Bihar cabinet expansion, Nitish Kumar's son entered the state cabinet for the first time. He is:",
+      "options": [
+        {
+          "body": "Nitin Kumar",
+          "isCorrect": false
+        },
+        {
+          "body": "Niraj Kumar",
+          "isCorrect": false
+        },
+        {
+          "body": "Nishant Kumar",
+          "isCorrect": true
+        },
+        {
+          "body": "Nitesh Kumar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Nishant Kumar was one of three new JD(U) faces inducted into the cabinet (alongside Bulo Mandal and Shweta Gupta), marking his formal political debut and intensifying speculation about JD(U) succession politics.",
+      "concept_group_id": "ca-bihar1-nishant-kumar-cabinet-entry",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168-169; cross-verified: Insaaf Times, 7 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-006",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's Rural Development Department launched the Centralised Grievance Redressal and Monitoring (CGRM) Portal on 5 June 2026. Its primary purpose is to track and digitally monitor:",
+      "options": [
+        {
+          "body": "urban municipal corporation grievances only",
+          "isCorrect": false
+        },
+        {
+          "body": "state government employee service records",
+          "isCorrect": false
+        },
+        {
+          "body": "rural development schemes such as PM Awas Yojana, rural employment and sanitation",
+          "isCorrect": true
+        },
+        {
+          "body": "land registration and mutation disputes only",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The CGRM Portal tracks PM Awas Yojana, rural employment, sanitation and self-employment schemes, enabling online grievance redressal with future AI integration planned -- distinct in scope from urban civic bodies, service records, or land disputes.",
+      "concept_group_id": "ca-bihar1-cgrm-portal-scope",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: Indian Masterminds, Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-007",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Justice Meenakshi Madan Rai was elevated as the Chief Justice of the Patna High Court, effective 5 June 2026, an appointment approved by:",
+      "options": [
+        {
+          "body": "the CJI alone, without Presidential approval",
+          "isCorrect": false
+        },
+        {
+          "body": "the Bihar Governor, acting independently",
+          "isCorrect": false
+        },
+        {
+          "body": "President Droupadi Murmu",
+          "isCorrect": true
+        },
+        {
+          "body": "the Bihar Legislative Assembly",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "High Court Chief Justice appointments are formally made by the President of India (here, Droupadi Murmu), on the recommendation of the Supreme Court collegium -- not by a state Governor or Assembly, and not by the CJI unilaterally.",
+      "concept_group_id": "ca-bihar1-patna-hc-cj-meenakshi-rai",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-008",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "CM Samrat Choudhary launched the 'Sahyog Shivir' (Support Camp) initiative on 19 May 2026, starting from Dumri Buzurg village. This village lies in which district?",
+      "options": [
+        {
+          "body": "Patna district",
+          "isCorrect": false
+        },
+        {
+          "body": "Muzaffarpur district",
+          "isCorrect": false
+        },
+        {
+          "body": "Gaya district",
+          "isCorrect": false
+        },
+        {
+          "body": "Saran (Sonepur block)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Sahyog Shivir was launched from Dumri Buzurg village in the Sonepur block of Saran district, with a 30-day deadline set for disposal of grievances raised at the camps -- since expanded to over 6,500 of Bihar's 8,032 panchayats.",
+      "concept_group_id": "ca-bihar1-sahyog-shivir-saran-launch",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: ANI News, 19 May 2026 launch report (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-009",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "CM Samrat Choudhary launched the Sahyog Portal and a toll-free Sahyog Helpline on 11 May 2026. The helpline number is:",
+      "options": [
+        {
+          "body": "1075",
+          "isCorrect": false
+        },
+        {
+          "body": "1950",
+          "isCorrect": false
+        },
+        {
+          "body": "1930",
+          "isCorrect": false
+        },
+        {
+          "body": "1100",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Sahyog Helpline number is 1100, launched as part of the government's 'Saat Nischay-3 - Sabka Samman, Jeevan Aasan' framework. (1930 is a genuine but different number -- India's national cybercrime helpline, separately being AI-upgraded by Bihar -- used here as a near-miss distractor.)",
+      "concept_group_id": "ca-bihar1-sahyog-helpline-1100",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.169; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-010",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar cabinet approved the Bihar Electric Vehicle (Amendment) Policy, 2026 on 13 May 2026, targeting what share of all new vehicle registrations to be electric by 2030?",
+      "options": [
+        {
+          "body": "20%",
+          "isCorrect": false
+        },
+        {
+          "body": "30%",
+          "isCorrect": true
+        },
+        {
+          "body": "40%",
+          "isCorrect": false
+        },
+        {
+          "body": "50%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The policy targets at least 30% of new vehicle registrations in Bihar being electric by 2030, backed by a ₹110 crore fund for FY 2026-27 to drive mass EV adoption.",
+      "concept_group_id": "ca-bihar1-ev-policy-30-percent-2030",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: Drishti IAS / SaurEnergy, 13-16 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-011",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about subsidies under the Bihar EV (Amendment) Policy, 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: A direct subsidy of ₹1 lakh is available for an electric car purchase, but only if the vehicle is registered in a woman's name.",
+          "Statement 2: SC/ST beneficiaries receive a lower two-wheeler subsidy (₹10,000) than general-category beneficiaries (₹12,000), to prioritise first-time general-category buyers."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Statement 1 is correct. Statement 2 reverses the actual figures: general-category beneficiaries receive ₹10,000 for two-wheelers while SC/ST beneficiaries receive the HIGHER amount of ₹12,000 -- the policy weights subsidies toward SC/ST beneficiaries, not away from them.",
+      "concept_group_id": "ca-bihar1-ev-subsidy-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168, p.170; cross-verified: SkillUpBihar / SearchEV, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-012",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "All electric vehicles registered in Bihar under the EV (Amendment) Policy, 2026 are eligible for what motor vehicle tax benefit?",
+      "options": [
+        {
+          "body": "a 25% rebate",
+          "isCorrect": false
+        },
+        {
+          "body": "a 50% rebate",
+          "isCorrect": true
+        },
+        {
+          "body": "complete tax exemption",
+          "isCorrect": false
+        },
+        {
+          "body": "a flat ₹5,000 rebate",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "All EVs registered in Bihar receive a 50% rebate on motor vehicle tax -- not a full exemption -- alongside the category-specific purchase subsidies for cars, two-wheelers and goods-carrying tricycles.",
+      "concept_group_id": "ca-bihar1-ev-tax-rebate-50pct",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-013",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar Cabinet gave in-principle approval for setting up the country's third NIFTEM (National Institute of Food Technology Entrepreneurship and Management) on 100 acres of free land in:",
+      "options": [
+        {
+          "body": "Muzaffarpur district",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhagalpur district",
+          "isCorrect": false
+        },
+        {
+          "body": "Purnea district",
+          "isCorrect": false
+        },
+        {
+          "body": "Hajipur, Vaishali district",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The third NIFTEM -- after existing campuses at Kundli (Haryana) and Thanjavur (Tamil Nadu) -- will come up in Hajipur, Vaishali district, cleared at the 67th meeting of the State Investment Promotion Board (SIPB) following its announcement in the Union Budget 2025-26.",
+      "concept_group_id": "ca-bihar1-niftem-hajipur",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: Utkarsh / Wonderslate, 14 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-014",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Before the Hajipur project, NIFTEM had only two existing campuses in India, at Kundli (Haryana) and:",
+      "options": [
+        {
+          "body": "Mysuru (Karnataka)",
+          "isCorrect": false
+        },
+        {
+          "body": "Anand (Gujarat)",
+          "isCorrect": false
+        },
+        {
+          "body": "Ludhiana (Punjab)",
+          "isCorrect": false
+        },
+        {
+          "body": "Thanjavur (Tamil Nadu)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "NIFTEM's existing two campuses are at Kundli, Sonipat district, Haryana, and Thanjavur, Tamil Nadu -- Hajipur, Bihar will be the third.",
+      "concept_group_id": "ca-bihar1-niftem-existing-campuses",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-015",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar Sports Minister Shreyasi Singh launched the ISPL-affiliated Bihar T10 League in Patna on 11 May 2026. The league's inaugural season is scheduled to begin on:",
+      "options": [
+        {
+          "body": "31 May 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "5 July 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "9 August 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "15 August 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The league commences 5 July 2026. (31 May was the registration deadline, and 9 August was the date of the player auction -- both genuine but distinct milestones from the same tournament, used as near-miss distractors.)",
+      "concept_group_id": "ca-bihar1-t10-league-start-5july",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: Drishti IAS / India Cricket Schedule, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-016",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Who was appointed brand ambassador of the Bihar T10 League, launched in May 2026?",
+      "options": [
+        {
+          "body": "Pawan Singh",
+          "isCorrect": false
+        },
+        {
+          "body": "Khesari Lal Yadav",
+          "isCorrect": false
+        },
+        {
+          "body": "Ravi Kishan",
+          "isCorrect": false
+        },
+        {
+          "body": "Manoj Tiwari",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Manoj Tiwari, the Bhojpuri actor-singer and BJP MP, was appointed brand ambassador of the eight-team, ISPL-affiliated Bihar T10 League.",
+      "concept_group_id": "ca-bihar1-t10-brand-ambassador",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-017",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Digha-Kankarbagh Integrated Wastewater Project (Patna), tendered by the Bihar Urban Infrastructure Development Corporation (BUIDCO), won the 'Wastewater Project of the Year' award at the Global Water Awards 2026. It forms part of which national river-cleaning programme?",
+      "options": [
+        {
+          "body": "the AMRUT 2.0 mission",
+          "isCorrect": false
+        },
+        {
+          "body": "the Jal Jeevan Mission",
+          "isCorrect": false
+        },
+        {
+          "body": "the National River Conservation Plan",
+          "isCorrect": false
+        },
+        {
+          "body": "the Namami Gange programme",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The project is part of the Namami Gange programme, delivered by VA Tech Wabag as lead EPC contractor (with a 15-year O&M contract), serving roughly half a million residents of Patna via 150,000 m3/day combined treatment capacity across the two zones.",
+      "concept_group_id": "ca-bihar1-global-water-award-namami-gange",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.169; cross-verified: GlobeNewswire ('Announcing the 2026 Global Water Awards Winners'), 20 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-018",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi launched the National Makhana Board at Purnea, Bihar on 15 September 2025, with an approved development package of approximately:",
+      "options": [
+        {
+          "body": "₹276 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹376 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹476 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "₹576 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The National Makhana Board, headquartered in Purnea, was launched with a ₹476.03 crore package following its announcement in the Union Budget 2025-26. Bihar accounts for about 90% of India's makhana production.",
+      "concept_group_id": "ca-bihar1-makhana-board-476cr",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.173; cross-verified: Drishti IAS / BiharSay, 15-17 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-019",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's 2026-27 Budget, presented by Finance Minister Bijendra Prasad Yadav on 3 February 2026, was described as:",
+      "options": [
+        {
+          "body": "a contractionary budget, cutting overall expenditure for the first time in a decade",
+          "isCorrect": false
+        },
+        {
+          "body": "a caretaker budget, pending the 2025 Assembly election results",
+          "isCorrect": false
+        },
+        {
+          "body": "the first Bihar budget to run a primary surplus",
+          "isCorrect": false
+        },
+        {
+          "body": "the largest budget in Bihar's history, at ₹3,47,589.76 crore",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "At ₹3,47,589.76 crore, it was Bihar's largest-ever budget -- an increase over the previous year's ₹3,16,895.02 crore Budget Estimate, not a contraction. The Budget targets a fiscal deficit of 2.99% of GSDP, within the 3% limit, not a primary surplus.",
+      "concept_group_id": "ca-bihar1-budget-2026-27-largest-ever",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.174; cross-verified: Drishti IAS / GPT Sir, 3 Feb-1 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-020",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's Budget 2026-27 was framed under 'Saat Nischay-3,' succeeding Saat Nischay-1 and -2. Saat Nischay-3's planning period is:",
+      "options": [
+        {
+          "body": "2024-2029",
+          "isCorrect": false
+        },
+        {
+          "body": "2025-2030",
+          "isCorrect": true
+        },
+        {
+          "body": "2026-2031",
+          "isCorrect": false
+        },
+        {
+          "body": "2020-2030",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Saat Nischay-3 is planned for the period 2025-2030, aimed at accelerating income growth, employment, social welfare, education, health and infrastructure. (2024-2029 is a genuine but different Bihar planning period -- the Fourth Agriculture Roadmap -- used as a near-miss distractor.)",
+      "concept_group_id": "ca-bihar1-saat-nischay-3-period",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.175; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-021",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Bihar Economic Survey, 2025-26 (tabled 2 February 2026):",
+      "question_data": {
+        "statements": [
+          "Statement 1: Bihar's GSDP grew faster than India's GDP at both constant and current prices in 2024-25.",
+          "Statement 2: The survey found Bihar's economic growth was led primarily by the primary (agriculture) sector, whose share of GSVA increased the most among the three sectors between 2020-21 and 2024-25."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Statement 1 is correct: Bihar grew 8.6% (constant)/13.1% (current) against India's 6.5%/9.8%. Statement 2 is incorrect: it was the SECONDARY sector (manufacturing and construction) whose GSVA share rose the most, from 21.1% to 26.8% -- the primary sector's share actually DECLINED, from 21.9% to 18.3%, over the same period.",
+      "concept_group_id": "ca-bihar1-economic-survey-secondary-sector",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.176; cross-verified: PeopleMatters / BPSCPathshala, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-022",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Per the Bihar Economic Survey 2025-26, which district recorded the highest per capita Gross District Domestic Product (GDDP) at current prices?",
+      "options": [
+        {
+          "body": "Patna",
+          "isCorrect": true
+        },
+        {
+          "body": "Begusarai",
+          "isCorrect": false
+        },
+        {
+          "body": "Munger",
+          "isCorrect": false
+        },
+        {
+          "body": "Muzaffarpur",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Patna district recorded the highest per capita GDDP (₹2,41,220), followed by Begusarai (₹1,05,600) and Munger (₹93,921).",
+      "concept_group_id": "ca-bihar1-gddp-patna-highest",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.176; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-023",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar Cabinet approved 110.12 acres of land in Kishanganj district (7 May 2026) for establishing a Regional Training Centre for which paramilitary force?",
+      "options": [
+        {
+          "body": "CISF (Central Industrial Security Force)",
+          "isCorrect": true
+        },
+        {
+          "body": "CRPF (Central Reserve Police Force)",
+          "isCorrect": false
+        },
+        {
+          "body": "SSB (Sashastra Seema Bal)",
+          "isCorrect": false
+        },
+        {
+          "body": "ITBP (Indo-Tibetan Border Police)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The land transfer, approved 7 May 2026, is for a CISF Regional Training Centre in Kishanganj, intended to train 1,000 CISF personnel. (SSB is a genuine but different force active in Bihar, having separately inaugurated border outposts in Araria -- used as a near-miss distractor.)",
+      "concept_group_id": "ca-bihar1-cisf-training-centre-kishanganj",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-024",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "CM Samrat Choudhary's 'Police Didi (Abhaya Brigade)' initiative, rolled out in August 2026 to boost women police personnel's mobility in and around schools and colleges, equipped them with approximately how many scooters and motorcycles?",
+      "options": [
+        {
+          "body": "2,500",
+          "isCorrect": false
+        },
+        {
+          "body": "4,700",
+          "isCorrect": true
+        },
+        {
+          "body": "6,000",
+          "isCorrect": false
+        },
+        {
+          "body": "1,200",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Around 4,700 scooters and motorcycles were flagged off for women police personnel under 'Police Didi (Abhaya Brigade),' out of roughly 40,000 women police personnel serving statewide -- a scheme whose actual rollout (August 2026) postdates the magazine's own coverage, verified via direct web research of the period.",
+      "concept_group_id": "ca-bihar1-police-didi-4700-vehicles",
+      "source_citation": "Web-sourced and cross-verified (magazine's Feb 2026 announcement date superseded -- see meta.flagged_for_extra_review): ANI News / Asianet Newsable, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-025",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Union Minister Jitan Ram Manjhi and CM Samrat Choudhary jointly inaugurated an MSME Technology Centre at Sikandarpur, Bihta (Patna) on 28 April 2026, along with three Extension Centres. Which of these was NOT among the three?",
+      "options": [
+        {
+          "body": "Muzaffarpur district",
+          "isCorrect": false
+        },
+        {
+          "body": "Rohtas district",
+          "isCorrect": false
+        },
+        {
+          "body": "Darbhanga/Munger",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhagalpur district",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The three MSME Extension Centres were inaugurated at Muzaffarpur, Rohtas, and Darbhanga/Munger -- Bhagalpur was not among them (though it separately features in Bihar's proposed Adiyogi statue and Second Glass Bridge projects).",
+      "concept_group_id": "ca-bihar1-msme-extension-centres",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-026",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Lok Sabha Speaker Om Birla launched the National e-Vidhan Application (NeVA) at the Bihar Legislative Assembly on 7 February 2026, an event that coincided with:",
+      "options": [
+        {
+          "body": "the Assembly's 105th foundation day",
+          "isCorrect": true
+        },
+        {
+          "body": "the 75th anniversary of Bihar's formation",
+          "isCorrect": false
+        },
+        {
+          "body": "the first sitting of the newly-elected 2025 Assembly",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar Diwas (22 March)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The NeVA launch coincided with the Bihar Legislative Assembly's 105th foundation day. NeVA aims to digitise legislative business nationwide, replacing physical files with records accessible on handheld devices via a secure NIC cloud platform.",
+      "concept_group_id": "ca-bihar1-nevа-105th-foundation-day",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: Drishti IAS / Deccan Herald, 7-8 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-027",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 17th CIDC Vishwakarma Awards 2026 (10 April 2026, New Delhi) honoured two Bihar projects: Bapu Tower (Patna) and:",
+      "options": [
+        {
+          "body": "the Buddha Samyak Darshan Museum and Memorial Stupa (Vaishali)",
+          "isCorrect": true
+        },
+        {
+          "body": "the Sher Shah Suri Tomb restoration (Sasaram)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Vikramshila Mahavihara excavation site (Bhagalpur)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Rajgir Glass Bridge (Nalanda)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Buddha Samyak Darshan Museum and Memorial Stupa in Vaishali (built at a cost of over ₹550 crore, and housing Buddha's 'Asthi Kalash' relic casket) was honoured alongside Bapu Tower at the 17th CIDC Vishwakarma Awards, held at the Dr. Ambedkar International Centre, New Delhi, under Union Minister Nitin Gadkari.",
+      "concept_group_id": "ca-bihar1-vishwakarma-awards-buddha-museum",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: Amar Ujala / CIDC official PDF, 10 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-028",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The animated film 'The Wild Call' -- inspired by the Rajgir Zoo Safari and produced by Bihar's Department of Environment, Forest and Climate Change -- won the Best Animation Film award at which festival's 2026 edition?",
+      "options": [
+        {
+          "body": "the Dadasaheb Phalke Film Festival (16th edition)",
+          "isCorrect": true
+        },
+        {
+          "body": "the International Film Festival of India (IFFI)",
+          "isCorrect": false
+        },
+        {
+          "body": "the National Film Awards",
+          "isCorrect": false
+        },
+        {
+          "body": "the Mumbai International Film Festival (MIFF)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "'The Wild Call,' directed by Naveendh S. Fareed and Azharuddin Sulaiman, won Best Animation Film at the 16th Dadasaheb Phalke Film Festival 2026, focusing on climate change, habitat conservation and human-wildlife coexistence.",
+      "concept_group_id": "ca-bihar1-wild-call-dadasaheb-phalke",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-029",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Bihar Event/Launch) with List-II (2026 Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. e-Vidhan (NeVA) launch, Bihar Assembly",
+          "b. Bihar EV (Amendment) Policy approved",
+          "c. Sahyog Portal + Helpline 1100 launched",
+          "d. NDA Cabinet expansion, 32 ministers"
+        ],
+        "list_2": [
+          "1. 7 February",
+          "2. 13 May",
+          "3. 11 May",
+          "4. 7 May"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "e-Vidhan/NeVA launched 7 February; the EV Policy was approved 13 May; the Sahyog Portal/Helpline launched 11 May; and the 32-minister cabinet expansion took place 7 May -- four distinct dates in a busy stretch of Bihar governance news.",
+      "concept_group_id": "ca-bihar1-match-2026-dates-set-a",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA pp.168-171; cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-030",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's Cabinet meeting of 13 May 2026 (which also approved the EV Policy) separately approved the creation of Rural SP posts in five 'sensitive' districts to strengthen law and order. Which of these was NOT among the five?",
+      "options": [
+        {
+          "body": "East Champaran district",
+          "isCorrect": false
+        },
+        {
+          "body": "Samastipur district",
+          "isCorrect": false
+        },
+        {
+          "body": "Nalanda district",
+          "isCorrect": true
+        },
+        {
+          "body": "Siwan district",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The five districts approved for new Rural SP posts were East Champaran, Samastipur, Madhubani, Vaishali and Siwan -- Nalanda was not among them (though it separately features in Bihar's tourism/heritage circuit news, such as the India-Portugal Dialogue hosted by Nalanda University).",
+      "concept_group_id": "ca-bihar1-rural-sp-posts-five-districts",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.169; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-031",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Nalanda University hosted a two-day India-Portugal Dialogue on 11-12 April 2026 at Rajgir, marking which milestone in India-Portugal relations?",
+      "options": [
+        {
+          "body": "50 years of modern diplomatic relations",
+          "isCorrect": true
+        },
+        {
+          "body": "25 years of modern diplomatic relations",
+          "isCorrect": false
+        },
+        {
+          "body": "75 years of modern diplomatic relations",
+          "isCorrect": false
+        },
+        {
+          "body": "the first-ever formal dialogue between the two countries",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The dialogue marked 50 years of modern India-Portugal diplomatic relations, focusing on diplomacy, culture, language and sustainable development, strengthening academic and institutional engagement centred at Nalanda University.",
+      "concept_group_id": "ca-bihar1-india-portugal-dialogue-50years",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-032",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Vietnamese President To Lam visited Bodh Gaya in Bihar on 5 May 2026, offering prayers at the Mahabodhi Temple, as part of a State Visit to India of what total duration?",
+      "options": [
+        {
+          "body": "two days",
+          "isCorrect": false
+        },
+        {
+          "body": "three days",
+          "isCorrect": true
+        },
+        {
+          "body": "five days",
+          "isCorrect": false
+        },
+        {
+          "body": "a single day",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "President To Lam's State Visit to India in May 2026 lasted three days, with the Bodh Gaya/Mahabodhi Temple leg on 5 May forming part of the itinerary.",
+      "concept_group_id": "ca-bihar1-to-lam-bodh-gaya",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.170; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-033",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar government's 'Education City' project, planned near Patna over 250+ acres, was announced with an initial budget of approximately:",
+      "options": [
+        {
+          "body": "₹247 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹347 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹547 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "₹747 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An initial budget of ₹547 crore has been allocated for the 'Education City' project (with scope for increase), intended as a major push to transform Bihar's education sector near Patna.",
+      "concept_group_id": "ca-bihar1-education-city-547cr",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: general web corroboration of the project's budget figure, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-034",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's Sahyog Shivir initiative sets what maximum timeframe for government officials to resolve grievances raised at each camp?",
+      "options": [
+        {
+          "body": "15 days",
+          "isCorrect": false
+        },
+        {
+          "body": "30 days",
+          "isCorrect": true
+        },
+        {
+          "body": "45 days",
+          "isCorrect": false
+        },
+        {
+          "body": "60 days",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Government officials are required to resolve grievances raised at Sahyog Shivir camps within 30 days, with camps held sequentially across village panchayats on the 1st and 3rd Tuesday of every month.",
+      "concept_group_id": "ca-bihar1-sahyog-shivir-30day-deadline",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: ANI News, 19 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-035",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Per the Bihar Economic Survey 2025-26, Bihar's per capita GSDP at current prices in 2024-25 was approximately ₹76,490 -- roughly what fraction of India's per capita GDP of ₹2,34,859 for the same year?",
+      "options": [
+        {
+          "body": "about one-third",
+          "isCorrect": true
+        },
+        {
+          "body": "about one-half",
+          "isCorrect": false
+        },
+        {
+          "body": "about two-thirds",
+          "isCorrect": false
+        },
+        {
+          "body": "roughly equal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "₹76,490 is roughly 32-33% of ₹2,34,859 -- about one-third -- illustrating that even as Bihar's GROWTH RATE outpaces India's, its per capita income LEVEL remains well below the national average, a common source of confusion between growth-rate and level comparisons.",
+      "concept_group_id": "ca-bihar1-percapita-gsdp-one-third",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.176; cross-verified: general web corroboration of Bihar/India per-capita GDP figures, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-036",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 105th foundation day of the Bihar Legislative Assembly, marked by the NeVA launch on 7 February 2026, was attended by Rajya Sabha Deputy Chairman:",
+      "options": [
+        {
+          "body": "Harivansh Narayan Singh",
+          "isCorrect": true
+        },
+        {
+          "body": "C.P. Radhakrishnan",
+          "isCorrect": false
+        },
+        {
+          "body": "Jagdeep Dhankhar",
+          "isCorrect": false
+        },
+        {
+          "body": "Prem Kumar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Rajya Sabha Deputy Chairman Harivansh Narayan Singh attended, alongside Bihar Assembly Speaker Prem Kumar (a genuine attendee, but Speaker, not Deputy Chairman) and Union Parliamentary Affairs Minister Kiren Rijiju. C.P. Radhakrishnan, as Vice-President, is the Rajya Sabha's CHAIRMAN, not its Deputy Chairman.",
+      "concept_group_id": "ca-bihar1-nevа-harivansh-attendee",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: Deccan Herald / Outlook India, 7-8 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-037",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's cabinet expansion of 7 May 2026 (32 ministers) resulted in how many women ministers in total, the highest contingent coming from which party?",
+      "options": [
+        {
+          "body": "5 women ministers, JD(U) contributing the most (3)",
+          "isCorrect": true
+        },
+        {
+          "body": "5 women ministers, BJP contributing the most (3)",
+          "isCorrect": false
+        },
+        {
+          "body": "8 women ministers, JD(U) contributing the most (4)",
+          "isCorrect": false
+        },
+        {
+          "body": "3 women ministers, evenly split between BJP and JD(U)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The expanded cabinet included 5 women ministers, with the JD(U) contributing the highest number (3), including new entrant Shweta Gupta.",
+      "concept_group_id": "ca-bihar1-cabinet-women-ministers",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA pp.168-169; cross-verified: Insaaf Times, 7 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-038",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar Budget 2026-27's total capital expenditure was estimated at ₹63,455.84 crore, representing what share of total expenditure?",
+      "options": [
+        {
+          "body": "12.4%",
+          "isCorrect": false
+        },
+        {
+          "body": "18.26%",
+          "isCorrect": true
+        },
+        {
+          "body": "24.5%",
+          "isCorrect": false
+        },
+        {
+          "body": "35.14%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Capital expenditure formed 18.26% of total expenditure. (35.14% is a genuine but different figure from the same budget -- the share formed by SCHEME expenditure -- used here as a near-miss distractor.)",
+      "concept_group_id": "ca-bihar1-capex-share-1826pct",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.174; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-039",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under the Bihar EV (Amendment) Policy 2026, a goods-carrying electric tricycle purchase attracts a subsidy of ₹50,000 for general-category buyers and how much for SC/ST beneficiaries?",
+      "options": [
+        {
+          "body": "₹55,000",
+          "isCorrect": false
+        },
+        {
+          "body": "₹60,000",
+          "isCorrect": true
+        },
+        {
+          "body": "₹65,000",
+          "isCorrect": false
+        },
+        {
+          "body": "₹75,000",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "SC/ST beneficiaries receive ₹60,000 for goods-carrying electric tricycles/autos, against ₹50,000 for general-category beneficiaries -- the same weighted pattern seen in the two-wheeler subsidy tier.",
+      "concept_group_id": "ca-bihar1-ev-tricycle-subsidy-60k",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-040",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's cabinet meeting of 13 May 2026 approved renaming the 'Mukhya Mantri Sukshm Evam Laghu Udyog Cluster Vikas Yojana' to reflect the inclusion of which additional enterprise category?",
+      "options": [
+        {
+          "body": "Madhyam (Medium) enterprises",
+          "isCorrect": true
+        },
+        {
+          "body": "Handicraft enterprises",
+          "isCorrect": false
+        },
+        {
+          "body": "Agro-processing enterprises",
+          "isCorrect": false
+        },
+        {
+          "body": "Digital/IT enterprises",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The scheme was renamed 'Mukhya Mantri Sukshm, Laghu Evam Madhyam Udyog Cluster Vikas Yojana' -- adding 'Madhyam' (Medium) to the existing Micro (Sukshm) and Small (Laghu) categories, aligning it with the standard MSME classification.",
+      "concept_group_id": "ca-bihar1-scheme-rename-madhyam",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.169; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-041",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "According to the Bihar Economic Survey 2025-26, Bihar's GSDP crossed which approximate milestone at current prices in 2024-25?",
+      "options": [
+        {
+          "body": "₹5 lakh crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹7.5 lakh crore",
+          "isCorrect": false
+        },
+        {
+          "body": "nearly ₹10 lakh crore",
+          "isCorrect": true
+        },
+        {
+          "body": "₹13 lakh crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Bihar's GSDP at current prices reached ₹9,91,997 crore in 2024-25 -- nearing the ₹10 lakh crore mark. (₹13.09 lakh crore is a genuine but different figure -- the PROJECTED GSDP for 2026-27 under the Budget -- used as a near-miss distractor.)",
+      "concept_group_id": "ca-bihar1-gsdp-near-10lakh-crore",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.176; cross-verified: BW People / PeopleMatters, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar1-042",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar T10 League (launched 11 May 2026) will feature franchises from how many cities in the state, playing 28 matches in its inaugural season?",
+      "options": [
+        {
+          "body": "six cities",
+          "isCorrect": false
+        },
+        {
+          "body": "eight cities",
+          "isCorrect": true
+        },
+        {
+          "body": "ten cities",
+          "isCorrect": false
+        },
+        {
+          "body": "twelve cities",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Eight city-based franchises will play a total of 28 matches in the Bihar T10 League's inaugural season, which begins 5 July 2026.",
+      "concept_group_id": "ca-bihar1-t10-eight-cities-28matches",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.168; cross-verified: India Cricket Schedule / Sports Dunia, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+==============================================================================
+GROUP A -- real production data, unmodified (status included as-is)
+==============================================================================
+Loaded 2363 real rows, fetched fresh from the live DB just before this run.
+  status breakdown:        {"draft":2363}
+  exam_category breakdown: {"bpsc":2363}
+
+A1. UPSC blueprint vs real bank -> poolSize=0, selected=0
+    Why poolSize is 0: eligiblePool() rejects every row before status even matters here, because
+    ALL 2363 rows are exam_category='bpsc' and this blueprint is examCategory='upsc'.
+    (Cross-check: 0 rows in realBank have examCategory==='upsc', so this is not status-driven for THIS blueprint.)
+
+A2. BPSC blueprint vs real bank -> poolSize=0, selected=0
+    Why poolSize is 0 HERE: this is the status filter, not exam_category -- every row that reaches
+    the exam_category check passes it (2363/2363 are 'bpsc', matching the blueprint), but
+    eligiblePool()'s FIRST check (status !== 'published') rejects all 2363 of them,
+    because every live row is currently status:'draft'. This is a pre-existing, separate condition
+    (see migration 0016_bpsc_generation.sql's own comment: the draft->published reviewer workflow
+    is "Phase 2, not yet built") -- NOT something this exam_category migration caused or changed.
+    Proof it's the status gate and not the exam_category gate: manually re-running eligiblePool's
+    logic with the status check removed (see GROUP B) recovers the full BPSC pool.
+
+GROUP A, taken together, is an honest report of TODAY'S real production state: the auto-generator's
+eligible pool is 0 for EITHER exam right now, because of the draft-status condition, independent of
+exam_category. Confirming exam_category itself works correctly therefore requires GROUP B.
+
+==============================================================================
+GROUP B -- synthetic fixtures (NOT derived from real rows), status:'published'
+==============================================================================
+Built 300 synthetic bpsc rows + 300 synthetic upsc rows = 600 total, all status:'published'.
+
+B1. UPSC blueprint vs MIXED synthetic bank (300 bpsc + 300 upsc together)
+    poolSize=300 (expected 300, exactly the synthetic upsc rows)
+    selected=100, distinct exam_category among selected: ["upsc"]
+    BPSC rows leaked into UPSC-scoped result: 0 (must be 0)
+    RESULT: PASS
+
+B2. BPSC blueprint vs the SAME mixed synthetic bank
+    poolSize=300 (expected 300, exactly the synthetic bpsc rows)
+    selected=150, distinct exam_category among selected: ["bpsc"]
+    UPSC rows leaked into BPSC-scoped result: 0 (must be 0)
+    RESULT: PASS
+
+==============================================================================
+GROUP C -- missing examCategory must throw (mandatory, never inferred)
+==============================================================================
+Threw as expected: generateTest: blueprint.examCategory is required
+RESULT: PASS

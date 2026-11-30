@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Bihar Current Affairs",
+    "total_questions": 4,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Sixth and final Bihar CA top-up batch (104 done across batches 5, 6, 23, 26, 33; target 108). Covers two new state-government medical colleges opening in January 2026, taking Bihar's total government medical college count to 13.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-bihar6-001",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Two new state-government medical colleges commenced operations in Bihar in January 2026, located at Mahua (Vaishali district) and at:",
+      "options": [
+        { "body": "Chapra (Saran district)", "isCorrect": false },
+        { "body": "Ara (Bhojpur district)", "isCorrect": true },
+        { "body": "Bhagalpur district", "isCorrect": false },
+        { "body": "Darbhanga district", "isCorrect": false }
+      ],
+      "explanation": "The second new medical college, Veer Kunwar Singh Medical College and Hospital, opened at Ara in Bhojpur district, alongside the Mahua (Vaishali) college.",
+      "concept_group_id": "ca-bihar6-medical-colleges-mahua-ara",
+      "source_citation": "cross-verified: Medical Dialogues, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar6-002",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "With the addition of the Mahua and Ara medical colleges in January 2026, the total number of medical colleges run by the Bihar state government rose to:",
+      "options": [
+        { "body": "8", "isCorrect": false },
+        { "body": "13", "isCorrect": true },
+        { "body": "20", "isCorrect": false },
+        { "body": "5", "isCorrect": false }
+      ],
+      "explanation": "Bihar's state-run medical college count rose to 13 with these two new additions -- part of a broader push toward a medical college in every district.",
+      "concept_group_id": "ca-bihar6-medical-colleges-total-13",
+      "source_citation": "cross-verified: Medical Dialogues, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar6-003",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Ara-based Veer Kunwar Singh Medical College and Hospital (Bhojpur district) was constructed at a cost of approximately Rs 543 crore, while the Mahua (Vaishali) medical college's construction cost was approximately:",
+      "options": [
+        { "body": "Rs 100 crore", "isCorrect": false },
+        { "body": "Rs 1,000 crore", "isCorrect": false },
+        { "body": "Rs 500 crore", "isCorrect": true },
+        { "body": "Rs 250 crore", "isCorrect": false }
+      ],
+      "explanation": "The Mahua medical college cost approximately Rs 500 crore to construct -- close to, but slightly less than, the Ara college's Rs 543 crore.",
+      "concept_group_id": "ca-bihar6-mahua-college-500cr",
+      "source_citation": "cross-verified: Medical Dialogues, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar6-004",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The opening of Bihar's two new medical colleges in January 2026 added how many new MBBS seats to the state's total?",
+      "options": [
+        { "body": "50", "isCorrect": false },
+        { "body": "500", "isCorrect": false },
+        { "body": "1,000", "isCorrect": false },
+        { "body": "200", "isCorrect": true }
+      ],
+      "explanation": "The two new colleges together added 200 MBBS seats to Bihar's medical education capacity.",
+      "concept_group_id": "ca-bihar6-mbbs-seats-200-added",
+      "source_citation": "cross-verified: Medical Dialogues, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

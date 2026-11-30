@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "batch": "Polity Batch 10 -- Constitutional Amendments",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 6,
+    "target_cells": {
+      "Polity_Constitutional Amendments_easy_mcq": 1,
+      "Polity_Constitutional Amendments_medium_statement_based": 4,
+      "Polity_Constitutional Amendments_hard_mcq": 1
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk vs. Bihar-Specific Polity & Governance -- no live Bihar row covers the general Article 368 amendment-procedure mechanics tested here. Many specific numbered-Amendment facts (44th/42nd/73rd/74th/99th/89th/101st/86th/24th/25th CAAs) are already used as supporting facts in other Polity batches (Fundamental Rights, Constitutional Framework, Panchayati Raj, Judiciary, Bodies) -- this batch focuses specifically on Article 368's OWN three-tier amendment-majority mechanism and the Golaknath-24th CAA-Kesavananda sequence, which none of those batches cover.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-amd-001",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Article 368 of the Constitution deals with what subject?",
+      "options": [
+        {
+          "body": "The procedure for amending the Constitution",
+          "isCorrect": true
+        },
+        {
+          "body": "The procedure for electing the Vice-President",
+          "isCorrect": false
+        },
+        {
+          "body": "The distribution of revenue between the Union and the states",
+          "isCorrect": false
+        },
+        {
+          "body": "The qualifications for appointment as a High Court judge",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 368, in Part XX of the Constitution, lays down the power of Parliament to amend the Constitution and the procedure for doing so -- distinguishing between provisions that can be changed by a special majority alone, and federal provisions that additionally require ratification by at least half the states.",
+      "concept_group_id": "pol-amd-article368-amendment-procedure",
+      "source_citation": "Article 368; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-amd-002",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about constitutional amendment by simple majority:\n1. Formation of new states and alteration of existing states' boundaries under Article 4 can be carried out by a law passed with a simple majority.\n2. Such changes are nevertheless treated as amendments requiring the full Article 368 procedure, including a special majority.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Statement 1 is correct: certain provisions, including the formation of new states and boundary alterations under Article 4, salaries and allowances of the President/Governors/judges under the Second Schedule, and the quorum/salaries of Parliament, can be changed by an ordinary law passed with a simple majority. Statement 2 is incorrect: Article 368 itself expressly declares that such changes are NOT considered amendments for the purposes of that Article, which is precisely why they can bypass the special-majority procedure altogether.",
+      "concept_group_id": "pol-amd-simple-majority-provisions-statements",
+      "source_citation": "Article 368; Article 4; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-amd-003",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about amendment by 'special majority' under Article 368:\n1. It requires a majority of the total membership of each House.\n2. It also requires a majority of not less than two-thirds of the members of each House present and voting.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The 'special majority' required by Article 368 for most constitutional amendments (Fundamental Rights, DPSPs, and other provisions not covered by the simple-majority or ratification categories) has two components that must both be satisfied in each House separately: a majority of that House's total membership, and a two-thirds majority of the members present and voting -- a materially higher bar than an ordinary bill's simple majority of members present and voting alone.",
+      "concept_group_id": "pol-amd-special-majority-two-components-statements",
+      "source_citation": "Article 368; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-amd-004",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about amendments requiring ratification by the states:\n1. This category covers provisions such as the manner of election of the President and the distribution of legislative powers between the Union and the states.\n2. Ratification requires resolutions passed by the legislatures of not less than one-half of the states.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Provisions considered core to India's federal structure -- including the President's election method, the extent of Union and state executive power, the Supreme Court and High Courts, the distribution of legislative powers, representation of states in Parliament, and Article 368 itself -- require, beyond the ordinary special majority in Parliament, ratification by resolutions of at least half of the state legislatures before the amendment bill is presented for the President's assent.",
+      "concept_group_id": "pol-amd-state-ratification-provisions-statements",
+      "source_citation": "Article 368; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-amd-005",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the sequence of cases on Parliament's power to amend Fundamental Rights:\n1. In Golaknath v. State of Punjab (1967), the Supreme Court held that Parliament cannot amend any of the Fundamental Rights.\n2. The 24th Amendment Act, 1971 asserted Parliament's power to amend any part of the Constitution, including Fundamental Rights, by inserting or revising Article 368's wording.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Golaknath (1967) held that Fundamental Rights occupy a 'transcendental position' and cannot be abridged or taken away by any constitutional amendment. Parliament responded with the 24th Amendment Act, 1971, which amended Article 368 itself to explicitly assert Parliament's power to amend any provision of the Constitution, including Part III. Kesavananda Bharati (1973) subsequently upheld the 24th Amendment's validity, but qualified this power by introducing the basic structure limitation.",
+      "concept_group_id": "pol-amd-golaknath-24th-caa-statements",
+      "source_citation": "Golaknath v. State of Punjab (1967); 24th Amendment Act, 1971; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-amd-006",
+      "subject": "Polity",
+      "topic": "Constitutional Amendments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 24th Amendment Act, 1971 also modified the President's role in the amendment process itself. What did it change?",
+      "options": [
+        {
+          "body": "It removed the President's assent requirement for amendment bills altogether, letting them take effect on passage by both Houses alone",
+          "isCorrect": false
+        },
+        {
+          "body": "It made the President's assent to a duly-passed Constitution Amendment Bill compulsory, removing any discretion to withhold or return it",
+          "isCorrect": true
+        },
+        {
+          "body": "It transferred the assent-granting power from the President to the Vice-President for amendment bills specifically",
+          "isCorrect": false
+        },
+        {
+          "body": "It required the President's assent to be additionally ratified by the Supreme Court before taking effect",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Before the 24th Amendment, it was debated whether the President could withhold assent to, or return for reconsideration, a Constitution Amendment Bill (as is possible, within limits, for an ordinary bill under Article 111). The 24th Amendment Act, 1971 settled this by making the President's assent to a validly-passed amendment bill mandatory, with no power to withhold it or send it back -- reinforcing that once Parliament (and, where required, the states) have completed the Article 368 process, the amendment must take effect.",
+      "concept_group_id": "pol-amd-24th-caa-mandatory-presidential-assent",
+      "source_citation": "24th Amendment Act, 1971; Article 368; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    }
+  ]
+}

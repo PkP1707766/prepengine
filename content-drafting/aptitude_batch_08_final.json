@@ -1,0 +1,831 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 08 -- Venn Diagrams, Statement Logic, Symbol Substitution, Figure Counting & Seating",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 25,
+    "target_cells": {
+      "Reasoning & Aptitude_Venn Diagram / Set Theory_medium_mcq": 5,
+      "Reasoning & Aptitude_Statement & Argument-Based Logic_easy_statement_based": 2,
+      "Reasoning & Aptitude_Statement & Argument-Based Logic_medium_statement_based": 3,
+      "Reasoning & Aptitude_Symbol/Number Substitution_medium_mcq": 3,
+      "Reasoning & Aptitude_Symbol/Number Substitution_hard_mcq": 2,
+      "Reasoning & Aptitude_Figure Counting (Non-Verbal)_medium_mcq": 5,
+      "Reasoning & Aptitude_Seating Arrangement & Ranking_medium_mcq": 5
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "All 5 Statement & Argument-Based Logic questions use type=statement_based (not plain mcq) per Step 1's scoping -- this is the ONLY topic in the entire 150-question test using that type, matching the original target_cells commitment exactly.",
+      "All Venn-diagram, symbol-substitution, figure-counting, and seating/ranking answers were computed and cross-checked with a Python script before being written into this batch -- e.g. apt-sns-005's four decoded comparison statements were each evaluated independently in Python rather than by eye, and apt-sar-004's circular-seating clockwise/anticlockwise convention was worked through with explicit seat numbering rather than assumed.",
+      "apt-fc-001 through apt-fc-005 were deliberately chosen as figure-counting setups with unambiguous, formula-backed counts (median split, grid squares, strip rectangles, points-on-a-line segments) rather than the classic 'triangle with all three medians drawn' puzzle, whose total-triangle count requires careful case-by-case enumeration of composite triangles and was judged too easy to get subtly wrong without a diagram.",
+      "apt-sar-005 is a deliberately non-computational conceptual question (rank invariance under removal of lower-ranked students) to test genuine understanding of what a 'rank from the top' actually depends on, rather than another arithmetic position-formula question like apt-sar-001/002."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-vd-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Venn Diagram / Set Theory",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a class of 60 students, 35 play Cricket, 25 play Football, and 10 play both games. How many students play neither game?",
+      "options": [
+        {
+          "body": "50",
+          "isCorrect": false
+        },
+        {
+          "body": "0",
+          "isCorrect": false
+        },
+        {
+          "body": "15",
+          "isCorrect": false
+        },
+        {
+          "body": "10",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The number playing at least one game is |Cricket union Football| = 35+25-10 = 50 (subtracting the 10 counted twice); so the number playing neither is 60-50 = 10. The mistake of forgetting to subtract the overlap at all (naively using 35+25=60 as the 'at least one' count) gives 0 left over; confusing the 'at least one' total itself with the answer gives 50; a plain arithmetic slip gives 15.",
+      "concept_group_id": "apt-vd-neither-cricket-football",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-vd-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Venn Diagram / Set Theory",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a survey of 100 people, 60 like tea, 50 like coffee, and 30 like both. How many people like only tea (and not coffee)?",
+      "options": [
+        {
+          "body": "90",
+          "isCorrect": false
+        },
+        {
+          "body": "60",
+          "isCorrect": false
+        },
+        {
+          "body": "20",
+          "isCorrect": false
+        },
+        {
+          "body": "30",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Of the 60 people who like tea, 30 of them also like coffee, so the number who like ONLY tea is 60-30 = 30. The mistake of forgetting to subtract the overlap and just reporting the total tea-likers gives 60; wrongly computing 'only coffee' instead of 'only tea' (50-30=20) gives 20; wrongly adding instead of subtracting gives 90.",
+      "concept_group_id": "apt-vd-only-tea-not-coffee",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-vd-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Venn Diagram / Set Theory",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Out of 50 students, 20 play Chess, 25 play Carrom, and 8 play both. How many students play at least one of the two games?",
+      "options": [
+        {
+          "body": "37",
+          "isCorrect": true
+        },
+        {
+          "body": "53",
+          "isCorrect": false
+        },
+        {
+          "body": "45",
+          "isCorrect": false
+        },
+        {
+          "body": "17",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "At least one = |Chess union Carrom| = 20+25-8 = 37 (the 8 who play both must be subtracted once, since simply adding 20+25 counts them twice). The mistake of forgetting to subtract the overlap at all gives 20+25=45; the mistake of wrongly adding the overlap instead of subtracting it gives 20+25+8=53; a plain arithmetic slip gives 17.",
+      "concept_group_id": "apt-vd-at-least-one-chess-carrom",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-vd-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Venn Diagram / Set Theory",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a group of 80 people, 45 read newspaper A, 35 read newspaper B, and 50 read at least one of the two newspapers. How many people read both newspapers?",
+      "options": [
+        {
+          "body": "80",
+          "isCorrect": false
+        },
+        {
+          "body": "20",
+          "isCorrect": false
+        },
+        {
+          "body": "30",
+          "isCorrect": true
+        },
+        {
+          "body": "10",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using |A union B| = |A|+|B|-|A intersect B|: 50 = 45+35-x, so x = 45+35-50 = 30. The mistake of simply adding the two given readerships without using the union formula at all gives 45+35=80; a plain arithmetic slip gives 10; another arithmetic slip gives 20.",
+      "concept_group_id": "apt-vd-find-both-from-union",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-vd-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Venn Diagram / Set Theory",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a group of 100 students, 50 play Cricket, 40 play Football, 30 play Hockey, 15 play both Cricket and Football, 10 play both Football and Hockey, 12 play both Cricket and Hockey, and 5 play all three games. How many students play at least one of the three games?",
+      "options": [
+        {
+          "body": "83",
+          "isCorrect": false
+        },
+        {
+          "body": "95",
+          "isCorrect": false
+        },
+        {
+          "body": "120",
+          "isCorrect": false
+        },
+        {
+          "body": "88",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using the three-set inclusion-exclusion formula: |C union F union H| = (50+40+30) - (15+10+12) + 5 = 120-37+5 = 88. The mistake of forgetting to subtract any of the pairwise overlaps at all gives the plain sum 50+40+30=120; the mistake of subtracting the pairwise overlaps but forgetting to add back the triple-overlap term gives 120-37=83; a plain arithmetic slip gives 95.",
+      "concept_group_id": "apt-vd-three-set-inclusion-exclusion",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sal-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Statement & Argument-Based Logic",
+      "type": "statement_based",
+      "difficulty": "easy",
+      "body": "Statement: All roses are flowers. Some flowers fade quickly. Conclusion I: All roses fade quickly. Conclusion II: Some flowers are roses. Which conclusion(s) logically follow(s) from the statements?",
+      "options": [
+        {
+          "body": "Both conclusions follow",
+          "isCorrect": false
+        },
+        {
+          "body": "Only Conclusion II follows",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither conclusion follows",
+          "isCorrect": false
+        },
+        {
+          "body": "Only Conclusion I follows",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Conclusion I does not follow: knowing that 'some flowers fade quickly' does not tell us that the roses specifically are among the fading ones. Conclusion II does follow: since all roses are flowers, and roses exist, it is automatically true that 'some flowers are roses'. The mistake of assuming a general fact about 'some flowers' automatically applies to the roses subset wrongly picks Conclusion I; assuming neither conclusion can be drawn ignores that Conclusion II is a direct, valid restatement of 'all roses are flowers'.",
+      "concept_group_id": "apt-sal-roses-flowers-syllogism",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sal-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Statement & Argument-Based Logic",
+      "type": "statement_based",
+      "difficulty": "easy",
+      "body": "Which of the following statements is FALSE? (a) All squares are rectangles. (b) All rectangles are squares. (c) All squares are quadrilaterals. (d) A square has four equal sides.",
+      "options": [
+        {
+          "body": "All squares are quadrilaterals",
+          "isCorrect": false
+        },
+        {
+          "body": "A square has four equal sides",
+          "isCorrect": false
+        },
+        {
+          "body": "All squares are rectangles",
+          "isCorrect": false
+        },
+        {
+          "body": "All rectangles are squares",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'All rectangles are squares' is false -- a rectangle only needs four right angles, not four equal sides, so a non-square rectangle (like a 4x2 rectangle) is a valid counter-example. The other three statements are all true: every square does satisfy the definition of a rectangle (four right angles), every square is indeed a quadrilateral (four-sided figure), and a square does have four equal sides by definition. The common mistake here is confusing the direction of the square-rectangle relationship (squares are a special case of rectangles, not the other way round) and wrongly picking one of the three genuinely true statements as false instead.",
+      "concept_group_id": "apt-sal-square-rectangle-false-statement",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sal-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Statement & Argument-Based Logic",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Statement: No cats are dogs. All dogs are animals. Conclusion I: No cats are animals. Conclusion II: Some animals are dogs. Which conclusion(s) logically follow(s) from the statements?",
+      "options": [
+        {
+          "body": "Neither conclusion follows",
+          "isCorrect": false
+        },
+        {
+          "body": "Only Conclusion II follows",
+          "isCorrect": true
+        },
+        {
+          "body": "Only Conclusion I follows",
+          "isCorrect": false
+        },
+        {
+          "body": "Both conclusions follow",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Conclusion I does not follow: 'no cats are dogs' only excludes cats from the dog category, it says nothing about whether cats are animals at all (in fact cats clearly could still be animals). Conclusion II does follow: since all dogs are animals, and dogs exist, it is automatically true that 'some animals are dogs'. The mistake of wrongly extending 'cats are not dogs' into 'cats are not animals' (a classic negative-statement overreach) picks Conclusion I; assuming no conclusion can be drawn ignores that Conclusion II is a direct, valid restatement of 'all dogs are animals'.",
+      "concept_group_id": "apt-sal-cats-dogs-animals-syllogism",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sal-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Statement & Argument-Based Logic",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Statement: Some teachers are writers. All writers are readers. Conclusion I: Some teachers are readers. Conclusion II: All teachers are readers. Which conclusion(s) logically follow(s) from the statements?",
+      "options": [
+        {
+          "body": "Only Conclusion I follows",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither conclusion follows",
+          "isCorrect": false
+        },
+        {
+          "body": "Both conclusions follow",
+          "isCorrect": false
+        },
+        {
+          "body": "Only Conclusion II follows",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Conclusion I follows: the teachers who are writers are (by the second statement) also readers, so it is valid to say 'some teachers are readers'. Conclusion II does not follow: the statements only establish this for the subset of teachers who happen to be writers -- nothing is said about teachers who are not writers, so 'ALL teachers are readers' is an unjustified overreach. The common mistake of extending a partial ('some') finding into a universal ('all') claim wrongly picks Conclusion II instead.",
+      "concept_group_id": "apt-sal-teachers-writers-readers-syllogism",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sal-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Statement & Argument-Based Logic",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Statement: All the members of the committee are graduates. Ramesh is a graduate. Conclusion I: Ramesh is a member of the committee. Conclusion II: All graduates are members of the committee. Which conclusion(s) logically follow(s) from the statements?",
+      "options": [
+        {
+          "body": "Neither I nor II follows",
+          "isCorrect": true
+        },
+        {
+          "body": "Only Conclusion I follows",
+          "isCorrect": false
+        },
+        {
+          "body": "Both conclusions follow",
+          "isCorrect": false
+        },
+        {
+          "body": "Only Conclusion II follows",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The statement only establishes that committee members ARE a subset of graduates -- it does NOT say every graduate is a committee member, so neither conclusion can be validly drawn. Conclusion I wrongly assumes that being a graduate is enough to be a committee member, which reverses the actual direction of the given statement; Conclusion II makes the same reversal error for graduates in general, not just Ramesh. This is the classic converse error: 'all committee members are graduates' does not imply 'all graduates are committee members', and picking either conclusion as following is a common trap.",
+      "concept_group_id": "apt-sal-committee-graduates-converse-error",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sns-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Symbol/Number Substitution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If '+' means multiplication (x), 'x' means subtraction (-), '-' means division (/), and '/' means addition (+), find the value of: 6 + 5 x 8 - 2 / 3",
+      "options": [
+        {
+          "body": "34",
+          "isCorrect": false
+        },
+        {
+          "body": "45",
+          "isCorrect": false
+        },
+        {
+          "body": "29",
+          "isCorrect": true
+        },
+        {
+          "body": "14",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Substituting the real meanings, the expression becomes 6x5 - 8/2 + 3. Applying BODMAS (multiplication and division before addition and subtraction): 6x5=30 and 8/2=4, then 30-4+3=29. The mistake of evaluating strictly left-to-right without respecting BODMAS at all gives 14; the mistake of forgetting to substitute the new meanings and evaluating the ORIGINAL symbols as written instead gives roughly 45; a plain arithmetic slip gives 34.",
+      "concept_group_id": "apt-sns-operator-swap-6-5-8-2-3",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sns-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Symbol/Number Substitution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If 'A' means addition (+), 'B' means subtraction (-), 'C' means multiplication (x), and 'D' means division (/), find the value of: 20 C 4 D 2 A 6 B 3",
+      "options": [
+        {
+          "body": "46",
+          "isCorrect": false
+        },
+        {
+          "body": "41",
+          "isCorrect": false
+        },
+        {
+          "body": "43",
+          "isCorrect": true
+        },
+        {
+          "body": "37",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Substituting the real meanings, the expression becomes 20x4/2+6-3. Applying BODMAS: 20x4=80, 80/2=40, then 40+6-3=43. The mistake of stopping one step early and forgetting the final subtraction gives 40+6=46; a plain arithmetic slip gives 41; another arithmetic slip gives 37.",
+      "concept_group_id": "apt-sns-operator-swap-20-4-2-6-3",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sns-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Symbol/Number Substitution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If every number is coded by adding 3 to it (so 5 is coded as 8, and 3 is coded as 6), what is the CODE for the result of 5 x 3?",
+      "options": [
+        {
+          "body": "18",
+          "isCorrect": true
+        },
+        {
+          "body": "48",
+          "isCorrect": false
+        },
+        {
+          "body": "15",
+          "isCorrect": false
+        },
+        {
+          "body": "21",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "First compute the actual result: 5x3=15; then apply the coding rule to this RESULT: 15+3=18. The mistake of reporting the raw, uncoded product without applying the rule at all gives 15; the mistake of wrongly coding each input number FIRST and then multiplying the coded values (8x6=48) instead of coding the final result gives 48; the mistake of adding the +3 offset twice gives 21.",
+      "concept_group_id": "apt-sns-code-the-result-not-inputs",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sns-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Symbol/Number Substitution",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "If '+' means multiplication (x), '-' means addition (+), 'x' means division (/), and '/' means subtraction (-), find the value of: (10 + 2) - 4 x 2 / 3",
+      "options": [
+        {
+          "body": "9",
+          "isCorrect": false
+        },
+        {
+          "body": "21",
+          "isCorrect": false
+        },
+        {
+          "body": "19",
+          "isCorrect": true
+        },
+        {
+          "body": "11",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Substituting the real meanings throughout, including inside the brackets, the expression becomes (10x2) + 4/2 - 3. Applying BODMAS: the bracket first gives 10x2=20; then 4/2=2; then 20+2-3=19. The mistake of forgetting to apply the new meaning INSIDE the brackets (leaving 10+2=12 as if unaffected by the substitution) gives 12+2-3=11; the mistake of forgetting to substitute the meanings at all and evaluating the original symbols as written gives roughly 9; a plain arithmetic slip gives 21.",
+      "concept_group_id": "apt-sns-operator-swap-with-brackets",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sns-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Symbol/Number Substitution",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "If '>' means 'is equal to' (=), '<' means 'is greater than' (>), and '=' means 'is less than' (<), which of the following statements is TRUE after decoding? (a) 9 > 3+5. (b) 12 < 10+1. (c) 6 = 2+3. (d) 15 > 7+9.",
+      "options": [
+        {
+          "body": "6 = 2+3",
+          "isCorrect": false
+        },
+        {
+          "body": "9 > 3+5",
+          "isCorrect": false
+        },
+        {
+          "body": "12 < 10+1",
+          "isCorrect": true
+        },
+        {
+          "body": "15 > 7+9",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Decoding each statement with the real meanings: (a) '>' means '=', so it reads 9=3+5, i.e. 9=8, which is FALSE. (b) '<' means '>', so it reads 12>10+1, i.e. 12>11, which is TRUE. (c) '=' means '<', so it reads 6<2+3, i.e. 6<5, which is FALSE. (d) '>' means '=', so it reads 15=7+9, i.e. 15=16, which is FALSE. Only option (b) decodes to a true statement. The common mistake is checking the statements using their ORIGINAL (undecoded) symbols instead of substituting the given meanings first, which can make any of the other three options look plausible.",
+      "concept_group_id": "apt-sns-decode-comparison-symbols",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-fc-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Figure Counting (Non-Verbal)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A triangle ABC has one of its medians drawn, from vertex A to the midpoint D of side BC. How many triangles are there in the resulting figure in total?",
+      "options": [
+        {
+          "body": "3",
+          "isCorrect": true
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        },
+        {
+          "body": "1",
+          "isCorrect": false
+        },
+        {
+          "body": "2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The median AD splits triangle ABC into two smaller triangles, ABD and ACD; together with the original triangle ABC itself, this gives 3 triangles in total. The mistake of forgetting to count the original whole triangle (counting only the two halves) gives 2; the mistake of imagining an extra sub-triangle that does not actually exist in the figure gives 4; the mistake of forgetting to count the two halves and counting only the original gives 1.",
+      "concept_group_id": "apt-fc-median-splits-triangle",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-fc-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Figure Counting (Non-Verbal)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A square is divided into 4 equal smaller squares by drawing one horizontal and one vertical line through its centre. How many squares are there in the resulting figure in total, including the original?",
+      "options": [
+        {
+          "body": "1",
+          "isCorrect": false
+        },
+        {
+          "body": "5",
+          "isCorrect": true
+        },
+        {
+          "body": "8",
+          "isCorrect": false
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The figure contains the 4 small equal squares plus the 1 original large square that contains them, giving 5 squares in total. The mistake of forgetting to count the original large square (counting only the 4 small ones) gives 4; a double-counting mistake gives 8; the mistake of forgetting the 4 small squares and counting only the original gives 1.",
+      "concept_group_id": "apt-fc-square-divided-into-4",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-fc-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Figure Counting (Non-Verbal)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A rectangle is divided into 3 equal smaller rectangles by drawing 2 lines parallel to its shorter side. How many rectangles are there in the resulting figure in total, including the original?",
+      "options": [
+        {
+          "body": "9",
+          "isCorrect": false
+        },
+        {
+          "body": "3",
+          "isCorrect": false
+        },
+        {
+          "body": "6",
+          "isCorrect": true
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Labelling the 3 equal strips 1, 2, 3 from left to right, the rectangles present are the 3 single strips {1},{2},{3}, the 2 double-strips {1,2},{2,3}, and the 1 full original {1,2,3} -- a total of 3+2+1=6. This matches the general formula n(n+1)/2 for n equal strips (here n=3, giving 3x4/2=6). The mistake of counting only the 3 individual unit strips and forgetting the composite ones gives 3; wrongly using n^2 instead of the correct n(n+1)/2 formula gives 9; wrongly using n+1 instead of the correct formula gives 4.",
+      "concept_group_id": "apt-fc-strip-rectangles-formula",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-fc-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Figure Counting (Non-Verbal)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A square is divided into 9 equal smaller squares in a 3x3 grid (like a tic-tac-toe board). How many squares are there in the resulting figure in total, counting squares of all sizes?",
+      "options": [
+        {
+          "body": "13",
+          "isCorrect": false
+        },
+        {
+          "body": "14",
+          "isCorrect": true
+        },
+        {
+          "body": "9",
+          "isCorrect": false
+        },
+        {
+          "body": "30",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The grid contains 9 unit (1x1) squares, 4 squares of size 2x2 (formed by combining adjacent unit squares), and 1 square of size 3x3 (the whole original figure) -- a total of 9+4+1=14, matching the general formula 1^2+2^2+3^2 for an n=3 grid. The mistake of counting only the 9 smallest unit squares and forgetting the larger composite squares gives 9; forgetting to count the single largest 3x3 square itself gives 13; wrongly using an unrelated formula gives 30.",
+      "concept_group_id": "apt-fc-3x3-grid-total-squares",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-fc-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Figure Counting (Non-Verbal)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A straight line has 5 points marked on it, including the two endpoints. How many distinct line segments can be formed using these 5 points?",
+      "options": [
+        {
+          "body": "5",
+          "isCorrect": false
+        },
+        {
+          "body": "10",
+          "isCorrect": true
+        },
+        {
+          "body": "20",
+          "isCorrect": false
+        },
+        {
+          "body": "8",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Each distinct pair of the 5 points defines exactly one line segment (since all 5 points lie on the same straight line), so the count is the number of ways to choose 2 points from 5: C(5,2) = (5x4)/(2x1) = 10. The mistake of confusing the number of segments with the number of points itself gives 5; the mistake of using the permutation formula P(5,2)=5x4=20 instead of the combination (which would wrongly treat segment A-B and segment B-A as different) gives 20; a plain arithmetic slip in computing C(5,2) gives 8.",
+      "concept_group_id": "apt-fc-segments-from-5-points-on-line",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sar-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Seating Arrangement & Ranking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a class of 40 students, Rahul ranks 15th from the top. What is his rank from the bottom?",
+      "options": [
+        {
+          "body": "14th",
+          "isCorrect": false
+        },
+        {
+          "body": "15th",
+          "isCorrect": false
+        },
+        {
+          "body": "25th",
+          "isCorrect": false
+        },
+        {
+          "body": "26th",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rank from the bottom = (total students - rank from top) + 1 = (40-15)+1 = 26th. The mistake of simply copying the rank from the top instead of converting it gives 15th; the mistake of forgetting the '+1' correction in the formula gives 25th; the mistake of subtracting instead of adding 1 gives 14th.",
+      "concept_group_id": "apt-sar-rank-top-to-bottom-conversion",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sar-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Seating Arrangement & Ranking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a row of children, Vikas is 7th from the left and 12th from the right. How many children are there in the row in total?",
+      "options": [
+        {
+          "body": "18",
+          "isCorrect": true
+        },
+        {
+          "body": "17",
+          "isCorrect": false
+        },
+        {
+          "body": "19",
+          "isCorrect": false
+        },
+        {
+          "body": "20",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Total = (position from left) + (position from right) - 1 = 7+12-1 = 18 (Vikas himself is counted in both given positions, so 1 must be subtracted to avoid double-counting him). The mistake of forgetting to subtract 1 for the double-counted person gives 7+12=19; the mistake of subtracting 2 instead of 1 gives 17; a generic near-miss guess gives 20.",
+      "concept_group_id": "apt-sar-total-from-left-right-position",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sar-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Seating Arrangement & Ranking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Five friends A, B, C, D, E are sitting in a row facing North. B is to the immediate right of A. C is to the immediate right of B. D is to the immediate left of A. E is sitting at the extreme right end. Who is sitting in the middle of the row?",
+      "options": [
+        {
+          "body": "A",
+          "isCorrect": false
+        },
+        {
+          "body": "B",
+          "isCorrect": true
+        },
+        {
+          "body": "C",
+          "isCorrect": false
+        },
+        {
+          "body": "D",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The clues D-immediate-left-of-A, B-immediate-right-of-A, and C-immediate-right-of-B force the fixed consecutive block D, A, B, C (in that left-to-right order). Since E is fixed at the extreme right end (5th position), this block must occupy positions 1 to 4, giving the full order D, A, B, C, E -- so the middle (3rd) position is occupied by B. The mistake of placing the D-A-B-C block starting from the wrong end (not realising E's fixed position pins down the block's location) can wrongly point to A instead; picking C confuses the middle position with the 4th position; picking D confuses it with the 1st position.",
+      "concept_group_id": "apt-sar-linear-seating-find-middle",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sar-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Seating Arrangement & Ranking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Four friends P, Q, R, S are sitting around a circular table, all facing the centre. Q is to the immediate right of P. S is to the immediate right of R. P and R are sitting exactly opposite each other. Who is sitting to the immediate left of P?",
+      "options": [
+        {
+          "body": "S",
+          "isCorrect": true
+        },
+        {
+          "body": "R",
+          "isCorrect": false
+        },
+        {
+          "body": "P",
+          "isCorrect": false
+        },
+        {
+          "body": "Q",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Number the 4 seats clockwise (as seen from above) as 1, 2, 3, 4. Place P at seat 1; since P and R sit opposite each other at a 4-seat table, R is at seat 3. For a person facing the centre, their 'immediate right' is the seat that is anticlockwise-adjacent (not clockwise) as seen from above -- so Q, being immediate right of P (seat 1), is at seat 4, and S, being immediate right of R (seat 3), is at seat 2. This leaves the full arrangement as seat1=P, seat2=S, seat3=R, seat4=Q. P's immediate LEFT is the clockwise-adjacent seat, which is seat 2 = S. The common mistake of confusing clockwise and anticlockwise directions (mixing up which way is 'left' versus 'right' for someone facing the centre) can wrongly point to Q instead of S.",
+      "concept_group_id": "apt-sar-circular-seating-immediate-left",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-sar-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Seating Arrangement & Ranking",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a class of 30 students, Meera's rank is 8th from the top. If 5 students who all scored LOWER than Meera fail and are removed from the ranking, what is Meera's new rank from the top?",
+      "options": [
+        {
+          "body": "5th",
+          "isCorrect": false
+        },
+        {
+          "body": "3rd",
+          "isCorrect": false
+        },
+        {
+          "body": "13th",
+          "isCorrect": false
+        },
+        {
+          "body": "8th (unchanged)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Meera's rank from the top depends only on how many students scored BETTER than her, which is unaffected by removing students who scored WORSE than her -- so her rank from the top stays exactly 8th. The mistake of assuming that removing 5 students automatically improves her rank by 5 positions gives 3rd; the mistake of assuming her rank number should increase because the class got smaller gives 13th; a generic miscalculation gives 5th.",
+      "concept_group_id": "apt-sar-rank-invariant-under-removal-below",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    }
+  ]
+}

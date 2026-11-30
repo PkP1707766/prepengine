@@ -1,0 +1,891 @@
+{
+  "meta": {
+    "batch": "Geography Batch 02 -- Physical Geography of India",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 27,
+    "target_cells": {
+      "Geography_Physical Geography of India_easy_mcq": 6,
+      "Geography_Physical Geography of India_medium_mcq": 16,
+      "Geography_Physical Geography of India_hard_mcq": 2,
+      "Geography_Physical Geography of India_hard_statement_based": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Overlap-avoidance vs. Bihar-Specific Geography (131 live rows, checked in full before drafting): deliberately avoided 'antecedent drainage' framed via Kosi/Gandak/Ghaghra (bs1-geo-antecedent-drainage), the foredeep-theory/Indo-Gangetic-plain framing (bs1-geo-foredeep-theory), and monadnock/inselberg terminology already used for Bihar's hills (bs2-geo-monadnocks-south-bihar, bs3-geo-gaya-inselbergs). India-wide rainfall/monsoon-barrier mechanics tested here (e.g. Thar Desert dryness) use the national Aravalli-parallel-winds explanation, a different angle from Bihar's own Rajasthan-adjacent rainfall row.",
+      "Rivers, lakes, and islands (including volcanic islands like Barren Island) are deliberately reserved for Batch 05 (Rivers, Lakes & Islands of India) rather than mixed in here.",
+      "Options written at comparable length across all 4 choices per question; answer position and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-phin-001",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the highest peak located entirely within Indian territory?",
+      "options": [
+        {
+          "body": "Nanda Devi",
+          "isCorrect": false
+        },
+        {
+          "body": "Kangchenjunga",
+          "isCorrect": true
+        },
+        {
+          "body": "K2 (Godwin Austen)",
+          "isCorrect": false
+        },
+        {
+          "body": "Kamet",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kangchenjunga, on the Sikkim-Nepal border, is the highest peak lying entirely within Indian-administered territory and the world's third-highest mountain overall. K2, the world's second-highest peak, lies in Pakistan-administered Kashmir, and Mount Everest -- India's frequent point of confusion -- sits on the Nepal-China border, not within India.",
+      "concept_group_id": "geo-phin-kangchenjunga-highest-in-india",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-002",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Indira Point, the southernmost point of Indian territory, is located on which island?",
+      "options": [
+        {
+          "body": "Little Andaman",
+          "isCorrect": false
+        },
+        {
+          "body": "Great Nicobar",
+          "isCorrect": true
+        },
+        {
+          "body": "Car Nicobar",
+          "isCorrect": false
+        },
+        {
+          "body": "South Andaman",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Indira Point, on Great Nicobar Island in the Bay of Bengal, marks the southernmost extent of Indian territory. It was known as Pygmalion Point before being renamed, and lost significant height in the 2004 tsunami.",
+      "concept_group_id": "geo-phin-indira-point-great-nicobar",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-003",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Through how many Indian states does the Tropic of Cancer pass?",
+      "options": [
+        {
+          "body": "Six states",
+          "isCorrect": false
+        },
+        {
+          "body": "Eight states",
+          "isCorrect": true
+        },
+        {
+          "body": "Ten states",
+          "isCorrect": false
+        },
+        {
+          "body": "Seven states",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Tropic of Cancer (23.5°N) passes through eight Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram -- dividing the country roughly into a temperate north and a tropical south.",
+      "concept_group_id": "geo-phin-tropic-of-cancer-eight-states",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-004",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is regarded as the oldest fold mountain range in India?",
+      "options": [
+        {
+          "body": "The Vindhyas",
+          "isCorrect": false
+        },
+        {
+          "body": "The Satpuras",
+          "isCorrect": false
+        },
+        {
+          "body": "The Western Ghats",
+          "isCorrect": false
+        },
+        {
+          "body": "The Aravalli Range",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Aravalli Range, running through Rajasthan, is considered the oldest fold mountain range in India (and among the oldest in the world), formed well before the much younger Himalayas. Long erosion has reduced it to a chain of low, discontinuous hills today.",
+      "concept_group_id": "geo-phin-aravalli-oldest-fold-mountains",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-005",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Deccan Plateau's distinctive black soil region was formed primarily through which geological process?",
+      "options": [
+        {
+          "body": "Deposition of river-borne alluvial sediment over millions of years",
+          "isCorrect": false
+        },
+        {
+          "body": "Wind-blown deposition of fine desert sand and silt",
+          "isCorrect": false
+        },
+        {
+          "body": "Glacial deposition left behind by retreating ice sheets",
+          "isCorrect": false
+        },
+        {
+          "body": "Solidification of extensive basaltic lava flows (the Deccan Traps)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Deccan Plateau's black (regur) soil derives from the weathering of basaltic rock laid down by the Deccan Traps -- vast volcanic lava flows that erupted roughly 66 million years ago, covering much of present-day Maharashtra, Madhya Pradesh, and neighbouring states.",
+      "concept_group_id": "geo-phin-deccan-traps-basalt-formation",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-006",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "India's Standard Time is based on the local time of a meridian passing near which city?",
+      "options": [
+        {
+          "body": "Allahabad (Prayagraj)",
+          "isCorrect": false
+        },
+        {
+          "body": "Varanasi",
+          "isCorrect": false
+        },
+        {
+          "body": "Kanpur",
+          "isCorrect": false
+        },
+        {
+          "body": "Mirzapur",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Indian Standard Time is based on the 82.5°E meridian, which passes close to Mirzapur in Uttar Pradesh -- chosen as it roughly bisects India's east-west extent, giving the whole country a single uniform time zone 5 hours 30 minutes ahead of GMT.",
+      "concept_group_id": "geo-phin-ist-meridian-mirzapur",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-007",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Thar Desert region receives very scanty rainfall from the Arabian Sea branch of the monsoon chiefly because:",
+      "options": [
+        {
+          "body": "The region lies in the rain shadow immediately behind the Western Ghats",
+          "isCorrect": false
+        },
+        {
+          "body": "Cold air from the Himalayas deflects the monsoon winds away from the region",
+          "isCorrect": false
+        },
+        {
+          "body": "The Aravalli Range lies parallel to the monsoon winds rather than blocking them",
+          "isCorrect": true
+        },
+        {
+          "body": "The region's high elevation prevents monsoon clouds from forming",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Aravalli Range runs roughly parallel to the direction of the Arabian Sea monsoon winds rather than across them, so the winds pass along its length without being forced upward to release rainfall -- unlike the Western Ghats, which lie perpendicular to the same monsoon branch and receive very heavy rainfall as a result.",
+      "concept_group_id": "geo-phin-thar-desert-aravalli-parallel-winds",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-008",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under the Koppen climate classification, which code is assigned to the hot desert climate of western Rajasthan?",
+      "options": [
+        {
+          "body": "Aw",
+          "isCorrect": false
+        },
+        {
+          "body": "Cwg",
+          "isCorrect": false
+        },
+        {
+          "body": "Amw",
+          "isCorrect": false
+        },
+        {
+          "body": "BWhw",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Western Rajasthan's hot desert climate is classified as BWhw under the Koppen system -- 'B' for dry climate, 'W' for desert, 'h' for hot, and 'w' indicating a winter dry season. This contrasts with the wetter monsoon classifications (such as Aw or Amw) used for most of the rest of India.",
+      "concept_group_id": "geo-phin-koppen-bwhw-rajasthan",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-009",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following states does NOT share a border with Myanmar?",
+      "options": [
+        {
+          "body": "Arunachal Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Manipur",
+          "isCorrect": false
+        },
+        {
+          "body": "Mizoram",
+          "isCorrect": false
+        },
+        {
+          "body": "Meghalaya",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's border with Myanmar runs along four states -- Arunachal Pradesh, Nagaland, Manipur, and Mizoram. Meghalaya, though part of the north-east, does not touch Myanmar; its international boundary is instead entirely with Bangladesh.",
+      "concept_group_id": "geo-phin-myanmar-border-states",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-010",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Lakshadweep islands, unlike the Andaman and Nicobar islands, are distinctive for being formed from which material?",
+      "options": [
+        {
+          "body": "Volcanic lava deposits",
+          "isCorrect": false
+        },
+        {
+          "body": "River-borne alluvial silt",
+          "isCorrect": false
+        },
+        {
+          "body": "Coral reefs and coral debris",
+          "isCorrect": true
+        },
+        {
+          "body": "Glacial moraine deposits",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Lakshadweep islands, in the Arabian Sea, are coral-origin islands built up from coral reefs and atolls. This distinguishes them from the Andaman and Nicobar islands in the Bay of Bengal, which are the exposed peaks of a submarine mountain range with several islands of volcanic origin.",
+      "concept_group_id": "geo-phin-lakshadweep-coral-origin",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-011",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Anamudi, the highest peak of Peninsular India, is located in which mountain range?",
+      "options": [
+        {
+          "body": "The Eastern Ghats",
+          "isCorrect": false
+        },
+        {
+          "body": "The Vindhya Range",
+          "isCorrect": false
+        },
+        {
+          "body": "The Satpura Range",
+          "isCorrect": false
+        },
+        {
+          "body": "The Western Ghats",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Anamudi, at 2,695 metres, is the highest peak south of the Himalayas, located in the Western Ghats in Kerala's Idukki district -- higher than any peak in the Eastern Ghats, Vindhyas, or Satpuras.",
+      "concept_group_id": "geo-phin-anamudi-western-ghats",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-012",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Palghat (Palakkad) Gap, a significant break in the Western Ghats, primarily facilitates movement between which two states?",
+      "options": [
+        {
+          "body": "Kerala and Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Karnataka and Tamil Nadu",
+          "isCorrect": false
+        },
+        {
+          "body": "Kerala and Tamil Nadu",
+          "isCorrect": true
+        },
+        {
+          "body": "Goa and Karnataka",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Palghat Gap is a roughly 30 km wide low-elevation gap in the otherwise continuous Western Ghats, connecting the Kerala coast to Tamil Nadu's Coimbatore plains, and has historically served as a major route for trade, migration, and even monsoon wind penetration into interior Tamil Nadu.",
+      "concept_group_id": "geo-phin-palghat-gap-kerala-tamil-nadu",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-013",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Khardung La, one of the world's highest motorable mountain passes, provides access to which region?",
+      "options": [
+        {
+          "body": "The Kashmir Valley from Jammu",
+          "isCorrect": false
+        },
+        {
+          "body": "The Kinnaur Valley from Shimla",
+          "isCorrect": false
+        },
+        {
+          "body": "The Nubra Valley from Leh, in Ladakh",
+          "isCorrect": true
+        },
+        {
+          "body": "The Spiti Valley from Manali",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Khardung La, north of Leh in Ladakh, connects Leh to the Nubra and Shyok valleys, and is among the highest motorable passes in the world -- a key route for both civilian and military access toward the Siachen sector.",
+      "concept_group_id": "geo-phin-khardung-la-nubra-valley",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-014",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Duars' region, a narrow strip of marshy, forested terrain, forms the foothills of which section of the Himalayas?",
+      "options": [
+        {
+          "body": "The Western Himalayas, in Himachal Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "The Eastern Himalayas, in West Bengal and Assam",
+          "isCorrect": true
+        },
+        {
+          "body": "The Kumaon Himalayas, in Uttarakhand",
+          "isCorrect": false
+        },
+        {
+          "body": "The Kashmir Himalayas, in Jammu and Kashmir",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Duars ('doors') form a narrow belt of marshy terai-like land along the foothills of the Eastern Himalayas, spanning northern West Bengal and western Assam, and serving historically as the gateway between the plains and Bhutan.",
+      "concept_group_id": "geo-phin-duars-eastern-himalayan-foothills",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-015",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Coromandel Coast (Tamil Nadu's east coast) receives its main rainfall chiefly during which season?",
+      "options": [
+        {
+          "body": "The south-west monsoon season (June to September)",
+          "isCorrect": false
+        },
+        {
+          "body": "The retreating (north-east) monsoon season (October to December)",
+          "isCorrect": true
+        },
+        {
+          "body": "The pre-monsoon hot-weather season (March to May)",
+          "isCorrect": false
+        },
+        {
+          "body": "The cold-weather winter season (December to February)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Coromandel Coast lies in the rain shadow of the Western Ghats during the south-west monsoon, so it remains comparatively dry then. Its main rainfall instead arrives during the retreating (north-east) monsoon of October-December, when winds crossing the Bay of Bengal pick up moisture and strike Tamil Nadu's east coast directly.",
+      "concept_group_id": "geo-phin-coromandel-coast-retreating-monsoon",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-016",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As per the Maritime Zones Act, how far from the coastline does India's territorial sea extend?",
+      "options": [
+        {
+          "body": "12 nautical miles",
+          "isCorrect": true
+        },
+        {
+          "body": "200 nautical miles",
+          "isCorrect": false
+        },
+        {
+          "body": "24 nautical miles",
+          "isCorrect": false
+        },
+        {
+          "body": "50 nautical miles",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's territorial sea extends 12 nautical miles from its baseline, within which India exercises full sovereignty. This is distinct from the wider 200-nautical-mile Exclusive Economic Zone, over which India has rights to natural resources but not full territorial sovereignty.",
+      "concept_group_id": "geo-phin-territorial-sea-12-nautical-miles",
+      "source_citation": "NCERT Class XI India: Physical Environment; Maritime Zones Act, 1976",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-017",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Winter rainfall over Punjab, Haryana, and western Uttar Pradesh -- important for the rabi wheat crop -- is chiefly caused by which weather system?",
+      "options": [
+        {
+          "body": "The retreating north-east monsoon",
+          "isCorrect": false
+        },
+        {
+          "body": "Western Disturbances originating in the Mediterranean region",
+          "isCorrect": true
+        },
+        {
+          "body": "Localized convectional thunderstorms called 'Kal Baisakhi'",
+          "isCorrect": false
+        },
+        {
+          "body": "The bursting of the south-west monsoon over north India",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Western Disturbances are extra-tropical, low-pressure weather systems originating over the Mediterranean Sea, tracked eastward by the sub-tropical westerly jet stream, and bringing crucial winter rainfall (and Himalayan snowfall) to north-west India -- a rainfall source distinct from and complementary to the summer monsoon.",
+      "concept_group_id": "geo-phin-western-disturbances-winter-rainfall",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-018",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rohtang Pass, a well-known high-altitude pass on the Manali-Leh route, connects the Kullu Valley to which valley?",
+      "options": [
+        {
+          "body": "The Lahaul-Spiti Valley",
+          "isCorrect": true
+        },
+        {
+          "body": "The Kashmir Valley",
+          "isCorrect": false
+        },
+        {
+          "body": "The Kinnaur Valley",
+          "isCorrect": false
+        },
+        {
+          "body": "The Chamba Valley",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rohtang Pass, in Himachal Pradesh, connects the relatively wetter Kullu Valley to the cold, arid Lahaul-Spiti Valley beyond -- a dramatic climatic and landscape transition that has made it both a strategic route and a major tourist destination.",
+      "concept_group_id": "geo-phin-rohtang-pass-lahaul-spiti",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-019",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Chota Nagpur Plateau is composed predominantly of which type of rock?",
+      "options": [
+        {
+          "body": "Recent alluvial deposits",
+          "isCorrect": false
+        },
+        {
+          "body": "Ancient crystalline and Gondwana-era rocks",
+          "isCorrect": true
+        },
+        {
+          "body": "Young sedimentary limestone",
+          "isCorrect": false
+        },
+        {
+          "body": "Recent volcanic basalt",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Chota Nagpur Plateau, spanning Jharkhand and parts of neighbouring states, is built on ancient crystalline (Archaean) rocks overlain in places by Gondwana-era coal-bearing sedimentary rocks -- geologically among the oldest and most mineral-rich landmasses in India.",
+      "concept_group_id": "geo-phin-chota-nagpur-crystalline-gondwana-rocks",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-020",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Great Rann of Kutch is distinctive for which seasonal characteristic?",
+      "options": [
+        {
+          "body": "It becomes a shallow marshy salt marsh during the monsoon and dries into a salt desert afterward",
+          "isCorrect": true
+        },
+        {
+          "body": "It remains permanently submerged under seawater throughout the year",
+          "isCorrect": false
+        },
+        {
+          "body": "It receives heavy snowfall each winter due to its high elevation",
+          "isCorrect": false
+        },
+        {
+          "body": "It is covered year-round by dense mangrove forest",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Great Rann of Kutch, in Gujarat, floods with shallow seawater and rainwater during the monsoon, then dries out into a vast expanse of white salt desert for the rest of the year -- a seasonal cycle that makes it geographically distinctive among India's landforms.",
+      "concept_group_id": "geo-phin-great-rann-of-kutch-seasonal-cycle",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-021",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Bhabar', a narrow belt of porous, pebbly terrain at the foot of the Shiwalik range, is notable chiefly for which characteristic?",
+      "options": [
+        {
+          "body": "Streams sink underground here due to the porous, coarse material, resurfacing further south in the Terai",
+          "isCorrect": true
+        },
+        {
+          "body": "It is the most densely populated agricultural belt in the entire Himalayan foothills",
+          "isCorrect": false
+        },
+        {
+          "body": "It marks the permanent snow-line boundary along the outer Himalayas",
+          "isCorrect": false
+        },
+        {
+          "body": "It is composed of fine, fertile alluvial silt ideal for rice cultivation",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bhabar belt, made of coarse pebbles and porous material washed down from the Shiwaliks, causes streams to sink underground and disappear -- only to resurface as springs a little further south in the wetter, marshy Terai belt, which lies immediately beyond it.",
+      "concept_group_id": "geo-phin-bhabar-streams-sink-underground",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-022",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Karakoram Range, home to K2, is separated from the Great Himalayan Range chiefly by which feature?",
+      "options": [
+        {
+          "body": "The Indus River's upper course and associated valleys",
+          "isCorrect": true
+        },
+        {
+          "body": "The Brahmaputra River's upper course",
+          "isCorrect": false
+        },
+        {
+          "body": "The Thar Desert's northern extension",
+          "isCorrect": false
+        },
+        {
+          "body": "The Deccan Plateau's north-western edge",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Karakoram Range lies north of, and is separated from, the Great Himalayan Range by the upper Indus River valley system -- the Indus flows for a considerable stretch through this intervening zone before turning south through Pakistan.",
+      "concept_group_id": "geo-phin-karakoram-indus-separation",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-023",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Siachen Glacier, often called the world's highest battlefield, lies in which mountain range?",
+      "options": [
+        {
+          "body": "The Karakoram Range",
+          "isCorrect": true
+        },
+        {
+          "body": "The Pir Panjal Range",
+          "isCorrect": false
+        },
+        {
+          "body": "The Zanskar Range",
+          "isCorrect": false
+        },
+        {
+          "body": "The Ladakh Range",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Siachen Glacier lies in the eastern Karakoram Range, near the Line of Control between India and Pakistan, and at over 5,000 metres of average elevation is often cited as the highest-altitude area where military forces have been permanently deployed.",
+      "concept_group_id": "geo-phin-siachen-glacier-karakoram",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-024",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's physiographic divisions:\n1. The Himalayas are geologically among the youngest fold mountains in the world.\n2. The Peninsular Plateau is part of one of the oldest and most stable landmasses on Earth, once part of the Gondwana supercontinent.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Himalayas began forming only about 50 million years ago from the collision of the Indian and Eurasian plates, making them geologically very young and still rising today. The Peninsular Plateau, by contrast, is a remnant of the ancient Gondwana supercontinent, made of stable crystalline and metamorphic rocks that have remained largely undisturbed for hundreds of millions of years.",
+      "concept_group_id": "geo-phin-himalayas-young-peninsula-gondwana-statements",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-025",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Indian monsoon system:\n1. The south-west monsoon arrives in India as two distinct branches -- the Arabian Sea branch and the Bay of Bengal branch.\n2. The sudden, dramatic increase in rainfall marking the monsoon's arrival in a region is termed the 'burst' of the monsoon.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The south-west monsoon splits into an Arabian Sea branch (striking the Western Ghats and moving into central India) and a Bay of Bengal branch (moving up toward north-east India and then curving west along the Gangetic plain). Its onset in a region is marked by the 'burst' of the monsoon -- a sudden, often violent increase in rainfall accompanied by strong winds, distinguishing it from the lighter pre-monsoon showers that may precede it.",
+      "concept_group_id": "geo-phin-monsoon-branches-burst-statements",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-026",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Deccan Traps:\n1. They were formed by volcanic eruptions roughly 66 million years ago.\n2. Some scientists have linked this volcanic activity to the mass extinction event at the end of the Cretaceous period.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Deccan Traps formed from massive volcanic eruptions around 66 million years ago, coinciding closely with the Cretaceous-Paleogene extinction event that wiped out the dinosaurs -- leading many researchers to propose that the resulting climatic disruption (alongside the Chicxulub asteroid impact) contributed to that mass extinction, though the relative role of each cause remains scientifically debated.",
+      "concept_group_id": "geo-phin-deccan-traps-extinction-link-statements",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phin-027",
+      "subject": "Geography",
+      "topic": "Physical Geography of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Nilgiri Hills, where the Western and Eastern Ghats effectively meet, are notable for containing which of the following?",
+      "options": [
+        {
+          "body": "Doddabetta, one of the highest peaks in the Western Ghats system",
+          "isCorrect": true
+        },
+        {
+          "body": "Anamudi, the highest peak of Peninsular India",
+          "isCorrect": false
+        },
+        {
+          "body": "Mahendragiri, the highest peak of the Eastern Ghats",
+          "isCorrect": false
+        },
+        {
+          "body": "Dhupgarh, the highest peak of the Satpura Range",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Nilgiri Hills, where the Western and Eastern Ghats converge near the Tamil Nadu-Karnataka-Kerala tri-junction, contain Doddabetta, one of the higher peaks of the broader Western Ghats system -- distinct from Anamudi (the overall Peninsular high point, located further south and separately), Mahendragiri (Eastern Ghats), and Dhupgarh (Satpuras).",
+      "concept_group_id": "geo-phin-nilgiri-doddabetta",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    }
+  ]
+}

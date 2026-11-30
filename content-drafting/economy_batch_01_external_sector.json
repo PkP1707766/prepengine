@@ -1,0 +1,956 @@
+{
+  "meta": {
+    "batch": "Economy Batch 01 -- External Sector & Trade",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 29,
+    "target_cells": {
+      "Economy_External Sector & Trade_easy_mcq": 3,
+      "Economy_External Sector & Trade_medium_mcq": 10,
+      "Economy_External Sector & Trade_medium_statement_based": 3,
+      "Economy_External Sector & Trade_hard_mcq": 8,
+      "Economy_External Sector & Trade_hard_statement_based": 5
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Currency-risk discipline applied throughout: no question tests a current/recent-year statistic (forex reserve dollar value, current exchange rate, current account deficit % of GDP for a specific year, etc.). Web-verified facts before drafting: Kuwaiti Dinar's current status as costliest currency (still true), SDR basket's 5-currency composition and 2016 RMB addition (still current, next IMF review ~2027), RCEP withdrawal reasons (historical, durable), FERA/FEMA distinction (durable), Tarapore Committee I/II years and outcomes (durable), Bretton Woods/GATT/WTO history (durable).",
+      "eco-ext-021 (forex reserves composition) deliberately tests the STRUCTURAL fact (4 components; FCA is the largest share) rather than any dollar figure, avoiding the real PYQ's currency-risk framing (which asked for the specific $ reserve level).",
+      "No content overlaps with Bihar-Specific's Economy topic (51 existing rows, all Bihar-entity-specific) -- this batch is exclusively national/international institutions and concepts (WTO, IMF, RBI forex composition, EXIM Bank, DGFT, Bretton Woods), with zero mention of Freight Equalization Policy per the explicit collision flag."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "eco-ext-001",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Balance of Trade of a country refers to:",
+      "options": [
+        {
+          "body": "The difference between all receipts and payments, including services and capital flows",
+          "isCorrect": false
+        },
+        {
+          "body": "The total value of a country's exports of goods and services combined",
+          "isCorrect": false
+        },
+        {
+          "body": "The difference between the government's total revenue and total expenditure",
+          "isCorrect": false
+        },
+        {
+          "body": "The difference between the value of its goods exports and goods imports (visible trade) only",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Balance of Trade (also called visible trade balance) covers only merchandise (goods) exports minus imports. The broader concept that also includes services, income, and transfers is the Current Account, and the still broader concept including capital flows is the Balance of Payments -- confusing Balance of Trade with these wider measures is the most common error here. The last option describes the fiscal deficit, an unrelated concept.",
+      "concept_group_id": "eco-ext-balance-of-trade-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-002",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "'Devaluation' of a currency refers to:",
+      "options": [
+        {
+          "body": "The complete withdrawal of a currency from circulation and its replacement with a new one",
+          "isCorrect": false
+        },
+        {
+          "body": "A currency losing value against another currency purely due to market forces of demand and supply",
+          "isCorrect": false
+        },
+        {
+          "body": "A deliberate downward revision of a currency's official value under a fixed exchange rate system",
+          "isCorrect": true
+        },
+        {
+          "body": "A rise in the value of a currency due to increased foreign investment",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Devaluation is an official, deliberate act by the monetary authority to lower a currency's fixed exchange rate (as India did in 1966 and 1991). Value changes driven purely by market forces under a floating exchange rate are instead called depreciation (fall) or appreciation (rise) -- the mistake of treating devaluation and depreciation as interchangeable is common, but the distinction is exactly who/what causes the change and under which exchange rate regime.",
+      "concept_group_id": "eco-ext-devaluation-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-003",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "FEMA, the law that currently governs foreign exchange transactions in India, stands for:",
+      "options": [
+        {
+          "body": "Foreign Exchange Management Act",
+          "isCorrect": true
+        },
+        {
+          "body": "Financial and Exchange Management Agency",
+          "isCorrect": false
+        },
+        {
+          "body": "Foreign Exchange Monitoring Authority",
+          "isCorrect": false
+        },
+        {
+          "body": "Foreign Equity and Market Access Act",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "FEMA (Foreign Exchange Management Act), 1999 replaced the older Foreign Exchange Regulation Act (FERA), 1973, marking India's shift from a control-oriented to a management-oriented approach to foreign exchange. The other options are plausible-sounding but non-existent full forms.",
+      "concept_group_id": "eco-ext-fema-full-form",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-004",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Liberalised Exchange Rate Management System (LERMS), a dual exchange rate mechanism that was a key step towards making the rupee convertible, was introduced in which Union Budget?",
+      "options": [
+        {
+          "body": "1993-94",
+          "isCorrect": false
+        },
+        {
+          "body": "1992-93",
+          "isCorrect": true
+        },
+        {
+          "body": "1991-92",
+          "isCorrect": false
+        },
+        {
+          "body": "1994-95",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "LERMS was announced in the 1992-93 Budget, allowing a partial (dual) market-determined exchange rate alongside the official rate, as a transitional step following the 1991 balance-of-payments crisis. It was fully replaced by a unified market-determined exchange rate in 1993-94 -- the mistake of picking the year of the BoP crisis itself (1991-92) instead of the specific budget that introduced LERMS is the most common confusion; the other two years are adjacent but incorrect.",
+      "concept_group_id": "eco-ext-lerms-1992-93",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-005",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India achieved full convertibility of the rupee on the Current Account (under Article VIII of the IMF's Articles of Agreement) in which year?",
+      "options": [
+        {
+          "body": "1991",
+          "isCorrect": false
+        },
+        {
+          "body": "1997",
+          "isCorrect": false
+        },
+        {
+          "body": "1994",
+          "isCorrect": true
+        },
+        {
+          "body": "2006",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India accepted Article VIII obligations of the IMF in August 1994, making the rupee fully convertible on the Current Account (for trade and current transactions), while Capital Account convertibility remains only partial even today. 1991 is the year of the BoP crisis and reforms that set this process in motion, not the year convertibility was achieved; 1997 and 2006 are instead the years of the first and second Tarapore Committees on Capital Account Convertibility, a related but distinct topic.",
+      "concept_group_id": "eco-ext-current-account-convertibility-1994",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-006",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following is currently considered the world's most valuable (highest-valued) currency unit?",
+      "options": [
+        {
+          "body": "Pound Sterling",
+          "isCorrect": false
+        },
+        {
+          "body": "Kuwaiti Dinar",
+          "isCorrect": true
+        },
+        {
+          "body": "Bahraini Dinar",
+          "isCorrect": false
+        },
+        {
+          "body": "US Dollar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kuwaiti Dinar has long held the position of the world's highest-valued currency unit, reflecting Kuwait's oil-export revenues and large sovereign wealth; the Bahraini Dinar and Omani Rial follow next. Pound Sterling and the US Dollar, though major reserve currencies, are both worth substantially less per unit than the Kuwaiti Dinar -- the mistake of equating 'most valuable per unit' with 'most globally dominant reserve currency' (which would point to the US Dollar) is the key trap here.",
+      "concept_group_id": "eco-ext-kuwaiti-dinar-costliest-currency",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-007",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In international trade, 'Rules of Origin' are used to:",
+      "options": [
+        {
+          "body": "Determine the specific exchange rate applied to an individual export transaction",
+          "isCorrect": false
+        },
+        {
+          "body": "Set the minimum wage payable to workers who produce goods meant for export",
+          "isCorrect": false
+        },
+        {
+          "body": "Fix the maximum quota of goods that a country is permitted to export in a year",
+          "isCorrect": false
+        },
+        {
+          "body": "Determine a good's country of manufacture, deciding its eligibility for preferential tariffs under a trade pact",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rules of Origin are criteria used to determine the national source of a product, which matters because preferential tariff treatment under Free Trade Agreements applies only to goods genuinely originating in a partner country -- this prevents a third country from routing goods through a partner country merely to gain the tariff benefit. The other options describe exchange-rate policy, export quotas, and labour standards, none of which is what Rules of Origin actually governs.",
+      "concept_group_id": "eco-ext-rules-of-origin-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-008",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The key distinction between Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI) is that:",
+      "options": [
+        {
+          "body": "FDI is invested only in the manufacturing sector, while FPI is invested only in services",
+          "isCorrect": false
+        },
+        {
+          "body": "FDI is always made by foreign governments, while FPI is always made by private individuals",
+          "isCorrect": false
+        },
+        {
+          "body": "FDI implies lasting management control in an enterprise; FPI is a passive holding of financial assets like shares/bonds",
+          "isCorrect": true
+        },
+        {
+          "body": "FDI can be withdrawn at any time, while FPI investments are locked in for a fixed minimum holding period",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "FDI involves acquiring a lasting interest and a degree of control/management influence in an enterprise (e.g. setting up a subsidiary or acquiring a significant equity stake), whereas FPI is a passive holding of financial instruments purely for financial returns, with no management role. The reverse is actually closer to true on liquidity: FPI ('hot money') is typically far more easily withdrawn than FDI, which is the opposite of the second distractor's claim; FDI/FPI are also not restricted to specific investor types or sectors as the other two distractors claim.",
+      "concept_group_id": "eco-ext-fdi-vs-fpi",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-009",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Most Favoured Nation' (MFN) status, a foundational principle of the WTO, means that:",
+      "options": [
+        {
+          "body": "A developing country is automatically given the most favourable terms by all developed countries",
+          "isCorrect": false
+        },
+        {
+          "body": "A country gives its single most-favoured trading partner exclusive access to its market, denied to all others",
+          "isCorrect": false
+        },
+        {
+          "body": "A country must extend the same favourable trade terms it gives one partner to all other WTO members equally",
+          "isCorrect": true
+        },
+        {
+          "body": "A country's single 'most favoured' export product alone receives zero tariff treatment worldwide",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "MFN is a non-discrimination principle: any trade advantage (like a lower tariff) that a WTO member grants to one trading partner must generally be extended to all other WTO members as well -- ironically, MFN status is about treating everyone equally, not about singling out one 'most favoured' partner for exclusive treatment, which is precisely the trap the second option sets.",
+      "concept_group_id": "eco-ext-mfn-most-favoured-nation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-010",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "An 'Anti-dumping duty' is imposed by a country primarily to:",
+      "options": [
+        {
+          "body": "Penalise a trading partner for maintaining an undervalued currency",
+          "isCorrect": false
+        },
+        {
+          "body": "Raise general government revenue from all imported goods",
+          "isCorrect": false
+        },
+        {
+          "body": "Protect domestic industry from foreign goods being sold in its market below their normal (fair) value",
+          "isCorrect": true
+        },
+        {
+          "body": "Restrict the export of essential domestic goods to foreign markets",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Anti-dumping duties specifically target 'dumping' -- the practice of exporting a good at a price lower than its normal value in the home market (or below its cost of production) -- to neutralise the resulting unfair competitive harm to domestic producers. It is not a general revenue tariff (that would just be a customs duty), does not restrict a country's own exports, and is a distinct tool from currency-manipulation countermeasures.",
+      "concept_group_id": "eco-ext-anti-dumping-duty-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-011",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the SDR (Special Drawing Right) currency basket: 1. The SDR basket currently consists of five currencies -- the US Dollar, Euro, Chinese Renminbi, Japanese Yen, and Pound Sterling. 2. The Chinese Renminbi was added to the SDR basket in 2016. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The IMF's SDR valuation basket has consisted of five currencies since the Chinese Renminbi was added with effect from 1 October 2016 (following the IMF's 2015 review) -- before that, the basket had only four currencies (USD, EUR, JPY, GBP). This was a landmark recognition of the Renminbi's growing international role. The IMF reviews the basket's composition and weights roughly every five years.",
+      "concept_group_id": "eco-ext-sdr-basket-five-currencies",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-012",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Export-Import Bank of India (EXIM Bank), the apex financial institution for financing and promoting India's foreign trade, was established in which year?",
+      "options": [
+        {
+          "body": "1982",
+          "isCorrect": true
+        },
+        {
+          "body": "1955",
+          "isCorrect": false
+        },
+        {
+          "body": "1991",
+          "isCorrect": false
+        },
+        {
+          "body": "1969",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "EXIM Bank was set up in 1982 under the Export-Import Bank of India Act, 1981, as the principal financial institution for coordinating the work of other institutions engaged in financing foreign trade. 1969 is instead associated with the nationalisation of 14 major commercial banks; 1991 is the year of India's balance-of-payments crisis and economic reforms; 1955 is the year the Industrial Credit and Investment Corporation of India (ICICI) was set up -- none of these is EXIM Bank's founding year.",
+      "concept_group_id": "eco-ext-exim-bank-1982",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-013",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bretton Woods Conference of 1944, which laid the foundation of the post-war international monetary system, led to the establishment of:",
+      "options": [
+        {
+          "body": "The General Agreement on Tariffs and Trade (GATT)",
+          "isCorrect": false
+        },
+        {
+          "body": "The International Monetary Fund (IMF) and the World Bank",
+          "isCorrect": true
+        },
+        {
+          "body": "The United Nations Conference on Trade and Development (UNCTAD)",
+          "isCorrect": false
+        },
+        {
+          "body": "The World Trade Organisation (WTO)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bretton Woods Conference (1944) established both the IMF (to oversee the international monetary system and exchange rate stability) and the International Bank for Reconstruction and Development, the founding institution of what became the World Bank Group. GATT was a separate 1947 agreement (not a full institution until it became the WTO in 1995), and UNCTAD was established later, in 1964 -- both are commonly, but incorrectly, associated with the 1944 conference.",
+      "concept_group_id": "eco-ext-bretton-woods-1944-imf-world-bank",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-014",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Terms of Trade' of a country is best defined as:",
+      "options": [
+        {
+          "body": "The ratio of the prices of its exports to the prices of its imports",
+          "isCorrect": true
+        },
+        {
+          "body": "The percentage of GDP contributed by international trade",
+          "isCorrect": false
+        },
+        {
+          "body": "The total value of its exports minus the total value of its imports",
+          "isCorrect": false
+        },
+        {
+          "body": "The number of trading partners a country has active trade agreements with",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Terms of Trade measures the ratio of export prices to import prices; an improvement (rise) means a country earns more imports for a given quantity of exports, which is a distinct concept from the trade balance (the difference in values, describing the first distractor) or trade openness (the last distractor). The number-of-partners option describes neither terms of trade nor any standard trade indicator.",
+      "concept_group_id": "eco-ext-terms-of-trade-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-015",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about India's rupee devaluations: 1. The rupee was devalued in 1966, largely due to a balance-of-payments crisis following wars and poor harvests. 2. The rupee was devalued again in July 1991, as part of the reforms following that year's balance-of-payments crisis. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The 1966 devaluation (under Indira Gandhi's government) followed the strain of the 1962 and 1965 wars and successive drought years; the 1991 devaluation (in two steps, on 1 and 3 July 1991) was a decisive part of the balance-of-payments crisis response that also launched India's broader liberalisation reforms. These are the two major devaluation episodes typically tested together, since confusing which crisis triggered which devaluation is a common error.",
+      "concept_group_id": "eco-ext-rupee-devaluations-1966-1991",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-016",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the WTO's TRIPS Agreement: 1. TRIPS stands for Trade-Related Aspects of Intellectual Property Rights. 2. TRIPS sets minimum standards for the protection of intellectual property, including patents, copyrights, and trademarks, that WTO member countries must implement. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. TRIPS is one of the WTO's foundational agreements (concluded during the Uruguay Round, effective 1995) and requires member countries to provide minimum standards of intellectual property protection, which is why it significantly affected India's own Patents Act (amended in 2005 to comply with TRIPS, introducing product patents for pharmaceuticals). It is distinct from TRIMS (Trade-Related Investment Measures) and GATS (General Agreement on Trade in Services), the WTO's other two 'pillar' agreements from the same round.",
+      "concept_group_id": "eco-ext-trips-agreement-basics",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-017",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the transition from GATT to the WTO: 1. GATT (General Agreement on Tariffs and Trade) was signed in 1947 and functioned as a provisional multilateral agreement, not a full-fledged international organisation. 2. The WTO was established in 1995 as a permanent institution, following the conclusion of the Uruguay Round of negotiations (1986-1994). Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. GATT (1947) was only ever meant as a temporary, treaty-based arrangement lacking a formal institutional structure or dispute-settlement enforcement, which limited its effectiveness over nearly five decades. The Uruguay Round (1986-1994), the eighth and most ambitious round of GATT talks, culminated in the Marrakesh Agreement (1994) that created the WTO as a full permanent organisation with binding dispute settlement, operational from 1 January 1995. The most common error is placing WTO's founding at 1947 itself, conflating it with GATT's origin.",
+      "concept_group_id": "eco-ext-gatt-to-wto-uruguay-round",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-018",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's two Tarapore Committees on Capital Account Convertibility: 1. The first Tarapore Committee (1997) recommended a three-phase roadmap for achieving full Capital Account Convertibility by 1999-2000. 2. Its recommendations were shelved primarily because the Asian Financial Crisis (1997-98) exposed the risks of premature capital account liberalisation. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The first Tarapore Committee, set up by the RBI in 1997 under S.S. Tarapore, proposed a phased path to full convertibility to be completed by 1999-2000, but the near-simultaneous Asian Financial Crisis served as a cautionary example of how premature capital account opening can trigger currency and financial instability, leading India to shelve the roadmap. A second Tarapore Committee was later set up in 2006 to revisit the question under improved conditions, but its five-year roadmap (targeting full CAC by 2011) was also not implemented.",
+      "concept_group_id": "eco-ext-tarapore-committee-1997-asian-crisis",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-019",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Foreign Exchange Regulation Act (FERA), 1973 and the Foreign Exchange Management Act (FEMA), 1999: 1. Under FERA, violations were treated as criminal offences, while under FEMA violations are treated as civil offences. 2. FEMA was designed to facilitate and manage foreign exchange for promoting trade, in contrast to FERA's stricter control-oriented approach. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. FERA (1973) treated contraventions as criminal offences, with the burden effectively on the accused to prove innocence and the possibility of imprisonment; FEMA (1999) reclassified violations as civil offences resolved primarily through monetary penalties, reflecting India's shift from a control-oriented, scarce-forex-conserving regime to a liberalised, management-oriented regime that actively promotes external trade and payments. This shift in philosophy (control vs. management) is exactly why the Act was renamed from 'Regulation' to 'Management'.",
+      "concept_group_id": "eco-ext-fera-vs-fema-philosophy",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-020",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's Balance of Payments (BoP): 1. The Current Account records transactions in goods, services, income, and unilateral transfers. 2. The Capital Account records transactions such as foreign investment, external borrowings, and banking capital flows. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Current Account covers the trade balance (goods), the invisibles balance (services and income such as remittances/interest/dividends), and unilateral transfers (like gifts and grants) -- all transactions that do not create a future repayment obligation. The Capital Account, in contrast, records transactions that change a country's foreign assets or liabilities, such as FDI, FPI, external commercial borrowings, and NRI deposits/banking capital -- this Current-vs-Capital split is the fundamental organising structure of the entire BoP statement.",
+      "concept_group_id": "eco-ext-bop-current-vs-capital-account",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-021",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's foreign exchange reserves: 1. India's forex reserves comprise four components -- Foreign Currency Assets (FCA), Gold, Special Drawing Rights (SDRs), and the Reserve Tranche Position (RTP) in the IMF. 2. Foreign Currency Assets (FCA) form the largest share of India's total forex reserves. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. India's total forex reserves are conventionally broken down into these four components as published by the RBI, and Foreign Currency Assets (mostly held as foreign government securities, deposits with other central banks, and holdings with the BIS) consistently constitute the overwhelming majority of the total, with Gold, SDRs, and the small Reserve Tranche Position making up the remainder. This structural composition (which component is largest) is durable even as the total reserve figure itself fluctuates.",
+      "concept_group_id": "eco-ext-forex-reserves-four-components",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-022",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's decision in November 2019 to opt out of the Regional Comprehensive Economic Partnership (RCEP) trade agreement was driven primarily by concerns over:",
+      "options": [
+        {
+          "body": "A dispute over India's exclusive right to veto RCEP's tariff schedule",
+          "isCorrect": false
+        },
+        {
+          "body": "A widening trade deficit with China and fears of an import surge in dairy and agricultural products",
+          "isCorrect": true
+        },
+        {
+          "body": "A demand from RCEP members that India first join the WTO",
+          "isCorrect": false
+        },
+        {
+          "body": "The RCEP requiring India to devalue the rupee as a precondition of membership",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's RCEP withdrawal was driven chiefly by an already-large and growing trade deficit with China (which India feared RCEP's tariff cuts would deepen) and strong domestic opposition (led by dairy cooperatives) to opening the market to cheaper dairy and agricultural imports from countries like Australia and New Zealand. India was already a long-standing WTO member at the time, so the second option is factually impossible; RCEP involved no such veto arrangement or currency precondition as the other two distractors claim.",
+      "concept_group_id": "eco-ext-india-rcep-withdrawal-2019",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-023",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 'J-curve effect' in international trade describes a situation where, following a currency devaluation, a country's trade balance:",
+      "options": [
+        {
+          "body": "Worsens immediately and continues worsening indefinitely",
+          "isCorrect": false
+        },
+        {
+          "body": "Initially worsens before eventually improving, tracing a J-shaped path over time",
+          "isCorrect": true
+        },
+        {
+          "body": "Improves immediately and continues improving indefinitely",
+          "isCorrect": false
+        },
+        {
+          "body": "Remains completely unaffected by the devaluation in both the short and long run",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The J-curve effect occurs because, immediately after a devaluation, the volume of exports and imports adjusts slowly (existing trade contracts continue at pre-devaluation quantities), so the higher rupee cost of unchanged import volumes initially worsens the trade balance -- only after export/import volumes adjust to the new relative prices (which takes time) does the balance improve, tracing a dip-then-rise path resembling the letter 'J'. The other three options each describe monotonic (unchanging-direction) patterns, missing the defining short-run-worsening-then-long-run-improvement shape.",
+      "concept_group_id": "eco-ext-j-curve-effect-devaluation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-024",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A 'hard currency' in international finance refers to a currency that is:",
+      "options": [
+        {
+          "body": "Legally restricted from being exchanged outside its country of issue",
+          "isCorrect": false
+        },
+        {
+          "body": "Widely accepted globally, stable in value, and freely convertible into other major currencies",
+          "isCorrect": true
+        },
+        {
+          "body": "Backed entirely by physical gold reserves held by its central bank",
+          "isCorrect": false
+        },
+        {
+          "body": "Issued only by countries with the largest population in the world",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A 'hard' (or strong) currency is one that is widely trusted and used internationally because it is stable, freely convertible, and backed by a strong, credible economy -- the US Dollar, Euro, and Yen are classic examples. This has nothing to do with a literal gold backing (which ended globally with the collapse of the Bretton Woods gold-exchange system in 1971), legal restrictions on exchange (that would instead describe a 'soft'/non-convertible currency, the opposite concept), or a country's population size.",
+      "concept_group_id": "eco-ext-hard-currency-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-025",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Directorate General of Foreign Trade (DGFT), the body responsible for implementing India's Foreign Trade Policy, functions under which Union Ministry?",
+      "options": [
+        {
+          "body": "Ministry of Commerce and Industry",
+          "isCorrect": true
+        },
+        {
+          "body": "Ministry of External Affairs",
+          "isCorrect": false
+        },
+        {
+          "body": "Ministry of Corporate Affairs",
+          "isCorrect": false
+        },
+        {
+          "body": "Ministry of Finance",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "DGFT operates under the Ministry of Commerce and Industry and is the primary body regulating and promoting India's foreign trade -- issuing Importer-Exporter Codes, administering export promotion schemes, and formulating the Foreign Trade Policy. The Ministry of Finance instead oversees customs duties/tariffs and the RBI's exchange-control framework, a related but organisationally distinct function often confused with DGFT's role.",
+      "concept_group_id": "eco-ext-dgft-ministry-commerce",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-026",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A country's Current Account Deficit (CAD) is typically financed mainly through inflows on the:",
+      "options": [
+        {
+          "body": "Capital Account, via instruments such as FDI, FPI, external commercial borrowings, and NRI deposits",
+          "isCorrect": true
+        },
+        {
+          "body": "Fiscal Account, via an increase in direct tax collection",
+          "isCorrect": false
+        },
+        {
+          "body": "Current Account itself, via an increase in the same year's export earnings",
+          "isCorrect": false
+        },
+        {
+          "body": "Revenue Account, via higher indirect tax collection on domestic sales",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since a Current Account Deficit means a country is spending more abroad (on goods, services, and income) than it earns, this gap must be bridged by net inflows recorded on the Capital Account -- attracting foreign investment and borrowing. There is no 'Fiscal Account' or 'Revenue Account' in the Balance of Payments framework at all (these are domestic government-budget concepts, not BoP concepts), and financing a Current Account gap purely through the Current Account's own exports would, by definition, close the deficit rather than finance it.",
+      "concept_group_id": "eco-ext-cad-financing-capital-account",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-027",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Foreign Trade Policy framework, a 'Duty Drawback' scheme is a mechanism that allows exporters to:",
+      "options": [
+        {
+          "body": "Import raw materials duty-free with no obligation to export any finished product",
+          "isCorrect": false
+        },
+        {
+          "body": "Avoid paying any income tax whatsoever on the profits earned specifically from export sales",
+          "isCorrect": false
+        },
+        {
+          "body": "Receive a cash subsidy equal to a fixed percentage of the FOB value of every export, irrespective of duties paid",
+          "isCorrect": false
+        },
+        {
+          "body": "Claim a refund of customs/excise duties paid on inputs used in manufacturing goods that are subsequently exported",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Duty Drawback specifically reimburses the customs and excise duties actually paid on imported or domestically-taxed inputs that go into manufacturing a good that is then exported, ensuring exports are not burdened by domestic tax costs -- it is a duty-neutralisation mechanism, not an income-tax exemption, an unconditional duty-free import licence, or a flat percentage-of-value cash subsidy (which describes a different category of export incentive scheme).",
+      "concept_group_id": "eco-ext-duty-drawback-mechanism",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-028",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The key difference between 'Devaluation' and 'Depreciation' of a currency is that:",
+      "options": [
+        {
+          "body": "Devaluation applies only to reserve currencies, while depreciation applies only to non-reserve currencies",
+          "isCorrect": false
+        },
+        {
+          "body": "Devaluation is a permanent change, while depreciation can always be reversed within the same year",
+          "isCorrect": false
+        },
+        {
+          "body": "Devaluation is an official act under a fixed exchange rate regime; depreciation is market-driven under a floating regime",
+          "isCorrect": true
+        },
+        {
+          "body": "Devaluation always makes a currency stronger in value, while depreciation always makes it weaker",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The distinguishing factor is WHO causes the fall in value and under WHICH exchange rate system: devaluation is a deliberate, official downward revision under a fixed/managed exchange rate, while depreciation is an unplanned fall in value driven by market demand-supply forces under a floating exchange rate (such as the rupee's regime since 1993). Both terms describe a FALL in value, not a rise, ruling out the second option; neither term is restricted by a currency's reserve status, nor is either one inherently more 'permanent' or 'reversible' than the other.",
+      "concept_group_id": "eco-ext-devaluation-vs-depreciation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ext-029",
+      "subject": "Economy",
+      "topic": "External Sector & Trade",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Real Effective Exchange Rate (REER), used by the RBI to gauge the rupee's external competitiveness, differs from a simple nominal exchange rate in that REER:",
+      "options": [
+        {
+          "body": "Adjusts the exchange rate for inflation differentials with partners, weighted across multiple currencies",
+          "isCorrect": true
+        },
+        {
+          "body": "Is calculated using the international price of gold rather than any currency exchange rate",
+          "isCorrect": false
+        },
+        {
+          "body": "Measures the rupee's rate against a single reference currency only, ignoring all other trading partners",
+          "isCorrect": false
+        },
+        {
+          "body": "Is fixed permanently by the RBI and never fluctuates from one day to the next",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "REER adjusts the Nominal Effective Exchange Rate (itself a trade-weighted average against a basket of currencies) for relative inflation between India and its trading partners, giving a more accurate picture of real competitiveness than a single bilateral nominal rate could. It is a continuously-tracked, fluctuating index (not a fixed rate), is explicitly a multi-currency, trade-weighted measure (not a single bilateral rate), and has nothing to do with gold pricing.",
+      "concept_group_id": "eco-ext-reer-real-effective-exchange-rate",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "meta": {
+    "batch": "history_batch_06_modern",
+    "purpose": "Fresh History questions (Task 1) to support 8 Full-Length GS papers; targets underrepresented Modern-era angles (pre-1857 revenue/administrative policy, revolutionary movements depth, Round Table Conferences 2/3, RIN Mutiny, women freedom fighters, tribal movements not yet covered, princely-state integration, Indian Independence Act 1947) not covered in history_batch_01/02/03.",
+    "difficulty_policy": "moderate-to-tough only, zero easy",
+    "excluded_unverifiable": []
+  },
+  "questions": [
+    {
+      "batch_ref": "hb06-001",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Lord Wellesley's Subsidiary Alliance system, under which Indian rulers accepted British troops and control over their external relations in exchange for protection, was first accepted by:",
+      "options": [
+        {
+          "body": "the Raja of Mysore",
+          "isCorrect": false
+        },
+        {
+          "body": "the Peshwa of Poona",
+          "isCorrect": false
+        },
+        {
+          "body": "the Nawab of Awadh",
+          "isCorrect": false
+        },
+        {
+          "body": "the Nizam of Hyderabad",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Nizam of Hyderabad was the first Indian ruler to accept Wellesley's Subsidiary Alliance system, in 1798, setting a precedent later extended to Mysore, Awadh, the Peshwa and other states, and significantly expanding indirect British paramountcy.",
+      "concept_group_id": "hist-modern-subsidiary-alliance-nizam-hyderabad",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-002",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Permanent Settlement of 1793, which fixed land revenue demands in perpetuity and created a class of Zamindars as revenue-collecting proprietors in Bengal, was introduced by:",
+      "options": [
+        {
+          "body": "Lord Wellesley",
+          "isCorrect": false
+        },
+        {
+          "body": "Warren Hastings",
+          "isCorrect": false
+        },
+        {
+          "body": "Lord Cornwallis",
+          "isCorrect": true
+        },
+        {
+          "body": "Lord William Bentinck",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793, fixing the land revenue demand in perpetuity and converting Zamindars into hereditary proprietors responsible for revenue collection -- a system distinct from the later Ryotwari and Mahalwari settlements introduced elsewhere.",
+      "concept_group_id": "hist-modern-permanent-settlement-cornwallis-1793",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-003",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Ryotwari land revenue system, under which the government settled revenue directly with individual cultivators rather than through intermediaries, was chiefly introduced in the Madras and Bombay Presidencies through the efforts of officials including:",
+      "options": [
+        {
+          "body": "Lord Cornwallis and John Shore",
+          "isCorrect": false
+        },
+        {
+          "body": "Thomas Munro and Alexander Read",
+          "isCorrect": true
+        },
+        {
+          "body": "Holt Mackenzie and R.M. Bird",
+          "isCorrect": false
+        },
+        {
+          "body": "James Thomason and Robert Merttins Bird",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ryotwari system, settling revenue directly with individual cultivators (ryots), was developed and extended chiefly in Madras and Bombay through the efforts of officials such as Thomas Munro and Alexander Read, in contrast to Bengal's Permanent (Zamindari) Settlement and the later Mahalwari system of North India.",
+      "concept_group_id": "hist-modern-ryotwari-system-munro-read",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-004",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Mahalwari system of land revenue, introduced in parts of the North-Western Provinces and Punjab, the revenue settlement was made:",
+      "options": [
+        {
+          "body": "with a single Zamindar for an entire district",
+          "isCorrect": false
+        },
+        {
+          "body": "directly with each individual cultivator",
+          "isCorrect": false
+        },
+        {
+          "body": "village by village (mahal), with joint responsibility among landholders",
+          "isCorrect": true
+        },
+        {
+          "body": "exclusively with hereditary revenue farmers appointed by the Company",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Mahalwari system settled revenue on a village or estate (mahal) basis, with landholders of the village jointly responsible for payment -- distinct from Bengal's Zamindari-based Permanent Settlement and the Ryotwari system's direct settlement with individual cultivators.",
+      "concept_group_id": "hist-modern-mahalwari-system-village-basis",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-005",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Anushilan Samiti, an early 20th-century revolutionary secret society active chiefly in Bengal and associated with figures such as Barindra Kumar Ghosh, primarily promoted:",
+      "options": [
+        {
+          "body": "cooperation with the Moderates' petition-based strategy",
+          "isCorrect": false
+        },
+        {
+          "body": "constitutional agitation within the legislative councils",
+          "isCorrect": false
+        },
+        {
+          "body": "boycott of foreign cloth through non-violent means alone",
+          "isCorrect": false
+        },
+        {
+          "body": "armed and violent methods to overthrow British rule",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Anushilan Samiti, along with associated groups such as Jugantar, promoted revolutionary and armed methods against British rule, reflecting the more militant strand of early 20th-century Bengali nationalism distinct from Moderate constitutionalism.",
+      "concept_group_id": "hist-modern-anushilan-samiti-armed-methods",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-006",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Alipore Bomb Case (1908), one of the most prominent revolutionary conspiracy trials of the period, involved among its accused the nationalist leader:",
+      "options": [
+        {
+          "body": "Bipin Chandra Pal",
+          "isCorrect": false
+        },
+        {
+          "body": "Bal Gangadhar Tilak",
+          "isCorrect": false
+        },
+        {
+          "body": "Lala Lajpat Rai",
+          "isCorrect": false
+        },
+        {
+          "body": "Aurobindo Ghosh",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aurobindo Ghosh was among the accused in the Alipore Bomb Case of 1908, related to a revolutionary bomb plot; he was defended by Chittaranjan Das and eventually acquitted, after which he withdrew from active politics toward spiritual pursuits.",
+      "concept_group_id": "hist-modern-alipore-bomb-case-aurobindo",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-007",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Chittagong Armoury Raid of 1930, a notable armed revolutionary action against British installations in Bengal, was led by:",
+      "options": [
+        {
+          "body": "Bhagat Singh",
+          "isCorrect": false
+        },
+        {
+          "body": "Surya Sen ('Masterda')",
+          "isCorrect": true
+        },
+        {
+          "body": "Chandrashekhar Azad",
+          "isCorrect": false
+        },
+        {
+          "body": "Rash Behari Bose",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Surya Sen, popularly called 'Masterda', led the Chittagong Armoury Raid in April 1930, a dramatic and closely coordinated attempt by young revolutionaries to seize British arms and telegraph facilities in Chittagong.",
+      "concept_group_id": "hist-modern-chittagong-armoury-raid-surya-sen",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-008",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the Second Round Table Conference (1931) in London, the Indian National Congress was represented by:",
+      "options": [
+        {
+          "body": "Motilal Nehru, as its sole representative",
+          "isCorrect": false
+        },
+        {
+          "body": "Mahatma Gandhi, as its sole representative",
+          "isCorrect": true
+        },
+        {
+          "body": "Jawaharlal Nehru and Sardar Patel jointly",
+          "isCorrect": false
+        },
+        {
+          "body": "B.R. Ambedkar, representing the Congress",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Following the Gandhi-Irwin Pact, Gandhi attended the Second Round Table Conference (1931) in London as the sole representative of the Indian National Congress, though the conference ultimately failed to resolve the communal representation question.",
+      "concept_group_id": "hist-modern-second-rtc-gandhi-representative",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-009",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Unlike the Second Round Table Conference, which Gandhi personally attended, the Third Round Table Conference (1932) was notable for the fact that:",
+      "options": [
+        {
+          "body": "it was held in Delhi rather than London",
+          "isCorrect": false
+        },
+        {
+          "body": "it was the only conference boycotted by the Muslim League",
+          "isCorrect": false
+        },
+        {
+          "body": "the Indian National Congress did not participate at all",
+          "isCorrect": true
+        },
+        {
+          "body": "it resulted in the immediate grant of Dominion Status",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Indian National Congress did not take part in the Third Round Table Conference (1932), which -- like the First (also boycotted by Congress) -- proceeded largely without the participation of the Congress's main leadership.",
+      "concept_group_id": "hist-modern-third-rtc-congress-absence",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-010",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Royal Indian Navy (RIN) Mutiny of February 1946, a significant post-war upsurge against British rule, began among naval ratings aboard/at the shore establishment:",
+      "options": [
+        {
+          "body": "the Calcutta naval dockyard",
+          "isCorrect": false
+        },
+        {
+          "body": "INS Vikrant, Kochi",
+          "isCorrect": false
+        },
+        {
+          "body": "HMIS Hindustan, Karachi",
+          "isCorrect": false
+        },
+        {
+          "body": "HMIS Talwar, Bombay",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The RIN Mutiny broke out in February 1946 among ratings at HMIS Talwar in Bombay, quickly spreading to other ships and shore establishments, and is regarded as a significant, if often understated, episode in the final phase of the freedom struggle.",
+      "concept_group_id": "hist-modern-rin-mutiny-1946-talwar-bombay",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-011",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "During the Quit India Movement (1942), the socialist leader who escaped from Hazaribagh Central Jail and went on to organise underground resistance against British rule was:",
+      "options": [
+        {
+          "body": "Ram Manohar Lohia",
+          "isCorrect": false
+        },
+        {
+          "body": "Jayaprakash Narayan",
+          "isCorrect": true
+        },
+        {
+          "body": "Achyut Patwardhan",
+          "isCorrect": false
+        },
+        {
+          "body": "Aruna Asaf Ali",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jayaprakash Narayan famously escaped from Hazaribagh Central Jail during the Quit India Movement and went on to organise and lead underground resistance activities, becoming one of the most prominent figures of the movement's clandestine phase.",
+      "concept_group_id": "hist-modern-jp-narayan-hazaribagh-escape-underground",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-012",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Congress tricolour was famously hoisted at the Gowalia Tank Maidan, Bombay, on 9 August 1942, at the launch of the Quit India Movement, by:",
+      "options": [
+        {
+          "body": "Sarojini Naidu",
+          "isCorrect": false
+        },
+        {
+          "body": "Usha Mehta",
+          "isCorrect": false
+        },
+        {
+          "body": "Aruna Asaf Ali",
+          "isCorrect": true
+        },
+        {
+          "body": "Kasturba Gandhi",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aruna Asaf Ali hoisted the Congress flag at Gowalia Tank Maidan on 9 August 1942 as the Quit India Movement was launched, an act that made her one of the movement's most iconic figures.",
+      "concept_group_id": "hist-modern-aruna-asaf-ali-gowalia-tank-flag",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-013",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The first Indian woman to be elected President of the Indian National Congress was Sarojini Naidu, who presided over the INC session held in 1925 at:",
+      "options": [
+        {
+          "body": "Gauhati",
+          "isCorrect": false
+        },
+        {
+          "body": "Belgaum",
+          "isCorrect": false
+        },
+        {
+          "body": "Kanpur",
+          "isCorrect": true
+        },
+        {
+          "body": "Madras",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sarojini Naidu became the first Indian woman to preside over the Indian National Congress, at its 1925 session held in Kanpur; the British-born Annie Besant had earlier become the first woman (of any nationality) to preside over the INC, at Calcutta in 1917.",
+      "concept_group_id": "hist-modern-sarojini-naidu-kanpur-1925",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-014",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indian Independence Act, 1947, passed by the British Parliament to give legal effect to the transfer of power and the partition of British India, received royal assent on:",
+      "options": [
+        {
+          "body": "3 June 1947",
+          "isCorrect": false
+        },
+        {
+          "body": "18 July 1947",
+          "isCorrect": true
+        },
+        {
+          "body": "15 August 1947",
+          "isCorrect": false
+        },
+        {
+          "body": "26 January 1948",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Indian Independence Act, 1947, received royal assent on 18 July 1947, following the announcement of the Mountbatten Plan on 3 June 1947, and paved the legal way for the creation of the independent dominions of India and Pakistan on 15 August 1947.",
+      "concept_group_id": "hist-modern-independence-act-1947-royal-assent-date",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-015",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The integration of India's princely states after independence was chiefly overseen by Sardar Vallabhbhai Patel's States Ministry, with much of the detailed negotiation carried out by:",
+      "options": [
+        {
+          "body": "N. Gopalaswami Ayyangar",
+          "isCorrect": false
+        },
+        {
+          "body": "C. Rajagopalachari",
+          "isCorrect": false
+        },
+        {
+          "body": "K.M. Munshi",
+          "isCorrect": false
+        },
+        {
+          "body": "V.P. Menon",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "V.P. Menon, as Secretary of the States Ministry, worked closely with Sardar Patel in negotiating the accession of most princely states into the Indian Union between 1947 and 1949, a process considered one of independent India's major early administrative achievements.",
+      "concept_group_id": "hist-modern-vp-menon-states-ministry-patel",
+      "source_citation": "NCERT Old NCERT; standard histories of independent India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-016",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Nawab of Junagadh initially acceded to Pakistan in 1947, but this accession was subsequently reversed after:",
+      "options": [
+        {
+          "body": "a ruling of the Federal Court of India",
+          "isCorrect": false
+        },
+        {
+          "body": "a unilateral United Nations resolution",
+          "isCorrect": false
+        },
+        {
+          "body": "direct military action by Pakistan itself",
+          "isCorrect": false
+        },
+        {
+          "body": "a plebiscite and Indian administrative intervention",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Following the Nawab of Junagadh's controversial accession to Pakistan, Indian forces moved in, and a plebiscite conducted in early 1948 overwhelmingly favoured accession to India, formally reversing the earlier decision -- a case distinct in process from the later, more militarised resolution of Hyderabad's accession.",
+      "concept_group_id": "hist-modern-junagadh-accession-plebiscite-reversal",
+      "source_citation": "NCERT Old NCERT; standard histories of independent India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-017",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indian Army's military action that led to the accession of Hyderabad State to the Indian Union in September 1948 was codenamed:",
+      "options": [
+        {
+          "body": "Operation Polo",
+          "isCorrect": true
+        },
+        {
+          "body": "Operation Vijay",
+          "isCorrect": false
+        },
+        {
+          "body": "Operation Meghdoot",
+          "isCorrect": false
+        },
+        {
+          "body": "Operation Cactus",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Operation Polo, launched in September 1948, was the Indian Army's police action against the Nizam of Hyderabad's forces, resulting in Hyderabad's accession to the Indian Union -- distinct from Junagadh's accession, which was resolved through a plebiscite rather than direct military action.",
+      "concept_group_id": "hist-modern-operation-polo-hyderabad-1948",
+      "source_citation": "NCERT Old NCERT; standard histories of independent India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-018",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Rani Gaidinliu, a Naga spiritual and political leader who was imprisoned by the British as a teenager for her role in an anti-colonial religious-political movement, is chiefly associated with the:",
+      "options": [
+        {
+          "body": "Heraka movement",
+          "isCorrect": true
+        },
+        {
+          "body": "Tebhaga movement",
+          "isCorrect": false
+        },
+        {
+          "body": "Wahabi movement",
+          "isCorrect": false
+        },
+        {
+          "body": "Deoband movement",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rani Gaidinliu led the Heraka movement, a Naga religious-political movement with anti-colonial overtones, and was imprisoned by the British for over a decade; she was later honoured by Jawaharlal Nehru, who gave her the title 'Rani' (Queen).",
+      "concept_group_id": "hist-modern-rani-gaidinliu-heraka-movement",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-019",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Kol Uprising (1831-32) in the Chota Nagpur region was primarily directed against the exploitation of tribal communities by:",
+      "options": [
+        {
+          "body": "outsider zamindars, contractors and moneylenders (dikus)",
+          "isCorrect": true
+        },
+        {
+          "body": "indigo planters exclusively",
+          "isCorrect": false
+        },
+        {
+          "body": "the Nizam's revenue officials",
+          "isCorrect": false
+        },
+        {
+          "body": "Portuguese trading agents",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kol Uprising was directed against the growing exploitation of tribal land and labour by outsider zamindars, contractors and moneylenders (collectively termed 'dikus') who had encroached on the Chota Nagpur region under the changed conditions of colonial rule.",
+      "concept_group_id": "hist-modern-kol-uprising-1831-dikus",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-020",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Communist Party of India held its first All-India Conference, formally organising the party's activity within India, at Kanpur in the year:",
+      "options": [
+        {
+          "body": "1920",
+          "isCorrect": false
+        },
+        {
+          "body": "1925",
+          "isCorrect": true
+        },
+        {
+          "body": "1928",
+          "isCorrect": false
+        },
+        {
+          "body": "1934",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "While a founding conference is sometimes dated to Tashkent in 1920, the Communist Party of India's first All-India Conference organising the party's activity within India itself was held at Kanpur in 1925.",
+      "concept_group_id": "hist-modern-cpi-kanpur-conference-1925",
+      "source_citation": "Bipan Chandra, India's Struggle for Independence; standard histories of the Indian Left",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-021",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The honorific title 'Sardar', by which Vallabhbhai Patel became widely known, is traditionally said to have first been conferred on him by the women participants of the:",
+      "options": [
+        {
+          "body": "Bardoli Satyagraha (1928)",
+          "isCorrect": true
+        },
+        {
+          "body": "Champaran Satyagraha (1917)",
+          "isCorrect": false
+        },
+        {
+          "body": "Kheda Satyagraha (1918)",
+          "isCorrect": false
+        },
+        {
+          "body": "Vaikom Satyagraha (1924-25)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Patel is traditionally said to have received the honorific 'Sardar' from the women of Bardoli during the 1928 Bardoli Satyagraha against an enhanced land revenue demand, which he led to a successful conclusion -- a distinct episode from his separately well-known epithet 'Iron Man of India'.",
+      "concept_group_id": "hist-modern-bardoli-satyagraha-1928-sardar-title",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb06-022",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Vaikom Satyagraha (1924-25) in the princely state of Travancore was a campaign primarily aimed at securing:",
+      "options": [
+        {
+          "body": "the right of lower-caste communities to use public roads near a temple",
+          "isCorrect": true
+        },
+        {
+          "body": "an end to the Devadasi system in temple administration",
+          "isCorrect": false
+        },
+        {
+          "body": "the abolition of indentured labour emigration from Travancore",
+          "isCorrect": false
+        },
+        {
+          "body": "reduced land revenue for tenant cultivators in Travancore",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Vaikom Satyagraha (1924-25) campaigned for the right of lower-caste communities to use public roads adjoining the Vaikom temple in Travancore, drawing support from figures such as Gandhi and Periyar E.V. Ramasamy, and is regarded as an important early milestone in the movement against untouchability.",
+      "concept_group_id": "hist-modern-vaikom-satyagraha-road-access",
+      "source_citation": "NCERT Old NCERT; Bipan Chandra, India's Struggle for Independence",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 05 -- Verbal Classification & Word-Based Reasoning",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 17,
+    "target_cells": {
+      "Reasoning & Aptitude_Odd One Out / Classification_easy_mcq": 3,
+      "Reasoning & Aptitude_Odd One Out / Classification_medium_mcq": 7,
+      "Reasoning & Aptitude_Analogy_medium_mcq": 3,
+      "Reasoning & Aptitude_Logical Sequence of Words_medium_mcq": 2,
+      "Reasoning & Aptitude_Alphabet/Dictionary Order_medium_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "All classification/odd-one-out sets were restricted to exactly 4 items (matching the 4 answer options) rather than the 5-item stimulus style seen in some PYQs, for a cleaner one-to-one question-to-option mapping.",
+      "apt-oc-006's anagram check (LISTEN/SILENT/ENLIST sharing exactly the letters L,I,S,T,E,N, with LEISURE genuinely differing) and both apt-ado alphabetical-order answers were verified with Python's sorted() rather than by eye, since letter-by-letter dictionary ordering is a common source of off-by-one errors.",
+      "The three Analogy questions each use a distinct relation type (person:workplace, tool:function, animal:home) and each wrong option represents a specific plausible-but-different relation category (e.g. product-of instead of home-of), not a random unrelated word."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-oc-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Find the odd one out: Apple, Banana, Potato, Mango",
+      "options": [
+        {
+          "body": "Apple",
+          "isCorrect": false
+        },
+        {
+          "body": "Mango",
+          "isCorrect": false
+        },
+        {
+          "body": "Potato",
+          "isCorrect": true
+        },
+        {
+          "body": "Banana",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Apple, Banana and Mango are all fruits, while Potato is a vegetable -- so Potato does not belong with the rest. The mistake of not checking the category carefully can lead to wrongly picking one of the genuine fruits instead.",
+      "concept_group_id": "apt-oc-fruit-vegetable",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Find the odd one out: Delhi, Mumbai, Kolkata, India",
+      "options": [
+        {
+          "body": "Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "Mumbai",
+          "isCorrect": false
+        },
+        {
+          "body": "Kolkata",
+          "isCorrect": false
+        },
+        {
+          "body": "India",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Delhi, Mumbai and Kolkata are all cities, while India is a country -- so India does not belong with the rest. The mistake of not checking the category carefully can lead to wrongly picking one of the genuine cities instead.",
+      "concept_group_id": "apt-oc-city-country",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Find the odd one out: Circle, Triangle, Square, Sphere",
+      "options": [
+        {
+          "body": "Sphere",
+          "isCorrect": true
+        },
+        {
+          "body": "Circle",
+          "isCorrect": false
+        },
+        {
+          "body": "Square",
+          "isCorrect": false
+        },
+        {
+          "body": "Triangle",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Circle, Triangle and Square are all flat, two-dimensional shapes, while a Sphere is a solid, three-dimensional shape -- so Sphere does not belong with the rest. The mistake of not checking the category carefully can lead to wrongly picking one of the genuine 2D shapes instead.",
+      "concept_group_id": "apt-oc-2d-3d-shapes",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: 8, 27, 64, 100",
+      "options": [
+        {
+          "body": "8",
+          "isCorrect": false
+        },
+        {
+          "body": "27",
+          "isCorrect": false
+        },
+        {
+          "body": "100",
+          "isCorrect": true
+        },
+        {
+          "body": "64",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "8 (=2^3), 27 (=3^3) and 64 (=4^3) are all perfect cubes, while 100 is not a perfect cube (it is a perfect square, 10^2) -- so 100 does not belong with the rest. The common mistake is picking one of the genuine cubes instead of checking whether each number is actually a perfect cube.",
+      "concept_group_id": "apt-oc-perfect-cubes",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: Whale, Dolphin, Bat, Shark",
+      "options": [
+        {
+          "body": "Bat",
+          "isCorrect": false
+        },
+        {
+          "body": "Shark",
+          "isCorrect": true
+        },
+        {
+          "body": "Dolphin",
+          "isCorrect": false
+        },
+        {
+          "body": "Whale",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Whale, Dolphin and Bat are all mammals (they are warm-blooded and nurse their young), while Shark is a fish -- so Shark does not belong with the rest. The mistake of classifying by habitat instead of biological class (e.g. grouping Whale, Dolphin and Shark together because they all live in water) wrongly picks Bat as the odd one instead.",
+      "concept_group_id": "apt-oc-mammal-vs-fish",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: LISTEN, SILENT, ENLIST, LEISURE",
+      "options": [
+        {
+          "body": "LEISURE",
+          "isCorrect": true
+        },
+        {
+          "body": "SILENT",
+          "isCorrect": false
+        },
+        {
+          "body": "ENLIST",
+          "isCorrect": false
+        },
+        {
+          "body": "LISTEN",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "LISTEN, SILENT and ENLIST are all anagrams of each other -- each uses exactly the letters L, I, S, T, E, N. LEISURE uses a different set of letters (L, E, I, S, U, R, E) and has 7 letters instead of 6, so it does not belong with the rest. The mistake of assuming any word that merely 'looks similar' or shares a few letters qualifies, without actually checking that the full letter-sets match, can wrongly point to one of the genuine anagrams instead.",
+      "concept_group_id": "apt-oc-anagram-classification",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: 121, 144, 169, 200",
+      "options": [
+        {
+          "body": "121",
+          "isCorrect": false
+        },
+        {
+          "body": "169",
+          "isCorrect": false
+        },
+        {
+          "body": "144",
+          "isCorrect": false
+        },
+        {
+          "body": "200",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "121 (=11^2), 144 (=12^2) and 169 (=13^2) are all perfect squares, while 200 is not a perfect square -- so 200 does not belong with the rest. The common mistake is picking one of the genuine perfect squares instead of checking whether each number actually has an integer square root.",
+      "concept_group_id": "apt-oc-perfect-squares",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: Guitar, Violin, Flute, Sitar",
+      "options": [
+        {
+          "body": "Guitar",
+          "isCorrect": false
+        },
+        {
+          "body": "Flute",
+          "isCorrect": true
+        },
+        {
+          "body": "Violin",
+          "isCorrect": false
+        },
+        {
+          "body": "Sitar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Guitar, Violin and Sitar are all string instruments (their sound is produced by vibrating strings), while Flute is a wind instrument (its sound is produced by blown air) -- so Flute does not belong with the rest. The mistake of classifying by size or shape instead of how the sound is actually produced can wrongly point to one of the genuine string instruments instead.",
+      "concept_group_id": "apt-oc-string-vs-wind-instrument",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-009",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: 3, 5, 9, 11",
+      "options": [
+        {
+          "body": "9",
+          "isCorrect": true
+        },
+        {
+          "body": "5",
+          "isCorrect": false
+        },
+        {
+          "body": "11",
+          "isCorrect": false
+        },
+        {
+          "body": "3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "3, 5 and 11 are all prime numbers (divisible only by 1 and themselves), while 9 is not prime (9 = 3 x 3) -- so 9 does not belong with the rest. The common mistake is picking one of the genuine primes instead of actually testing each number for factors other than 1 and itself.",
+      "concept_group_id": "apt-oc-prime-vs-composite",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-oc-010",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Odd One Out / Classification",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the odd one out: Triangle, Pentagon, Hexagon, Circle",
+      "options": [
+        {
+          "body": "Pentagon",
+          "isCorrect": false
+        },
+        {
+          "body": "Circle",
+          "isCorrect": true
+        },
+        {
+          "body": "Hexagon",
+          "isCorrect": false
+        },
+        {
+          "body": "Triangle",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Triangle, Pentagon and Hexagon are all polygons -- closed shapes made of straight sides and a fixed number of vertices -- while a Circle has no straight sides or vertices at all, so it does not belong with the rest. The mistake of classifying by 'roundness of appearance' or side-count instead of the straight-sides-and-vertices property can wrongly point to one of the genuine polygons instead.",
+      "concept_group_id": "apt-oc-polygon-vs-circle",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-an-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Analogy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Doctor is related to Hospital in the same way as Teacher is related to:",
+      "options": [
+        {
+          "body": "Class",
+          "isCorrect": false
+        },
+        {
+          "body": "School",
+          "isCorrect": true
+        },
+        {
+          "body": "Student",
+          "isCorrect": false
+        },
+        {
+          "body": "Book",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The relationship is 'person : their usual workplace' -- a Doctor works in a Hospital, and a Teacher works in a School. The mistake of picking Student confuses the workplace relation with a person the Teacher interacts with; picking Book confuses it with an object the Teacher uses; picking Class picks a sub-unit within the school rather than the workplace institution itself.",
+      "concept_group_id": "apt-an-person-workplace-doctor-teacher",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-an-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Analogy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Pen is related to Write in the same way as Knife is related to:",
+      "options": [
+        {
+          "body": "Sharp",
+          "isCorrect": false
+        },
+        {
+          "body": "Fork",
+          "isCorrect": false
+        },
+        {
+          "body": "Kitchen",
+          "isCorrect": false
+        },
+        {
+          "body": "Cut",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The relationship is 'tool : the action it performs' -- a Pen is used to Write, and a Knife is used to Cut. The mistake of picking Sharp confuses the action with a descriptive property of the tool (an adjective, not a verb); picking Kitchen confuses it with a place the tool is commonly found; picking Fork confuses it with another related tool instead of the action.",
+      "concept_group_id": "apt-an-tool-function-pen-knife",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-an-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Analogy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bird is related to Nest in the same way as Bee is related to:",
+      "options": [
+        {
+          "body": "Honey",
+          "isCorrect": false
+        },
+        {
+          "body": "Sting",
+          "isCorrect": false
+        },
+        {
+          "body": "Hive",
+          "isCorrect": true
+        },
+        {
+          "body": "Flower",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The relationship is 'animal : the home it builds/lives in' -- a Bird lives in a Nest, and a Bee lives in a Hive. The mistake of picking Honey confuses the home with a product the Bee makes; picking Flower confuses it with a place the Bee merely visits; picking Sting confuses it with the Bee's defence mechanism rather than its home.",
+      "concept_group_id": "apt-an-animal-home-bird-bee",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-lsw-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Logical Sequence of Words",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Arrange the following stages of a plant's life in their logical order: 1. Seed 2. Flower 3. Plant 4. Fruit. Choose the correct sequence.",
+      "options": [
+        {
+          "body": "3, 1, 2, 4",
+          "isCorrect": false
+        },
+        {
+          "body": "1, 2, 3, 4",
+          "isCorrect": false
+        },
+        {
+          "body": "1, 3, 4, 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1, 3, 2, 4",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The natural life-cycle order is Seed -> Plant -> Flower -> Fruit, i.e. items 1, 3, 2, 4. The mistake of simply listing the items in the order they were given (1,2,3,4) ignores that a plant must grow before it flowers; swapping the first two items (3,1,2,4) wrongly puts the plant before the seed it grew from; swapping the last two items (1,3,4,2) wrongly puts the fruit before the flower that produces it.",
+      "concept_group_id": "apt-lsw-plant-life-cycle-order",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-lsw-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Logical Sequence of Words",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Arrange the following administrative units in order of increasing size: 1. Village 2. State 3. District 4. Country. Choose the correct sequence.",
+      "options": [
+        {
+          "body": "1, 3, 2, 4",
+          "isCorrect": true
+        },
+        {
+          "body": "1, 2, 3, 4",
+          "isCorrect": false
+        },
+        {
+          "body": "1, 3, 4, 2",
+          "isCorrect": false
+        },
+        {
+          "body": "4, 2, 3, 1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The administrative hierarchy runs Village -> District -> State -> Country, i.e. items 1, 3, 2, 4 (a district contains villages, a state contains districts, and a country contains states). The mistake of simply listing the items in the order they were given (1,2,3,4) puts the state before the district that is actually smaller than it; fully reversing the list (4,2,3,1) inverts the entire hierarchy; swapping the last two items (1,3,4,2) wrongly puts the country before the state it contains.",
+      "concept_group_id": "apt-lsw-administrative-hierarchy-order",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ado-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Alphabet/Dictionary Order",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following words would come FIRST if arranged in dictionary (alphabetical) order: Mountain, Moment, Monitor, Monsoon?",
+      "options": [
+        {
+          "body": "Monsoon",
+          "isCorrect": false
+        },
+        {
+          "body": "Monitor",
+          "isCorrect": false
+        },
+        {
+          "body": "Moment",
+          "isCorrect": true
+        },
+        {
+          "body": "Mountain",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "All four words share the prefix 'Mo'. Comparing the third letter: Moment has 'm', Monitor and Monsoon have 'n', and Mountain has 'u'. Since 'm' comes before both 'n' and 'u' in the alphabet, Moment sorts first. The common mistake is stopping the comparison too early (at the shared 'Mo' prefix) and guessing based on word length or familiarity instead of actually comparing letter by letter -- for instance, wrongly assuming Monitor comes first because it is alphabetically closer-looking to 'Mo-n', or picking Mountain because its later letters happen to look earlier alphabetically, which is irrelevant once an earlier letter has already decided the order.",
+      "concept_group_id": "apt-ado-dictionary-order-first-moment",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ado-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Alphabet/Dictionary Order",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following words would come LAST if arranged in dictionary (alphabetical) order: Zebra, Zealous, Zenith, Zeal?",
+      "options": [
+        {
+          "body": "Zenith",
+          "isCorrect": true
+        },
+        {
+          "body": "Zealous",
+          "isCorrect": false
+        },
+        {
+          "body": "Zebra",
+          "isCorrect": false
+        },
+        {
+          "body": "Zeal",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "All four words share the prefix 'Ze'. Comparing the third letter: Zeal and Zealous both have 'a', Zebra has 'b', and Zenith has 'n'. Since 'n' comes after both 'a' and 'b' in the alphabet, Zenith sorts last (the full order is Zeal, Zealous, Zebra, Zenith -- note Zeal comes before Zealous because a shorter word that is a prefix of a longer word always sorts first). The mistake of stopping the comparison at the shared 'Ze' prefix and guessing based on which word 'looks longest' can wrongly point to Zealous instead of correctly comparing the third letter of each word.",
+      "concept_group_id": "apt-ado-dictionary-order-last-zenith",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    }
+  ]
+}

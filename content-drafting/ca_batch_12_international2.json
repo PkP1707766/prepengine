@@ -1,0 +1,802 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "International",
+    "total_questions": 24,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Second International batch (35 done in batch 1; target 172). Covers the Maduro capture, and a cluster of global indices/reports released Oct 2025-Mar 2026 not yet used (Responsible Nations Index, Global Risks Report, Deepavali's UNESCO inscription, UN World Urbanization Prospects, Global Hunger Index) plus fresh, non-duplicate facets of the World Happiness Report 2026 and Global Terrorism Index 2026 (their headline India-rank facts were already used in the Schemes & Indices batch -- this batch draws different facts from the same two reports).",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), International Affairs pp.67-72. Secondary: web search, each fact independently cross-verified.",
+    "difficulty_quota_note": "Explicitly balanced per the revised ~60% medium / 20% hard / 20% easy target for this and all subsequent batches (correcting the harder-than-intended skew in batches 1-11)."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-intl2-001",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In a US military raid on Caracas on 3 January 2026 ('Operation Absolute Resolve'), which Venezuelan President was captured and flown to New York to face charges?",
+      "options": [
+        {
+          "body": "Nicolas Maduro",
+          "isCorrect": true
+        },
+        {
+          "body": "Juan Guaido",
+          "isCorrect": false
+        },
+        {
+          "body": "Hugo Chavez",
+          "isCorrect": false
+        },
+        {
+          "body": "Delcy Rodriguez",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Nicolas Maduro was captured along with his wife, Cilia Flores, and transferred first to the USS Iwo Jima and then to New York. (Delcy Rodriguez is Venezuela's Vice President, who assumed the acting presidency after his removal -- a plausible but incorrect near-miss.)",
+      "concept_group_id": "ca-intl2-maduro-capture-person",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.68; cross-verified: Fox News / House of Commons Library, 3 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-002",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "After Maduro's capture and removal, Venezuela's Supreme Court directed which official to assume the role of acting president?",
+      "options": [
+        {
+          "body": "the President of the National Assembly",
+          "isCorrect": false
+        },
+        {
+          "body": "Vice President Delcy Rodriguez",
+          "isCorrect": true
+        },
+        {
+          "body": "the Chief Justice of the Supreme Court",
+          "isCorrect": false
+        },
+        {
+          "body": "opposition leader Maria Corina Machado",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vice President Delcy Rodriguez, in office since 2018 and associated with the Bolivarian socialist movement linked to Hugo Chavez, was directed to assume the acting presidency.",
+      "concept_group_id": "ca-intl2-maduro-capture-acting-president",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.68; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-003",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Operation Absolute Resolve, which captured Maduro, was executed by Delta Force together with which US special-operations aviation unit, using an air package of over 150 aircraft launched from 20 bases?",
+      "options": [
+        {
+          "body": "the 75th Ranger Regiment's air wing",
+          "isCorrect": false
+        },
+        {
+          "body": "Air Force Special Operations Command's 1st Wing",
+          "isCorrect": false
+        },
+        {
+          "body": "the 160th Special Operations Aviation Regiment",
+          "isCorrect": true
+        },
+        {
+          "body": "the Navy's SEAL Team Six aviation detachment",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The raid was executed by Delta Force together with the 160th Special Operations Aviation Regiment (the 'Night Stalkers'), with aircraft launched from 20 bases on land and sea across the Western Hemisphere.",
+      "concept_group_id": "ca-intl2-maduro-capture-160th-soar",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.68; cross-verified: The High Side / Vision Times, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-004",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Maduro was charged by the US Justice Department with narco-terrorism conspiracy, cocaine importation conspiracy, and:",
+      "options": [
+        {
+          "body": "election fraud in a foreign jurisdiction",
+          "isCorrect": false
+        },
+        {
+          "body": "money laundering through US banks alone",
+          "isCorrect": false
+        },
+        {
+          "body": "war crimes under the Geneva Conventions",
+          "isCorrect": false
+        },
+        {
+          "body": "possession of machine guns and destructive devices",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The charges were narco-terrorism conspiracy, cocaine importation conspiracy, and possession of (and conspiracy to possess) machine guns and destructive devices -- drug- and weapons-trafficking charges, not election fraud or war-crimes charges.",
+      "concept_group_id": "ca-intl2-maduro-charges",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.68; cross-verified: Fox News, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-005",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The inaugural Responsible Nations Index (RNI) 2026 was launched in New Delhi on 19 January 2026 by former President Ram Nath Kovind. India ranked 16th among 154 countries -- ahead of which two traditionally more powerful economies?",
+      "options": [
+        {
+          "body": "the United States (66th) and China (68th)",
+          "isCorrect": true
+        },
+        {
+          "body": "Germany (12th) and Japan (14th)",
+          "isCorrect": false
+        },
+        {
+          "body": "the United Kingdom (20th) and France (22nd)",
+          "isCorrect": false
+        },
+        {
+          "body": "Russia (40th) and Brazil (45th)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's 16th rank placed it well ahead of the United States (66th) and China (68th) on this particular index -- though Singapore topped the overall ranking, followed by Switzerland and Denmark.",
+      "concept_group_id": "ca-intl2-rni-2026-india-ahead-us-china",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.69; cross-verified: Organiser / AffairsCloud, 19-22 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-006",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Responsible Nations Index (RNI) 2026 was jointly developed by the World Intellectual Foundation (WIF), Jawaharlal Nehru University (JNU), and:",
+      "options": [
+        {
+          "body": "IIT Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "IIM Mumbai",
+          "isCorrect": true
+        },
+        {
+          "body": "the Indian Statistical Institute",
+          "isCorrect": false
+        },
+        {
+          "body": "the Indian Institute of Foreign Trade",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The RNI was developed by the WIF, JNU and IIM Mumbai as an alternative to traditional, Western-normative, GDP-based global indices.",
+      "concept_group_id": "ca-intl2-rni-2026-developers",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.69; cross-verified: PWOnlyIAS, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-007",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The World Economic Forum's Global Risks Report 2026 (21st edition, released 14 January 2026) frames the current period as an:",
+      "options": [
+        {
+          "body": "'Age of Fragmentation'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Age of Convergence'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Age of Competition'",
+          "isCorrect": true
+        },
+        {
+          "body": "'Age of Resilience'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The report frames the period as an 'Age of Competition' -- marked by declining trust, weakening multilateral cooperation, and a growing tendency to manage global challenges through confrontation rather than coordination.",
+      "concept_group_id": "ca-intl2-grr-2026-age-of-competition",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.69; cross-verified: WEF official report / ERM NC State, 14 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-008",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the Global Risks Report 2026's two-year (short-term) outlook, the single most severe risk -- selected by 18% of the 1,300+ experts surveyed -- was:",
+      "options": [
+        {
+          "body": "Extreme weather events",
+          "isCorrect": false
+        },
+        {
+          "body": "State-based armed conflict",
+          "isCorrect": false
+        },
+        {
+          "body": "Misinformation and disinformation",
+          "isCorrect": false
+        },
+        {
+          "body": "Geo-economic confrontation",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "'Geo-economic confrontation' topped the two-year risk outlook. (The other three are also genuine top-5 short-term risks from the same report, used as near-miss distractors -- extreme weather and misinformation additionally reappear among the LONG-term top risks.)",
+      "concept_group_id": "ca-intl2-grr-2026-top-shortterm-risk",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.69; cross-verified: Renewable Matter / GRC 20/20, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-009",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Deepavali was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity on 10 December 2025, becoming India's:",
+      "options": [
+        {
+          "body": "16th element on the list",
+          "isCorrect": true
+        },
+        {
+          "body": "6th element on the list",
+          "isCorrect": false
+        },
+        {
+          "body": "26th element on the list",
+          "isCorrect": false
+        },
+        {
+          "body": "1st element on the list",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Deepavali became the 16th Indian element on UNESCO's Intangible Cultural Heritage list, joining earlier entries such as Kumbh Mela, Durga Puja (Kolkata), Ramlila and Yoga.",
+      "concept_group_id": "ca-intl2-deepavali-16th-ich-element",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: PIB / UNESCO official article, 10 Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-010",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Deepavali's UNESCO inscription was adopted at the 20th session of the Intergovernmental Committee for Safeguarding Intangible Cultural Heritage, held 8-13 December 2025 at:",
+      "options": [
+        {
+          "body": "Rashtrapati Bhavan, New Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "the Red Fort, New Delhi",
+          "isCorrect": true
+        },
+        {
+          "body": "Vigyan Bhavan, New Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "the Taj Mahal complex, Agra",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The session -- significant as the first time India hosted this UNESCO gathering -- was held at the Red Fort, New Delhi, with delegates from 194 Member States present.",
+      "concept_group_id": "ca-intl2-deepavali-red-fort-venue",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: Outlook India / India.un.org, Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-011",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The UN's World Urbanization Prospects 2025 (released 18 November 2025) found that Jakarta had overtaken which city to become the world's most populous urban area, with nearly 42 million residents?",
+      "options": [
+        {
+          "body": "Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "Shanghai",
+          "isCorrect": false
+        },
+        {
+          "body": "Tokyo",
+          "isCorrect": true
+        },
+        {
+          "body": "Dhaka",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Jakarta overtook Tokyo (which had held the top spot since prior rankings) to become the world's most populous city, with Dhaka close behind in 2nd place and Tokyo slipping to 3rd.",
+      "concept_group_id": "ca-intl2-wup2025-jakarta-overtakes-tokyo",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: NBC News / Forbes, Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-012",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Per the World Urbanization Prospects 2025, the number of 'megacities' (10 million+ inhabitants) worldwide has grown from 8 in 1975 to how many in 2025, with over half located in Asia?",
+      "options": [
+        {
+          "body": "24",
+          "isCorrect": false
+        },
+        {
+          "body": "41",
+          "isCorrect": false
+        },
+        {
+          "body": "28",
+          "isCorrect": false
+        },
+        {
+          "body": "33",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Megacities have quadrupled from 8 (1975) to 33 (2025), with 19 of them located in Asia -- reflecting the region's rapid urbanisation.",
+      "concept_group_id": "ca-intl2-wup2025-33-megacities",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: UN.org official summary, 18 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-013",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Global Hunger Index (GHI) 2025 -- its 20th edition, released 9 October 2025 -- rated the global average hunger level as:",
+      "options": [
+        {
+          "body": "'moderate' (score 18.3)",
+          "isCorrect": true
+        },
+        {
+          "body": "'serious' (score 28.3)",
+          "isCorrect": false
+        },
+        {
+          "body": "'low' (score 8.3)",
+          "isCorrect": false
+        },
+        {
+          "body": "'alarming' (score 38.3)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The global average GHI score for 2025 was 18.3, rated 'moderate' -- an improvement from ~19 in 2016, but the report notes hunger reduction has stalled and the pace of improvement is too slow.",
+      "concept_group_id": "ca-intl2-ghi2025-moderate-183",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: Welthungerhilfe / globalhungerindex.org, 9 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-014",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Global Hunger Index (GHI) is calculated as a composite score built from undernourishment, child stunting, child wasting, and:",
+      "options": [
+        {
+          "body": "maternal mortality ratio",
+          "isCorrect": false
+        },
+        {
+          "body": "child mortality (under-5 deaths)",
+          "isCorrect": true
+        },
+        {
+          "body": "food price inflation",
+          "isCorrect": false
+        },
+        {
+          "body": "agricultural productivity index",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The four core GHI indicators are undernourishment, child stunting, child wasting, and child mortality (under-5 deaths) -- not maternal mortality, food prices, or agricultural productivity, which are separate metrics tracked by other indices.",
+      "concept_group_id": "ca-intl2-ghi-four-indicators",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-015",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The GHI 2025 identified seven countries in the 'alarming' hunger category. Which of these is NOT among them?",
+      "options": [
+        {
+          "body": "Yemen",
+          "isCorrect": false
+        },
+        {
+          "body": "South Sudan",
+          "isCorrect": false
+        },
+        {
+          "body": "Bangladesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Madagascar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The seven 'alarming'-category countries are Burundi, DR Congo, Haiti, Yemen, Madagascar, Somalia and South Sudan -- Bangladesh is not among them (it ranks in a less severe GHI category).",
+      "concept_group_id": "ca-intl2-ghi-alarming-category-not-bangladesh",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.71; cross-verified: globalhungerindex.org, Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-016",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The World Happiness Report 2026 (released 19 March 2026) is published by the Wellbeing Research Centre at:",
+      "options": [
+        {
+          "body": "the University of Cambridge",
+          "isCorrect": false
+        },
+        {
+          "body": "Harvard University",
+          "isCorrect": false
+        },
+        {
+          "body": "the London School of Economics",
+          "isCorrect": false
+        },
+        {
+          "body": "the University of Oxford",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The World Happiness Report is published by the Wellbeing Research Centre at the University of Oxford, in partnership with Gallup and the UN Sustainable Development Solutions Network -- not Cambridge, Harvard or LSE.",
+      "concept_group_id": "ca-intl2-whr2026-oxford-publisher",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.67; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-017",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the World Happiness Report 2026's top-5 rankings, which country was highlighted as a standout performer for rising to 4th place -- a notable feature outside the usual Nordic cluster?",
+      "options": [
+        {
+          "body": "Costa Rica",
+          "isCorrect": true
+        },
+        {
+          "body": "Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "New Zealand",
+          "isCorrect": false
+        },
+        {
+          "body": "Australia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Costa Rica's rise to 4th place (behind Finland, Iceland and Denmark, and ahead of Sweden at 5th) was highlighted as notable precisely because it broke the pattern of Nordic countries dominating the top ranks.",
+      "concept_group_id": "ca-intl2-whr2026-costa-rica-4th",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.67; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-018",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The World Happiness Report 2026's global rankings are based primarily on a life-evaluation question, often called the:",
+      "options": [
+        {
+          "body": "Gallup Wellbeing Scale",
+          "isCorrect": false
+        },
+        {
+          "body": "Cantril Ladder",
+          "isCorrect": true
+        },
+        {
+          "body": "Oxford Life Index",
+          "isCorrect": false
+        },
+        {
+          "body": "Human Flourishing Scale",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 'Cantril Ladder' asks respondents to rate their lives on a 0-to-10 scale, forming the primary basis of the report's rankings, supplemented by six explanatory variables (GDP per capita, social support, healthy life expectancy, freedom, generosity, and perceptions of corruption).",
+      "concept_group_id": "ca-intl2-whr2026-cantril-ladder",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.67; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-019",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Global Terrorism Index (GTI) 2026, the 13th edition, is published by the Institute for Economics & Peace (IEP), which is headquartered in:",
+      "options": [
+        {
+          "body": "Geneva, Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "Vienna, Austria",
+          "isCorrect": false
+        },
+        {
+          "body": "Sydney, Australia",
+          "isCorrect": true
+        },
+        {
+          "body": "London, United Kingdom",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The IEP -- which also publishes the Global Peace Index -- is headquartered in Sydney, Australia.",
+      "concept_group_id": "ca-intl2-gti2026-iep-sydney",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.67; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-020",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Global Terrorism Index (GTI) 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The index showed both terrorism deaths (down 28%) and incidents (down 22%) declining globally, indicating an overall improvement in global terrorism trends.",
+          "Statement 2: Nearly 70% of global terrorism deaths in 2025 occurred in just five countries -- Pakistan, Burkina Faso, Nigeria, Niger and the Democratic Republic of Congo."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Both statements are correct: overall global terrorism deaths and incidents declined, even as Pakistan rose to the top rank -- a seeming paradox explained by deaths becoming MORE concentrated in fewer countries (nearly 70% in just these five), not more spread out.",
+      "concept_group_id": "ca-intl2-gti2026-concentration-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.67; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-021",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Global Terrorism Index 2026 identifies the Sahel region as the world's terrorism epicentre, accounting for over 50% of global terrorism deaths in 2025. Which of the following extremist groups does the report identify as active in the Sahel specifically?",
+      "options": [
+        {
+          "body": "JNIM (active in the Sahel)",
+          "isCorrect": true
+        },
+        {
+          "body": "Tehrik-e-Taliban Pakistan (TTP)",
+          "isCorrect": false
+        },
+        {
+          "body": "Al-Shabaab (Somalia-focused)",
+          "isCorrect": false
+        },
+        {
+          "body": "Boko Haram's Sinai faction",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "JNIM is identified as a major Sahel-region group. TTP is Pakistan-focused and Al-Shabaab is Somalia-focused -- both genuine, prominent groups from the SAME report, but active in different regions, used as near-miss distractors.",
+      "concept_group_id": "ca-intl2-gti2026-jnim-sahel",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.67; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-022",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Global Risks Report 2026 is published annually by which organisation?",
+      "options": [
+        {
+          "body": "the International Monetary Fund (IMF)",
+          "isCorrect": false
+        },
+        {
+          "body": "the World Economic Forum (WEF)",
+          "isCorrect": true
+        },
+        {
+          "body": "the World Bank Group",
+          "isCorrect": false
+        },
+        {
+          "body": "the UN Development Programme (UNDP)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Global Risks Report is the World Economic Forum's flagship annual report, now in its 21st edition as of 2026.",
+      "concept_group_id": "ca-intl2-grr-wef-publisher",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.69; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-023",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Global Risks Report 2026 identifies which single risk as the most 'interconnected' -- strongly linked to both economic and social risks across the report's analysis?",
+      "options": [
+        {
+          "body": "Cyberattacks",
+          "isCorrect": false
+        },
+        {
+          "body": "Pandemics",
+          "isCorrect": false
+        },
+        {
+          "body": "Inequality",
+          "isCorrect": true
+        },
+        {
+          "body": "Currency volatility",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Inequality is shown as the most interconnected global risk in the report's analysis, linked strongly with both economic and social risk categories -- a structural finding distinct from the report's separate 'most severe' risk rankings (like geo-economic confrontation).",
+      "concept_group_id": "ca-intl2-grr-inequality-interconnected",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.69; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl2-024",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Report, 2025-26 edition) with List-II (Publishing organisation) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Global Risks Report 2026",
+          "b. Responsible Nations Index 2026",
+          "c. Global Hunger Index 2025",
+          "d. World Happiness Report 2026"
+        ],
+        "list_2": [
+          "1. World Intellectual Foundation, JNU & IIM Mumbai",
+          "2. Concern Worldwide, Welthungerhilfe & IFHV",
+          "3. World Economic Forum",
+          "4. Wellbeing Research Centre, Oxford"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-3, c-4, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-2, c-1, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-1, c-2, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Global Risks Report -> WEF; Responsible Nations Index -> WIF/JNU/IIM Mumbai; Global Hunger Index -> Concern Worldwide/Welthungerhilfe/IFHV; World Happiness Report -> Wellbeing Research Centre, Oxford.",
+      "concept_group_id": "ca-intl2-match-report-publisher-set-b",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs pp.67-71; cross-verified against each report's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

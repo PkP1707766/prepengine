@@ -1,0 +1,809 @@
+{
+  "meta": {
+    "batch": "Science & Technology Batch 03 -- Chemistry (REVISED for depth + option-length balance, v2)",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 39,
+    "target_cells": {
+      "Science & Technology_Chemistry_easy_mcq": 5,
+      "Science & Technology_Chemistry_medium_mcq": 22,
+      "Science & Technology_Chemistry_medium_statement_based": 4,
+      "Science & Technology_Chemistry_hard_mcq": 8
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "REVISION v2 (2026-09-13): rewritten after explicit user feedback that v1 was superficial single-fact recall on the easy/early-medium tier (e.g. 'the chemical formula of water is X', 'the metal that is liquid at room temperature is X'). The five easy-tier questions and several early medium ones have been converted to application/mechanism framing (electrolysis volume ratio, mercury's usable temperature range, soil-pH comparison, why washing soda ruins a cake, Avogadro's number applied to a real mass of water). Distractor options are built with balanced length from the start this time, after Biology and Physics revisions caught and fixed a length-tell bias (correct answers being systematically longer) introduced during their first depth pass.",
+      "All Chemistry content drawn from NCERT Class 6-12 Science/Chemistry textbooks -- Chemistry is the hardest-skewing S&T sub-topic in the PYQ data (20% of items tagged as hard, vs ~4% for Biology/Physics), so this batch has 8 hard-tier questions out of 39 (20.5% match).",
+      "Coverage: acids/bases/salts, atomic structure, chemical bonding, states of matter, periodic table, carbon and hydrocarbons, metals and non-metals, everyday chemistry (fertilisers, soaps/detergents, alloys), oxidation/reduction, chemical reactions.",
+      "Distractors use commonly-confused chemistry: mole vs molar mass vs molecular weight, cations vs anions, oxidation vs reduction, valency errors, ionic vs covalent bonds, chemical vs physical change, isotopes vs isomers, endothermic vs exothermic.",
+      "Currency-risk discipline: no reliance on any 'current year' science-policy or 'latest discovery' claims. All chemical elements, reactions, and named laws/scientists are settled centuries-old (or, for Nobel-cited work, framed with the specific year and named laureate for durable wording)."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "st-chm-001",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "When electric current is passed through acidified water using a Hoffmann voltameter, gas bubbles collect at both electrodes. The volume of hydrogen gas collected at the cathode compared to the oxygen collected at the anode is in the ratio:",
+      "options": [
+        {"body": "2:1, matching the two hydrogen atoms per one oxygen atom in H2O", "isCorrect": true},
+        {"body": "1:2, since oxygen is the heavier and more abundant element in water", "isCorrect": false},
+        {"body": "1:1, since water splits evenly into two identical gas volumes", "isCorrect": false},
+        {"body": "1:8, matching the mass ratio of hydrogen to oxygen in water", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Water's molecular formula, H2O, has two hydrogen atoms for every one oxygen atom; electrolysis splits water into these constituent gases in exactly this 2:1 VOLUME ratio (Gay-Lussac's law of combining volumes), which is why the electrolysis-of-water demonstration shows a hydrogen tube filling twice as fast as the oxygen tube. This applies the H2O formula through an actual experiment rather than only asking for the formula itself. The 1:8 option confuses the volume ratio with the separate MASS ratio (H2:O2 = 4:32 = 1:8).",
+      "concept_group_id": "st-chm-water-electrolysis-volume-ratio-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 3 (Atoms and Molecules)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-002",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A mercury thermometer can measure temperatures across an unusually wide range compared to an ordinary alcohol thermometer. This is possible partly because mercury:",
+      "options": [
+        {"body": "Stays liquid across a wide range, from -39 degrees C to 357 degrees C", "isCorrect": true},
+        {"body": "Is a gas at room temperature, expanding predictably when heated", "isCorrect": false},
+        {"body": "Freezes solid well above room temperature, unlike most metals", "isCorrect": false},
+        {"body": "Is chemically identical to alcohol but denser and heavier overall", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mercury is the only metallic element that remains liquid across an unusually wide range at ordinary pressures (melting point -39 degrees C, boiling point 357 degrees C), letting a mercury thermometer measure a wide span of temperatures using its predictable, uniform expansion. Alcohol thermometers, by contrast, are limited by alcohol's much lower boiling point (~78 degrees C). This applies mercury's liquid-range fact to the actual reason it suits thermometry, rather than just naming it as a room-temperature liquid metal.",
+      "concept_group_id": "st-chm-mercury-liquid-range-thermometer-application",
+      "source_citation": "NCERT Class 8 Science, Chapter 4 (Materials -- Metals and Non-metals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-003",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A gardener tests soil from two plots with a pH kit: Plot A reads pH 5.5 and Plot B reads pH 8.5. Compared to pure water (pH 7, neutral), Plot A's soil and Plot B's soil are respectively:",
+      "options": [
+        {"body": "Acidic and alkaline", "isCorrect": true},
+        {"body": "Alkaline and acidic", "isCorrect": false},
+        {"body": "Both acidic, but to different degrees of strength", "isCorrect": false},
+        {"body": "Both alkaline, but to different degrees of strength", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The pH scale runs from 0 (strongly acidic) to 14 (strongly alkaline), with 7 being neutral (the pH of pure water). A reading of 5.5, below 7, is acidic; a reading of 8.5, above 7, is alkaline. This applies the neutral-pH reference point to interpreting two real soil-test readings, rather than just stating that water's pH is 7 in isolation.",
+      "concept_group_id": "st-chm-ph-scale-soil-interpretation-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 2 (Acids, Bases and Salts)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-004",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Despite oxygen being essential for respiration and combustion, nitrogen makes up nearly 78% of the atmosphere by volume, far more than oxygen's 21%. This is mainly because nitrogen:",
+      "options": [
+        {"body": "Is chemically far less reactive, so it isn't consumed by burning or rusting", "isCorrect": true},
+        {"body": "Is continuously manufactured by living organisms in far greater quantity", "isCorrect": false},
+        {"body": "Is heavier than oxygen, so it accumulates near the Earth's surface", "isCorrect": false},
+        {"body": "Was originally the only gas present before life began producing oxygen", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nitrogen gas (N2) is held together by a very strong triple bond, making it chemically inert under ordinary conditions -- unlike oxygen, it is not readily consumed by combustion, respiration, or rusting, so it simply persists and accumulates in the atmosphere over geological time. Oxygen, being far more reactive, is continuously used up and replenished (mainly by photosynthesis) in a faster cycle. This applies the abundance fact to its actual chemical explanation, not just the raw percentage.",
+      "concept_group_id": "st-chm-nitrogen-inertness-abundance-reasoning",
+      "source_citation": "NCERT Class 9 Science, Chapter 14 (Natural Resources)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-005",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A baker accidentally uses washing soda (Na2CO3) instead of baking soda (NaHCO3) in a cake recipe. The cake fails to rise properly and tastes unpleasantly alkaline. This happens mainly because washing soda:",
+      "options": [
+        {"body": "Is a stronger base that does not release CO2 gas at baking temperature", "isCorrect": true},
+        {"body": "Is actually an acid, which reacts unpredictably with baking flour", "isCorrect": false},
+        {"body": "Evaporates completely before the cake finishes baking in the oven", "isCorrect": false},
+        {"body": "Reacts explosively with sugar, ruining the cake's internal texture", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Baking soda (NaHCO3) decomposes on heating to release carbon dioxide gas, which makes dough rise. Washing soda (Na2CO3), a stronger and different base, does not decompose the same way at normal baking temperatures to release CO2 -- so it fails to leaven the cake, while its stronger alkalinity gives the unpleasant taste. This applies the baking-soda/washing-soda distinction to a real consequence, rather than only asking for baking soda's common name.",
+      "concept_group_id": "st-chm-baking-soda-vs-washing-soda-consequence",
+      "source_citation": "NCERT Class 10 Science, Chapter 2 (Acids, Bases and Salts)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-006",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Household electrical wiring almost always uses copper conductors rather than silver, even though silver is a better conductor of electricity at room temperature. This is mainly because:",
+      "options": [
+        {"body": "Copper is significantly cheaper, and its conductivity is nearly as good", "isCorrect": true},
+        {"body": "Silver actually conducts electricity worse than copper at room temperature", "isCorrect": false},
+        {"body": "Silver melts at a much lower temperature, making it unsafe for wiring", "isCorrect": false},
+        {"body": "Copper is a better insulator, reducing the risk of electric shock", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Silver has the highest electrical conductivity of any metal at room temperature, followed closely by copper; but silver's far higher cost makes copper the practical choice for household and industrial wiring, since copper's conductivity is close enough for the small efficiency loss to be worthwhile. Silver is reserved for applications where the tiny margin genuinely matters (specialised electronics, high-end contacts). This applies the conductivity fact to the real cost-based engineering decision, not just naming the best conductor.",
+      "concept_group_id": "st-chm-silver-vs-copper-wiring-cost-reasoning",
+      "source_citation": "NCERT Class 10 Science, Chapter 3 (Metals and Non-metals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-007",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Carbon-12, Carbon-13 and Carbon-14 all have exactly 6 protons but differ in their number of neutrons (6, 7, and 8 respectively). This makes them three different:",
+      "options": [
+        {"body": "Isobars of carbon, differing only in mass number", "isCorrect": false},
+        {"body": "Isotopes of carbon, sharing the same atomic number", "isCorrect": true},
+        {"body": "Isomers of carbon, differing in structural arrangement", "isCorrect": false},
+        {"body": "Allotropes of carbon, differing in physical form only", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Isotopes are atoms of the SAME element (same atomic number Z, here 6 protons) with DIFFERENT mass numbers A due to differing neutron counts -- exactly the C-12/C-13/C-14 relationship. Isobars are atoms of DIFFERENT elements sharing the same mass number; isomers are organic COMPOUNDS with the same formula but different structure; allotropes are different physical forms of a single element (like graphite and diamond). This applies the isotope concept to the specific carbon example rather than only defining the term abstractly.",
+      "concept_group_id": "st-chm-carbon-isotopes-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 4 (Structure of the Atom)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-008",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The element that is simultaneously the LIGHTEST element in the periodic table AND the MOST ABUNDANT element in the observable universe by mass (about 75%) is:",
+      "options": [
+        {"body": "Hydrogen, with just one proton and one electron per atom", "isCorrect": true},
+        {"body": "Helium, the second most abundant element after hydrogen", "isCorrect": false},
+        {"body": "Carbon, the basis of all known organic chemistry", "isCorrect": false},
+        {"body": "Oxygen, essential for respiration and combustion processes", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Hydrogen (atomic number 1, atomic mass ~1.008 u) is both the lightest and simplest element and, by cosmic mass fraction, the most abundant element in the universe -- most of a star's mass, including the Sun's, is hydrogen. Helium is the second most abundant, but not the lightest; carbon and oxygen are far less abundant cosmically despite their biological importance on Earth. This connects the two separate facts (lightest + most abundant) into one synthesis rather than testing either alone.",
+      "concept_group_id": "st-chm-hydrogen-lightest-and-most-abundant-synthesis",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Periodic Classification of Elements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-009",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Common table salt (sodium chloride) has a very high melting point (801 degrees C) and conducts electricity when molten or dissolved in water, but not in its solid crystalline form. These properties are best explained by NaCl being held together by:",
+      "options": [
+        {"body": "Ionic bonds, formed by complete transfer of an electron between atoms", "isCorrect": true},
+        {"body": "Covalent bonds, formed by two atoms sharing a pair of electrons", "isCorrect": false},
+        {"body": "Metallic bonds, involving a sea of freely-moving valence electrons", "isCorrect": false},
+        {"body": "Hydrogen bonds, a comparatively weak intermolecular attraction", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NaCl is a classic ionic (electrovalent) compound: sodium loses its valence electron to become Na+ and chlorine gains it to become Cl-, and these oppositely charged ions are locked into a rigid, strongly-bonded crystal lattice -- explaining the high melting point. In the solid, ions cannot move freely to carry current, but once molten or dissolved, the ions become mobile and conduct electricity. Covalent bonds (electron sharing, as in H2O or CO2) and metallic bonds (found in pure metals) would not show this same solid-vs-molten conductivity pattern. This applies the ionic-bond fact to the actual observed properties, not just naming the bond type.",
+      "concept_group_id": "st-chm-nacl-ionic-bond-properties-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 3 (Metals and Non-metals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-010",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The gas responsible for the characteristic smell released when a bottle of vinegar is opened is:",
+      "options": [
+        {"body": "Sulphur dioxide, which instead smells of burnt matches", "isCorrect": false},
+        {"body": "Ethanoic (acetic) acid vapour, vinegar's active dissolved acid", "isCorrect": true},
+        {"body": "Chlorine gas, which instead smells like a swimming-pool disinfectant", "isCorrect": false},
+        {"body": "Ammonia gas, which instead has a sharp, urine-like sting", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vinegar is a dilute (~4-8% by volume) solution of ethanoic acid (CH3COOH), also called acetic acid, in water; the pungent, sharp smell comes from acid molecules escaping into the vapour above the liquid. Sulphur dioxide smells of burnt matches, chlorine smells of a swimming-pool disinfectant, and ammonia has a characteristic urine-like sting -- each with its own signature odour. Vinegar's Class 10 NCERT treatment focuses on ethanoic acid.",
+      "concept_group_id": "st-chm-vinegar-ethanoic-acetic-acid",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-011",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In water (H2O), hydrogen has an oxidation number of +1. Applying the rule that a neutral molecule's oxidation numbers must sum to zero, the oxidation number of oxygen in water is:",
+      "options": [
+        {"body": "-2, since 2(+1) + (-2) = 0 for the neutral water molecule", "isCorrect": true},
+        {"body": "+2, matching hydrogen's own positive oxidation state exactly", "isCorrect": false},
+        {"body": "0, since oxygen is treated as elemental within any compound", "isCorrect": false},
+        {"body": "+1, the same oxidation number as each hydrogen atom", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For neutral H2O, the sum of oxidation numbers must equal zero: with two hydrogens at +1 each (total +2), oxygen must be -2 to balance (+2 + (-2) = 0). This is oxygen's oxidation state in most of its compounds; it is +1 or +2 only in peroxides/superoxides, and 0 as elemental O2. This applies the actual balancing rule numerically, rather than only stating oxygen's oxidation number as a fact to memorise.",
+      "concept_group_id": "st-chm-oxygen-oxidation-number-balancing-application",
+      "source_citation": "NCERT Class 11 Chemistry, Chapter 8 (Redox Reactions)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-012",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Sodium has a valency of 1 (readily loses one electron) while oxygen has a valency of 2 (readily gains two electrons). Applying this, the correct chemical formula for sodium oxide is:",
+      "options": [
+        {"body": "Na2O, since two sodium atoms are needed to balance one oxygen atom", "isCorrect": true},
+        {"body": "NaO2, since sodium and oxygen combine in a simple one-to-two ratio", "isCorrect": false},
+        {"body": "NaO, since one atom of each element pairs directly with the other", "isCorrect": false},
+        {"body": "Na2O2, since both elements are needed in equal, doubled amounts", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Valency is an element's combining capacity; to form a neutral compound, the total positive valency contributed must balance the total negative valency. Sodium (valency 1) must contribute two atoms to balance one oxygen atom (valency 2): 2(1) = 1(2), giving the formula Na2O. This applies the valency concept through the actual 'criss-cross' formula-writing method rather than only defining valency abstractly.",
+      "concept_group_id": "st-chm-valency-formula-writing-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 4 (Structure of the Atom)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-013",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The element used in the manufacture of pencil 'lead' -- despite its name -- is actually:",
+      "options": [
+        {"body": "Lead (Pb), a heavy metal historically used in paint and petrol", "isCorrect": false},
+        {"body": "Graphite, a soft, layered allotrope of carbon mixed with clay", "isCorrect": true},
+        {"body": "Charcoal, an amorphous form of carbon unrelated to pencils", "isCorrect": false},
+        {"body": "Silicon, a metalloid element used mainly in semiconductor chips", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Pencil 'leads' are not lead at all -- they are graphite (a soft, layered allotrope of carbon), mixed with clay to control hardness. Graphite marks paper because its weakly-bonded planar layers slide off easily. Lead is a heavy toxic metal (used historically in paint and petrol but never in pencils). Charcoal is a different amorphous form of carbon; silicon is unrelated. The naming legacy misleads many students.",
+      "concept_group_id": "st-chm-pencil-lead-actually-graphite",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-014",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The primary chemical constituent of natural gas (piped LPG for cooking) that catches fire when ignited is:",
+      "options": [
+        {"body": "Methane, actually the main component of CNG/PNG, not LPG", "isCorrect": false},
+        {"body": "A mixture of butane and propane, liquefiable under moderate pressure", "isCorrect": true},
+        {"body": "Ethanol, actually used to blend petrol rather than cooking gas", "isCorrect": false},
+        {"body": "Carbon monoxide, actually a toxic combustion by-product, not fuel", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "LPG (Liquefied Petroleum Gas) supplied for household cooking is chiefly butane (C4H10) and propane (C3H8) -- both liquefiable under moderate pressure, hence the name. PIPED NATURAL GAS (PNG) and CNG, by contrast, are chiefly methane (CH4). The LPG-CNG distinction is a common trap; both are hydrocarbons but they are different fuels with different tank-and-piping requirements. Ethanol is used in ethanol-blended petrol (E5/E10); carbon monoxide is a toxic combustion by-product.",
+      "concept_group_id": "st-chm-lpg-butane-propane",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-015",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Aircraft tyres are inflated with dry nitrogen rather than ordinary compressed air. This choice is made mainly because nitrogen:",
+      "options": [
+        {"body": "Is chemically inert, moisture-free, and does not support combustion", "isCorrect": true},
+        {"body": "Is much cheaper to produce in bulk than compressed ordinary air", "isCorrect": false},
+        {"body": "Expands far less than air under the heat generated during braking", "isCorrect": false},
+        {"body": "Is a much denser gas, giving the tyre greater structural strength", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nitrogen is chemically inert (unlike the oxygen fraction in ordinary air, it does not support combustion of an overheated tyre), essentially moisture-free (avoiding ice formation at high altitude and unpredictable pressure changes), and its larger molecules leak slightly more slowly than oxygen's. This applies the inert-gas fact to the actual engineering reason aircraft use it, rather than just naming nitrogen as the gas used.",
+      "concept_group_id": "st-chm-nitrogen-aircraft-tyres-reasoning",
+      "source_citation": "NCERT Class 11 Chemistry, Chapter 14 (Environmental Chemistry)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-016",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "An iron nail left outdoors, exposed to both air and moisture, develops a reddish-brown coating over time, while an identical iron nail kept in a sealed, dry container does not. This comparison demonstrates that rusting (a form of corrosion) requires:",
+      "options": [
+        {"body": "Both oxygen and moisture together, not either factor alone", "isCorrect": true},
+        {"body": "Only atmospheric oxygen, with moisture playing no real role", "isCorrect": false},
+        {"body": "Only moisture, with atmospheric oxygen playing no real role", "isCorrect": false},
+        {"body": "Neither oxygen nor moisture, only exposure to sunlight", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rusting of iron is an oxidation reaction in which iron reacts with atmospheric oxygen IN THE PRESENCE OF water to form hydrated iron(III) oxide (Fe2O3.xH2O) -- the reddish-brown flaky coating. Neither oxygen alone (as in the sealed dry container) nor moisture alone is sufficient; both must be present together, which is exactly why the sealed dry nail does not rust. This applies the dual-requirement fact to an actual controlled comparison, rather than only stating the requirement abstractly.",
+      "concept_group_id": "st-chm-rusting-dual-requirement-comparison",
+      "source_citation": "NCERT Class 10 Science, Chapter 3 (Metals and Non-metals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-017",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The main greenhouse gas emitted by the burning of fossil fuels is:",
+      "options": [
+        {"body": "Nitrogen, which is largely chemically inert in this context", "isCorrect": false},
+        {"body": "Ozone, a ground-level pollutant but only a minor greenhouse gas", "isCorrect": false},
+        {"body": "Carbon dioxide, since fossil fuels are hydrocarbons burning in oxygen", "isCorrect": true},
+        {"body": "Sulphur dioxide, which instead causes acid rain, not greenhouse warming", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Combustion of coal, petroleum and natural gas releases CO2 as the principal greenhouse-warming by-product (fossil fuels are hydrocarbons -- carbon reacts with atmospheric oxygen to form CO2). Nitrogen is inert; ozone at ground level is a pollutant but a minor greenhouse contributor; SO2 causes acid rain, not greenhouse warming. This is a settled science fact, not a recent policy claim, so it stays currency-safe.",
+      "concept_group_id": "st-chm-co2-main-fossil-fuel-greenhouse",
+      "source_citation": "NCERT Class 12 Biology, Chapter 16 (Environmental Issues) -- linked in NCERT Chemistry Class 11 Ch 14",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-018",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 22-carat gold used in jewellery has approximately what percentage of pure gold by mass?",
+      "options": [
+        {"body": "22%, taking the carat number as a direct percentage figure", "isCorrect": false},
+        {"body": "91.67%, since the carat scale is based on 24 total parts", "isCorrect": true},
+        {"body": "75%, the actual purity level of 18-carat gold instead", "isCorrect": false},
+        {"body": "100%, the purity level reserved specifically for 24-carat gold", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 'carat' scale for gold is based on 24 parts total. So 24-carat is 100% (pure) gold, 22-carat is 22/24 = ~91.67% gold, and 18-carat is 18/24 = 75%. The remaining fraction in jewellery gold is alloyed with copper, silver or other metals for hardness (pure gold is too soft for daily wear). Reading '22-carat' as literally '22% pure' is the classic trap.",
+      "concept_group_id": "st-chm-22-carat-gold-91-67-percent",
+      "source_citation": "NCERT Class 10 Science, Chapter 3 (Metals and Non-metals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-019",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Limestone (CaCO3) is heated strongly in a lime kiln, and the resulting product is then treated with water, releasing significant heat in the process. The final product, calcium hydroxide, is commonly known as:",
+      "options": [
+        {"body": "Slaked lime, formed when quicklime (CaO) reacts exothermically with water", "isCorrect": true},
+        {"body": "Quicklime, the direct and unchanged product of strongly heating limestone", "isCorrect": false},
+        {"body": "Gypsum, a related but chemically distinct calcium sulphate compound", "isCorrect": false},
+        {"body": "Plaster of Paris, made instead by partially heating gypsum, not limestone", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Strongly heating limestone (CaCO3) produces calcium oxide (CaO), commonly called quicklime. Adding water to quicklime gives calcium hydroxide, Ca(OH)2 -- called SLAKED lime -- in a strongly exothermic reaction. Gypsum (CaSO4.2H2O) and Plaster of Paris (a partially dehydrated form of gypsum) are separate calcium compounds unrelated to this limestone-quicklime-slaked-lime sequence. This applies the full two-step process rather than only asking for a single formula.",
+      "concept_group_id": "st-chm-slaked-lime-two-step-process-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 1 (Chemical Reactions and Equations)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-020",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The main constituent gas of biogas produced by anaerobic decomposition of cattle dung and plant waste is:",
+      "options": [
+        {"body": "Carbon dioxide, actually present only as a non-flammable diluent", "isCorrect": false},
+        {"body": "Methane, the actual flammable fuel gas that biogas plants harness", "isCorrect": true},
+        {"body": "Butane, actually a constituent of LPG rather than biogas", "isCorrect": false},
+        {"body": "Hydrogen sulphide, actually only a minor corrosive contaminant", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Biogas produced in a Gobar gas plant (from anaerobic digestion of cattle dung/plant waste) is chiefly methane (CH4, roughly 50-70%) with the balance being CO2 (~25-45%) and small amounts of hydrogen sulphide and water vapour. Methane is the actual fuel gas that burns; CO2 is a diluent, and H2S is a corrosive contaminant that must be removed. Butane is a component of LPG, not biogas.",
+      "concept_group_id": "st-chm-biogas-methane-main",
+      "source_citation": "NCERT Class 10 Science, Chapter 14 (Sources of Energy)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-021",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "All the elements in Group 1 of the periodic table (lithium, sodium, potassium, etc.) react vigorously with water and readily form +1 ions, despite having very different atomic sizes and masses. This shared chemical behaviour occurs because elements in the same GROUP share the same:",
+      "options": [
+        {"body": "Number of valence electrons, giving them similar chemical properties", "isCorrect": true},
+        {"body": "Total number of protons present in each atom's nucleus", "isCorrect": false},
+        {"body": "Overall atomic mass, despite occupying different periods entirely", "isCorrect": false},
+        {"body": "Number of electron shells surrounding each atom's nucleus", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Elements in the same GROUP share the same outer-shell (valence) electron configuration -- Group 1 elements all have a single valence electron, explaining their shared tendency to lose it and form +1 ions, reacting vigorously with water. Elements in the same PERIOD share the same number of shells but differ in valence electrons instead. This applies the group-valence fact to the actual observed shared reactivity, rather than only stating the rule abstractly.",
+      "concept_group_id": "st-chm-group1-valence-shared-reactivity-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Periodic Classification of Elements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-022",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A person suffering from acid reflux is given an antacid tablet, which noticeably relieves the burning sensation within minutes. The chemical reaction responsible for this relief -- between the antacid's base and the stomach's excess acid -- is classified as:",
+      "options": [
+        {"body": "Neutralisation, producing a salt and water while releasing heat", "isCorrect": true},
+        {"body": "Combustion, a rapid oxidation reaction releasing heat and light", "isCorrect": false},
+        {"body": "Displacement, where a reactive element displaces a less reactive one", "isCorrect": false},
+        {"body": "Precipitation, where two solutions combine to form an insoluble solid", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "An acid + base -> salt + water reaction is called neutralisation, and it is exactly this reaction (antacid base + excess stomach HCl) that relieves acidity, typically releasing some heat (exothermic). Displacement is where a more reactive element displaces a less reactive one from its compound; precipitation forms an insoluble solid from two soluble solutions; combustion is rapid oxidation with oxygen. This applies the neutralisation concept to an actual real-world medical scenario.",
+      "concept_group_id": "st-chm-neutralisation-antacid-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 2 (Acids, Bases and Salts)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-023",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The chemical widely used as an antiseptic in first-aid, colloquially called 'tincture of iodine', consists of iodine dissolved in:",
+      "options": [
+        {"body": "Water, technically making it 'Lugol's iodine' rather than a tincture", "isCorrect": false},
+        {"body": "Alcohol (ethanol), matching the pharmacy meaning of 'tincture'", "isCorrect": true},
+        {"body": "Glycerol, used instead in a range of other topical preparations", "isCorrect": false},
+        {"body": "Chloroform, used instead in a range of other pharmaceutical solvents", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'Tincture' in pharmacy specifically means a medicinal solution in ETHANOL (or an ethanol-water mix). Tincture of iodine is iodine (with potassium iodide) dissolved in ethanol -- the alcohol acts as both solvent and additional antiseptic. An aqueous iodine solution (iodine in water only) is called 'Lugol's iodine,' a distinct preparation. Glycerol and chloroform are used in other pharmaceutical preparations but not for tincture of iodine.",
+      "concept_group_id": "st-chm-tincture-iodine-ethanol-solvent",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-024",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Dissolving one mole of common salt (NaCl) and one mole of sugar (glucose) separately in equal volumes of water produces different boiling-point elevations, even though both solutions contain the same number of moles of dissolved solute. This happens because boiling-point elevation is a colligative property that depends on:",
+      "options": [
+        {"body": "The total number of dissolved particles, and NaCl splits into two ions", "isCorrect": true},
+        {"body": "The colour of the resulting solution rather than particle count", "isCorrect": false},
+        {"body": "The chemical identity of the solute rather than particle count", "isCorrect": false},
+        {"body": "The density of the resulting solution rather than particle count", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Colligative properties (boiling-point elevation, freezing-point depression, osmotic pressure, vapour-pressure lowering) depend on the NUMBER of dissolved particles, not their chemical identity. NaCl dissociates in water into Na+ and Cl- ions -- effectively doubling its particle count per mole compared to glucose, which stays as a single intact molecule -- so equal moles of NaCl and glucose still produce different boiling-point elevations. This applies the colligative-property concept to explain a genuinely counter-intuitive real comparison, rather than only naming which property is colligative.",
+      "concept_group_id": "st-chm-colligative-property-nacl-dissociation-application",
+      "source_citation": "NCERT Class 12 Chemistry, Chapter 2 (Solutions)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-025",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A farmer notices that crops in a field show stunted growth and yellowing older leaves, a classic symptom pattern. Applying urea (CH4N2O, ~46% nitrogen) noticeably improves the crop's health. This indicates the soil was most likely deficient in:",
+      "options": [
+        {"body": "Nitrogen, the most commonly deficient primary nutrient in Indian soils", "isCorrect": true},
+        {"body": "Iron, a micronutrient rarely limiting for most staple crops", "isCorrect": false},
+        {"body": "Sodium, an element not considered an essential plant nutrient", "isCorrect": false},
+        {"body": "Chlorine, a micronutrient rarely limiting for most staple crops", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nitrogen is the most widely deficient primary plant nutrient in Indian soils, and its deficiency classically causes stunted growth and yellowing of older leaves (chlorosis) -- symptoms that improve when nitrogen-rich urea is applied. Iron, sodium, and chlorine are micronutrients or non-essential elements that are rarely limiting for staple crops. This applies the fertiliser fact diagnostically to an actual farming scenario, rather than just naming urea's main nutrient.",
+      "concept_group_id": "st-chm-nitrogen-deficiency-diagnostic-application",
+      "source_citation": "NCERT Class 8 Science, Chapter 1 (Crop Production and Management)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-026",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "When soap is used to wash a greasy plate, the grease -- normally insoluble in water -- gets carried away with the rinse water. This happens because soap molecules, having a water-repelling tail and a water-attracting head, arrange themselves into:",
+      "options": [
+        {"body": "Micelles, trapping grease at their centre while facing water outward", "isCorrect": true},
+        {"body": "Ionic crystals, physically scraping grease off the plate's surface", "isCorrect": false},
+        {"body": "A strongly acidic film, chemically dissolving the fatty grease molecules", "isCorrect": false},
+        {"body": "A single continuous layer, simply diluting the grease until it disperses", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A soap molecule has a hydrophobic (water-repelling) hydrocarbon tail and a hydrophilic (water-attracting) ionic head. In water, many soap molecules cluster into spherical MICELLES with tails pointing inward -- trapping oily grease at the centre -- while the hydrophilic heads face outward toward the water, letting the whole grease-loaded aggregate be washed away. This applies the micelle mechanism to the actual observable outcome of dishwashing, not just naming the structure formed.",
+      "concept_group_id": "st-chm-soaps-micelle-cleaning-mechanism",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-027",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Ordinary carbon steel rusts readily when exposed to moist air, but stainless steel kitchenware and cutlery resist rusting almost entirely under the same conditions. This resistance is mainly due to stainless steel containing a significant proportion of:",
+      "options": [
+        {"body": "Chromium, which forms a protective, invisible oxide layer on the surface", "isCorrect": true},
+        {"body": "Copper and tin, the alloying combination that actually defines bronze", "isCorrect": false},
+        {"body": "Zinc and lead, an alloying combination with no standard industrial name", "isCorrect": false},
+        {"body": "Silver and gold, precious metals not used in ordinary steel alloys", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Stainless steel is an iron-based alloy typically containing about 18% chromium (and 8% nickel); the chromium forms a passive, invisible chromium-oxide layer on the surface that prevents rusting -- giving 'stainless' its name and explaining its clear resistance advantage over ordinary carbon steel. Copper + tin gives bronze; copper + zinc gives brass -- neither is the alloy responsible for stainless steel's rust resistance. This applies the alloy-composition fact to the actual observed corrosion-resistance comparison.",
+      "concept_group_id": "st-chm-stainless-steel-chromium-corrosion-resistance",
+      "source_citation": "NCERT Class 10 Science, Chapter 3 (Metals and Non-metals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-028",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding acids and bases: 1. Turmeric solution turns red in the presence of a base. 2. All aqueous solutions of acids conduct electricity because they release hydrogen ions (H+) in water. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Turmeric is a natural pH indicator: yellow in acidic or neutral conditions, but reddish-brown in the presence of a base -- one of the standard NCERT-listed natural indicators (alongside litmus, red cabbage extract and hibiscus). Aqueous acid solutions conduct electricity because they ionise to release H+ (hydrogen) ions and corresponding anions, which act as charge carriers -- this is exactly why acids/bases are electrolytes and their pure covalent equivalents (e.g. glucose) are non-electrolytes.",
+      "concept_group_id": "st-chm-turmeric-base-red-acid-conducts-statements",
+      "source_citation": "NCERT Class 10 Science, Chapter 2 (Acids, Bases and Salts)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-029",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding matter and its states: 1. The particles of matter in the solid state have the least kinetic energy compared to their liquid and gaseous states. 2. Sublimation is the direct conversion of a solid into a gas without passing through the liquid state. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both are correct. In a solid, particles vibrate about fixed positions (least kinetic energy for that substance's phase); in a liquid, they translate slowly within the bulk; in a gas, they move freely at high speed (highest kinetic energy). Sublimation is a direct solid-to-gas phase transition without the intermediate liquid phase -- naphthalene balls, camphor, iodine crystals and dry ice (solid CO2) all sublime at ambient conditions. The reverse process (gas to solid, e.g. frost forming on grass) is called deposition.",
+      "concept_group_id": "st-chm-solid-lowest-ke-sublimation-statements",
+      "source_citation": "NCERT Class 9 Science, Chapter 1 (Matter in Our Surroundings)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-030",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the properties of hydrocarbons: 1. Alkanes are saturated hydrocarbons containing only single C-C bonds. 2. Alkynes contain at least one triple carbon-carbon bond in the molecular structure. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Alkanes (general formula CnH2n+2, e.g. methane, ethane) contain only single C-C bonds and are called SATURATED hydrocarbons. Alkenes (CnH2n, e.g. ethylene) have at least one C=C double bond. Alkynes (CnH2n-2, e.g. acetylene) have at least one C(triple bond)C -- both alkenes and alkynes are UNSATURATED. Confusing the double-bond and triple-bond families -- and mixing 'saturated' with 'unsaturated' -- is a common organic-chemistry trap.",
+      "concept_group_id": "st-chm-alkane-saturated-alkyne-triple-statements",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-031",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the modern periodic table: 1. The modern periodic table arranges elements in order of increasing atomic number. 2. Elements in Group 18 -- the noble gases -- are generally chemically inert because they have a full outer electron shell. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The modern periodic table (Moseley's arrangement, 1913 revision of Mendeleev's) orders elements by increasing atomic number (number of protons), resolving anomalies in Mendeleev's atomic-mass ordering. Group 18 elements (He, Ne, Ar, Kr, Xe, Rn) have their outermost electron shell completely filled (2 for He, 8 for the others), giving them exceptional chemical stability -- they rarely form compounds at all (though Xe and Kr do form some in extreme conditions).",
+      "concept_group_id": "st-chm-periodic-atomic-number-noble-gas-inert-statements",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Periodic Classification of Elements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-032",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The pair of substances that CANNOT be separated by simple filtration is:",
+      "options": [
+        {"body": "Chalk powder and water, a suspension of insoluble particles", "isCorrect": false},
+        {"body": "Sand and water, a suspension of visibly insoluble particles", "isCorrect": false},
+        {"body": "Salt solution in water, a true solution at the molecular scale", "isCorrect": true},
+        {"body": "Powdered iron and water, a suspension of insoluble metal particles", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Filtration separates INSOLUBLE solids (suspended particles too large to pass through filter paper) from a liquid -- so it works for chalk-water, sand-water and iron-water suspensions. A salt solution, however, is a TRUE SOLUTION in which sodium and chloride ions are dispersed at molecular scale (well below filter-paper pore size), so filtration passes both together. Salt must instead be recovered by EVAPORATION or crystallisation. Distinguishing solutions from suspensions is the underlying testing point.",
+      "concept_group_id": "st-chm-filtration-cannot-separate-salt-solution",
+      "source_citation": "NCERT Class 9 Science, Chapter 2 (Is Matter Around Us Pure)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-033",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among the following, the strongest reducing agent in aqueous solution is generally considered to be:",
+      "options": [
+        {"body": "Lithium, whose small ion size gives it the largest hydration energy", "isCorrect": true},
+        {"body": "Sodium, the strongest reducing agent in the gas phase, not water", "isCorrect": false},
+        {"body": "Potassium, intermediate in reducing strength down Group 1", "isCorrect": false},
+        {"body": "Caesium, the strongest reducing agent in the gas phase, not water", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Reducing power in aqueous solution is measured by the standard reduction potential; lithium has the most negative E-standard (~-3.04 V) among common metals, so it is the strongest reducing agent in water. This is counter-intuitive: down group 1 (Li to Cs) the ATOMIC ionisation energy decreases, so caesium is the strongest reducing agent in the GAS phase -- but in aqueous solution, lithium's very small ionic size gives it the largest hydration energy, which more than compensates for its higher ionisation energy. Confusing gas-phase and aqueous reducing power is the specific trap here.",
+      "concept_group_id": "st-chm-lithium-strongest-reducing-agent-aqueous",
+      "source_citation": "NCERT Class 11 Chemistry, Chapter 10 (The s-Block Elements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-034",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A chemist has exactly 18 grams of pure water (molar mass 18 g/mol). Using Avogadro's number (6.022 x 10^23 particles per mole), the number of water molecules present in this sample is closest to:",
+      "options": [
+        {"body": "6.022 x 10^23", "isCorrect": true},
+        {"body": "6.022 x 10^20", "isCorrect": false},
+        {"body": "1.084 x 10^25", "isCorrect": false},
+        {"body": "3.011 x 10^23", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "18 grams of water equals exactly 1 mole (since its molar mass is 18 g/mol), and one mole of any substance contains Avogadro's number of particles: 6.022 x 10^23 molecules. This applies Avogadro's number to an actual mass calculation rather than only asking for the constant's raw magnitude. '1.084 x 10^25' comes from incorrectly multiplying by 18 instead of recognising 18 g = 1 mole; '3.011 x 10^23' comes from incorrectly halving the true value.",
+      "concept_group_id": "st-chm-avogadro-number-water-mole-application",
+      "source_citation": "NCERT Class 11 Chemistry, Chapter 1 (Some Basic Concepts of Chemistry)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-035",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The chemical process that occurs in a car's electric battery -- converting chemical energy directly into electrical energy -- is called:",
+      "options": [
+        {"body": "Photolysis, a light-driven bond-breaking process, unrelated here", "isCorrect": false},
+        {"body": "Electrolysis, actually the reverse process used while charging", "isCorrect": false},
+        {"body": "An electrochemical (redox) reaction inside a galvanic cell", "isCorrect": true},
+        {"body": "Neutralisation, an acid-base reaction, unrelated to batteries", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A battery is a galvanic (electrochemical) cell: at the anode, a chemical species is oxidised (loses electrons); at the cathode, another is reduced (gains electrons). The electron flow through the external circuit is the useful current. ELECTROLYSIS is the REVERSE process (electrical energy driving a non-spontaneous chemical reaction) -- as in charging that same battery, or in electroplating. Photolysis involves light-driven bond breaking; neutralisation is acid-base. The electrochemical/electrolysis mirror pair is a repeat exam trap.",
+      "concept_group_id": "st-chm-battery-electrochemical-redox",
+      "source_citation": "NCERT Class 12 Chemistry, Chapter 3 (Electrochemistry)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-036",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Two compounds, n-butane and iso-butane, share the exact same molecular formula (C4H10) but differ in how their carbon atoms are arranged (a straight chain versus a branched structure). Such compounds, sharing a formula but differing in structure, are called:",
+      "options": [
+        {"body": "Isotopes, atoms of the same element with differing neutron counts", "isCorrect": false},
+        {"body": "Isobars, atoms of different elements sharing the same mass number", "isCorrect": false},
+        {"body": "Isomers, compounds sharing a formula but differing in structure", "isCorrect": true},
+        {"body": "Allotropes, different physical forms of a single pure element", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Compounds with the same molecular formula but different structural arrangements are ISOMERS -- here, n-butane (straight chain) and iso-butane (branched, formally 2-methylpropane), both C4H10. Isotopes are ATOMS of the same element with different neutron counts; isobars are atoms of different elements with the same mass number; allotropes are different physical forms of a single element (like graphite/diamond for carbon). Confusing these four iso-/allo- categories is a classic hard-tier chemistry trap.",
+      "concept_group_id": "st-chm-isomers-butane-c4h10",
+      "source_citation": "NCERT Class 10 Science, Chapter 4 (Carbon and its Compounds)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-037",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The volume of gas released when 1 gram of hydrogen and 8 grams of oxygen react to form water at Standard Temperature and Pressure (STP) is approximately:",
+      "options": [
+        {"body": "22.4 litres, misapplying the molar-volume rule to this liquid product", "isCorrect": false},
+        {"body": "11.2 litres, misapplying half the molar-volume rule to this scenario", "isCorrect": false},
+        {"body": "0 litres, since water is a liquid at STP and no gas escapes at all", "isCorrect": true},
+        {"body": "1 litre, an arbitrary figure not derived from the actual stoichiometry", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Balanced equation: 2H2 + O2 -> 2H2O. Stoichiometric ratio by mass: 4 g H2 : 32 g O2 -> 36 g H2O, i.e. 1 : 8 : 9 by mass. So 1 g of H2 and 8 g of O2 is the EXACT stoichiometric ratio -- both reactants are entirely consumed, producing 9 g of water. At STP water is a liquid (not a gas), so no gas is released. Trap options 22.4 L / 11.2 L come from misapplying the molar-volume rule (22.4 L per mole of GAS at STP) without noticing that the product is a liquid.",
+      "concept_group_id": "st-chm-hydrogen-oxygen-stoichiometric-water-liquid",
+      "source_citation": "NCERT Class 11 Chemistry, Chapter 1 (Some Basic Concepts of Chemistry)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-038",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The catalyst used in the industrial Haber process for the synthesis of ammonia from nitrogen and hydrogen is:",
+      "options": [
+        {"body": "Platinum, actually used instead in catalytic converters and nitric acid", "isCorrect": false},
+        {"body": "Finely divided iron, with molybdenum added as a promoter", "isCorrect": true},
+        {"body": "Copper, actually used instead in reactions like ethanol dehydrogenation", "isCorrect": false},
+        {"body": "Vanadium pentoxide, actually used instead in the Contact process", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In the Haber-Bosch process (N2 + 3H2 <-> 2NH3), finely divided IRON is used as the catalyst, with molybdenum (or aluminium oxide) as a promoter to increase catalytic efficiency. Vanadium pentoxide (V2O5) is the catalyst in the CONTACT process for making sulphuric acid; platinum is used in catalytic converters and in the Ostwald process for nitric acid; copper is used in reactions such as ethanol dehydrogenation. Confusing industrial-catalyst pairings is a very common hard-tier chemistry trap.",
+      "concept_group_id": "st-chm-haber-process-iron-catalyst",
+      "source_citation": "NCERT Class 12 Chemistry, Chapter 7 (The p-Block Elements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-chm-039",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The chemical process of Vulcanisation, developed by Charles Goodyear in 1839, is used to:",
+      "options": [
+        {"body": "Extract iron from its ore inside an industrial blast furnace", "isCorrect": false},
+        {"body": "Cross-link rubber with sulphur, improving strength and elasticity", "isCorrect": true},
+        {"body": "Purify crude petroleum through fractional distillation columns", "isCorrect": false},
+        {"body": "Convert raw coal into coke for downstream metallurgical use", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vulcanisation is the process of heating natural rubber with a small amount of sulphur (typically 3-5%), which forms cross-links between adjacent polymer chains. The cross-linked rubber becomes stronger, more elastic, more resistant to heat and abrasion, and less sticky -- making it suitable for tyres, hoses and industrial goods. Iron extraction, petroleum distillation and coke-making are unrelated processes with their own established techniques. Attribution to Charles Goodyear's 1839 discovery is a settled historical fact.",
+      "concept_group_id": "st-chm-vulcanisation-rubber-sulphur-goodyear",
+      "source_citation": "NCERT Class 12 Chemistry, Chapter 15 (Polymers)",
+      "status": "draft"
+    }
+  ]
+}

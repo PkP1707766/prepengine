@@ -1,0 +1,505 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 06 -- Percentage/Profit-Loss, Ratio/Proportion/Mixture & Ages",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 15,
+    "target_cells": {
+      "Reasoning & Aptitude_Percentage & Profit-Loss_medium_mcq": 8,
+      "Reasoning & Aptitude_Ratio, Proportion & Mixture_medium_mcq": 5,
+      "Reasoning & Aptitude_Ages_medium_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "All 15 answers (percentages, successive-percentage compositions, alligation ratio, inverse-proportion, ratio combination, and both age-equation solves) were computed with a Python fractions-based script and cross-checked by direct substitution back into the original conditions (e.g. apt-age-001's x=15 was verified by checking father/son ages after 5 years actually give a 2.5 ratio) before being written into this batch.",
+      "apt-pl-002 and apt-pl-008 both deliberately test the classic 'equal percentage up/down (or gain/loss) cancels out' misconception, which is one of the most common real-world errors in this topic -- both are designed so the naive '0% net change' answer is a wrong-but-tempting option."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-pl-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In an examination, a student secured 456 marks out of 600. What percentage of marks did the student get?",
+      "options": [
+        {
+          "body": "80%",
+          "isCorrect": false
+        },
+        {
+          "body": "76%",
+          "isCorrect": true
+        },
+        {
+          "body": "75%",
+          "isCorrect": false
+        },
+        {
+          "body": "72%",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Percentage = (456/600) x 100 = 76%. The mistake of a rounding slip in the division gives 75%; a generic round-up guess gives 80%; the mistake of a plain arithmetic slip in the division gives 72%.",
+      "concept_group_id": "apt-pl-marks-percentage-456-600",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The price of an item is increased by 20% and then decreased by 20%. What is the net percentage change in the price?",
+      "options": [
+        {
+          "body": "No change (0%)",
+          "isCorrect": false
+        },
+        {
+          "body": "4% decrease",
+          "isCorrect": true
+        },
+        {
+          "body": "40% decrease",
+          "isCorrect": false
+        },
+        {
+          "body": "4% increase",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Starting from 100: a 20% increase gives 120, and a 20% decrease on 120 gives 120 x 0.80 = 96 -- a net decrease of 4%. The common misconception that an equal percentage increase and decrease cancel out exactly gives 'no change'; a sign error gives '4% increase'; the mistake of simply adding the two percentages (20+20) instead of applying them successively gives '40% decrease'.",
+      "concept_group_id": "apt-pl-successive-percent-up-down",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A shopkeeper allows a 15% discount on the marked price of Rs 800 and then charges 12% tax on the discounted price. What is the final price paid by the customer?",
+      "options": [
+        {
+          "body": "Rs 776",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 896",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 680",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 761.60",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "After the 15% discount, the price is 800 x 0.85 = Rs 680; adding 12% tax on this discounted price gives 680 x 1.12 = Rs 761.60. The mistake of applying only the discount and forgetting the tax gives Rs 680; the mistake of applying only the tax (on the original price) and forgetting the discount gives Rs 896; the mistake of combining the two percentages by simple subtraction (800 x (1-0.15+0.12)) instead of applying them successively gives Rs 776.",
+      "concept_group_id": "apt-pl-discount-then-tax-800",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A man buys an article for Rs 450 and sells it for Rs 540. Find his profit percentage.",
+      "options": [
+        {
+          "body": "16.7%",
+          "isCorrect": false
+        },
+        {
+          "body": "20%",
+          "isCorrect": true
+        },
+        {
+          "body": "90%",
+          "isCorrect": false
+        },
+        {
+          "body": "25%",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Profit = 540 - 450 = Rs 90; profit percentage is always calculated on the cost price: (90/450) x 100 = 20%. The mistake of confusing the raw profit amount with the percentage itself gives 90%; wrongly calculating the percentage on the selling price instead of the cost price gives (90/540)x100 = 16.7%; a generic round-number guess gives 25%.",
+      "concept_group_id": "apt-pl-profit-percent-450-540",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A trader bought a table for Rs 1200 and sold it at a loss of 15%. Find the selling price.",
+      "options": [
+        {
+          "body": "Rs 1000",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 1380",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 1035",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 1020",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A 15% loss on the cost price means the selling price is 85% of the cost price: 1200 x 0.85 = Rs 1020. A rounding/computation slip gives Rs 1035; a generic round-number guess gives Rs 1000; the mistake of adding the loss percentage instead of subtracting it gives 1200 x 1.15 = Rs 1380.",
+      "concept_group_id": "apt-pl-loss-percent-selling-price",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The population of a town increases by 10% every year. If the current population is 20,000, what will it be after 2 years?",
+      "options": [
+        {
+          "body": "20,200",
+          "isCorrect": false
+        },
+        {
+          "body": "24,000",
+          "isCorrect": false
+        },
+        {
+          "body": "22,000",
+          "isCorrect": false
+        },
+        {
+          "body": "24,200",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since the growth compounds each year: 20,000 x 1.1 x 1.1 = 24,200. The mistake of applying the 20% total as a single flat increase instead of compounding two separate 10% years gives 20,000 x 1.2 = 24,000; the mistake of applying only one year's growth and stopping there gives 20,000 x 1.1 = 22,000; a plain arithmetic slip gives 20,200.",
+      "concept_group_id": "apt-pl-compound-population-growth",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "After a discount of 25%, an article is sold for Rs 900. What was the marked price of the article?",
+      "options": [
+        {
+          "body": "Rs 1200",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 1000",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 1125",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 675",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "If the marked price is P, then 0.75P = 900, so P = 900/0.75 = Rs 1200. The mistake of wrongly adding 25% of the discounted price (900 + 25% of 900 = 1125) instead of reverse-computing from the original marked price gives Rs 1125; the mistake of multiplying by 0.75 instead of dividing by it gives 900 x 0.75 = Rs 675; a generic round-number guess gives Rs 1000.",
+      "concept_group_id": "apt-pl-reverse-discount-marked-price",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pl-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Percentage & Profit-Loss",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A man sells two horses for Rs 1200 each. On one he gains 20% and on the other he loses 20%. Find his overall gain or loss percentage in the whole transaction.",
+      "options": [
+        {
+          "body": "4% loss",
+          "isCorrect": true
+        },
+        {
+          "body": "8% loss",
+          "isCorrect": false
+        },
+        {
+          "body": "No profit no loss (0%)",
+          "isCorrect": false
+        },
+        {
+          "body": "4% profit",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The cost price of the horse sold at a 20% gain is 1200/1.2 = Rs 1000, and the cost price of the horse sold at a 20% loss is 1200/0.8 = Rs 1500. Total cost price = 1000+1500 = Rs 2500, while total selling price = 1200+1200 = Rs 2400, giving a loss of Rs 100, which is (100/2500)x100 = 4% of the total cost price. The common misconception that an equal percentage gain and loss on two items always cancel out exactly gives 'no profit no loss'; a sign error gives '4% profit'; forgetting to divide by the correct total cost price base (e.g. using only one horse's cost price) gives '8% loss'.",
+      "concept_group_id": "apt-pl-two-horses-equal-percent-gain-loss",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-rpm-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ratio, Proportion & Mixture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Divide Rs 1200 between A and B in the ratio 3:5. Find B's share.",
+      "options": [
+        {
+          "body": "Rs 750",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 450",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 600",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 800",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The total number of parts is 3+5=8, so each part is worth 1200/8 = Rs 150. B's share is 5 parts: 5 x 150 = Rs 750. The mistake of picking A's share (3 x 150 = Rs 450) instead of B's gives Rs 450; the mistake of splitting the amount equally instead of by the given ratio gives Rs 600; a generic arithmetic slip gives Rs 800.",
+      "concept_group_id": "apt-rpm-divide-ratio-3-5",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-rpm-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ratio, Proportion & Mixture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The ratio of the ages of A and B is 4:5. If A's age is 32 years, find B's age.",
+      "options": [
+        {
+          "body": "32 years",
+          "isCorrect": false
+        },
+        {
+          "body": "35 years",
+          "isCorrect": false
+        },
+        {
+          "body": "40 years",
+          "isCorrect": true
+        },
+        {
+          "body": "45 years",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since A's 4 parts correspond to 32 years, each part is 32/4=8 years, so B's 5 parts amount to 5x8=40 years. A generic near-miss guess gives 35 years; another generic near-miss gives 45 years; the mistake of simply copying A's age instead of computing B's gives 32 years.",
+      "concept_group_id": "apt-rpm-ratio-ages-4-5",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-rpm-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ratio, Proportion & Mixture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In what ratio should tea worth Rs 60/kg be mixed with tea worth Rs 80/kg so that the resulting mixture is worth Rs 65/kg?",
+      "options": [
+        {
+          "body": "5:3",
+          "isCorrect": false
+        },
+        {
+          "body": "1:1",
+          "isCorrect": false
+        },
+        {
+          "body": "3:1",
+          "isCorrect": true
+        },
+        {
+          "body": "1:3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "By the rule of alligation, the ratio of the cheaper tea's quantity to the dearer tea's quantity equals (dearer price - mean price) : (mean price - cheaper price) = (80-65):(65-60) = 15:5 = 3:1. The common mistake of reversing which price difference belongs to which quantity gives the inverted ratio 1:3; wrongly assuming the mixture must always be in equal parts gives 1:1; a generic miscalculated ratio gives 5:3.",
+      "concept_group_id": "apt-rpm-alligation-tea-mixture",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-rpm-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ratio, Proportion & Mixture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If 5 workers can complete a task in 12 days, in how many days will 6 workers complete the same task, assuming all workers work at the same equal rate?",
+      "options": [
+        {
+          "body": "12 days",
+          "isCorrect": false
+        },
+        {
+          "body": "10 days",
+          "isCorrect": true
+        },
+        {
+          "body": "14.4 days",
+          "isCorrect": false
+        },
+        {
+          "body": "10.4 days",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The total work is 5 x 12 = 60 worker-days; with 6 workers, the task takes 60/6 = 10 days. Workers and days are inversely proportional (more workers finish sooner), so the mistake of wrongly treating them as directly proportional (5/12 = 6/x, giving x = 12x6/5 = 14.4) gives 14.4 days; a generic arithmetic slip gives 10.4 days; the mistake of assuming adding workers does not change the time at all gives 12 days.",
+      "concept_group_id": "apt-rpm-inverse-proportion-workers-days",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-rpm-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ratio, Proportion & Mixture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The ratio of A:B is 2:3 and the ratio of B:C is 4:5. Find the combined ratio A:B:C.",
+      "options": [
+        {
+          "body": "8:15:12",
+          "isCorrect": false
+        },
+        {
+          "body": "2:4:5",
+          "isCorrect": false
+        },
+        {
+          "body": "8:12:15",
+          "isCorrect": true
+        },
+        {
+          "body": "2:3:5",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "To combine the ratios, make B's value the same in both: A:B = 2:3 = 8:12 (multiplying by 4), and B:C = 4:5 = 12:15 (multiplying by 3) -- since B is now 12 in both, the combined ratio is A:B:C = 8:12:15. The mistake of simply writing the two given ratios' numbers side by side without scaling B to a common value gives 2:3:5; another ungrounded combination gives 2:4:5; keeping the correct numbers but in the wrong order gives 8:15:12.",
+      "concept_group_id": "apt-rpm-combine-two-ratios",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-age-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ages",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The present age of a father is 3 times the age of his son. After 5 years, the father's age will be 2.5 times the son's age. Find the son's present age.",
+      "options": [
+        {
+          "body": "15 years",
+          "isCorrect": true
+        },
+        {
+          "body": "20 years",
+          "isCorrect": false
+        },
+        {
+          "body": "10 years",
+          "isCorrect": false
+        },
+        {
+          "body": "12 years",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Let the son's present age be x, so the father's present age is 3x. After 5 years: 3x+5 = 2.5(x+5), which gives 3x+5 = 2.5x+12.5, so 0.5x = 7.5, x = 15. Checking: son will be 20 and father 50, and 50/20 = 2.5, confirming the answer. The mistake of guessing a generic near-miss value without actually solving the equation gives 10 years, 20 years, or 12 years, none of which satisfy the stated condition.",
+      "concept_group_id": "apt-age-father-son-age-ratio",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-age-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Ages",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Five years ago, the sum of the ages of A and B was 40 years. Find the sum of their present ages.",
+      "options": [
+        {
+          "body": "60 years",
+          "isCorrect": false
+        },
+        {
+          "body": "45 years",
+          "isCorrect": false
+        },
+        {
+          "body": "50 years",
+          "isCorrect": true
+        },
+        {
+          "body": "40 years",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since 5 years have passed for both A and B, their combined age increases by 5+5=10 years: 40+10 = 50 years. The mistake of forgetting that time has passed at all and simply repeating the past sum gives 40 years; the mistake of adding only 5 years instead of accounting for both people ageing gives 45 years; an overcounting mistake gives 60 years.",
+      "concept_group_id": "apt-age-sum-of-ages-five-years-ago",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    }
+  ]
+}

@@ -24,7 +24,24 @@
       "economy_durable_content_shortage": "Discovered while sourcing Paper I: the Bihar Special Orange Book's Economy chapter (14 pages) is dominated by year-specific Economic Survey/budget statistics that are current-affairs-shaped and explicitly excluded from this paper by design (see Step 1). Cross-checked against the REAL 70th/71st BPSC papers' own Bihar-Specific/Economy questions (25 across all 6 cycles tagged) -- same pattern holds there too: the overwhelming majority are tied to a specific year's survey number. This is not a property of one thin source; it appears to be how BPSC itself tests this sub-topic. Only ~13 genuinely durable, non-perishable facts were identified for Paper I (institutional-establishment years, named-policy structures, structural/analytical insights like the Freight Equalization Policy's deindustrialization effect or migration-remittance as a consumption driver) -- against an original per-paper target of 27.",
       "what_this_means_for_paper_1": "Paper I's Economy target_cells reduced from 27 to 13 (confirmed, see paper_1 below); the freed 14 slots were reallocated to Geography (+5, using already-drafted surplus from the Batch 02 reserve file) and History & Culture (+9, newly drafted) -- both topics had clean, verified surplus at the needed difficulty levels.",
       "what_this_means_for_papers_2_and_3": "NOT yet resolved. paper_2 and paper_3 below still show their ORIGINAL, pre-rebalance Economy/Geography/History & Culture numbers (Economy ~26 each) -- these are known to rest on the same flawed assumption Paper I's did, and should NOT be treated as reliable. Expect the same rebalancing exercise (or better) when Papers II/III are actually sourced and drafted, unless better source material arrives first specifically covering: land-reform implementation outcomes (not just the Zamindari Abolition Act's existence, which is already used under History & Culture), Five-Year-Plan-era Bihar industrial history, or banking/cooperative-credit history. Do not silently draft Papers II/III's Economy sections at their currently-stated volume without re-checking source depth first.",
-      "master_450_note": "master_450 below has been updated to reflect Paper I's confirmed change (Economy -14, Geography +5, History & Culture +9) so the grand total still correctly sums to 450, but the portion of that total sitting in paper_2/paper_3 is exactly as uncertain as described above -- the master total is arithmetically consistent, not independently verified for papers 2 and 3."
+      "master_450_note": "master_450 below has been updated to reflect Paper I's confirmed change (Economy -14, Geography +5, History & Culture +9) so the grand total still correctly sums to 450, but the portion of that total sitting in paper_2/paper_3 is exactly as uncertain as described above -- the master total is arithmetically consistent, not independently verified for papers 2 and 3.",
+      "paper_3_final_deviation": {
+        "date": "2026-09-04",
+        "summary": "Paper III's honest source-capacity check found Economy and Recent Developments both fall far short of their reconciled arithmetic targets (the exact remainder of master_450 minus Papers I+II's ACTUAL delivered counts, which themselves already deviated from this file's stale pre-rebalance paper_1/paper_2 numbers -- see reconciliation below). This is the final, largest, and now fully-resolved deviation from the original PYQ-derived master weights across the whole Bihar Special set.",
+        "reconciliation_paper_3_arithmetic_remainder": {
+          "method": "master_450 per topic, minus Paper I actual, minus Paper II actual",
+          "History & Culture": "165 - 62 - 63 = 40",
+          "Geography": "130 - 46 - 48 = 36",
+          "Economy": "66 - 13 - 18 = 35",
+          "Recent Developments": "73 - 24 - 16 = 33",
+          "Polity & Governance": "16 - 5 - 5 = 6",
+          "check": "40+36+35+33+6 = 150 -- confirms the 3-paper arithmetic resolves cleanly to exactly 150 for Paper III despite topic-mix drift within Papers I/II, so no forcing was needed at the total level. The shortfall below is a WITHIN-Paper-III reallocation between topics, not a total-count problem."
+        },
+        "economy_finding": "Reconciled target 35. The Orange Book's Economy chapter (pp.98-111) is now fully exhausted between Papers I and II -- pp.106-111 are pure year-tables (excluded by design), pp.98-105's durable content was drawn down to near-zero. Fresh, targeted web research found exactly 4 new genuinely-durable facts: Bihar APMC (Repealing) Act 2006 (ended the mandi system); Bihar State Financial Corporation, established 1954 under the 1951 central SFC Act; Magadh Stock Exchange, Patna (1986, disbanded 2007 by SEBI); and the Industrial Investment Promotion Policy 2016's specific incentive mechanics (tax exemption/capital subsidy/interest subvention -- distinct from a Paper II question that only uses the policy's NAME as a date marker). Honest ceiling: 4. Shortfall: 31.",
+        "recent_developments_finding": "Reconciled target 33. Unlike Economy, RD's source is ongoing current-affairs research rather than a fixed, page-bounded book chapter, so its ceiling turned out meaningfully less severe once actually checked category-by-category (institutions, infrastructure, GI tags, schemes) rather than assumed-thin by analogy to Economy. Targeted research identified 10 new durable facts not overlapping any of the 40 RD facts already live from Papers I+II: seven distinct central-institution establishments (AIIMS Patna 2012, Central University of South Bihar/Gaya 2009, Mahatma Gandhi Central University/Motihari 2016, NIPER Hajipur 2007, IIM Bodh Gaya 2015, NIFT Patna 2008-transit/2014-permanent, IIT Patna's Bihta campus 2015), the Namami Gange Patna riverfront project, Purnia Airport as Bihar's 4th operational airport (opened 2025), and a 2025 GI-tag trio (Bawan Buti Saree/Nalanda, Patharkatti Stone Craft/Gaya, Pidiya Painting/Bhojpur) distinct from the Aug-2024 GI trio already used in Paper II. Two of these (the riverfront's exact km/ghat figures; Purnia Airport's exact inauguration date) show minor cross-source figure inconsistencies and are flagged for SME verification during drafting, same treatment as Paper II's bs2-306. Honest ceiling: 10. Shortfall: 23.",
+        "combined_reallocation": "Combined shortfall of 54 (31 Economy + 23 RD) reallocated across the three topics with demonstrated spare capacity, in proportion to real evidence rather than evenly: Geography +19 (36->55, leaning on Geography's consistent pattern of over-delivering all project -- Papers I and II both exceeded their own targets -- plus a spot-check of two still-unmined page groups, Minerals p83 and District-wise Geography p87, that alone yielded 10+ fresh facts); History & Culture +25 (40->65, mostly absorbed at near-zero new-drafting risk by the already-vetted 29-question reserve left over from Paper II's H&C trim, topped up with a small amount of fresh Medieval-chapter content); Polity & Governance +10 (6->16, based on specific content Paper II's own batch notes explicitly identified but deliberately deferred -- Gram Sabha quorum, 73rd/74th CAA Schedule items, ULB Mayor-vs-Commissioner duality, 50% ULB women's reservation, RTPS Act 2011, plus a Polity-angle liquor-ban question distinct from Economy's). Worth flagging: Polity & Governance's Paper-III-alone total (16) equals the ENTIRE original 3-paper master target for that topic (16) -- a striking number, shown here for transparent review rather than smoothed over.",
+        "net_effect_on_full_450_set": "Final full-450 topic totals (Paper I + Paper II + proposed Paper III): History & Culture 62+63+65=190 (was 165 in the master plan, +25); Geography 46+48+55=149 (was 130, +19); Economy 13+18+4=35 (was 66, -31); Recent Developments 24+16+10=50 (was 73, -23); Polity & Governance 5+5+16=26 (was 16, +10). Total stays 450. The finished set's topic balance is meaningfully skewed from the original 66th-71st-cycle PYQ frequency weights -- History & Culture and Geography significantly overrepresented, Economy and Recent Developments significantly underrepresented. This is the deliberate, evidenced end-state of three successive rounds of honest source-capacity checks (Paper I's Economy cut from 27->13, Paper II's Economy/RD cuts, and this final Paper III check), not an oversight. It reflects a real property of durable, non-perishable, BPSC-testable Bihar-Specific content: History & Culture and Geography have deep, largely-untapped source material; Economy and Recent Developments do not, regardless of how much research effort is applied. Anyone reviewing or reusing this question bank later should read the topic distribution as bounded by genuine content availability, not as a literal reproduction of real BPSC exam weightage -- a live exam paper drawing from the same underlying syllabus would likely show a closer-to-original balance simply because BPSC's own setters face the identical scarcity and compensate in ways a fixed question bank cannot (e.g., testing the same durable Economy fact from a different angle across cycles)."
+      }
     }
   },
   "master_450": {
@@ -92,24 +109,24 @@
     "Bihar_Polity & Governance_hard_match_the_following": 1
   },
   "paper_3": {
-    "status": "PROVISIONAL -- pre-rebalance numbers, unverified. See meta.known_gaps.what_this_means_for_papers_2_and_3.",
+    "status": "BUILT 2026-09-04 -- all 150 questions drafted, option-craft audited (absolutist wording + length bias, position distribution) and bulk-inserted as status='draft'. 3 genuine semantic duplicates against live Papers I/II content caught via keyword-overlap + manual DB verification and replaced pre-insert (Barauni Refinery, Marhowrah sugar mill, Maner Sharif). Validator's batch_ref regex fixed to also match the bs3-<topic>-NNNN shape used by this paper's files (was silently skipping deep-verification on 4 flagged entries) -- re-run caught and fixed one genuine mislabeled flag reference (bs3-geo-1011 -> bs3-geo-1036). Live as test 'BPSC Bihar Special III', id 1a33ecdf-89eb-49a5-9477-36856dc7b05a, in series 'BPSC CCE Full Mock Series' (150Q/150 marks/120min, is_published=false pending SME review). This is the final paper of the 3-paper Bihar Special set: full-450 closing checks confirmed 450/450 on the 1/0.33 marking scale (0 off-scale), 450/450 distinct concept_group_id (0 cross-paper duplicates), 450/450 status='draft' and is_active=true. See meta.known_gaps.paper_3_final_deviation for the target_cells reallocation trail (Economy/RD honest-ceiling findings, Geography capacity correction, History & Culture flex to 56, web-research-sourced content).",
     "Bihar_History & Culture_easy_mcq": 2,
-    "Bihar_History & Culture_medium_mcq": 29,
-    "Bihar_History & Culture_hard_mcq": 19,
+    "Bihar_History & Culture_medium_mcq": 31,
+    "Bihar_History & Culture_hard_mcq": 21,
     "Bihar_History & Culture_hard_statement_based": 1,
+    "Bihar_History & Culture_hard_match_the_following": 1,
     "Bihar_Geography_easy_mcq": 3,
-    "Bihar_Geography_medium_mcq": 26,
+    "Bihar_Geography_medium_mcq": 23,
     "Bihar_Geography_medium_statement_based": 1,
     "Bihar_Geography_medium_match_the_following": 1,
-    "Bihar_Geography_hard_mcq": 9,
+    "Bihar_Geography_hard_mcq": 8,
     "Bihar_Geography_hard_match_the_following": 1,
-    "Bihar_Economy_medium_mcq": 11,
-    "Bihar_Economy_hard_mcq": 15,
-    "Bihar_Economy_hard_statement_based": 1,
-    "Bihar_Recent Developments_medium_mcq": 24,
+    "Bihar_Economy_medium_mcq": 8,
+    "Bihar_Economy_hard_mcq": 12,
+    "Bihar_Recent Developments_medium_mcq": 16,
     "Bihar_Recent Developments_hard_mcq": 1,
-    "Bihar_Polity & Governance_medium_mcq": 2,
-    "Bihar_Polity & Governance_hard_mcq": 3,
-    "Bihar_Polity & Governance_hard_match_the_following": 1
+    "Bihar_Polity & Governance_medium_mcq": 8,
+    "Bihar_Polity & Governance_hard_mcq": 8,
+    "Bihar_Polity & Governance_hard_match_the_following": 4
   }
 }

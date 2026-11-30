@@ -1,0 +1,531 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Science & Tech CA",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "First Science & Tech CA batch (target 34 total, a small new bucket per the approved taxonomy). Checked against the 150-row static Science & Technology bank for overlap -- all items below are dated events (a launch, a test, a mission conclusion), not durable textbook facts, and none duplicate a concept already in that bank.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), Points to Remember pp.9-10 (Science section). Secondary: web search, each fact independently cross-verified."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sci1-001",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Indian Coast Guard inducted its first indigenously-built Air Cushion Vehicle (hovercraft), H-561, at Chowgule Shipyard, Rassaim, Goa on 18 June 2026, under a contract with which shipbuilder?",
+      "options": [
+        {
+          "body": "Chowgule & Company Private Limited",
+          "isCorrect": true
+        },
+        {
+          "body": "Garden Reach Shipbuilders & Engineers (GRSE)",
+          "isCorrect": false
+        },
+        {
+          "body": "Cochin Shipyard Limited",
+          "isCorrect": false
+        },
+        {
+          "body": "Mazagon Dock Shipbuilders Limited",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "H-561 was built by Chowgule & Company Private Limited under a ₹387.44 crore contract (signed 24 October 2024) with the Ministry of Defence, under the 'Buy (Indian)' category -- based on licensed Griffon Hoverwork (UK) designs with over 50% indigenous content.",
+      "concept_group_id": "ca-sci1-icg-h561-chowgule",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Organiser / Insights on India, 18-20 Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-002",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indian Coast Guard's new hovercraft H-561 has a cruising speed of 52 knots and can carry 42 personnel plus a payload of:",
+      "options": [
+        {
+          "body": "6 tonnes, with 9 hours endurance",
+          "isCorrect": false
+        },
+        {
+          "body": "8 tonnes, with 9 hours of operational endurance",
+          "isCorrect": true
+        },
+        {
+          "body": "12 tonnes, with 6 hours endurance",
+          "isCorrect": false
+        },
+        {
+          "body": "5 tonnes, with 12 hours endurance",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "H-561 carries an 8-tonne payload with 9 hours of operational endurance -- a cruising speed 4 knots above the ICG's own requirement.",
+      "concept_group_id": "ca-sci1-icg-h561-specs",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Usthadian Academy / Ambitious Baba, Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-003",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's 7th Regional Meteorological Centre (RMC) was established, effective 5 June 2026, at:",
+      "options": [
+        {
+          "body": "Dehradun",
+          "isCorrect": false
+        },
+        {
+          "body": "Shimla",
+          "isCorrect": false
+        },
+        {
+          "body": "Jammu",
+          "isCorrect": true
+        },
+        {
+          "body": "Srinagar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Jammu became the site of India's 7th Regional Meteorological Centre, established on 5 June 2026, expanding the India Meteorological Department's regional forecasting network.",
+      "concept_group_id": "ca-sci1-rmc-jammu-7th",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-004",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Union Minister Hardeep Singh Puri launched E85 fuel -- containing 80-85% ethanol -- at an IndianOil outlet in New Delhi on 5 June 2026, coinciding with:",
+      "options": [
+        {
+          "body": "National Technology Day",
+          "isCorrect": false
+        },
+        {
+          "body": "World Environment Day (priced above petrol)",
+          "isCorrect": false
+        },
+        {
+          "body": "the anniversary of India's E20 rollout",
+          "isCorrect": false
+        },
+        {
+          "body": "World Environment Day (priced below petrol)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The launch coincided with World Environment Day (5 June). E85 was priced roughly ₹20 per litre BELOW conventional petrol, not above -- correcting the plausible-sounding but wrong distractor.",
+      "concept_group_id": "ca-sci1-e85-world-environment-day",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Manorama Yearbook / The Statesman, 5-6 Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-005",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "E85 fuel, launched at 48 PSU outlets in June 2026, can be used only in vehicles designed for higher ethanol blends -- specifically, flex-fuel vehicles capable of running on ethanol blends ranging from:",
+      "options": [
+        {
+          "body": "E20 to E100",
+          "isCorrect": true
+        },
+        {
+          "body": "E10 to E85",
+          "isCorrect": false
+        },
+        {
+          "body": "E0 to E85",
+          "isCorrect": false
+        },
+        {
+          "body": "E20 to E85",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "E85 requires flex-fuel vehicles capable of running on blends from E20 to E100 -- ordinary petrol-only vehicles (which run on lower blends like E10 or E20 only) cannot use it.",
+      "concept_group_id": "ca-sci1-e85-flexfuel-range",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Fuels & Lubes Asia, Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-006",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "NASA formally declared its MAVEN Mars orbiter mission concluded on 3 June 2026, after the spacecraft went silent following an unexpected loss of signal. MAVEN had operated at Mars for how long?",
+      "options": [
+        {
+          "body": "about 5 years",
+          "isCorrect": false
+        },
+        {
+          "body": "more than 11 years",
+          "isCorrect": true
+        },
+        {
+          "body": "about 25 years",
+          "isCorrect": false
+        },
+        {
+          "body": "just over 2 years",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "MAVEN, launched in November 2013, operated for more than 11 years at Mars -- a decade beyond its original one-year primary mission -- also serving as a data relay for the Curiosity and Perseverance rovers before its batteries drained after an uncontrolled rotation event.",
+      "concept_group_id": "ca-sci1-maven-11years",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: NASA / CBS News, 3 Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-007",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's first indigenous stratospheric super-pressure balloon, named VISTA, was launched by Red Balloon Aerospace from Vijayawada on 27 May 2026, reaching an altitude of about:",
+      "options": [
+        {
+          "body": "15 km",
+          "isCorrect": false
+        },
+        {
+          "body": "40 km",
+          "isCorrect": false
+        },
+        {
+          "body": "25 km",
+          "isCorrect": true
+        },
+        {
+          "body": "10 km",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "VISTA rose to about 25 km altitude, carrying payloads from seven Indian and international partners -- placing India among only five nations (with the US, France, Japan and China) with indigenous hydrogen-powered stratospheric balloon capability.",
+      "concept_group_id": "ca-sci1-vista-balloon-25km",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: YourStory / Business Standard, 27-28 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-008",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Red Balloon Aerospace, developer of India's VISTA stratospheric balloon, is based in Vijayawada and achieved operational commercial flight within how long of its 2025 founding?",
+      "options": [
+        {
+          "body": "two years",
+          "isCorrect": false
+        },
+        {
+          "body": "eighteen months",
+          "isCorrect": false
+        },
+        {
+          "body": "three months",
+          "isCorrect": false
+        },
+        {
+          "body": "eight months",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Founded in 2025, Red Balloon Aerospace achieved its first operational commercial flight (VISTA) within eight months -- one of the fastest development-to-deployment timelines in the global near-space sector.",
+      "concept_group_id": "ca-sci1-redballoon-8months",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Inc42 / CXOToday, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-009",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "DRDO and the IAF successfully flight-tested the RudraM-II air-to-surface missile in early June 2026, from which range facility, whose instruments confirmed pinpoint accuracy against the target?",
+      "options": [
+        {
+          "body": "Integrated Test Range (ITR), Chandipur",
+          "isCorrect": true
+        },
+        {
+          "body": "Pokhran Test Range, Rajasthan",
+          "isCorrect": false
+        },
+        {
+          "body": "Wheeler Island (Dr. Abdul Kalam Island), Odisha",
+          "isCorrect": false
+        },
+        {
+          "body": "Sriharikota Range, Andhra Pradesh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Integrated Test Range (ITR), Chandipur, Odisha, confirmed the test's pinpoint accuracy via its range instrumentation. RudraM-II was developed by DRDO's Research Centre Imarat (Hyderabad) as nodal lab.",
+      "concept_group_id": "ca-sci1-rudram2-itr-chandipur",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: PIB / The Week, 2-4 Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-010",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "RudraM-II, indigenously developed by DRDO's Research Centre Imarat (Hyderabad), is typically launched from which aircraft platform?",
+      "options": [
+        {
+          "body": "the Tejas Light Combat Aircraft",
+          "isCorrect": false
+        },
+        {
+          "body": "the Su-30 MKI fighter platform",
+          "isCorrect": true
+        },
+        {
+          "body": "the Dassault Rafale fighter",
+          "isCorrect": false
+        },
+        {
+          "body": "the SEPECAT Jaguar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "RudraM-II is designed for release from the Su-30 MKI platform of the IAF, consistent with its predecessor RudraM-I's earlier test history.",
+      "concept_group_id": "ca-sci1-rudram2-su30mki",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: newsonair.gov.in historical test coverage, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-011",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Union Ministry of Health and Family Welfare inaugurated a two-day National Conference on Rare Diseases in New Delhi on:",
+      "options": [
+        {
+          "body": "28 Feb 2026 (Rare Disease Day)",
+          "isCorrect": false
+        },
+        {
+          "body": "5-6 May 2026, New Delhi",
+          "isCorrect": true
+        },
+        {
+          "body": "12-13 June 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "20-21 April 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The conference was held 5-6 May 2026 in New Delhi. (28 February is a genuine date -- World Rare Disease Day -- but the conference itself was held later, in May, used as a near-miss distractor.)",
+      "concept_group_id": "ca-sci1-rare-disease-conference-may2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Impressive Times, 5-6 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-012",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's first commercial Mini/Micro-LED display manufacturing facility is being established at:",
+      "options": [
+        {
+          "body": "Sanand, Gujarat",
+          "isCorrect": false
+        },
+        {
+          "body": "Noida, Uttar Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Devanahalli, Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Dholera, Gujarat",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Dholera, Gujarat -- already home to India's first commercial semiconductor fab -- will also host the first commercial Mini/Micro-LED display facility, building on the region's emerging electronics-manufacturing cluster.",
+      "concept_group_id": "ca-sci1-microled-dholera",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-013",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The World Health Statistics 2026 report (15 May 2026) estimated global COVID-19-associated 'excess deaths' between 2020 and 2023 at approximately:",
+      "options": [
+        {
+          "body": "22.1 million",
+          "isCorrect": true
+        },
+        {
+          "body": "14.9 million",
+          "isCorrect": false
+        },
+        {
+          "body": "18.5 million",
+          "isCorrect": false
+        },
+        {
+          "body": "27.3 million",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The report estimated 22.1 million excess deaths worldwide associated with the COVID-19 pandemic between 2020 and 2023 -- a figure notably higher than officially reported COVID-19 death tolls from the same period, reflecting the 'excess mortality' methodology.",
+      "concept_group_id": "ca-sci1-who-statistics-excess-deaths",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-014",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The SMILE space mission -- Solar wind Magnetosphere Ionosphere Link Explorer -- is a joint project between the European Space Agency and:",
+      "options": [
+        {
+          "body": "ISRO (India)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Chinese Academy of Sciences (CAS)",
+          "isCorrect": true
+        },
+        {
+          "body": "Roscosmos (Russia)",
+          "isCorrect": false
+        },
+        {
+          "body": "JAXA (Japan)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "SMILE is a joint ESA-CAS (Chinese Academy of Sciences) mission -- not an ISRO, Roscosmos or JAXA collaboration -- studying the interaction between solar wind and Earth's magnetosphere.",
+      "concept_group_id": "ca-sci1-smile-esa-cas",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-015",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's VISTA stratospheric balloon programme:",
+      "question_data": {
+        "statements": [
+          "Statement 1: VISTA is developed and operated by an Indian government space agency.",
+          "Statement 2: With VISTA, India joined a group of only five nations with indigenous hydrogen-powered stratospheric super-pressure balloon capability."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Statement 1 is incorrect: VISTA was developed and launched by Red Balloon Aerospace, a PRIVATE Vijayawada-based startup founded in 2025, not a government space agency. Statement 2 is correct: India joined the US, France, Japan and China as one of only five nations with this capability.",
+      "concept_group_id": "ca-sci1-vista-private-company-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Business Standard / Inc42, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sci1-016",
+      "subject": "Current Affairs",
+      "topic": "Science & Tech CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "VISTA's core mission, branded 'Mission SANA' by Red Balloon Aerospace, is pitched as a cost-effective, long-endurance near-space platform for telecommunications, disaster monitoring and:",
+      "options": [
+        {
+          "body": "crewed suborbital tourism",
+          "isCorrect": false
+        },
+        {
+          "body": "satellite launch services",
+          "isCorrect": false
+        },
+        {
+          "body": "deep-space communication relay",
+          "isCorrect": false
+        },
+        {
+          "body": "Earth observation and surveillance",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Mission SANA is pitched as a platform for telecommunications, disaster monitoring, Earth observation and surveillance -- not crewed tourism, satellite launches, or deep-space relay, which are different categories of space/near-space business entirely.",
+      "concept_group_id": "ca-sci1-mission-sana-purpose",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

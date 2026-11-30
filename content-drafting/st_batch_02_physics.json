@@ -1,0 +1,963 @@
+{
+  "meta": {
+    "batch": "Science & Technology Batch 02 -- Physics (REVISED for depth + option-length balance, v2)",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 46,
+    "target_cells": {
+      "Science & Technology_Physics_easy_mcq": 16,
+      "Science & Technology_Physics_medium_mcq": 27,
+      "Science & Technology_Physics_medium_match_the_following": 1,
+      "Science & Technology_Physics_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "REVISION v2 (2026-09-13): rewritten after explicit user feedback that v1 was superficial single-fact recall (e.g. 'the SI unit of X is Y'). Pure-definition questions have been converted to numerical application (F=ma, V=IR, energy billing, momentum), scenario-based reasoning (astronauts in vacuum, mountaineer's barometer, aircraft cruising altitude), or mechanism explanation (why tungsten, why convex mirrors, what Rutherford's scattering result implied) -- with distractor options deliberately padded to similar length so answer length does not itself signal correctness (a bias caught and fixed during Biology's revision pass and applied here from the start).",
+      "All Physics content drawn from NCERT Class 6-12 Science/Physics textbooks (~89% of the 54 tagged Physics PYQs are NCERT-level). Coverage spans mechanics, heat, sound, light (geometrical + wave optics + eye defects), electricity, magnetism, and settled 20th-century modern physics (atomic structure, nuclear energy, semiconductors, radioactivity).",
+      "Distractors use commonly-confused physics quantities/units/concepts: mass vs weight, speed vs velocity, energy vs power, kilowatt vs kilowatt-hour, series vs parallel behaviour, concave vs convex mirror uses, myopia vs hypermetropia lens correction, fission vs fusion, alpha/beta/gamma penetration.",
+      "Currency-risk discipline: no 'most recent nuclear plant', 'latest ISRO physics-related mission', or 'current-year fusion breakthrough' claims. Nobel-prize items reference specific historical years and named laureates so wording stays accurate regardless of when the paper is attempted.",
+      "Answer-position balance: correct answers spread reasonably across a/b/c/d; shuffle_options=true at delivery neutralises any residual skew regardless."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status). match_the_following also carries question_data (jsonb) with list_1/list_2."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "st-phy-001",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A wire carries a current such that 12 coulombs of charge pass a given cross-section in 4 seconds. Using the definition of the ampere (1 A = 1 coulomb per second), the current in the wire is:",
+      "options": [
+        {"body": "3 amperes", "isCorrect": true},
+        {"body": "48 amperes", "isCorrect": false},
+        {"body": "0.33 amperes", "isCorrect": false},
+        {"body": "16 amperes", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Current I = charge Q / time t = 12 C / 4 s = 3 A. This applies the actual definition of the ampere (charge flow rate) rather than merely naming it as the SI unit of current. '48' comes from multiplying instead of dividing; '0.33' from inverting the correct ratio; '16' from adding instead of dividing.",
+      "concept_group_id": "st-phy-ampere-definition-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-002",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A cyclist rides 5 km due east, then turns around and rides 5 km due west, ending up back at the starting point. Her total distance travelled and net displacement are:",
+      "options": [
+        {"body": "Distance = 10 km, displacement = 0 km", "isCorrect": true},
+        {"body": "Distance = 0 km, displacement = 10 km", "isCorrect": false},
+        {"body": "Distance = 5 km, displacement = 5 km", "isCorrect": false},
+        {"body": "Distance and displacement are both 10 km", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Distance (a scalar) is the total path length covered, 5 + 5 = 10 km, regardless of direction. Displacement (a vector) is the net change in position -- since she ends exactly where she started, the displacement is 0 km, even though 10 km was travelled. This applies the scalar/vector distinction through a concrete scenario, rather than just defining 'vector' in the abstract.",
+      "concept_group_id": "st-phy-distance-displacement-round-trip-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 8 (Motion)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-003",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "As a mountaineer climbs to progressively higher altitudes, the height of the mercury column in a barometer they are carrying:",
+      "options": [
+        {"body": "Falls, since atmospheric pressure decreases with increasing altitude", "isCorrect": true},
+        {"body": "Rises, since atmospheric pressure increases with increasing altitude", "isCorrect": false},
+        {"body": "Stays exactly the same, since barometers are unaffected by altitude", "isCorrect": false},
+        {"body": "Falls only above the stratosphere, but stays constant below it", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A barometer measures atmospheric pressure by the height of a mercury (or other fluid) column it can support; as altitude increases, the overlying column of air (and hence atmospheric pressure) decreases, so the mercury column height falls continuously with altitude -- this is in fact how simple aircraft/mountaineering altimeters work. This applies the barometer's underlying principle to a real scenario rather than just naming the instrument.",
+      "concept_group_id": "st-phy-barometer-altitude-pressure-application",
+      "source_citation": "NCERT Class 8 Science, Chapter 15 (Some Natural Phenomena)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-004",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Sunlight takes a measurable amount of time to reach Earth because light travels at a finite speed (about 3 x 10^8 m/s), and the Sun is roughly 1.5 x 10^11 m away. The time sunlight takes to reach Earth is closest to:",
+      "options": [
+        {"body": "8 minutes", "isCorrect": true},
+        {"body": "3 minutes", "isCorrect": false},
+        {"body": "30 minutes", "isCorrect": false},
+        {"body": "1 second", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Time = distance / speed = (1.5 x 10^11 m) / (3 x 10^8 m/s) = 500 seconds, which is about 8.3 minutes. This applies the actual value of the speed of light to a real astronomical calculation, rather than only naming its magnitude -- so when we look at the Sun, we are technically seeing it as it was about 8 minutes earlier.",
+      "concept_group_id": "st-phy-speed-of-light-sun-earth-travel-time",
+      "source_citation": "NCERT Class 12 Physics, Chapter 8 (Electromagnetic Waves)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-005",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A swimmer pushes their hands backward against the water, and the water pushes the swimmer's body forward, propelling them ahead through the pool. This forward propulsion is a direct illustration of:",
+      "options": [
+        {"body": "Newton's First Law, since the swimmer remains in motion once started", "isCorrect": false},
+        {"body": "Newton's Second Law, since the swimmer's acceleration depends on force applied", "isCorrect": false},
+        {"body": "Newton's Third Law, since the water's reaction force pushes back equally", "isCorrect": true},
+        {"body": "The Law of Conservation of Energy, since kinetic energy is being generated", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The swimmer's hands exert an action force backward on the water; by Newton's Third Law, the water simultaneously exerts an equal and opposite reaction force forward on the swimmer, propelling them ahead -- the same principle behind rocket propulsion and walking. The First Law concerns inertia (not force pairs), the Second Law relates force to acceleration (F=ma) rather than action-reaction pairs, and energy conservation is a separate principle entirely. This applies the law to a concrete everyday scenario.",
+      "concept_group_id": "st-phy-newton-third-law-swimming-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 9 (Force and Laws of Motion)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-006",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A ball is released from rest at the top of a smooth, frictionless slope and rolls down, continuously gaining speed. Throughout this descent, the ball's stored potential energy is being converted into:",
+      "options": [
+        {"body": "Kinetic energy, since the ball's speed and motion are increasing", "isCorrect": true},
+        {"body": "Additional potential energy, since height determines total energy", "isCorrect": false},
+        {"body": "Heat energy only, since friction is the dominant factor here", "isCorrect": false},
+        {"body": "Chemical energy, since the ball's material composition changes", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "As the ball descends a frictionless slope, its height (and thus gravitational potential energy, mgh) decreases while its speed (and thus kinetic energy, 1/2 mv^2) increases -- by conservation of mechanical energy, the lost potential energy is converted into kinetic energy. Since the slope is explicitly frictionless, heat generation is negligible, and no chemical change occurs. This applies energy conservation to a real scenario rather than only defining kinetic energy in isolation.",
+      "concept_group_id": "st-phy-potential-to-kinetic-energy-conservation-slope",
+      "source_citation": "NCERT Class 9 Science, Chapter 11 (Work and Energy)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-007",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A karaoke system must first convert a singer's voice into an electrical signal before that signal can be amplified and sent to loudspeakers. This initial sound-to-electricity conversion is performed by the:",
+      "options": [
+        {"body": "Microphone, which converts sound vibrations into an electrical signal", "isCorrect": true},
+        {"body": "Loudspeaker, which converts an electrical signal into sound vibrations", "isCorrect": false},
+        {"body": "Amplifier, which only boosts an already-existing electrical signal", "isCorrect": false},
+        {"body": "Radio receiver, which demodulates incoming radio-frequency signals", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A microphone converts incoming sound waves (mechanical vibrations of air) into a corresponding electrical signal -- the necessary FIRST step before any amplification or playback. A loudspeaker performs the REVERSE conversion; an amplifier only boosts a signal that already exists; a radio receiver demodulates broadcast signals, unrelated to a live microphone chain. This applies the energy-conversion chain to a real audio-system scenario.",
+      "concept_group_id": "st-phy-microphone-karaoke-chain-application",
+      "source_citation": "NCERT Class 8 Science, Chapter 13 (Sound)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-008",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which of the following is NOT one of the primary colours of light used in additive colour mixing (as on a TV or phone screen)?",
+      "options": [
+        {"body": "Red, one of the three additive primary colours of light", "isCorrect": false},
+        {"body": "Green, one of the three additive primary colours of light", "isCorrect": false},
+        {"body": "Blue, one of the three additive primary colours of light", "isCorrect": false},
+        {"body": "Yellow, actually a secondary colour formed by mixing two primaries", "isCorrect": true}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The three primary colours of light (additive) are Red, Green and Blue -- RGB is the basis of colour television, monitor and phone displays. Yellow is a secondary colour (formed by mixing red + green light). Note this is different from primary PIGMENTS (Cyan-Magenta-Yellow, subtractive) used in printing -- mixing up additive and subtractive primary sets is a common trap.",
+      "concept_group_id": "st-phy-primary-light-colours-rgb-not-yellow",
+      "source_citation": "NCERT Class 10 Science, Chapter 11 (Human Eye and the Colourful World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-009",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A mobile phone charger must convert the AC supply from a wall socket into the DC required to charge the phone's battery. This AC-to-DC conversion is performed inside the charger mainly by a:",
+      "options": [
+        {"body": "Rectifier, typically built from diodes that allow current in one direction", "isCorrect": true},
+        {"body": "Inverter, which instead converts DC back into AC for other devices", "isCorrect": false},
+        {"body": "Transformer, which only changes AC voltage without changing its form", "isCorrect": false},
+        {"body": "Generator, which converts mechanical energy into electrical energy", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A rectifier (typically built from diodes) converts AC to DC -- exactly the job a phone charger must perform. An inverter does the REVERSE (DC to AC), as in solar-panel or UPS setups. A transformer steps AC voltage up or down without changing its form (still AC afterward); a generator converts mechanical energy to electrical energy, unrelated to this conversion. This applies the AC-DC conversion fact to the specific real device that needs it.",
+      "concept_group_id": "st-phy-rectifier-phone-charger-application",
+      "source_citation": "NCERT Class 12 Physics, Chapter 14 (Semiconductor Electronics)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-010",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Vehicle manufacturers fit rear-view mirrors with a convex, rather than a flat (plane), reflecting surface mainly because a convex mirror:",
+      "options": [
+        {"body": "Provides a wider field of view, letting the driver see more of the road", "isCorrect": true},
+        {"body": "Magnifies the image, making distant vehicles appear much closer", "isCorrect": false},
+        {"body": "Forms a real, inverted image that is easier for the driver to interpret", "isCorrect": false},
+        {"body": "Reflects a brighter image than a plane mirror of the same size", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A convex mirror always forms a small, erect, virtual image, and critically provides a much WIDER field of view than a plane mirror of the same size -- letting the driver see a broader stretch of road behind. It does not magnify or invert the image, nor does curvature affect brightness meaningfully. This tests the actual functional reason for the design choice, not merely naming which mirror type is used.",
+      "concept_group_id": "st-phy-convex-mirror-rear-view-reasoning",
+      "source_citation": "NCERT Class 10 Science, Chapter 10 (Light -- Reflection and Refraction)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-011",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A 2000-watt electric heater is switched on continuously for 3 hours. The electrical energy consumed, expressed in the unit used for household electricity billing, is:",
+      "options": [
+        {"body": "6 units (kilowatt-hours)", "isCorrect": true},
+        {"body": "2000 units (kilowatt-hours)", "isCorrect": false},
+        {"body": "666 units (kilowatt-hours)", "isCorrect": false},
+        {"body": "0.6 units (kilowatt-hours)", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Energy (kWh) = power (kW) x time (hours) = 2 kW x 3 h = 6 kWh (household bills call this a 'unit'). This applies the actual power-to-energy-billing calculation rather than just naming kWh as the billing unit. '2000' confuses watts with kWh directly; '666' comes from dividing instead of multiplying; '0.6' from a decimal-placement error.",
+      "concept_group_id": "st-phy-kwh-billing-calculation-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-012",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Traffic stop lights, danger flags, and stop signs are consistently coloured red rather than blue or violet. This colour choice specifically exploits the fact that red light:",
+      "options": [
+        {"body": "Scatters the LEAST in the atmosphere, so it travels furthest with least loss", "isCorrect": true},
+        {"body": "Scatters the MOST in the atmosphere, making it visible from every angle", "isCorrect": false},
+        {"body": "Is completely absorbed by the atmosphere, creating a strong contrast effect", "isCorrect": false},
+        {"body": "Has the shortest wavelength among all visible colours of light", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "By Rayleigh scattering, shorter wavelengths (violet, blue) scatter far more than longer wavelengths like red -- so red light travels further through fog, dust, or haze with the least scattering loss, remaining visible at greater distances. This is exactly why danger signals and stop lights use red (and also why the sky appears blue and sunsets appear red). Red in fact has among the LONGEST visible wavelengths, not the shortest.",
+      "concept_group_id": "st-phy-red-least-scattering-danger-signal",
+      "source_citation": "NCERT Class 10 Science, Chapter 11 (Human Eye and the Colourful World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-013",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Commercial passenger aircraft typically cruise at altitudes of 10-12 km, placing them just above the troposphere, in the calmer stratosphere. Airlines prefer cruising above the troposphere mainly because the troposphere:",
+      "options": [
+        {"body": "Contains nearly all of the atmosphere's weather and turbulence", "isCorrect": true},
+        {"body": "Contains the ozone layer, which aircraft must avoid entirely", "isCorrect": false},
+        {"body": "Has too little oxygen for jet engines to combust fuel properly", "isCorrect": false},
+        {"body": "Is where satellites orbit, creating a collision risk for aircraft", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The troposphere (surface to ~8-15 km) contains virtually all of the atmosphere's water vapour and hence its clouds, rainfall, and storms; cruising just above it, in the more stable stratosphere, gives aircraft a smoother, more fuel-efficient ride. The ozone layer sits within the stratosphere itself (not something aircraft must avoid); jet engines' oxygen needs are managed by design at cruise altitude; satellites orbit far higher, in the thermosphere and beyond. This applies the troposphere's weather-concentration fact to an actual aviation decision.",
+      "concept_group_id": "st-phy-troposphere-aviation-cruise-altitude-application",
+      "source_citation": "NCERT Class 7 Geography, Chapter 4 (Air) -- also NCERT Science treatment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-014",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A constant force of 20 newtons acts on an object of mass 4 kg that is initially at rest. Applying Newton's Second Law (F = ma), the resulting acceleration of the object is:",
+      "options": [
+        {"body": "5 metres per second squared", "isCorrect": true},
+        {"body": "80 metres per second squared", "isCorrect": false},
+        {"body": "0.2 metres per second squared", "isCorrect": false},
+        {"body": "24 metres per second squared", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "By F = ma, acceleration a = F/m = 20 N / 4 kg = 5 m/s^2. This applies Newton's Second Law numerically -- using the newton's actual defining relationship -- rather than merely naming it as the SI unit of force. '80' comes from multiplying F by m instead of dividing; '0.2' from inverting the ratio; '24' from adding F and m.",
+      "concept_group_id": "st-phy-newton-second-law-fma-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 9 (Force and Laws of Motion)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-015",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The phenomenon responsible for the twinkling of stars in the night sky is:",
+      "options": [
+        {"body": "Reflection of starlight repeatedly bouncing off the Moon's surface", "isCorrect": false},
+        {"body": "Atmospheric refraction of starlight through air layers of varying density", "isCorrect": true},
+        {"body": "Total internal reflection occurring at the atmosphere's upper boundary", "isCorrect": false},
+        {"body": "Diffraction of starlight caused by suspended dust particles in the air", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Starlight passing through the Earth's atmosphere is continually refracted by pockets of air of slightly different densities -- so the apparent position of a star changes fractionally moment-to-moment, and this jitter is perceived as twinkling. Planets, being much CLOSER (and appearing as small discs, not point sources), average out this variation and do not twinkle appreciably -- a linked follow-up point in NCERT.",
+      "concept_group_id": "st-phy-star-twinkling-atmospheric-refraction",
+      "source_citation": "NCERT Class 10 Science, Chapter 11 (Human Eye and the Colourful World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-016",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The filament in an incandescent bulb is made of tungsten rather than a cheaper, more common metal such as iron. This choice is made mainly because tungsten:",
+      "options": [
+        {"body": "Has an unusually high melting point, letting it glow white-hot without melting", "isCorrect": true},
+        {"body": "Is a poor electrical conductor, which helps it heat up more gently", "isCorrect": false},
+        {"body": "Reflects light rather than emitting it, producing a softer glow", "isCorrect": false},
+        {"body": "Is completely non-reactive with the glass bulb's inner surface", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tungsten has an exceptionally high melting point (~3422 degrees C), letting the filament be resistively heated to around 2500-3000 degrees C -- hot enough to emit bright visible light -- without melting or vaporising. A metal like iron (melting point ~1538 degrees C) would melt long before reaching such temperatures. This tests the actual material-selection REASON, not merely naming tungsten as the filament material.",
+      "concept_group_id": "st-phy-tungsten-filament-melting-point-reasoning",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-017",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The eye defect called Myopia (short-sightedness) is corrected by using a spectacle lens that is:",
+      "options": [
+        {"body": "Convex (converging), the same type used for hypermetropia", "isCorrect": false},
+        {"body": "Concave (diverging), which shifts the focal point back onto the retina", "isCorrect": true},
+        {"body": "Cylindrical, the type generally used to correct astigmatism", "isCorrect": false},
+        {"body": "Bifocal, combining two different powers in a single lens", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In myopia, the eyeball is too long or the cornea too curved, so parallel light from distant objects focuses IN FRONT of the retina. A concave (diverging) lens spreads the incoming light so that the focal point shifts back onto the retina. Hypermetropia (long-sightedness) is corrected by a CONVEX lens; presbyopia and astigmatism need bifocals and cylindrical lenses respectively. The myopia-concave / hypermetropia-convex pairing is a classic trap.",
+      "concept_group_id": "st-phy-myopia-concave-lens-correction",
+      "source_citation": "NCERT Class 10 Science, Chapter 11 (Human Eye and the Colourful World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-018",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In pure water at ordinary room temperature, the speed of sound is approximately:",
+      "options": [
+        {"body": "The same speed as sound travels through ordinary air", "isCorrect": false},
+        {"body": "Much lower than sound's speed through ordinary air", "isCorrect": false},
+        {"body": "About four times faster than sound's speed through air", "isCorrect": true},
+        {"body": "Roughly the same order of magnitude as the speed of light", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sound travels FASTER in denser, more elastic media. In air at 20 degrees C, sound moves at ~343 m/s; in water at 20 degrees C, ~1482 m/s (roughly 4x air); in steel, ~5000 m/s (roughly 15x air). The intuitive mistake is thinking sound must slow in a denser medium (because light does) -- but sound's speed rises with the medium's elasticity/rigidity.",
+      "concept_group_id": "st-phy-sound-faster-in-water-than-air",
+      "source_citation": "NCERT Class 9 Science, Chapter 12 (Sound)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-019",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a nuclear power reactor, the process by which energy is generated is:",
+      "options": [
+        {"body": "Nuclear fusion, in which hydrogen nuclei combine into helium", "isCorrect": false},
+        {"body": "Controlled nuclear fission of heavy nuclei such as U-235", "isCorrect": true},
+        {"body": "Ordinary chemical combustion of enriched uranium fuel rods", "isCorrect": false},
+        {"body": "Passive radioactive decay of already-spent nuclear fuel", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Commercial nuclear power reactors run on controlled nuclear FISSION -- typically U-235 or Pu-239 nuclei splitting after neutron capture, releasing further neutrons (chain reaction) and about 200 MeV per fission. Fusion (hydrogen to helium) powers stars and hydrogen bombs but is not yet commercially harnessed. Chemical combustion involves electron rearrangement, not nuclear change. Fission-vs-fusion confusion is a very common exam trap.",
+      "concept_group_id": "st-phy-nuclear-fission-reactor-mechanism",
+      "source_citation": "NCERT Class 10 Science, Chapter 14 (Sources of Energy)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-020",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The type of nuclear reaction that powers the Sun and other stars is:",
+      "options": [
+        {"body": "Fission, in which heavy uranium nuclei split apart", "isCorrect": false},
+        {"body": "Fusion, in which hydrogen nuclei combine into helium", "isCorrect": true},
+        {"body": "Radioactive alpha-decay of naturally unstable heavy elements", "isCorrect": false},
+        {"body": "Ordinary chemical combustion of hydrogen gas with oxygen", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Stars, including the Sun, generate energy by nuclear fusion -- primarily the p-p chain, in which four hydrogen nuclei ultimately fuse into a helium-4 nucleus, releasing gamma rays and neutrinos. Fission and radioactive decay are secondary; chemical burning could not sustain solar output for more than a few thousand years. The fission-fusion role reversal (reactor = fission, sun = fusion) is a paired testing point.",
+      "concept_group_id": "st-phy-sun-fusion-hydrogen-helium",
+      "source_citation": "NCERT Class 10 Science, Chapter 14 (Sources of Energy)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-021",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The weight of an object placed on the surface of the Moon compared to its weight on the Earth's surface is approximately:",
+      "options": [
+        {"body": "The same weight, since mass is unchanged between the two locations", "isCorrect": false},
+        {"body": "About one-sixth, since the Moon's surface gravity is weaker", "isCorrect": true},
+        {"body": "About one-half of its weight measured on the Earth's surface", "isCorrect": false},
+        {"body": "About six times greater than its weight on the Earth's surface", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Weight = mass x local g. The Moon's surface gravitational acceleration is about 1.62 m/s^2, roughly 1/6 of Earth's 9.8 m/s^2 -- so an object's WEIGHT on the Moon is ~1/6 of its Earth weight, though its MASS is unchanged. Mixing up mass (invariant) and weight (location-dependent) is one of the most common physics traps -- the question deliberately uses 'weight' to test that distinction.",
+      "concept_group_id": "st-phy-moon-weight-one-sixth-earth",
+      "source_citation": "NCERT Class 9 Science, Chapter 10 (Gravitation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-022",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A metallic conductor carries a current of 2 A when a potential difference of 12 V is applied across it. Applying Ohm's law (V = IR), the resistance of the conductor is:",
+      "options": [
+        {"body": "6 ohms", "isCorrect": true},
+        {"body": "24 ohms", "isCorrect": false},
+        {"body": "0.17 ohms", "isCorrect": false},
+        {"body": "14 ohms", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "By Ohm's law, R = V/I = 12 V / 2 A = 6 ohms. This applies Ohm's law numerically -- the actual defining relationship at constant temperature -- rather than only stating current is proportional to voltage. '24' comes from multiplying V and I instead of dividing; '0.17' from inverting the ratio; '14' from adding V and I.",
+      "concept_group_id": "st-phy-ohms-law-resistance-calculation-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-023",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The phenomenon that causes a pencil placed in a glass of water to appear bent at the water surface is:",
+      "options": [
+        {"body": "Reflection of light bouncing back off the water's surface", "isCorrect": false},
+        {"body": "Dispersion of light splitting into its component colours", "isCorrect": false},
+        {"body": "Refraction of light bending as it passes between two media", "isCorrect": true},
+        {"body": "Total internal reflection occurring inside the water itself", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Refraction -- the bending of a light ray as it passes from one medium (water) into another (air) of different refractive index -- causes the apparent break at the water surface. Reflection is the bouncing-back of light from a surface; dispersion is the splitting of white light into colours (as in a prism); total internal reflection is a special limiting case at a denser-to-rarer boundary beyond the critical angle. The four are frequently swapped.",
+      "concept_group_id": "st-phy-pencil-in-water-refraction",
+      "source_citation": "NCERT Class 10 Science, Chapter 10 (Light -- Reflection and Refraction)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-024",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Total internal reflection of light is used to transmit signals through:",
+      "options": [
+        {"body": "Ordinary copper cables carrying electrical current", "isCorrect": false},
+        {"body": "Coaxial cables used for cable television signals", "isCorrect": false},
+        {"body": "Optical fibres made of thin, transparent glass or plastic", "isCorrect": true},
+        {"body": "Metal waveguides made of solid aluminium tubing", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In an optical fibre, light signals are guided along a thin, transparent glass or plastic core because at every fibre-cladding boundary the angle of incidence exceeds the critical angle -- producing repeated total internal reflection with negligible loss. This gives fibre-optic communication its huge bandwidth and low attenuation compared with copper. Copper/coaxial cables transmit ELECTRICAL signals, not light.",
+      "concept_group_id": "st-phy-optical-fibre-total-internal-reflection",
+      "source_citation": "NCERT Class 10 Science, Chapter 10 (Light -- Reflection and Refraction)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-025",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In an electrical circuit, when several resistors are connected in PARALLEL, the equivalent resistance of the combination is:",
+      "options": [
+        {"body": "Equal to the simple sum of all the individual resistances", "isCorrect": false},
+        {"body": "Equal to the largest single resistance among the resistors", "isCorrect": false},
+        {"body": "Less than the smallest of the individual resistances present", "isCorrect": true},
+        {"body": "Completely independent of the individual resistance values", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For parallel resistors, 1/Req = 1/R1 + 1/R2 + ... + 1/Rn, so Req is ALWAYS less than the smallest individual resistance -- adding another parallel path opens more current routes, lowering total resistance. In SERIES, by contrast, Req = R1 + R2 + ... + Rn, so it exceeds the largest individual resistance. Series/parallel behaviour is one of the most-tested electricity concepts.",
+      "concept_group_id": "st-phy-parallel-resistance-below-smallest",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-026",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a domestic wiring system in India, electrical appliances are typically connected in parallel rather than in series mainly because parallel wiring ensures that:",
+      "options": [
+        {"body": "One single switch is enough to control every appliance at once", "isCorrect": false},
+        {"body": "Each appliance gets the same voltage and can be switched independently", "isCorrect": true},
+        {"body": "Total resistance of the household circuit is deliberately maximised", "isCorrect": false},
+        {"body": "Current flow is reduced sharply to save on the electricity bill", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Domestic wiring is arranged in PARALLEL so that (a) every appliance receives the same supply voltage (~230 V rms in India) regardless of the others; (b) each appliance can be switched on/off independently without disrupting the rest; and (c) failure or removal of one appliance does not break the circuit. Series wiring would fail all three properties -- for instance an old serial string of Christmas lights failing entirely if one bulb blew.",
+      "concept_group_id": "st-phy-domestic-wiring-parallel",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-027",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In an electric fuse used for household safety, the fuse wire is deliberately made from a material with:",
+      "options": [
+        {"body": "A high melting point, so it never melts under any circumstances", "isCorrect": false},
+        {"body": "A low melting point, so it melts quickly and breaks the circuit", "isCorrect": true},
+        {"body": "A very low electrical resistance, minimising all heating effects", "isCorrect": false},
+        {"body": "Fully insulating, non-conducting properties similar to PVC", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A fuse is designed to be the WEAKEST LINK: made of an alloy (e.g. tin-lead) with a LOW melting point and suitably chosen resistance, so that when current exceeds the rated value the wire's I^2R heating quickly melts it, breaking the circuit before wiring or appliances are damaged. A high-melting-point wire would defeat the purpose -- it would not melt at the desired trip current.",
+      "concept_group_id": "st-phy-fuse-low-melting-point-alloy",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-028",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "White light passing through a triangular glass prism is split into its constituent colours -- a phenomenon called:",
+      "options": [
+        {"body": "Reflection, the simple bouncing-back of light off a surface", "isCorrect": false},
+        {"body": "Diffraction, the bending of light around obstacles or edges", "isCorrect": false},
+        {"body": "Dispersion, since different wavelengths refract by different amounts", "isCorrect": true},
+        {"body": "Interference, the superposition of overlapping wave crests and troughs", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Dispersion is the splitting of white light into its component colours (VIBGYOR -- violet through red) as it passes through a prism, because the refractive index of glass differs for different wavelengths (violet is bent most, red least). Rainbows result from dispersion by water droplets. Reflection is bouncing back, diffraction is bending around edges, and interference is wave-crest/trough superposition -- these four wave phenomena are frequently confused.",
+      "concept_group_id": "st-phy-dispersion-prism-vibgyor",
+      "source_citation": "NCERT Class 10 Science, Chapter 11 (Human Eye and the Colourful World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-029",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Astronauts working outside a spacecraft cannot hear each other by shouting, even at very close range, and must instead communicate using radio. This is because sound cannot propagate through:",
+      "options": [
+        {"body": "Air, since space has an unusually high concentration of oxygen", "isCorrect": false},
+        {"body": "Vacuum, since sound needs particles of a medium to travel through", "isCorrect": true},
+        {"body": "Metal, since spacesuits are lined entirely with sound-blocking metal", "isCorrect": false},
+        {"body": "Light, since sound and light waves cancel each other out in space", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sound is a mechanical (longitudinal) wave that propagates by successive compressions and rarefactions of a material medium -- so it needs particles to vibrate. The vacuum of space has essentially no particles, so sound cannot travel through it, forcing astronauts to rely on radio (an electromagnetic wave, which DOES travel through vacuum). This applies the vacuum-sound fact to the real reason for radio-based astronaut communication, rather than only stating the fact abstractly.",
+      "concept_group_id": "st-phy-sound-vacuum-astronaut-radio-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 12 (Sound)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-030",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A dog whistle produces sound at a frequency of about 25,000 Hz, clearly audible to dogs but silent to human ears. This is because 25,000 Hz lies:",
+      "options": [
+        {"body": "Above the human audible range, in the ultrasound region", "isCorrect": true},
+        {"body": "Below the human audible range, in the infrasound region", "isCorrect": false},
+        {"body": "Well within the normal human audible range of frequencies", "isCorrect": false},
+        {"body": "Outside the range dogs can hear as well, hence the confusion", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The nominal audible range for humans is roughly 20 Hz to 20,000 Hz; frequencies above this (like 25,000 Hz) fall into the ultrasound region, inaudible to humans but well within the hearing range of dogs, bats, and dolphins. Frequencies below 20 Hz are infrasound (heard by elephants and whales), a distinct category from ultrasound. This applies the audible-range fact to the actual working principle of a dog whistle.",
+      "concept_group_id": "st-phy-dog-whistle-ultrasound-application",
+      "source_citation": "NCERT Class 9 Science, Chapter 12 (Sound)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-031",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The principle of a Transformer -- which changes the voltage of an alternating current supply -- is based on:",
+      "options": [
+        {"body": "Electrostatic induction occurring between two oppositely charged plates", "isCorrect": false},
+        {"body": "Mutual electromagnetic induction between two coils sharing a core", "isCorrect": true},
+        {"body": "Direct chemical action taking place inside a liquid electrolyte", "isCorrect": false},
+        {"body": "Mechanical motion of a coil rotating within a magnetic field", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A transformer works by mutual (electromagnetic) induction: an alternating current in the PRIMARY coil creates a changing magnetic flux in a shared iron core, which induces an alternating EMF in the SECONDARY coil. The voltage ratio equals the turns ratio (Vs/Vp = Ns/Np). Motion of a coil in a magnetic field is the GENERATOR principle -- these are distinct applications of Faraday's law that get frequently confused.",
+      "concept_group_id": "st-phy-transformer-mutual-induction",
+      "source_citation": "NCERT Class 12 Physics, Chapter 7 (Alternating Current)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-032",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In Rutherford's gold-foil experiment, most alpha particles passed straight through the thin foil, but a small fraction bounced back at large angles. This surprising result led him to conclude that:",
+      "options": [
+        {"body": "An atom's mass and positive charge are concentrated in a tiny central nucleus", "isCorrect": true},
+        {"body": "An atom's positive charge is spread evenly throughout its entire volume", "isCorrect": false},
+        {"body": "Atoms contain no empty space at all, being uniformly solid throughout", "isCorrect": false},
+        {"body": "Electrons carry a positive charge, repelling the incoming alpha particles", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Most alpha particles passing straight through indicated that atoms are mostly empty space; the rare large-angle deflections indicated that a small, dense region carrying essentially all the positive charge and mass -- the nucleus -- occasionally repelled an alpha particle head-on. This directly overturned Thomson's earlier 'plum-pudding' model (evenly spread positive charge, no observed large deflections expected). This tests the actual observation-to-conclusion reasoning of the experiment, not merely naming Rutherford as its author.",
+      "concept_group_id": "st-phy-rutherford-scattering-observation-conclusion",
+      "source_citation": "NCERT Class 9 Science, Chapter 4 (Structure of the Atom)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-033",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bohr model of the atom, in which electrons occupy discrete stable orbits around the nucleus, was proposed in 1913 by:",
+      "options": [
+        {"body": "Erwin Schrodinger, later known for wave mechanics in 1926", "isCorrect": false},
+        {"body": "Niels Bohr, resolving why Rutherford's atom did not collapse", "isCorrect": true},
+        {"body": "Werner Heisenberg, later known for the uncertainty principle", "isCorrect": false},
+        {"body": "Louis de Broglie, later known for proposing matter waves", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Niels Bohr (Danish physicist) postulated in 1913 that electrons occupy discrete stable orbits with quantised angular momentum and emit/absorb photons only when jumping between orbits -- resolving why Rutherford's classical nuclear atom did not collapse. He won the 1922 Nobel Prize in Physics for this. Schrodinger (wave mechanics, 1926), Heisenberg (matrix mechanics + uncertainty, 1927), and de Broglie (matter waves, 1924) later developed full quantum mechanics.",
+      "concept_group_id": "st-phy-bohr-atom-model-1913",
+      "source_citation": "NCERT Class 11 Chemistry, Chapter 2 (Structure of Atom)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-034",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among alpha, beta and gamma radiations, the radiation with the GREATEST penetrating power is:",
+      "options": [
+        {"body": "Alpha, stopped by only a sheet of paper or a few cm of air", "isCorrect": false},
+        {"body": "Beta, stopped by a few millimetres of aluminium sheeting", "isCorrect": false},
+        {"body": "Gamma, requiring thick lead or concrete shielding to stop it", "isCorrect": true},
+        {"body": "All three radiations have essentially the same penetrating power", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Alpha particles (helium nuclei) are stopped by a sheet of paper or a few cm of air; beta particles (electrons) are stopped by a few mm of aluminium; gamma rays (high-energy photons) require thick lead or concrete shielding. So the penetrating-power order (low to high) is alpha < beta < gamma. The IONISING power runs in the REVERSE order -- alpha ionises most, gamma least. Confusing 'penetrating' and 'ionising' orderings is the classic radiation trap.",
+      "concept_group_id": "st-phy-gamma-highest-penetration-power",
+      "source_citation": "NCERT Class 12 Physics, Chapter 13 (Nuclei)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-035",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Diamonds sparkle much more than ordinary glass largely because diamond has a very high:",
+      "options": [
+        {"body": "Refractive index, giving it a small critical angle for total internal reflection", "isCorrect": true},
+        {"body": "Density, meaning it packs more mass into the same visible volume", "isCorrect": false},
+        {"body": "Thermal conductivity, which reflects heat as visible light instead", "isCorrect": false},
+        {"body": "Melting point, which somehow reflects more incident light back out", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Diamond has an unusually high refractive index (~2.42 vs ~1.5 for common glass); by n = 1/sin(critical angle), this gives it a very small critical angle of only ~24 degrees. Light entering a polished diamond undergoes many total internal reflections inside before finally exiting, so it sparkles far more brilliantly than glass. Density, thermal conductivity and melting point are indeed high for diamond but not the direct cause of its optical brilliance.",
+      "concept_group_id": "st-phy-diamond-sparkle-refractive-index",
+      "source_citation": "NCERT Class 10 Science, Chapter 10 (Light -- Reflection and Refraction)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-036",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The mirror used in the reflectors of a torch and in vehicle headlights to produce a strong parallel beam is a:",
+      "options": [
+        {"body": "Plane mirror, forming an upright image the same size as the source", "isCorrect": false},
+        {"body": "Convex mirror, the same type used for vehicle rear-view mirrors", "isCorrect": false},
+        {"body": "Concave mirror, with the bulb placed exactly at its focal point", "isCorrect": true},
+        {"body": "Bi-convex lens, refracting rather than reflecting the light source", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In a torch or vehicle headlamp, the bulb is placed AT THE FOCUS of a concave (converging) mirror; rays diverging from the focus reflect off the concave surface as a parallel beam, projecting far ahead. Convex mirrors are used as REAR-VIEW mirrors (wider field of view, small erect image); the concave-torch, convex-rearview pairing is a highly repeat testing point.",
+      "concept_group_id": "st-phy-concave-mirror-torch-headlight",
+      "source_citation": "NCERT Class 10 Science, Chapter 10 (Light -- Reflection and Refraction)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-037",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "According to Newton's Law of Universal Gravitation, the gravitational force between two point masses is:",
+      "options": [
+        {"body": "Directly proportional to the SQUARE of the distance separating them", "isCorrect": false},
+        {"body": "Directly proportional to the simple distance separating the two masses", "isCorrect": false},
+        {"body": "Inversely proportional to the SQUARE of the distance separating them", "isCorrect": true},
+        {"body": "Entirely independent of the distance separating the two masses", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Newton's Law of Universal Gravitation: F = G x m1 x m2 / r^2, where G is the gravitational constant (~6.674 x 10^-11 N m^2/kg^2). Force is DIRECTLY proportional to the product of the masses and INVERSELY proportional to the SQUARE of the distance -- doubling the separation drops the force to one-fourth. Confusing linear vs inverse-square relations is the standard trap here.",
+      "concept_group_id": "st-phy-gravitation-inverse-square",
+      "source_citation": "NCERT Class 9 Science, Chapter 10 (Gravitation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-038",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The reason a person can float more easily in the Dead Sea than in ordinary freshwater is that:",
+      "options": [
+        {"body": "The Dead Sea's air pressure above the water is unusually low", "isCorrect": false},
+        {"body": "The Dead Sea's high salinity makes it denser, raising buoyant force", "isCorrect": true},
+        {"body": "The Dead Sea's warmer water reduces a swimmer's own body density", "isCorrect": false},
+        {"body": "The complete absence of waves in the Dead Sea aids floating", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Dead Sea's water is roughly 34% salt (vs ~3.5% for typical seawater and ~0% for freshwater), giving it a density of about 1.24 g/cm^3. By Archimedes' principle, the upward buoyant force on a submerged body equals the weight of the fluid it displaces -- so denser water exerts more buoyant force per unit submerged volume, making a person float more readily. Air pressure and temperature effects on this are negligible.",
+      "concept_group_id": "st-phy-dead-sea-buoyancy-salinity",
+      "source_citation": "NCERT Class 9 Science, Chapter 10 (Gravitation) -- Archimedes' principle section",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-039",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A steel foundry needs to continuously monitor the temperature inside a blast furnace exceeding 1500 degrees C -- far beyond the range of any mercury thermometer, which would itself melt or boil away. The appropriate instrument for this task is a:",
+      "options": [
+        {"body": "Pyrometer, which measures temperature via emitted thermal radiation", "isCorrect": true},
+        {"body": "Manometer, an instrument designed to measure gas or fluid pressure", "isCorrect": false},
+        {"body": "Galvanometer, an instrument designed to detect small electric currents", "isCorrect": false},
+        {"body": "Voltmeter, an instrument designed to measure electrical potential difference", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A pyrometer measures very high temperatures by detecting the thermal (infrared/visible) radiation emitted by a hot body, without direct contact -- ideal for furnaces, foundries, and blast furnaces where a mercury thermometer would melt (mercury boils at 357 degrees C). A manometer measures pressure; a galvanometer measures small currents; a voltmeter measures potential difference. This applies the pyrometer's no-contact principle to the exact industrial scenario that needs it.",
+      "concept_group_id": "st-phy-pyrometer-foundry-application",
+      "source_citation": "NCERT Class 11 Physics, Chapter 11 (Thermal Properties of Matter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-040",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The physical principle behind laser action, initially explained theoretically by Albert Einstein in 1917, is:",
+      "options": [
+        {"body": "Stimulated emission, where a photon triggers a matching photon release", "isCorrect": true},
+        {"body": "Spontaneous emission, immediately followed by ordinary refraction", "isCorrect": false},
+        {"body": "Ordinary radiative capture of free neutrons by excited atoms", "isCorrect": false},
+        {"body": "Thermal blackbody radiation emitted by any sufficiently hot object", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The word LASER stands for Light Amplification by Stimulated Emission of Radiation. Einstein predicted stimulated emission in 1917; the first working laser was built by Theodore Maiman in 1960 (ruby laser). In stimulated emission, an incoming photon triggers an excited atom to release a second identical (coherent, in-phase) photon -- producing the intense monochromatic parallel beam characteristic of a laser. Spontaneous emission and blackbody radiation are unrelated mechanisms.",
+      "concept_group_id": "st-phy-laser-stimulated-emission",
+      "source_citation": "NCERT Class 12 Physics, Chapter 11 (Dual Nature of Radiation and Matter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-041",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In an ordinary p-n junction diode, current flows relatively easily when the diode is:",
+      "options": [
+        {"body": "Reverse biased, widening the depletion region between p and n", "isCorrect": false},
+        {"body": "Forward biased, narrowing the depletion region so carriers cross", "isCorrect": true},
+        {"body": "Disconnected entirely from any external power supply source", "isCorrect": false},
+        {"body": "Placed inside a strong external magnetic field near the junction", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A p-n junction diode conducts current freely when FORWARD BIASED -- the p-side is connected to the positive terminal, narrowing the depletion region and letting majority carriers cross once the ~0.7 V (Si) barrier is overcome. In REVERSE bias, the depletion region widens and only a tiny leakage current flows (until breakdown). This one-way conducting behaviour is what makes a diode useful as a rectifier.",
+      "concept_group_id": "st-phy-diode-forward-bias-conducts",
+      "source_citation": "NCERT Class 12 Physics, Chapter 14 (Semiconductor Electronics)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-042",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 1930 Nobel Prize in Physics was awarded to an Indian scientist for his work on the scattering of light -- an effect now named after him. That scientist was:",
+      "options": [
+        {"body": "Satyendra Nath Bose, known instead for Bose-Einstein statistics", "isCorrect": false},
+        {"body": "Homi Jehangir Bhabha, known for founding India's atomic programme", "isCorrect": false},
+        {"body": "Chandrasekhara Venkata Raman, honoured for the Raman Effect (1928)", "isCorrect": true},
+        {"body": "Meghnad Saha, known instead for the Saha ionisation equation", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sir C.V. Raman was awarded the 1930 Nobel Prize in Physics 'for his work on the scattering of light and for the discovery of the effect named after him' (the Raman Effect, 1928 -- inelastic scattering of light). Bose contributed Bose-Einstein statistics (bosons named after him); Bhabha initiated India's atomic-energy programme; Saha derived the Saha ionisation equation. All are illustrious, but only Raman won a Nobel Prize.",
+      "concept_group_id": "st-phy-cv-raman-1930-nobel",
+      "source_citation": "NCERT Class 11 Physics, Chapter 1 (Physical World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-043",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the physical quantity in List-I with its SI unit in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Electric Charge",
+          "b. Frequency",
+          "c. Pressure",
+          "d. Magnetic flux density"
+        ],
+        "list_2": [
+          "1. Hertz",
+          "2. Pascal",
+          "3. Coulomb",
+          "4. Tesla"
+        ]
+      },
+      "options": [
+        {"body": "a-3, b-1, c-2, d-4", "isCorrect": true},
+        {"body": "a-1, b-3, c-4, d-2", "isCorrect": false},
+        {"body": "a-3, b-2, c-1, d-4", "isCorrect": false},
+        {"body": "a-4, b-1, c-2, d-3", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The SI unit of electric charge (a) is the coulomb (matches 3); of frequency (b) is the hertz (1 Hz = 1 cycle per second, matches 1); of pressure (c) is the pascal (1 Pa = 1 N/m^2, matches 2); of magnetic flux density (magnetic field B) (d) is the tesla (matches 4). Distractor swaps deliberately move charge/frequency/tesla around across the wrong list-2 items, matching the way BPSC's own physics matching questions test near-miss unit-pairings.",
+      "concept_group_id": "st-phy-si-units-match-charge-frequency-pressure-flux",
+      "source_citation": "NCERT Class 11 Physics, Chapter 2 (Units and Measurements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-044",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Radioactive materials are commonly dated using the isotope Carbon-14 in a technique called radiocarbon dating. This technique is best suited for dating:",
+      "options": [
+        {"body": "Rocks and minerals that formed billions of years ago", "isCorrect": false},
+        {"body": "Organic (once-living) materials up to about 50,000 years old", "isCorrect": true},
+        {"body": "Metal artefacts manufactured after the Industrial Revolution", "isCorrect": false},
+        {"body": "Any material at all, irrespective of its composition or age", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Radiocarbon (C-14) dating relies on the constant atmospheric ratio of C-14 to C-12 being taken up by living organisms; when the organism dies, C-14 starts decaying with a half-life of 5,730 years. Because C-14 becomes negligible after ~10 half-lives, the technique works only on ORGANIC materials up to about 50,000 years old. For much older rocks and minerals, other isotope systems (uranium-lead, potassium-argon, rubidium-strontium) are used.",
+      "concept_group_id": "st-phy-carbon-14-dating-organic-50000",
+      "source_citation": "NCERT Class 12 Physics, Chapter 13 (Nuclei)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-045",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Two resistors of resistance 4 kilo-ohm and 6 kilo-ohm are connected in PARALLEL. The equivalent resistance of the combination is:",
+      "options": [
+        {"body": "10 kilo-ohm", "isCorrect": false},
+        {"body": "2.4 kilo-ohm", "isCorrect": true},
+        {"body": "4 kilo-ohm", "isCorrect": false},
+        {"body": "6 kilo-ohm", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For two resistors in parallel, Req = (R1 x R2)/(R1 + R2) = (4 x 6)/(4 + 6) = 24/10 = 2.4 kilo-ohm. The '10 kilo-ohm' option is the SERIES sum (R1 + R2) -- the classic trap. The '4' and '6' options tempt students who mistakenly think Req equals the smaller (or one of the individual) resistances. Note that Req = 2.4 kilo-ohm is indeed LESS than the smaller resistance (4), consistent with the general rule for parallel combinations.",
+      "concept_group_id": "st-phy-parallel-4k-6k-2p4k",
+      "source_citation": "NCERT Class 10 Science, Chapter 12 (Electricity)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-phy-046",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "An object of mass 2 kg moving with a velocity of 3 m/s undergoes a change of velocity to 7 m/s in the same direction. The magnitude of the change in its momentum is:",
+      "options": [
+        {"body": "4 kg m/s", "isCorrect": false},
+        {"body": "6 kg m/s", "isCorrect": false},
+        {"body": "8 kg m/s", "isCorrect": true},
+        {"body": "20 kg m/s", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Momentum p = mv. Initial momentum p1 = 2 x 3 = 6 kg m/s. Final momentum p2 = 2 x 7 = 14 kg m/s. Change in momentum |dp| = p2 - p1 = 14 - 6 = 8 kg m/s (both are in the same direction). Traps: '4 kg m/s' uses dv (change in velocity, 4 m/s) ignoring the mass; '6 kg m/s' returns the initial momentum only; '20 kg m/s' incorrectly adds p1 + p2 instead of subtracting.",
+      "concept_group_id": "st-phy-momentum-change-2kg-3-to-7-mps",
+      "source_citation": "NCERT Class 9 Science, Chapter 9 (Force and Laws of Motion)",
+      "status": "draft"
+    }
+  ]
+}

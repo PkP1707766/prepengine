@@ -1,0 +1,673 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Schemes & Indices",
+    "total_questions": 20,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "First Schemes & Indices batch (target 67 total). Covers global indices/reports (Global Terrorism Index, World Happiness Report, Corruption Perceptions Index, Asia Power Index) and Union Budget 2026-27 / Export Promotion Mission.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), Points to Remember pp.7-10. Secondary: web search, each fact independently cross-verified."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sch1-001",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Global Terrorism Index 2026 (21 March 2026, Institute for Economics & Peace) ranked India 13th among 163 countries. For the first time in the index's history, which country was ranked as the MOST terrorism-affected in the world?",
+      "options": [
+        {
+          "body": "Pakistan",
+          "isCorrect": true
+        },
+        {
+          "body": "Afghanistan",
+          "isCorrect": false
+        },
+        {
+          "body": "Burkina Faso",
+          "isCorrect": false
+        },
+        {
+          "body": "Syria",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pakistan was ranked the world's most terrorism-affected country for the first time in the index's history, recording 1,139 terrorism deaths and 1,045 incidents in 2025 -- its highest toll since 2013. India, by contrast, saw a 43% reduction in terrorist attacks.",
+      "concept_group_id": "ca-sch1-gti-2026-pakistan-first",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.7; cross-verified: ClearIAS / Organiser, 21-22 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-002",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Per the Global Terrorism Index 2026, which region alone accounted for more than half of all global terrorism fatalities, making it the world's most terrorism-affected region?",
+      "options": [
+        {
+          "body": "the Sahel region of Africa",
+          "isCorrect": true
+        },
+        {
+          "body": "the wider Middle East region",
+          "isCorrect": false
+        },
+        {
+          "body": "the South Asia region",
+          "isCorrect": false
+        },
+        {
+          "body": "the Southeast Asia region",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Sahel region alone accounted for over half of global terrorism fatalities in 2025, even as global deaths from terrorism declined 28% overall (to 5,582, the lowest since 2007).",
+      "concept_group_id": "ca-sch1-gti-2026-sahel-region",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.7; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-003",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the World Happiness Report 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Finland was ranked the world's happiest country for the ninth consecutive year.",
+          "Statement 2: India's rank of 116th in 2026 represents a decline from its rank in the previous edition of the report."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Statement 1 is correct. Statement 2 is incorrect: India actually IMPROVED, climbing from 118th (previous edition) to 116th in 2026 -- a two-place gain, not a decline.",
+      "concept_group_id": "ca-sch1-whr-2026-india-improvement",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.7; cross-verified: Manorama Yearbook / StudyIQ, 21-25 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-004",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the World Happiness Report 2026's South Asia rankings, India (116th) ranked behind which two neighbours?",
+      "options": [
+        {
+          "body": "Pakistan (104th) and Sri Lanka (99th)",
+          "isCorrect": true
+        },
+        {
+          "body": "Bangladesh (108th) and Nepal (110th)",
+          "isCorrect": false
+        },
+        {
+          "body": "Pakistan (104th) and Bangladesh (108th)",
+          "isCorrect": false
+        },
+        {
+          "body": "Sri Lanka (99th) and Afghanistan (147th)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India (116th) ranked behind both Pakistan (104th) and Sri Lanka (99th), but ahead of Bangladesh (127th) and Afghanistan (147th) -- a counter-intuitive result worth noting given how the Global Peace Index and GTI rank these same countries very differently.",
+      "concept_group_id": "ca-sch1-whr-2026-south-asia-order",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.7; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-005",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Transparency International's Corruption Perceptions Index (CPI) 2025, released 11 February 2026, ranked India 91st among 182 countries -- an improvement from its 2024 rank of:",
+      "options": [
+        {
+          "body": "96th",
+          "isCorrect": true
+        },
+        {
+          "body": "85th",
+          "isCorrect": false
+        },
+        {
+          "body": "101st",
+          "isCorrect": false
+        },
+        {
+          "body": "93rd",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India improved from 96th (2024) to 91st (2025), with a score of 39/100 -- still below the global average score of 42.",
+      "concept_group_id": "ca-sch1-cpi-2025-improvement",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.7; cross-verified: Newsgram / Catholic Connect, 11 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-006",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Transparency International, publisher of the Corruption Perceptions Index, is headquartered in:",
+      "options": [
+        {
+          "body": "Geneva, Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "Berlin, Germany",
+          "isCorrect": true
+        },
+        {
+          "body": "Brussels, Belgium",
+          "isCorrect": false
+        },
+        {
+          "body": "The Hague, Netherlands",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Transparency International is headquartered in Berlin, Germany.",
+      "concept_group_id": "ca-sch1-transparency-intl-berlin",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.7; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-007",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Lowy Institute's Asia Power Index 2025 (released late November 2025) ranked India 3rd overall among 27 countries/territories, officially crossing into 'major power' status for the first time by crossing which score threshold (out of 100)?",
+      "options": [
+        {
+          "body": "30 points",
+          "isCorrect": false
+        },
+        {
+          "body": "40 points",
+          "isCorrect": true
+        },
+        {
+          "body": "50 points",
+          "isCorrect": false
+        },
+        {
+          "body": "35 points",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India crossed the 40-point threshold for the first time (scoring 40.0/100), entering 'major power' category status, ranking behind only the USA and China, and ahead of Japan and Russia (4th and 5th).",
+      "concept_group_id": "ca-sch1-api-2025-40point-threshold",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: Republic World / AffairsCloud, 28 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-008",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the Asia Power Index 2025, India improved its economic capability rank to 3rd, overtaking which country?",
+      "options": [
+        {
+          "body": "China",
+          "isCorrect": false
+        },
+        {
+          "body": "Japan",
+          "isCorrect": true
+        },
+        {
+          "body": "South Korea",
+          "isCorrect": false
+        },
+        {
+          "body": "Russia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India overtook Japan to rise to 3rd place specifically on the economic-capability measure (a sub-index within the broader Asia Power Index), while overall India ranks 3rd behind the USA and China, with Japan and Russia at 4th and 5th.",
+      "concept_group_id": "ca-sch1-api-2025-overtook-japan",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: Indian Masterminds, Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-009",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Union Budget 2026-27, presented by Finance Minister Nirmala Sitharaman on 1 February 2026, pegged the fiscal deficit for FY27 at 4.3% of GDP -- a reduction from the FY26 figure of:",
+      "options": [
+        {
+          "body": "4.8%",
+          "isCorrect": false
+        },
+        {
+          "body": "4.4%",
+          "isCorrect": true
+        },
+        {
+          "body": "4.1%",
+          "isCorrect": false
+        },
+        {
+          "body": "5.0%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The fiscal deficit target was reduced from 4.4% (FY26) to 4.3% (FY27), part of a continued fiscal consolidation path, with the debt-to-GDP ratio projected to fall from 56.1% to 55.6%.",
+      "concept_group_id": "ca-sch1-budget2627-fiscal-deficit",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: Business Standard / ETV Bharat, 1 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-010",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Union Budget 2026-27 announced 7 new high-speed rail corridors with a combined estimated length of nearly:",
+      "options": [
+        {
+          "body": "2,500 km",
+          "isCorrect": false
+        },
+        {
+          "body": "4,000 km",
+          "isCorrect": true
+        },
+        {
+          "body": "6,000 km",
+          "isCorrect": false
+        },
+        {
+          "body": "3,000 km",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 7 announced high-speed rail corridors span a combined length of nearly 4,000 km, alongside an estimated effective capital expenditure of ₹17,14,523 crore for 2026-27.",
+      "concept_group_id": "ca-sch1-budget2627-7-rail-corridors",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: PIB budget highlights, 1 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-011",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Export Promotion Mission (EPM), approved by the Union Cabinet with an outlay of ₹25,060 crore (FY26-31), launched its first two interventions -- under the 'Niryat Protsahan' sub-scheme -- on 2 January 2026, targeting which category of enterprises?",
+      "options": [
+        {
+          "body": "large-scale manufacturing exporters only",
+          "isCorrect": false
+        },
+        {
+          "body": "IT and software services exporters exclusively",
+          "isCorrect": false
+        },
+        {
+          "body": "Micro, Small and Medium Enterprises (MSMEs)",
+          "isCorrect": true
+        },
+        {
+          "body": "agricultural commodity exporters exclusively",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The initial interventions targeted MSMEs specifically, improving access to affordable trade finance (via interest subvention, export factoring, collateral guarantees) -- not large manufacturers, IT services, or agriculture exclusively, though the broader Mission does eventually cover multiple sectors.",
+      "concept_group_id": "ca-sch1-epm-msme-target",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: PMO India / IBEF, 2 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-012",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Export Promotion Mission's January 2026 rollout, what base rate of interest subvention was agreed for MSME exporters, with additional incentives for underrepresented/emerging markets?",
+      "options": [
+        {
+          "body": "1.5%",
+          "isCorrect": false
+        },
+        {
+          "body": "3.5%",
+          "isCorrect": false
+        },
+        {
+          "body": "2.75%",
+          "isCorrect": true
+        },
+        {
+          "body": "4%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A base rate of 2.75% interest subvention was agreed, with further incentives layered on for exports to underrepresented or emerging markets.",
+      "concept_group_id": "ca-sch1-epm-interest-subvention",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: newsonair.gov.in, 2 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-013",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Index/Report, 2025-26 edition) with List-II (India's rank) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Global Terrorism Index 2026",
+          "b. World Happiness Report 2026",
+          "c. Corruption Perceptions Index 2025",
+          "d. Asia Power Index 2025"
+        ],
+        "list_2": [
+          "1. 13th",
+          "2. 91st",
+          "3. 116th",
+          "4. 3rd"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-3, c-4, d-2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India ranked 13th in the Global Terrorism Index 2026 (out of 163), 116th in the World Happiness Report 2026 (out of 147), 91st in the Corruption Perceptions Index 2025 (out of 182), and 3rd in the Asia Power Index 2025 (out of 27) -- four indices, four very different-looking rank numbers, easy to swap.",
+      "concept_group_id": "ca-sch1-match-indices-india-rank",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR pp.7-8; cross-verified against each index's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-014",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Global Innovation Index (GII) 2025 rank, per the magazine's Points to Remember section, was:",
+      "options": [
+        {
+          "body": "48th",
+          "isCorrect": false
+        },
+        {
+          "body": "28th",
+          "isCorrect": false
+        },
+        {
+          "body": "38th",
+          "isCorrect": true
+        },
+        {
+          "body": "58th",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India ranked 38th in the Global Innovation Index (GII) 2025 -- part of a broader run of index-ranking questions common in BPSC-style Schemes & Indices sets, where India's various global rankings are frequently tested against each other.",
+      "concept_group_id": "ca-sch1-gii-2025-rank",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-015",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Numbeo Crime Index by City 2026 (20 January 2026) ranked which city as the world's safest?",
+      "options": [
+        {
+          "body": "Singapore",
+          "isCorrect": false
+        },
+        {
+          "body": "Zurich",
+          "isCorrect": false
+        },
+        {
+          "body": "Abu Dhabi",
+          "isCorrect": true
+        },
+        {
+          "body": "Tokyo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Abu Dhabi was ranked the world's safest city in the Numbeo Crime Index by City 2026.",
+      "concept_group_id": "ca-sch1-numbeo-abudhabi-safest",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-016",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India ranked 6th in the Asia Manufacturing Index (AMI) 2026. Which country topped the index?",
+      "options": [
+        {
+          "body": "Japan",
+          "isCorrect": false
+        },
+        {
+          "body": "South Korea",
+          "isCorrect": false
+        },
+        {
+          "body": "Vietnam",
+          "isCorrect": false
+        },
+        {
+          "body": "China",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "China topped the Asia Manufacturing Index 2026, with India placed 6th.",
+      "concept_group_id": "ca-sch1-ami-2026-china-top",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-017",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India ranked 23rd in the Climate Change Performance Index (CCPI) 2026, released in November 2025. Which of the following bodies is primarily responsible for publishing the CCPI?",
+      "options": [
+        {
+          "body": "the UN Environment Programme (UNEP) alone",
+          "isCorrect": false
+        },
+        {
+          "body": "the World Meteorological Organization",
+          "isCorrect": false
+        },
+        {
+          "body": "the Institute for Economics & Peace (IEP)",
+          "isCorrect": false
+        },
+        {
+          "body": "Germanwatch, NewClimate Institute and the Climate Action Network",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The CCPI is jointly published by Germanwatch, the NewClimate Institute and the Climate Action Network -- not by UNEP, WMO or the IEP (which publishes the Global Peace Index and Global Terrorism Index instead).",
+      "concept_group_id": "ca-sch1-ccpi-2026-publishers",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-018",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The QS World University Rankings by Subject, whose 16th annual edition was released covering 2025-26, is published by an organisation headquartered in:",
+      "options": [
+        {
+          "body": "New York, USA",
+          "isCorrect": false
+        },
+        {
+          "body": "Geneva, Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "Paris, France",
+          "isCorrect": false
+        },
+        {
+          "body": "London, United Kingdom",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "QS (Quacquarelli Symonds) is headquartered in London, United Kingdom.",
+      "concept_group_id": "ca-sch1-qs-rankings-london",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-019",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Union Cabinet approved equity support of ₹5,000 crore (21 January 2026) for which financial institution, to boost credit access for small industries?",
+      "options": [
+        {
+          "body": "NABARD (rural credit)",
+          "isCorrect": false
+        },
+        {
+          "body": "the National Small Industries Corp.",
+          "isCorrect": false
+        },
+        {
+          "body": "Bank of Baroda",
+          "isCorrect": false
+        },
+        {
+          "body": "SIDBI (Small Industries Dev. Bank)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Cabinet approved ₹5,000 crore equity support for SIDBI (Small Industries Development Bank of India), on the same day (21 January 2026) that Lucknow became the first city in Uttar Pradesh to achieve 'Zero Fresh Waste Dump City' status.",
+      "concept_group_id": "ca-sch1-sidbi-equity-support",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch1-020",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The financial outlay approved for conducting Census 2027 in India (December 2025) was approximately:",
+      "options": [
+        {
+          "body": "₹8,754 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹15,200 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹9,900 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "₹11,718.24 crore",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "₹11,718.24 crore was approved for Census 2027, to be conducted in two phases -- India's first fully digital census.",
+      "concept_group_id": "ca-sch1-census-2027-outlay",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

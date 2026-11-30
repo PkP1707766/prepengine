@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "batch": "Economy Batch 05 -- Agriculture Economy, Fiscal Policy & Public Finance",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 18,
+    "target_cells": {
+      "Economy_Agriculture Economy_easy_mcq": 2,
+      "Economy_Agriculture Economy_medium_mcq": 3,
+      "Economy_Agriculture Economy_hard_mcq": 5,
+      "Economy_Agriculture Economy_hard_match_the_following": 3,
+      "Economy_Fiscal Policy & Public Finance_medium_mcq": 2,
+      "Economy_Fiscal Policy & Public Finance_hard_statement_based": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "eco-agri-011's revolution-matching deliberately uses only the four SAFEST, most universally-agreed colour-revolution associations (Green/White/Blue/Yellow) -- web research found genuine cross-source disagreement on Pink Revolution (meat processing vs onion production) and some ambiguity on Red/Golden, so those were excluded rather than risking a contested 'correct' answer; this also avoids replicating the real PYQ's exact Grey/Pink/Silver/Red combination.",
+      "No currency-risk figures: MSP/FCI/CACP questions test institutional roles and definitions only, never a specific current MSP rupee value or current procurement volume.",
+      "Web-verified before drafting: Operation Flood's 1970 launch and Kurien's role, all four land reform components' distinct objectives and relative implementation success, FCI/CACP/APMC/NABARD's distinct roles in the agri-marketing chain, fiscal/revenue/primary deficit formulas, FRBM Act 2003's N.K. Singh Committee (2016) review.",
+      "No overlap with Bihar-Specific's Economy content (which covers Bihar's own APMC repeal 2006, Bihar's landholding pattern, JEEViKA) -- this batch is exclusively national-level institutions, land reform history, and deficit/budget concepts."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, question_data, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "eco-agri-001",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 'Minimum Support Price' (MSP) is best described as:",
+      "options": [
+        {
+          "body": "A price fixed only for crops that are exported outside India",
+          "isCorrect": false
+        },
+        {
+          "body": "The maximum price a farmer is legally permitted to charge for any crop",
+          "isCorrect": false
+        },
+        {
+          "body": "A guaranteed floor price at which the government commits to buy specified crops",
+          "isCorrect": true
+        },
+        {
+          "body": "The average market price of a crop over the preceding ten years",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "MSP is a floor/guaranteed price announced by the government (based on CACP recommendations) for select crops, ensuring farmers do not have to sell below this level even if open-market prices fall lower -- it is a minimum guarantee, not a maximum ceiling, is unrelated to export-only crops, and is not a simple historical price average.",
+      "concept_group_id": "eco-agri-msp-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-002",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "'Contract Farming' refers to an arrangement in which:",
+      "options": [
+        {
+          "body": "A farmer permanently transfers ownership of their land to an agribusiness company",
+          "isCorrect": false
+        },
+        {
+          "body": "A farmer agrees in advance with a buyer to supply a specified crop, quantity, quality, and price by a set date",
+          "isCorrect": true
+        },
+        {
+          "body": "Several neighbouring farmers pool their land into a single jointly-owned cooperative farm",
+          "isCorrect": false
+        },
+        {
+          "body": "The government directly leases private farmland from farmers to cultivate crops itself",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Contract farming is a pre-agreed arrangement between a farmer and a buyer (often an agribusiness or processing company) fixing the crop, quantity, quality standards, price, and delivery timeline in advance -- typically with the buyer also providing inputs, credit, or technical support -- giving the farmer income certainty and the buyer assured supply. It involves no government leasing of land, no permanent transfer of land ownership (the farmer continues to own and cultivate the land), and is distinct from a cooperative farm's pooled-land model.",
+      "concept_group_id": "eco-agri-contract-farming-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-003",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Food Corporation of India (FCI) performs which of the following core functions?",
+      "options": [
+        {
+          "body": "Providing refinance and credit facilities to rural cooperative banks",
+          "isCorrect": false
+        },
+        {
+          "body": "Setting the Minimum Support Price for all major crops each season",
+          "isCorrect": false
+        },
+        {
+          "body": "Procuring foodgrains at MSP, holding buffer stocks, and supplying grain for the PDS",
+          "isCorrect": true
+        },
+        {
+          "body": "Regulating agricultural commodity markets (mandis) at the state level",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "FCI's mandate covers procurement of foodgrains (at MSP), maintaining buffer/strategic stocks for price stability and food security, and channelling grain into the PDS/National Food Security Act framework. Setting MSP is instead the CACP's role (FCI only implements procurement AT that price); regulating mandis is a state-level APMC function; and rural credit refinancing is NABARD's role -- each a distinct institution FCI is commonly confused with.",
+      "concept_group_id": "eco-agri-fci-core-functions",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-004",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Agricultural Produce Market Committees (APMCs) were originally established to:",
+      "options": [
+        {
+          "body": "Provide crop insurance cover to farmers against natural calamities",
+          "isCorrect": false
+        },
+        {
+          "body": "Directly cultivate government-owned farmland using hired agricultural labour",
+          "isCorrect": false
+        },
+        {
+          "body": "Fix the international export price of India's major agricultural commodities",
+          "isCorrect": false
+        },
+        {
+          "body": "Regulate produce sales through licensed markets (mandis), protecting farmers from exploitation",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "APMCs, set up under state-level Agricultural Produce Marketing legislation, aimed to ensure farmers could sell through regulated, licensed markets with transparent auctions and grading -- protecting them from exploitative middlemen practices that existed in unregulated private trade. They do not themselves cultivate land, do not set international export prices (a separate trade-policy function), and are not a crop-insurance mechanism (that function belongs to schemes like the Pradhan Mantri Fasal Bima Yojana).",
+      "concept_group_id": "eco-agri-apmc-original-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-005",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Commission for Agricultural Costs and Prices (CACP) is the body responsible for:",
+      "options": [
+        {
+          "body": "Conducting the decennial agricultural census across all Indian states",
+          "isCorrect": false
+        },
+        {
+          "body": "Recommending Minimum Support Prices for major agricultural commodities to the government",
+          "isCorrect": true
+        },
+        {
+          "body": "Physically procuring and storing foodgrains on the government's behalf",
+          "isCorrect": false
+        },
+        {
+          "body": "Sanctioning long-term institutional credit to farmers for irrigation projects",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "CACP is an attached office of the Ministry of Agriculture that recommends MSPs for major crops each Kharif and Rabi season, based on production costs, demand-supply balance, and inter-crop price parity, among other factors -- the actual procurement/storage is instead FCI's job, long-term irrigation credit is a NABARD-linked function, and the agricultural census is a separate statistical exercise unrelated to CACP's price-recommendation mandate.",
+      "concept_group_id": "eco-agri-cacp-msp-recommendation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-006",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 'Evergreen Revolution', a concept popularised by Dr. M.S. Swaminathan around 1990 as a corrective response to the Green Revolution's ecological drawbacks, calls for:",
+      "options": [
+        {
+          "body": "Continuous improvement in agricultural productivity achieved without causing long-term ecological harm",
+          "isCorrect": true
+        },
+        {
+          "body": "A one-time, permanent doubling of foodgrain output achieved through a single technological breakthrough",
+          "isCorrect": false
+        },
+        {
+          "body": "Replacing all chemical fertiliser-based farming with a complete, nationwide ban on synthetic inputs",
+          "isCorrect": false
+        },
+        {
+          "body": "Converting all of India's cultivable land exclusively to organic export-oriented cash crops",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Swaminathan's Evergreen Revolution -- distinct from, and a deliberate ecological corrective to, the original Green Revolution he had earlier helped pioneer -- calls for 'productivity in perpetuity without ecological harm', blending organic/eco-agriculture practices with continued productivity gains, rather than a one-time output jump, a blanket ban on all synthetic inputs, or a wholesale shift to export cash crops (none of which captures the concept's actual balance-oriented, sustained-productivity framing).",
+      "concept_group_id": "eco-agri-evergreen-revolution-swaminathan",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-007",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among independent India's land reform measures, 'Land Ceiling' legislation specifically aimed to:",
+      "options": [
+        {
+          "body": "Merge scattered, fragmented landholdings of a farmer into a single consolidated plot",
+          "isCorrect": false
+        },
+        {
+          "body": "Fix a legal lower limit below which a farm holding could not be subdivided upon inheritance",
+          "isCorrect": false
+        },
+        {
+          "body": "Guarantee tenant cultivators a fixed maximum rent payable to landowners",
+          "isCorrect": false
+        },
+        {
+          "body": "Fix a legal maximum landholding per family, redistributing the surplus to the landless",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Land Ceiling laws capped the maximum land an individual or family could legally own, with land held above this ceiling declared 'surplus' and made available for redistribution to landless and marginal farmers -- aiming to prevent large landowners from becoming a new class of quasi-zamindars. A minimum-holding-size floor is not what ceiling laws do; capping tenancy rent is instead 'Tenancy Reform's specific objective; and merging fragmented plots is the separate 'Consolidation of Holdings' measure -- India's four land reform components are frequently tested against one another this way.",
+      "concept_group_id": "eco-agri-land-ceiling-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-008",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Tenancy Reform', one of the four major components of India's post-independence land reforms, specifically aimed to:",
+      "options": [
+        {
+          "body": "Reorganise scattered plots belonging to one farmer into a single consolidated holding",
+          "isCorrect": false
+        },
+        {
+          "body": "Fix an upper limit on the total landholding size permissible for any single family",
+          "isCorrect": false
+        },
+        {
+          "body": "Provide tenant cultivators with secure tenure and cap the rent they could be charged by landowners",
+          "isCorrect": true
+        },
+        {
+          "body": "Abolish all intermediary rent-collecting Zamindars and connect cultivators directly to the government",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tenancy Reform aimed to secure cultivating tenants against arbitrary eviction and cap the rent landowners could charge (typically fixed within a 25-33% band of produce), giving tenants a fairer and more stable position. Abolishing Zamindars describes the separate 'Abolition of Intermediaries' component; capping total landholding size describes 'Land Ceiling'; and reorganising fragmented plots describes 'Consolidation of Holdings' -- again, each of the four land reform components has a distinct, specific objective that examiners frequently test by deliberately swapping them.",
+      "concept_group_id": "eco-agri-tenancy-reform-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-009",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among India's four major land reform measures implemented after independence, which was widely regarded as the most successfully implemented, bringing an estimated 2 crore tenants into direct contact with the state?",
+      "options": [
+        {
+          "body": "Consolidation of Holdings",
+          "isCorrect": false
+        },
+        {
+          "body": "Tenancy Reform",
+          "isCorrect": false
+        },
+        {
+          "body": "Zamindari Abolition",
+          "isCorrect": true
+        },
+        {
+          "body": "Land Ceiling",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Zamindari Abolition is widely considered the most comprehensively and successfully implemented of the four land reform components, having removed rent-collecting intermediaries across most states relatively quickly after independence and brought roughly 2 crore erstwhile tenants into a direct relationship with the government as land-record holders. Tenancy Reform, Land Ceiling, and Consolidation of Holdings all saw far more uneven, delayed, and partial implementation across different states, with success concentrated in only a few (such as Kerala, West Bengal, and Punjab/Haryana respectively for different measures).",
+      "concept_group_id": "eco-agri-zamindari-abolition-most-successful",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-010",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Consolidation of Holdings', a land reform measure that saw particular success in Punjab and Haryana, refers to:",
+      "options": [
+        {
+          "body": "Consolidating multiple small agricultural loans into a single larger bank loan",
+          "isCorrect": false
+        },
+        {
+          "body": "Merging several small villages into one larger administrative revenue unit",
+          "isCorrect": false
+        },
+        {
+          "body": "Combining several small farmers' separate landholdings into one jointly-owned cooperative farm",
+          "isCorrect": false
+        },
+        {
+          "body": "Reorganising a farmer's scattered, fragmented plots of land into a single compact holding",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Consolidation of Holdings addresses the inefficiency of fragmented landholding (where a single farmer's land is scattered across many small, non-contiguous plots, often due to inheritance-based subdivision) by reorganising it into one compact block, improving efficiency of cultivation and irrigation -- it does NOT involve merging OWNERSHIP across different farmers into a joint/cooperative farm, does not concern village administrative boundaries, and has nothing to do with loan consolidation, a banking (not land) concept.",
+      "concept_group_id": "eco-agri-consolidation-of-holdings-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-agri-011",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the agricultural 'Revolution' in List-I with the produce/sector it is associated with in List-II.",
+      "options": [
+        {
+          "body": "a-2, b-3, c-1, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-4, c-1, d-3",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-4, c-2, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Green Revolution (a) is associated with foodgrains -- wheat and rice (matches 2). White Revolution (b) is associated with milk, through Operation Flood (matches 4). Blue Revolution (c) is associated with fish and aquaculture (matches 1). Yellow Revolution (d) is associated with oilseeds (matches 3) -- so a-2, b-4, c-1, d-3 is correct. These four are among the most well-established and consistently-cited colour-coded agricultural revolutions.",
+      "concept_group_id": "eco-agri-revolutions-match-green-white-blue-yellow",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Green Revolution",
+          "b. White Revolution",
+          "c. Blue Revolution",
+          "d. Yellow Revolution"
+        ],
+        "list_2": [
+          "1. Fish/Aquaculture",
+          "2. Foodgrains (wheat/rice)",
+          "3. Oilseeds",
+          "4. Milk (Operation Flood)"
+        ]
+      }
+    },
+    {
+      "batch_ref": "eco-agri-012",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the land reform measure in List-I with its specific objective in List-II.",
+      "options": [
+        {
+          "body": "a-3, b-1, c-4, d-2",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Zamindari Abolition (a) aimed to remove rent-collecting intermediaries and connect cultivators directly to the state (matches 3). Tenancy Reform (b) aimed to secure tenant cultivators' tenure and cap rents (matches 1). Land Ceiling (c) aimed to fix a maximum limit on landholding size, redistributing the surplus (matches 4). Consolidation of Holdings (d) aimed to reorganise a farmer's scattered plots into one compact block (matches 2) -- so a-3, b-1, c-4, d-2 is correct.",
+      "concept_group_id": "eco-agri-land-reforms-match-objectives",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Zamindari Abolition",
+          "b. Tenancy Reform",
+          "c. Land Ceiling",
+          "d. Consolidation of Holdings"
+        ],
+        "list_2": [
+          "1. Securing tenant tenure and capping rent",
+          "2. Reorganising scattered plots into one block",
+          "3. Removing rent-collecting intermediaries",
+          "4. Fixing a maximum landholding limit"
+        ]
+      }
+    },
+    {
+      "batch_ref": "eco-agri-013",
+      "subject": "Economy",
+      "topic": "Agriculture Economy",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the agricultural institution in List-I with its core function in List-II.",
+      "options": [
+        {
+          "body": "a-4, b-1, c-3, d-2",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-4, c-2, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-3, c-1, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "FCI (a) procures foodgrains and supplies them for the PDS (matches 4). NABARD (b) is the apex institution for agricultural and rural credit refinance (matches 1). APMC (c) regulates the sale of produce through licensed local markets/mandis (matches 3). CACP (d) recommends the Minimum Support Price for major crops (matches 2) -- so a-4, b-1, c-3, d-2 is correct. These four institutions are frequently confused with one another since they all touch different stages of the same agricultural marketing/support chain.",
+      "concept_group_id": "eco-agri-agri-institutions-match-functions",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Food Corporation of India (FCI)",
+          "b. NABARD",
+          "c. APMC",
+          "d. CACP"
+        ],
+        "list_2": [
+          "1. Apex rural/agricultural credit refinance",
+          "2. Recommending Minimum Support Price",
+          "3. Regulating sale of produce via licensed mandis",
+          "4. Procuring and supplying foodgrain for the PDS"
+        ]
+      }
+    },
+    {
+      "batch_ref": "eco-fisc-001",
+      "subject": "Economy",
+      "topic": "Fiscal Policy & Public Finance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Fiscal Deficit' of the government is calculated as:",
+      "options": [
+        {
+          "body": "Total expenditure minus revenue receipts and non-debt capital receipts",
+          "isCorrect": true
+        },
+        {
+          "body": "Total expenditure minus total tax revenue collected only",
+          "isCorrect": false
+        },
+        {
+          "body": "Total revenue expenditure minus total revenue receipts only",
+          "isCorrect": false
+        },
+        {
+          "body": "Total borrowings minus total interest payments made during the year",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Fiscal Deficit = Total Expenditure - (Revenue Receipts + Non-debt Capital Receipts), representing the total amount the government must borrow to bridge the gap between its spending and its own (non-borrowed) income -- it is the broadest and most-cited deficit measure. Revenue expenditure minus revenue receipts alone describes the narrower 'Revenue Deficit'; subtracting only tax revenue ignores non-tax and capital receipts entirely; and the last option describes no standard fiscal indicator at all.",
+      "concept_group_id": "eco-fisc-fiscal-deficit-formula",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-fisc-002",
+      "subject": "Economy",
+      "topic": "Fiscal Policy & Public Finance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Revenue Deficit' of the government occurs when:",
+      "options": [
+        {
+          "body": "Total capital expenditure exceeds total capital receipts",
+          "isCorrect": false
+        },
+        {
+          "body": "Total expenditure of any kind exceeds total tax revenue collected",
+          "isCorrect": false
+        },
+        {
+          "body": "The government's total borrowing exceeds its total revenue expenditure",
+          "isCorrect": false
+        },
+        {
+          "body": "Total revenue expenditure exceeds total revenue receipts",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Revenue Deficit = Revenue Expenditure - Revenue Receipts, arising when the government's day-to-day running income (mainly taxes and non-tax receipts) falls short of its day-to-day running expenses (salaries, interest, subsidies) -- signalling that even routine, non-asset-creating spending is being funded partly through borrowing. It specifically concerns the REVENUE account, not the capital account (the first distractor describes an unrelated capital-side comparison), and is a narrower concept than either total-expenditure-vs-tax-revenue or a borrowing-vs-expenditure comparison, neither of which is how Revenue Deficit is actually defined.",
+      "concept_group_id": "eco-fisc-revenue-deficit-formula",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-fisc-003",
+      "subject": "Economy",
+      "topic": "Fiscal Policy & Public Finance",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the 'Primary Deficit': 1. It is calculated as the Fiscal Deficit minus interest payments on past government borrowings. 2. It indicates the government's current borrowing requirement, excluding the burden of past debt already incurred. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Primary Deficit = Fiscal Deficit - Interest Payments, deliberately stripping out the interest burden on debt already accumulated from PAST years' borrowing, to isolate how much of the CURRENT year's fiscal gap arises from present-year decisions alone -- a useful indicator precisely because a country can have a large fiscal deficit dominated by legacy interest costs, while its primary deficit (reflecting only current fiscal choices) might be much smaller or even in surplus.",
+      "concept_group_id": "eco-fisc-primary-deficit-fiscal-minus-interest",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-fisc-004",
+      "subject": "Economy",
+      "topic": "Fiscal Policy & Public Finance",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Fiscal Responsibility and Budget Management (FRBM) Act, 2003: 1. Its objective was to institutionalise fiscal discipline and reduce the government's fiscal deficit over time. 2. A committee headed by N.K. Singh was set up in 2016 to review the Act and recommend a revised fiscal deficit glide path. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The FRBM Act, 2003 (enacted August 2003, in force from July 2004) aimed to bring legal accountability to government finances by mandating a path towards fiscal balance and reduced deficits; in May 2016, an N.K. Singh-headed committee was constituted to review the Act's implementation and recommended a phased fiscal deficit reduction glide path (targeting 3% of GDP, with further gradual reductions thereafter), leading to amendments in how the FRBM targets are operationalised.",
+      "concept_group_id": "eco-fisc-frbm-act-2003-nk-singh-committee",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-fisc-005",
+      "subject": "Economy",
+      "topic": "Fiscal Policy & Public Finance",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about government funds under the Constitution: 1. Withdrawals from the Consolidated Fund of India require prior authorisation by Parliament. 2. The Contingency Fund of India exists specifically to meet unforeseen expenditure, with retrospective parliamentary approval sought afterward. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. All government revenue and borrowings flow into the Consolidated Fund of India (Article 266), and no money can be withdrawn from it without Parliament's prior sanction; the Contingency Fund of India (Article 267), by contrast, exists precisely to let the government meet sudden, unforeseen expenditure immediately, WITHOUT waiting for prior parliamentary approval -- with retrospective approval and replenishment from the Consolidated Fund sought afterward. This is distinct from the Public Account (which holds money like provident funds where the government acts merely as a banker/trustee, not an owner, and needs no parliamentary appropriation to make payments from it).",
+      "concept_group_id": "eco-fisc-consolidated-vs-contingency-fund",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    }
+  ]
+}

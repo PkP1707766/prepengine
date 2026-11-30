@@ -1,0 +1,640 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "National",
+    "total_questions": 30,
+    "window": "13 Sept 2025 - Oct 2026 (this batch: facts dated Feb-May 2026, magazine-sourced + web cross-verified)",
+    "target_cells_note": "Second National batch (32 done in batch 1; target 126 total). Covers governance/judicial-tech items (PAI 2.0, Online Gaming Rules, passive euthanasia follow-up, NITI Aayog school report, One Case One Data/Su Sahayak), the failed 131st Constitutional Amendment Bill, PRAHAAR counter-terrorism policy, state social-media-for-children bans, ASI's Keeladi excavation approval, and Defence Forces Vision 2047 / Gyan Bharatam Manuscript Survey.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), National Affairs pp.27-35. Secondary: web search, each fact independently cross-verified.",
+    "excluded_unverifiable": [
+      "Jan Vishwas (Amendment of Provisions) Act, 2026 and the Union Territories Laws (Amendment) Bill, 2026 -- read in the magazine but no reliable specific enactment/introduction date could be pinned down in-window from the pages available; UT Laws Bill is in any case now moot, since cross-verification revealed it was withdrawn as a consequence of the 131st Amendment Bill's defeat (used instead as the basis of ca-nat2-017 below, a fact that IS independently dated)."
+    ],
+    "flagged_for_extra_review": [
+      "ca-nat2-016: the magazine states the Constitution (131st Amendment) Bill, 2026 proposed increasing Lok Sabha strength 'from 550 to 850.' Independent cross-verification (Drishti IAS, PRS Legislative Research, Wikipedia, Vision IAS -- four independent sources, all agreeing) confirms the correct starting figure is 543 (India's actual current Lok Sabha strength), not 550. Treating this as a magazine transcription/typo error and drafting the question on the verified 543-to-850 figure, per the standing instruction to not trust the magazine's own figures at face value where independently checkable."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-nat2-001",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ministry of Panchayati Raj released the Panchayat Advancement Index (PAI) 2.0 Report for FY 2023-24 on 24 April 2026, to coincide with:",
+      "options": [
+        { "body": "National Rural Development Day", "isCorrect": false },
+        { "body": "the anniversary of the 73rd Constitutional Amendment", "isCorrect": false },
+        { "body": "National Panchayati Raj Day", "isCorrect": true },
+        { "body": "World Local Governance Day", "isCorrect": false }
+      ],
+      "explanation": "The PAI 2.0 report was released on National Panchayati Raj Day (24 April), which itself commemorates the 73rd Constitutional Amendment Act's implementation date -- but the report's release was timed to the Day, not directly to the Amendment's own anniversary.",
+      "concept_group_id": "ca-nat2-pai2-panchayati-raj-day",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.27; cross-verified: PIB, pib.gov.in, 24 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-002",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under PAI 2.0, participation improved sharply over PAI 1.0: 2,59,867 Gram Panchayats (97.30% of the eligible 2,66,999) submitted validated data, compared to PAI 1.0's participation rate of:",
+      "options": [
+        { "body": "60.79%", "isCorrect": false },
+        { "body": "70.79%", "isCorrect": false },
+        { "body": "80.79%", "isCorrect": true },
+        { "body": "90.79%", "isCorrect": false }
+      ],
+      "explanation": "PAI 1.0 had recorded 80.79% participation; PAI 2.0 improved this to 97.30%, covering 27 of 28 States (West Bengal being the sole non-participant) and 6 of 8 Union Territories (Delhi and Chandigarh excluded as they lack Gram Panchayats).",
+      "concept_group_id": "ca-nat2-pai2-participation-rate",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.27; cross-verified: PIB / Vision IAS, 24-30 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-003",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (PAI 2.0 Grade) with List-II (Score Range) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": ["a. A+ (Achiever)", "b. A (Front Runner)", "c. B (Performer)", "d. D (Beginner)"],
+        "list_2": ["1. 90 and above", "2. 75 to below 90", "3. 60 to below 75", "4. Below 40"]
+      },
+      "options": [
+        { "body": "a-2, b-1, c-3, d-4", "isCorrect": false },
+        { "body": "a-1, b-3, c-2, d-4", "isCorrect": false },
+        { "body": "a-1, b-2, c-4, d-3", "isCorrect": false },
+        { "body": "a-1, b-2, c-3, d-4", "isCorrect": true }
+      ],
+      "explanation": "PAI 2.0 classifies Panchayats into five grades: A+/Achiever (90+, zero Panchayats scored this), A/Front Runner (75-90, 3,635 Panchayats), B/Performer (60-75, 1,18,824), C/Aspirant (40-60, 1,23,719) and D/Beginner (below 40, 13,689).",
+      "concept_group_id": "ca-nat2-pai2-grade-match",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.27 (grading table); cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-004",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Promotion and Regulation of Online Gaming Rules, 2026 -- operationalising the Promotion and Regulation of Online Gaming Act, 2025 -- came into force on:",
+      "options": [
+        { "body": "22 April 2026", "isCorrect": false },
+        { "body": "1 June 2026", "isCorrect": false },
+        { "body": "15 May 2026", "isCorrect": false },
+        { "body": "1 May 2026", "isCorrect": true }
+      ],
+      "explanation": "The Rules came into force on 1 May 2026, after MeitY notified them on 22 April 2026 (a genuine but distinct date -- notification, not commencement -- used as a near-miss distractor).",
+      "concept_group_id": "ca-nat2-online-gaming-rules-force-date",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.27; cross-verified: Drishti IAS / Vision IAS, Apr-May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-005",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Online Gaming Rules, 2026 establish a unified, digital-first regulator for the sector, called the:",
+      "options": [
+        { "body": "Digital Gaming Regulatory Authority", "isCorrect": false },
+        { "body": "e-Sports and Gaming Board of India", "isCorrect": false },
+        { "body": "National Gaming Commission", "isCorrect": false },
+        { "body": "Online Gaming Authority of India", "isCorrect": true }
+      ],
+      "explanation": "The Rules establish the 'Online Gaming Authority of India' as a unified, digital-first regulator, with a statutory registration system for notified games, mandatory grievance redressal, and time-bound enforcement.",
+      "concept_group_id": "ca-nat2-online-gaming-authority",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.28; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-006",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In Harish Rana v. Union of India (11 March 2026), the Supreme Court held that withdrawal of which specific form of treatment was permissible, having classified it as 'medical treatment' under the passive-euthanasia framework?",
+      "options": [
+        { "body": "mechanical ventilation support", "isCorrect": false },
+        { "body": "renal dialysis support", "isCorrect": false },
+        { "body": "CANH (nutrition and hydration support)", "isCorrect": true },
+        { "body": "palliative sedation only", "isCorrect": false }
+      ],
+      "explanation": "The Court held that Clinically Assisted Nutrition and Hydration (CANH) constitutes 'medical treatment,' permitting its withdrawal under the Common Cause (2018) passive-euthanasia framework -- the first full judicial implementation of that framework for a real patient, Harish Rana, in a Persistent Vegetative State for over 13 years.",
+      "concept_group_id": "ca-nat2-harish-rana-canh",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.28; cross-verified: Verfassungsblog / IJLLR, 11 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-007",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Harish Rana v. Union of India (2026) passive-euthanasia judgment was delivered by a Supreme Court bench comprising Justice K.V. Viswanathan and:",
+      "options": [
+        { "body": "Justice Surya Kant", "isCorrect": false },
+        { "body": "Justice Sanjiv Khanna", "isCorrect": false },
+        { "body": "Justice B.R. Gavai", "isCorrect": false },
+        { "body": "Justice J.B. Pardiwala", "isCorrect": true }
+      ],
+      "explanation": "The bench comprised Justices J.B. Pardiwala and K.V. Viswanathan. Justice Surya Kant is a genuine, prominent figure in this same period's judicial news (as CJI, he separately announced 'One Case One Data'/'Su Sahayak' and declared Sikkim's paperless judiciary) -- a plausible but incorrect near-miss here.",
+      "concept_group_id": "ca-nat2-harish-rana-bench",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.28; cross-verified: Indian Kanoon / Delhi Law Academy, 11 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-008",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The NITI Aayog report 'School Education System in India: Temporal Analysis and Policy Roadmap for Quality Enhancement' (released May 2026) found that India's Gross Enrolment Ratio (GER) at the higher secondary level stood at:",
+      "options": [
+        { "body": "48.4%", "isCorrect": false },
+        { "body": "68.4%", "isCorrect": false },
+        { "body": "78.4%", "isCorrect": false },
+        { "body": "58.4%", "isCorrect": true }
+      ],
+      "explanation": "The report found the higher secondary GER at 58.4%, indicating a major opportunity to expand participation, even as India recorded near-universal access at the primary stage across its 14.71 lakh schools serving 24.69 crore students.",
+      "concept_group_id": "ca-nat2-niti-school-report-ger",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.29; cross-verified: general web corroboration of the NITI Aayog report, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-009",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Chief Justice of India Surya Kant announced two new digital-justice initiatives on 11 May 2026 -- 'One Case One Data' and an AI-powered chatbot integrated with the Supreme Court website, called:",
+      "options": [
+        { "body": "Nyaya Mitra", "isCorrect": false },
+        { "body": "eCourts Sahayak", "isCorrect": false },
+        { "body": "Adalat AI", "isCorrect": false },
+        { "body": "Su Sahayak", "isCorrect": true }
+      ],
+      "explanation": "'Su Sahayak' is the AI chatbot, developed by the National Informatics Centre in collaboration with the Supreme Court Registry, helping litigants access case status, cause lists, orders and judgments through prompt-based guidance. 'One Case One Data' is the companion initiative integrating judicial data from taluka courts to the Supreme Court.",
+      "concept_group_id": "ca-nat2-su-sahayak-chatbot",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.29; cross-verified: Manorama Yearbook / LawChakra, 11-12 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-010",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the Lok Sabha vote on the Constitution (131st Amendment) Bill, 2026 (17 April 2026), of the 528 members present and voting, how many voted in favour -- and by what margin did the Bill fall short of the 352 votes needed?",
+      "options": [
+        { "body": "308 in favour, short by 44 votes", "isCorrect": false },
+        { "body": "288 in favour, short by 64 votes", "isCorrect": false },
+        { "body": "298 in favour, short by 44 votes", "isCorrect": false },
+        { "body": "298 in favour, short by 54 votes", "isCorrect": true }
+      ],
+      "explanation": "298 members voted in favour and 230 against (298+230=528); the Bill needed a two-thirds special majority of 352 and fell short by exactly 54 votes.",
+      "concept_group_id": "ca-nat2-131st-amendment-vote-margin",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.30; cross-verified: Drishti IAS ('Defeat of the Constitution 131st Amendment Bill, 2026'), 17-18 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-011",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Constitution (131st Amendment) Bill, 2026 proposed increasing the maximum strength of the Lok Sabha from its current 543 to:",
+      "options": [
+        { "body": "750", "isCorrect": false },
+        { "body": "800", "isCorrect": false },
+        { "body": "850", "isCorrect": true },
+        { "body": "900", "isCorrect": false }
+      ],
+      "explanation": "The Bill proposed raising Lok Sabha strength from 543 to 850 (815 from states, 35 from Union Territories), via an amendment to Article 81, alongside restarting delimitation and enabling early implementation of 33% women's reservation.",
+      "concept_group_id": "ca-nat2-131st-amendment-543-to-850",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.30 (figure corrected from magazine's '550' -- see meta.flagged_for_extra_review); cross-verified: Drishti IAS / PRS Legislative Research / Wikipedia, all confirming 543 as the base figure (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-012",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the aftermath of the Constitution (131st Amendment) Bill, 2026's defeat:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The Bill's defeat automatically repealed the existing 33% women's reservation guaranteed under the 106th Constitutional Amendment Act, 2023.",
+          "Statement 2: The Bill's defeat led to the withdrawal of two dependent pieces of legislation -- the Union Territories Laws (Amendment) Bill, 2026 and the Delimitation Bill, 2026."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "1 only", "isCorrect": false },
+        { "body": "2 only", "isCorrect": true },
+        { "body": "Both 1 and 2", "isCorrect": false },
+        { "body": "Neither 1 nor 2", "isCorrect": false }
+      ],
+      "explanation": "Statement 1 is incorrect: the 106th Amendment's 33% women's reservation remains in force (still linked to a future census/delimitation as originally enacted) -- the 131st Amendment Bill sought only to fast-track its implementation, and its defeat leaves the original 2023 provision untouched, not repealed. Statement 2 is correct: the Bill's collapse necessitated withdrawing the dependent Union Territories Laws (Amendment) Bill, 2026 and the Delimitation Bill, 2026, both of which relied on the 131st Amendment passing first.",
+      "concept_group_id": "ca-nat2-131st-amendment-cascading-withdrawal",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.30-31; cross-verified: LiveLaw ('Centre Withdraws Delimitation Bill'), 17-18 Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-013",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ministry of Home Affairs unveiled 'PRAHAAR,' described as India's first comprehensive national counter-terrorism policy and strategy, on:",
+      "options": [
+        { "body": "26 November 2025", "isCorrect": false },
+        { "body": "23 February 2026", "isCorrect": true },
+        { "body": "15 August 2026", "isCorrect": false },
+        { "body": "22 April 2026", "isCorrect": false }
+      ],
+      "explanation": "PRAHAAR was unveiled by the MHA on 23 February 2026, following the government's November 2024 announcement of an intent to frame such a strategy, and in the wake of security concerns including the April 2025 Pahalgam terror attack.",
+      "concept_group_id": "ca-nat2-prahaar-release-date",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.31; cross-verified: PIB / DD News, 23 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-014",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PRAHAAR, India's first national counter-terrorism policy, explicitly states that terrorism should NOT be linked to:",
+      "options": [
+        { "body": "any particular geographic region of India", "isCorrect": false },
+        { "body": "state governments' internal security failures", "isCorrect": false },
+        { "body": "religion, ethnicity, nationality or civilisation", "isCorrect": true },
+        { "body": "cross-border sponsorship networks", "isCorrect": false }
+      ],
+      "explanation": "PRAHAAR clearly states that India does not link terrorism to any specific religion, ethnicity, nationality or civilisation -- even as it separately identifies specific threats like sponsored terrorism from across the border and named groups such as Al-Qaeda and ISIS.",
+      "concept_group_id": "ca-nat2-prahaar-no-religion-link",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.31; cross-verified: IMPRI / Drishti IAS, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-015",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the PRAHAAR counter-terrorism framework's name, the letters 'A' (appearing twice) stand for 'Aggregating internal capacities for a whole-of-government approach' and:",
+      "options": [
+        { "body": "Attenuating the conditions enabling terrorism, including radicalisation", "isCorrect": true },
+        { "body": "Advancing bilateral counter-terror treaties", "isCorrect": false },
+        { "body": "Auditing state-level security lapses", "isCorrect": false },
+        { "body": "Assessing cyber-threat vulnerability annually", "isCorrect": false }
+      ],
+      "explanation": "PRAHAAR expands to: Prevention, Responses, Aggregating (internal capacities), Human rights and rule-of-law based processes, Attenuating (conditions enabling terrorism/radicalisation), Aligning (international efforts), and Recovery and resilience.",
+      "concept_group_id": "ca-nat2-prahaar-acronym-attenuating",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.31; cross-verified: PIB press release full text, pib.gov.in (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-016",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "On 6 March 2026, Karnataka announced (in its Budget speech) a policy intent to ban social media use for children below which age?",
+      "options": [
+        { "body": "13 years", "isCorrect": false },
+        { "body": "14 years", "isCorrect": false },
+        { "body": "16 years", "isCorrect": true },
+        { "body": "18 years", "isCorrect": false }
+      ],
+      "explanation": "Karnataka CM Siddaramaiah announced a ban on social media for children below 16 in the state's 2026-27 Budget speech. Andhra Pradesh, on the same day, separately proposed restricting access for children below 13 within a 90-day timeframe -- a different age threshold, used as a near-miss distractor.",
+      "concept_group_id": "ca-nat2-karnataka-social-media-age16",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.34; cross-verified: The Tribune / TechCrunch, 6 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-017",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Karnataka and Andhra Pradesh's March 2026 announcements on children's social media access made them:",
+      "options": [
+        { "body": "the first two Indian states to announce such restrictions", "isCorrect": true },
+        { "body": "the last two major states to follow a nationwide Central mandate", "isCorrect": false },
+        { "body": "states implementing a Supreme Court-ordered nationwide policy", "isCorrect": false },
+        { "body": "states following an identical, jointly-drafted rule", "isCorrect": false }
+      ],
+      "explanation": "Karnataka and Andhra Pradesh became the first two Indian states to announce restrictions on children's social media use -- there is no Central mandate or Supreme Court order behind these announcements, and their thresholds differ (16 for Karnataka, 13 for Andhra Pradesh), so they are not identical rules.",
+      "concept_group_id": "ca-nat2-karnataka-ap-first-states",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.34; cross-verified: The Tribune ('In a first, Karnataka, Andhra Pradesh ban social media for children'), 6 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-018",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Archaeological Survey of India approved excavations at 8 sites in Tamil Nadu -- including a further phase at Keeladi -- on 13 March 2026, after a request from the Tamil Nadu State Department of Archaeology filed in:",
+      "options": [
+        { "body": "July 2024", "isCorrect": false },
+        { "body": "July 2025", "isCorrect": true },
+        { "body": "January 2026", "isCorrect": false },
+        { "body": "March 2025", "isCorrect": false }
+      ],
+      "explanation": "The TNSDA had sought ASI permission in July 2025 (after the sites were announced in the Tamil Nadu Budget 2025-26), and approval was finally issued on 13 March 2026 -- a delay of several months, timed for the state's January-July excavation season.",
+      "concept_group_id": "ca-nat2-asi-keeladi-tnsda-request",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.35; cross-verified: The News Minute / The Hindu, 13-14 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-019",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 13 March 2026 ASI approval covered the 11th phase of excavations at which Tamil Nadu site, in Sivaganga district -- widely known for evidence of an early urban, literate civilisation predating the commonly-assumed timeline for South Indian urbanisation?",
+      "options": [
+        { "body": "Adichanallur", "isCorrect": false },
+        { "body": "Keeladi", "isCorrect": true },
+        { "body": "Arikamedu", "isCorrect": false },
+        { "body": "Poompuhar", "isCorrect": false }
+      ],
+      "explanation": "The 11th phase of excavations at Keeladi (Sivaganga district) was among the 8 approved sites, alongside clusters in Thoothukudi, Tenkasi, Cuddalore, Villupuram, Coimbatore, Salem and Nagapattinam.",
+      "concept_group_id": "ca-nat2-asi-keeladi-11th-phase",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.35; cross-verified: Deccan Herald, 13 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-020",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Defence Minister Rajnath Singh released 'Defence Forces Vision 2047: A Roadmap for a Future-Ready Indian Military' on 10 March 2026. The document was prepared by:",
+      "options": [
+        { "body": "the Department of Military Affairs", "isCorrect": false },
+        { "body": "Headquarters Integrated Defence Staff (HQ IDS)", "isCorrect": true },
+        { "body": "the National Security Council Secretariat", "isCorrect": false },
+        { "body": "NITI Aayog's Defence Vertical", "isCorrect": false }
+      ],
+      "explanation": "The document was prepared by Headquarters Integrated Defence Staff (HQ IDS) and released by Rajnath Singh in South Block, New Delhi, as a long-term blueprint for transforming the armed forces by India's centenary of independence.",
+      "concept_group_id": "ca-nat2-defence-vision-2047-hqids",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.35; cross-verified: PIB / HQ IDS official statement, 10 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-021",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the phased roadmap in 'Defence Forces Vision 2047':",
+      "question_data": {
+        "statements": [
+          "Statement 1: The 'Era of Transition' phase, running till 2030, focuses on restructuring the military and rapid adoption of indigenous drone and surveillance technologies.",
+          "Statement 2: The 'Era of Excellence' phase (2040-2047) is the middle of the three phases, sandwiched between Transition and Consolidation."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "1 only", "isCorrect": true },
+        { "body": "2 only", "isCorrect": false },
+        { "body": "Both 1 and 2", "isCorrect": false },
+        { "body": "Neither 1 nor 2", "isCorrect": false }
+      ],
+      "explanation": "Statement 1 is correct. Statement 2 is incorrect: the three phases run in order Transition (till 2030) -> Consolidation (2030-2040) -> Excellence (2040-2047) -- Excellence is the FINAL phase, not the middle one.",
+      "concept_group_id": "ca-nat2-defence-vision-2047-phases-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.35; cross-verified: South Asian Voices / Vajiram & Ravi, Mar-May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-022",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ministry of Culture launched the Gyan Bharatam National Manuscript Survey on 16 March 2026. Its principal aim is to create a nationwide, geo-tagged:",
+      "options": [
+        { "body": "Digital Heritage Registry", "isCorrect": false },
+        { "body": "National Archive Locator", "isCorrect": false },
+        { "body": "Manuscript Presence Map", "isCorrect": true },
+        { "body": "Library Consolidation Index", "isCorrect": false }
+      ],
+      "explanation": "The survey aims to identify manuscripts across private homes, temples, monasteries, libraries and institutions, creating a national 'Manuscript Presence Map' to support systematic preservation, digitisation and scholarly access, under the broader Gyan Bharatam Mission announced in the Union Budget 2025-26.",
+      "concept_group_id": "ca-nat2-gyan-bharatam-presence-map",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.35; cross-verified: Ministry of Culture (culture.gov.in) / Vision IAS, 16 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-023",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Policy/Initiative) with List-II (Date of release/launch in 2026) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": ["a. PRAHAAR (Counter-Terrorism Policy)", "b. Defence Forces Vision 2047", "c. Gyan Bharatam Manuscript Survey", "d. ASI approval for Keeladi's 11th phase"],
+        "list_2": ["1. 23 February", "2. 10 March", "3. 13 March", "4. 16 March"]
+      },
+      "options": [
+        { "body": "a-1, b-2, c-4, d-3", "isCorrect": true },
+        { "body": "a-1, b-3, c-2, d-4", "isCorrect": false },
+        { "body": "a-2, b-1, c-4, d-3", "isCorrect": false },
+        { "body": "a-1, b-2, c-3, d-4", "isCorrect": false }
+      ],
+      "explanation": "PRAHAAR was released 23 February 2026; Defence Forces Vision 2047 on 10 March; the ASI's Keeladi approval on 13 March; and the Gyan Bharatam Manuscript Survey on 16 March -- all four fall within a single busy month for national policy announcements.",
+      "concept_group_id": "ca-nat2-match-feb-march-2026-dates",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs pp.31-35; cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-024",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Australia's 'Online Safety Amendment (Social Media Minimum Age) Act, 2024' -- cited by the magazine as the strongest global precedent for Karnataka and Andhra Pradesh's March 2026 announcements -- requires age-restricted platforms to take reasonable steps to prevent children under 16 from creating or retaining accounts, effective from:",
+      "options": [
+        { "body": "1 January 2025", "isCorrect": false },
+        { "body": "10 December 2025", "isCorrect": true },
+        { "body": "6 March 2026", "isCorrect": false },
+        { "body": "1 July 2026", "isCorrect": false }
+      ],
+      "explanation": "Australia's law took effect from 10 December 2025, making it the global precedent that Indian states' 2026 announcements were explicitly compared against, though 6 March 2026 (a near-miss here) is when Karnataka and Andhra Pradesh made their own separate announcements.",
+      "concept_group_id": "ca-nat2-australia-social-media-law-precedent",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.34; cross-verified: general web corroboration of Australia's Online Safety Amendment Act commencement, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-025",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the debate around the Constitution (131st Amendment) Bill, 2026, opposition members primarily objected to delimitation proceeding on the basis of the 2011 Census on the grounds that:",
+      "options": [
+        { "body": "population-based delimitation would disproportionately reduce Southern and North-Eastern states' representation", "isCorrect": true },
+        { "body": "the 2011 Census data had been officially invalidated by the Registrar General", "isCorrect": false },
+        { "body": "it would increase Lok Sabha strength below the level needed for effective governance", "isCorrect": false },
+        { "body": "it violated the basic structure doctrine as laid down in Kesavananda Bharati", "isCorrect": false }
+      ],
+      "explanation": "Opposition members argued that population-based delimitation would disproportionately reduce the representation of Southern and North-Eastern states (which have slowed population growth relative to the north), and separately questioned proceeding on 2011 Census data when the 2026-27 Census was already underway.",
+      "concept_group_id": "ca-nat2-131st-amendment-opposition-grounds",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.30 + web; cross-verified: Ajmal IAS Academy / PW OnlyIAS, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-026",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Per the NITI Aayog School Education report (May 2026), the report draws on multiple data sources spanning UDISE+ 2024-25, PARAKH Rashtriya Sarvekshan 2024, and the National Achievement Survey editions of:",
+      "options": [
+        { "body": "2017 and 2021", "isCorrect": true },
+        { "body": "2019 and 2022", "isCorrect": false },
+        { "body": "2015 and 2020", "isCorrect": false },
+        { "body": "2018 and 2023", "isCorrect": false }
+      ],
+      "explanation": "The report draws on the National Achievement Survey editions of 2017 and 2021, alongside UDISE 2014-15 through UDISE+ 2024-25, the PARAKH Rashtriya Sarvekshan 2024, and the Annual Status of Education Report (ASER) 2024.",
+      "concept_group_id": "ca-nat2-niti-school-report-data-sources",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.29; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-027",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'One Case One Data' digital initiative, announced by CJI Surya Kant on 11 May 2026, seeks to integrate judicial administration across all court levels -- from taluka courts up to:",
+      "options": [
+        { "body": "the respective State High Court", "isCorrect": false },
+        { "body": "the Supreme Court", "isCorrect": true },
+        { "body": "the National Judicial Data Grid only", "isCorrect": false },
+        { "body": "District Legal Services Authorities", "isCorrect": false }
+      ],
+      "explanation": "'One Case One Data' integrates judicial administration from taluka courts to the Supreme Court into a single unified digital system, streamlining case management across every level of the judiciary, not stopping at the High Court level.",
+      "concept_group_id": "ca-nat2-one-case-one-data-scope",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.29; cross-verified: LawChakra, 11 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-028",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Su Sahayak chatbot, launched alongside 'One Case One Data,' was developed by the National Informatics Centre in collaboration with:",
+      "options": [
+        { "body": "the Ministry of Electronics and Information Technology", "isCorrect": false },
+        { "body": "the Supreme Court Registry", "isCorrect": true },
+        { "body": "NALSA (National Legal Services Authority)", "isCorrect": false },
+        { "body": "the Department of Justice", "isCorrect": false }
+      ],
+      "explanation": "Su Sahayak was developed by the National Informatics Centre (NIC) in collaboration with the Supreme Court Registry -- not MeitY, NALSA or the Department of Justice directly, though all are plausible-sounding government bodies in the digital-governance space.",
+      "concept_group_id": "ca-nat2-su-sahayak-developer",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.29; cross-verified: Manorama Yearbook, 12 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-029",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Andhra Pradesh's March 2026 announcement on children's social media access proposed restrictions for children below 13, to be implemented within:",
+      "options": [
+        { "body": "30 days", "isCorrect": false },
+        { "body": "60 days", "isCorrect": false },
+        { "body": "90 days", "isCorrect": true },
+        { "body": "180 days", "isCorrect": false }
+      ],
+      "explanation": "Andhra Pradesh proposed a 90-day implementation timeframe for restricting access for children below 13, while separately considering a 'graded' approach for the 13-16 age group rather than an outright ban.",
+      "concept_group_id": "ca-nat2-andhra-pradesh-90-days",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.34; cross-verified: EducationWorld, 6 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat2-030",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which Union-level body's 2025-26 report recommended age-based access limits and stronger platform responsibility, feeding into the national debate on children's social media access?",
+      "options": [
+        { "body": "the Economic Survey 2025-26", "isCorrect": true },
+        { "body": "the Election Commission of India", "isCorrect": false },
+        { "body": "the Law Commission of India", "isCorrect": false },
+        { "body": "NITI Aayog's Digital India Vertical", "isCorrect": false }
+      ],
+      "explanation": "The Economic Survey 2025-26 recommended age-based access limits and stronger platform responsibility, while an NHRC discussion on 18 March 2026 separately treated the matter as a serious governance issue -- both feeding into the state-level announcements.",
+      "concept_group_id": "ca-nat2-economic-survey-social-media-recommendation",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.34; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

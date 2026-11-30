@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "batch": "Polity Batch 05 -- Fundamental Rights, DPSP & Duties",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 15,
+    "target_cells": {
+      "Polity_Fundamental Rights, DPSP & Duties_easy_mcq": 3,
+      "Polity_Fundamental Rights, DPSP & Duties_medium_mcq": 5,
+      "Polity_Fundamental Rights, DPSP & Duties_medium_statement_based": 5,
+      "Polity_Fundamental Rights, DPSP & Duties_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk found vs. Bihar-Specific Polity & Governance -- Bihar's only reservation/rights-adjacent rows (caste-survey/reservation-dispute) are Bihar's own 2023-2024 factual timeline, not general Article 14-32/DPSP constitutional provisions, so no angle collision.",
+      "This topic's statement_based share (5 of 15) is deliberately heavier than other batches -- its real 70-row PYQ sample showed 2/7 statement_based (28.6%), well above the 15.7% overall rate, so the target_cells derivation weighted it accordingly.",
+      "One pre-existing inactive dev-fixture row (subject='Polity', is_active=false, concept_group_id=null) already tests the Article 32 'heart and soul' fact -- included it anyway since it is one of the most foundational, universally-expected facts in this topic and the fixture row is inactive/unused, not a live duplicate risk.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-fr-001",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Constitution originally guaranteed 7 Fundamental Rights. How many remain today, and which one was removed?",
+      "options": [
+        {
+          "body": "6 -- the Right to Property was removed by the 44th Amendment Act, 1978",
+          "isCorrect": true
+        },
+        {
+          "body": "6 -- the Right against Exploitation was removed by the 42nd Amendment Act, 1976",
+          "isCorrect": false
+        },
+        {
+          "body": "7 -- the original list has stayed completely unchanged since 1950",
+          "isCorrect": false
+        },
+        {
+          "body": "5 -- both the Right to Property and the Right to Freedom of Religion were removed",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 44th Amendment Act, 1978 removed the Right to Property (originally Article 19(1)(f) and Article 31) from Part III's list of Fundamental Rights, downgrading it to an ordinary legal right under Article 300A instead. This left 6 Fundamental Rights: Equality, Freedom, against Exploitation, to Freedom of Religion, Cultural and Educational Rights, and Constitutional Remedies.",
+      "concept_group_id": "pol-fr-right-to-property-removed-44th-caa",
+      "source_citation": "44th Amendment Act, 1978; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-002",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Dr. B.R. Ambedkar described which single Article of the Constitution as its 'heart and soul'?",
+      "options": [
+        {
+          "body": "Article 21 (Protection of Life and Personal Liberty)",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 14 (Equality Before Law)",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 19 (Protection of Certain Freedoms)",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 32 (Right to Constitutional Remedies)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ambedkar called Article 32 -- which itself guarantees the right to directly approach the Supreme Court for enforcement of Fundamental Rights, via writs -- the 'heart and soul' of the Constitution, since without an enforceable remedy, the other Fundamental Rights would have no practical value.",
+      "concept_group_id": "pol-fr-article32-heart-and-soul",
+      "source_citation": "Constituent Assembly Debates; Article 32; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-003",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Directive Principles of State Policy, contained in Part IV of the Constitution, were borrowed from the constitution of which country?",
+      "options": [
+        {
+          "body": "Ireland",
+          "isCorrect": true
+        },
+        {
+          "body": "Canada",
+          "isCorrect": false
+        },
+        {
+          "body": "United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "Australia",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Directive Principles of State Policy (Part IV, Articles 36-51) were borrowed from the Irish Constitution, which itself had drawn the concept from Spain. India's framers adapted the idea to lay down socio-economic goals for the state that, while not enforceable in court, are declared 'fundamental in the governance of the country'.",
+      "concept_group_id": "pol-fr-dpsp-borrowed-from-ireland",
+      "source_citation": "Article 37; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-004",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Most Fundamental Rights are available against actions of the 'State' as defined in Article 12. Which of the following Fundamental Rights, however, is enforceable even against private individuals?",
+      "options": [
+        {
+          "body": "Article 17 (abolition of untouchability)",
+          "isCorrect": true
+        },
+        {
+          "body": "Article 19 (the six freedoms, including speech and expression)",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 14 (equality before the law)",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 21 (protection of life and personal liberty)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "While most Fundamental Rights protect individuals only against the State, a few -- including Article 17 (abolition of untouchability), Article 15(2) (non-discrimination in access to shops, public restaurants, wells, etc.), Article 23 (prohibition of trafficking and forced labour), and Article 24 (prohibition of child labour) -- are drafted to bind private individuals as well, since the underlying social evils they address are typically inflicted by private actors, not the State.",
+      "concept_group_id": "pol-fr-article17-enforceable-against-private-individuals",
+      "source_citation": "Article 17; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-005",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Maneka Gandhi v. Union of India (1978) ruling fundamentally reinterpreted Article 21's phrase 'procedure established by law'. What was the effect of this reinterpretation?",
+      "options": [
+        {
+          "body": "It held that any procedure restricting life or liberty must also be just, fair, and reasonable in substance",
+          "isCorrect": true
+        },
+        {
+          "body": "It held that Article 21's protection applies solely to citizens, excluding foreign nationals",
+          "isCorrect": false
+        },
+        {
+          "body": "It held that Article 21 could be suspended by an ordinary Act of Parliament without judicial review",
+          "isCorrect": false
+        },
+        {
+          "body": "It restricted Article 21 to protection against physical restraint alone, excluding other personal liberties",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Before Maneka Gandhi, 'procedure established by law' was read narrowly (as in A.K. Gopalan, 1950) to mean any procedure enacted by a validly-passed law, regardless of its fairness. Maneka Gandhi held that such a procedure must itself be just, fair, and reasonable, and must also satisfy Articles 14 and 19 -- effectively moving Indian jurisprudence much closer to the American 'due process of law' standard, and dramatically expanding Article 21's protective scope over the following decades.",
+      "concept_group_id": "pol-fr-maneka-gandhi-procedure-established-by-law",
+      "source_citation": "Maneka Gandhi v. Union of India (1978); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-006",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 37 describes the legal character of the Directive Principles of State Policy. What does it specify?",
+      "options": [
+        {
+          "body": "They are enforceable in a court of law exactly like Fundamental Rights, with identical legal remedies",
+          "isCorrect": false
+        },
+        {
+          "body": "They are non-justiciable, yet declared fundamental in governance, with a duty on the state to apply them",
+          "isCorrect": true
+        },
+        {
+          "body": "They are enforceable solely in the Supreme Court, not in any High Court",
+          "isCorrect": false
+        },
+        {
+          "body": "They automatically override any Fundamental Right they conflict with, without any court ruling",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 37 makes the Directive Principles explicitly non-justiciable -- no court can compel the state to implement them through a writ or similar remedy -- while simultaneously declaring them 'fundamental in the governance of the country' and imposing a duty on the state to apply them when making laws. This dual character (binding in principle, unenforceable in practice) is often described as the DPSPs' central paradox.",
+      "concept_group_id": "pol-fr-dpsp-non-justiciable-art37",
+      "source_citation": "Article 37; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-007",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 31C, inserted by the 25th Amendment Act, 1971, grants a specific kind of legal protection. What does it protect?",
+      "options": [
+        {
+          "body": "Any law made by a state legislature, regardless of subject matter, from challenge under Article 14",
+          "isCorrect": false
+        },
+        {
+          "body": "Laws implementing DPSPs under Article 39(b)/(c), shielding them from challenge under Articles 14 or 19",
+          "isCorrect": true
+        },
+        {
+          "body": "The Fundamental Duties under Article 51A, making them judicially enforceable for the very first time",
+          "isCorrect": false
+        },
+        {
+          "body": "Personal laws of religious communities, exempting them completely from constitutional scrutiny",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 31C protects laws giving effect to the Article 39(b)/(c) Directive Principles (concerning equitable distribution of material resources and preventing concentration of wealth) from being struck down merely for violating Articles 14 or 19. The Minerva Mills case (1980), however, struck down the 42nd Amendment's attempt to extend this protection to laws implementing ANY Directive Principle, holding that the resulting near-total subordination of Fundamental Rights to DPSPs damaged the Constitution's basic structure.",
+      "concept_group_id": "pol-fr-article31c-dpsp-protection",
+      "source_citation": "Article 31C; 25th Amendment Act, 1971; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-008",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Fundamental Duties of citizens, listed in Article 51A, were added to the Constitution by which Amendment, and on whose recommendation?",
+      "options": [
+        {
+          "body": "The 44th Amendment Act, 1978, on the recommendation of the Sarkaria Commission",
+          "isCorrect": false
+        },
+        {
+          "body": "The 42nd Amendment Act, 1976, on the recommendation of the Swaran Singh Committee",
+          "isCorrect": true
+        },
+        {
+          "body": "The 86th Amendment Act, 2002, on the recommendation of the National Commission to Review the Working of the Constitution",
+          "isCorrect": false
+        },
+        {
+          "body": "The original 1950 Constitution itself, without any later amendment",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 42nd Amendment Act, 1976 added Part IVA (Article 51A) listing Fundamental Duties, based on the recommendations of the Swaran Singh Committee -- itself partly inspired by the erstwhile USSR's constitutional model of citizen duties. The list originally had 10 duties; the 86th Amendment Act, 2002 added an 11th, requiring parents/guardians to provide education opportunities for children aged 6-14.",
+      "concept_group_id": "pol-fr-fundamental-duties-42nd-caa-swaran-singh",
+      "source_citation": "42nd Amendment Act, 1976; Article 51A; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-009",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about Article 14's guarantee of equality before law:\n1. Article 14 permits reasonable classification, provided it is based on an intelligible differentia distinguishing the grouped persons from others left out.\n2. The classification must also bear a rational nexus with the object sought to be achieved by the law in question.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Courts have long held that Article 14 does not forbid all classification, only class legislation that is arbitrary. The 'reasonable classification' test requires two conditions together: an intelligible differentia distinguishing those grouped together from those excluded, and a rational nexus between that differentia and the law's underlying objective -- both conditions must be satisfied for a classification to survive an Article 14 challenge.",
+      "concept_group_id": "pol-fr-article14-reasonable-classification-statements",
+      "source_citation": "Article 14; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-010",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the safeguards against preventive detention under Article 22:\n1. A person detained under a preventive detention law cannot ordinarily be held for more than 3 months without obtaining the opinion of an Advisory Board.\n2. The Advisory Board, when required, must consist of persons who are, or have been, or are qualified to be appointed as, High Court judges.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 22(4) bars detention beyond 3 months unless an Advisory Board -- composed of persons qualified to be High Court judges -- reports sufficient cause for longer detention before that period expires. These safeguards exist precisely because preventive detention (unlike punitive detention after a trial) restrains a person on the basis of suspicion about future conduct rather than a proven offence, which is why Article 22 builds in this additional procedural check.",
+      "concept_group_id": "pol-fr-preventive-detention-advisory-board-statements",
+      "source_citation": "Article 22(4); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-011",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Right to Education:\n1. Article 21A, added by the 86th Amendment Act, 2002, makes free and compulsory education a Fundamental Right for children aged 6 to 14 years.\n2. The Right of Children to Free and Compulsory Education (RTE) Act, 2009 was enacted to give practical effect to this Fundamental Right.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The 86th Amendment Act, 2002 inserted Article 21A, elevating free and compulsory education for children aged 6-14 to a Fundamental Right (until then, it existed only as a non-justiciable Directive Principle under the original Article 45). Parliament subsequently enacted the RTE Act, 2009 to lay down the detailed statutory framework -- admission norms, infrastructure standards, and the 25% disadvantaged-group quota in private schools -- needed to operationalize this right.",
+      "concept_group_id": "pol-fr-right-to-education-article21a-rte-act-statements",
+      "source_citation": "Article 21A; 86th Amendment Act, 2002; RTE Act, 2009; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-012",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Fundamental Duties listed in Article 51A:\n1. They include a duty to develop scientific temper, humanism, and the spirit of inquiry and reform.\n2. They include a duty to protect and improve the natural environment, including forests, lakes, rivers, and wildlife.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 51A(h) lists developing scientific temper, humanism, and the spirit of inquiry and reform as a Fundamental Duty, and Article 51A(g) lists protecting and improving the natural environment -- including forests, lakes, rivers, and wildlife -- and having compassion for living creatures, as another. Like all Fundamental Duties, neither is directly enforceable in court, but courts have referenced them while interpreting the scope of related Fundamental Rights and DPSPs.",
+      "concept_group_id": "pol-fr-fundamental-duties-scientific-temper-environment-statements",
+      "source_citation": "Article 51A(g), (h); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-013",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Article 20 provides protection in respect of conviction for offences -- covering ex-post-facto laws, double jeopardy, and self-incrimination. What is distinctive about the class of persons entitled to this protection?",
+      "options": [
+        {
+          "body": "It is available only to Indian citizens, exactly like Articles 15, 16, 19, and 29",
+          "isCorrect": false
+        },
+        {
+          "body": "It is available only to persons accused of offences carrying a sentence of more than 3 years",
+          "isCorrect": false
+        },
+        {
+          "body": "It is available only in criminal proceedings before a High Court or the Supreme Court, not before subordinate courts",
+          "isCorrect": false
+        },
+        {
+          "body": "It is available to any person, including foreign nationals, since it is not restricted to citizens",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Unlike several other Fundamental Rights (such as Articles 15, 16, 19, and 29) that use the word 'citizen' and are thus restricted to Indian citizens, Article 20 uses the word 'person' -- extending its protections against ex-post-facto conviction, double jeopardy, and compelled self-incrimination to any person within India's territory, citizen or foreign national alike. Article 21 similarly uses 'person' rather than 'citizen'.",
+      "concept_group_id": "pol-fr-article20-available-to-any-person",
+      "source_citation": "Article 20; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-014",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In Minerva Mills v. Union of India (1980), the Supreme Court struck down a 42nd Amendment provision that had amended Article 31C. What was the Court's central reasoning?",
+      "options": [
+        {
+          "body": "That Parliament has absolutely no power to amend Part III under any circumstances",
+          "isCorrect": false
+        },
+        {
+          "body": "That extending DPSP primacy over Articles 14 and 19 to every Directive Principle broke the FR-DPSP balance, part of the basic structure",
+          "isCorrect": true
+        },
+        {
+          "body": "That the 42nd Amendment was procedurally invalid, having not been passed by the required special majority",
+          "isCorrect": false
+        },
+        {
+          "body": "That Directive Principles besides Article 39(b) and (c) simply do not exist anywhere in the Constitution",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 42nd Amendment had amended Article 31C to protect laws implementing ANY Directive Principle (not just Article 39(b)/(c)) from challenge under Articles 14 and 19. In Minerva Mills, the Supreme Court struck this extension down, holding that the harmonious balance between Fundamental Rights and Directive Principles -- neither wholly subordinate to the other -- is itself an essential feature of the Constitution's basic structure, which even a constitutional amendment cannot destroy.",
+      "concept_group_id": "pol-fr-minerva-mills-fr-dpsp-balance",
+      "source_citation": "Minerva Mills v. Union of India (1980); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-fr-015",
+      "subject": "Polity",
+      "topic": "Fundamental Rights, DPSP & Duties",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Scholars commonly classify the Directive Principles into broad categories based on their underlying ideological inspiration. Consider the following statements:\n1. Article 40 (organization of village panchayats) and Article 43 (promotion of cottage industries) are usually classified as Gandhian principles.\n2. Article 44 (uniform civil code) and Article 48 (scientific agriculture) are usually classified as Liberal-intellectual principles.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Directive Principles are commonly grouped, for study purposes, into Gandhian principles (Articles 40 and 43 among them), Socialistic principles (e.g., Article 39's equitable distribution of resources), and Liberal-intellectual principles (Articles 44 and 48 among them) -- a classification that helps map the DPSPs' wide-ranging content to the distinct strands of thought that shaped the Constituent Assembly's debates.",
+      "concept_group_id": "pol-fr-dpsp-gandhian-classification-statements",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Directive Principles",
+      "status": "draft"
+    }
+  ]
+}

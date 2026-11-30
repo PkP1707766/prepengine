@@ -1,0 +1,656 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Awards & Appointments",
+    "total_questions": 20,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "First Awards & Appointments batch (target 71 total). Sourced heavily from the magazine's Points to Remember (PTR) section, which compresses this cross-cutting category's facts into dense, dated Q&A form spanning Oct 2025-June 2026.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), Points to Remember pp.6-12. Secondary: web search, each fact independently cross-verified.",
+    "flagged_for_extra_review": [
+      "ca-awd1-003: the Wolf Prize in Physics for Jainendra K. Jain was formally ANNOUNCED in March 2025 (before the window), but its presentation ceremony -- where he actually received the prize from Israeli President Isaac Herzog -- took place at the Knesset, Jerusalem on 18 June 2026, squarely within the window. Framed the question around the in-window ceremony rather than the pre-window announcement.",
+      "ca-awd1-018: the Dag Hammarskjoeld Medal ceremony date is reported inconsistently across sources -- some tie it to International Day of UN Peacekeepers (29 May) and a Business Standard URL pattern suggests 28 May 2026, while another detailed source states the ceremony (68 peacekeepers honoured) was held at UN HQ on 5 June 2026. Both the medal, recipients and MONUSCO/UNMISS deployments are solidly confirmed across sources; only the exact date is uncertain, so the question avoids testing the specific date and sticks to the well-corroborated facts (names, missions, medal name)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-awd1-001",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2025 Nobel Prize in Physics, announced 7 October 2025, was awarded jointly to John Clarke, Michel H. Devoret and John M. Martinis for:",
+      "options": [
+        {
+          "body": "the discovery of macroscopic quantum tunnelling in a superconducting circuit",
+          "isCorrect": true
+        },
+        {
+          "body": "the discovery of gravitational waves from merging black holes",
+          "isCorrect": false
+        },
+        {
+          "body": "the development of attosecond light pulses to study electron dynamics",
+          "isCorrect": false
+        },
+        {
+          "body": "the theoretical discovery of the Higgs boson mechanism",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The trio were honoured for 1984-85 experiments on a superconducting electronic circuit, showing macroscopic quantum tunnelling and energy quantisation -- foundational work for quantum computing. (The other options are genuine but unrelated past Nobel Physics citations, used as near-miss distractors.)",
+      "concept_group_id": "ca-awd1-nobel-physics-2025-citation",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: NobelPrize.org / CNN, 7 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-002",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 2025 Nobel Prize in Physics winners were all affiliated with which university system at the time of their prize-winning research?",
+      "options": [
+        {
+          "body": "University of California",
+          "isCorrect": true
+        },
+        {
+          "body": "Massachusetts Institute of Technology",
+          "isCorrect": false
+        },
+        {
+          "body": "Stanford University",
+          "isCorrect": false
+        },
+        {
+          "body": "Princeton University",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "All three laureates were University of California faculty (Clarke at Berkeley, among others), conducting the prize-winning superconducting-circuit experiments there in 1984-85.",
+      "concept_group_id": "ca-awd1-nobel-physics-uc",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.8; cross-verified: University of California news release, 7 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-003",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Jainendra K. Jain, the first person of Indian origin to receive the Wolf Prize in Physics, was formally presented the prize by Israeli President Isaac Herzog at a ceremony in the Knesset, Jerusalem on:",
+      "options": [
+        {
+          "body": "12 March 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "18 June 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "10 December 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "7 October 2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Jain's Wolf Prize was announced in March 2025, but the presentation ceremony took place on 18 June 2026 at the Knesset. He was honoured for his 1989 composite fermions theory. (10 December is a genuine date, but for the Nobel Prize ceremony in Stockholm -- a different prize entirely -- used as a near-miss distractor.)",
+      "concept_group_id": "ca-awd1-wolf-prize-jain-ceremony-date",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: general web corroboration of Wolf Prize 2026 Knesset ceremony (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-004",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Jainendra K. Jain shared the 2025 Wolf Prize in Physics with James P. Eisenstein and:",
+      "options": [
+        {
+          "body": "Mordehai Heiblum",
+          "isCorrect": true
+        },
+        {
+          "body": "Michel H. Devoret",
+          "isCorrect": false
+        },
+        {
+          "body": "John M. Martinis",
+          "isCorrect": false
+        },
+        {
+          "body": "Isaac Herzog",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Jain shared the prize with James P. Eisenstein (co-discoverer of the 5/2 fractional quantum Hall state) and Mordehai 'Moty' Heiblum (who pioneered experimental verification of composite fermions). Devoret and Martinis won a DIFFERENT prize (the 2025 Nobel in Physics) -- a deliberate near-miss.",
+      "concept_group_id": "ca-awd1-wolf-prize-coawardees",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.9; cross-verified: Penn State News, Mar 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-005",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bank of Baroda was recognised as the 'Best Bank in India' at The Banker's Bank of the Year Awards 2025 (December 2025). 'The Banker' magazine is a publication associated with which media group?",
+      "options": [
+        {
+          "body": "the Financial Times Group",
+          "isCorrect": true
+        },
+        {
+          "body": "The Economist Group",
+          "isCorrect": false
+        },
+        {
+          "body": "the Bloomberg media group",
+          "isCorrect": false
+        },
+        {
+          "body": "the Thomson Reuters group",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "'The Banker' is published by the Financial Times Group, and its annual 'Bank of the Year' awards are a globally-recognised benchmark in banking.",
+      "concept_group_id": "ca-awd1-bob-best-bank-banker",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-006",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In February 2026, which state became the first in India to constitute its own (state-level) Eighth Pay Commission, appointing Subhash Chandra Das as its Chairman?",
+      "options": [
+        {
+          "body": "Assam",
+          "isCorrect": true
+        },
+        {
+          "body": "West Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Assam became the first state to constitute its own Eighth Pay Commission, distinct from the Union government's own central Pay Commission process, with Subhash Chandra Das appointed Chairman.",
+      "concept_group_id": "ca-awd1-assam-8th-pay-commission",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.10; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-007",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "CBI Director Praveen Sood received a further one-year tenure extension on 13 May 2026 -- his second such extension. He originally took charge as CBI Director on:",
+      "options": [
+        {
+          "body": "25 May 2022",
+          "isCorrect": false
+        },
+        {
+          "body": "25 May 2023",
+          "isCorrect": true
+        },
+        {
+          "body": "13 May 2024",
+          "isCorrect": false
+        },
+        {
+          "body": "7 May 2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Praveen Sood, a 1986-batch IPS officer (Karnataka cadre), took charge as CBI Director on 25 May 2023. His two-year term (ending 24 May 2025) was first extended by a year in May 2025, and again by a further year on 13 May 2026.",
+      "concept_group_id": "ca-awd1-praveen-sood-original-date",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: India TV / The News Minute, 13 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-008",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Saurabh Vijay assumed charge as CEO of UIDAI on 18 May 2026, succeeding Bhuvnesh Kumar, who was elevated to:",
+      "options": [
+        {
+          "body": "Secretary, Ministry of Electronics and IT",
+          "isCorrect": false
+        },
+        {
+          "body": "Secretary, Department of Tourism",
+          "isCorrect": true
+        },
+        {
+          "body": "Cabinet Secretary",
+          "isCorrect": false
+        },
+        {
+          "body": "Governor of a state",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Bhuvnesh Kumar was elevated to Secretary of the Department of Tourism, creating the vacancy Saurabh Vijay (a 1998-batch IAS officer, Maharashtra cadre) filled at UIDAI.",
+      "concept_group_id": "ca-awd1-uidai-ceo-vijay",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: Manorama Yearbook / uidai.gov.in, 18-19 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-009",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Andhra Pradesh CM N. Chandrababu Naidu received the 'Business Reformer of the Year' award for 2025 on 25 April 2026. This is best understood as an award recognising:",
+      "options": [
+        {
+          "body": "personal entrepreneurial achievement in a private business venture",
+          "isCorrect": false
+        },
+        {
+          "body": "state-level policy reforms that improve the business/investment climate",
+          "isCorrect": true
+        },
+        {
+          "body": "a lifetime achievement in Indian industry",
+          "isCorrect": false
+        },
+        {
+          "body": "excellence in agricultural sector reform specifically",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 'Business Reformer of the Year' award recognises state-level governance and policy reforms that improve the ease of doing business and investment climate -- fitting Naidu's role as a sitting CM, not personal entrepreneurship or a single-sector citation.",
+      "concept_group_id": "ca-awd1-naidu-business-reformer",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-010",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi received Sweden's highest honour for a foreign head of government, the 'Royal Order of the Polar Star, Degree Commander Grand Cross,' in Gothenburg on 17 May 2026, becoming:",
+      "options": [
+        {
+          "body": "the first non-European leader to receive it",
+          "isCorrect": false
+        },
+        {
+          "body": "the first Asian leader to receive it",
+          "isCorrect": true
+        },
+        {
+          "body": "the first Indian to receive any Swedish honour",
+          "isCorrect": false
+        },
+        {
+          "body": "the youngest recipient in the honour's history",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PM Modi became the first Asian leader to receive this honour, conferred by Crown Princess Victoria of Sweden -- his 31st international honour overall. (He was not the first NON-European recipient, since leaders from the Americas and elsewhere had received it before; the claim is specifically about being the first ASIAN recipient.)",
+      "concept_group_id": "ca-awd1-modi-sweden-first-asian",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12 + Intl Affairs p.60; cross-verified: The Week, 17 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-011",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "PM Modi's international-honours count reached its 32nd when he received Norway's highest civilian award -- the Grand Cross of the Royal Norwegian Order of Merit -- in Oslo, presented by:",
+      "options": [
+        {
+          "body": "Crown Prince Haakon",
+          "isCorrect": false
+        },
+        {
+          "body": "PM Jonas Gahr Store",
+          "isCorrect": false
+        },
+        {
+          "body": "King Harald V",
+          "isCorrect": true
+        },
+        {
+          "body": "King Olav V",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "King Harald V personally presented the honour to PM Modi in Oslo. (King Olav V is a genuine but historical figure -- he founded the Order in 1985, but died in 1991, decades before this ceremony -- used as a plausible-sounding near-miss.)",
+      "concept_group_id": "ca-awd1-modi-norway-king-harald",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12 + Intl Affairs p.59; cross-verified: India TV News, 18 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-012",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In May 2026, who became the first Indian woman to be elected a Fellow of The Meteoritical Society?",
+      "options": [
+        {
+          "body": "Dr. Ritu Karidhal",
+          "isCorrect": false
+        },
+        {
+          "body": "Dr. Anuradha T.K.",
+          "isCorrect": false
+        },
+        {
+          "body": "Prof. Kuljeet Kaur Marhas",
+          "isCorrect": true
+        },
+        {
+          "body": "Prof. Anjali Bhalla",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Prof. Kuljeet Kaur Marhas became the first Indian woman elected a Fellow of The Meteoritical Society, a global body for the study of meteorites and planetary science, in May 2026.",
+      "concept_group_id": "ca-awd1-marhas-meteoritical-society",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-013",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Chief Justice of India Surya Kant constituted a Judicial Infrastructure Advisory Committee in May 2026 to modernise courts nationwide, under the chairmanship of:",
+      "options": [
+        {
+          "body": "Justice J.B. Pardiwala",
+          "isCorrect": false
+        },
+        {
+          "body": "Justice K.V. Viswanathan",
+          "isCorrect": false
+        },
+        {
+          "body": "Justice Aravind Kumar",
+          "isCorrect": true
+        },
+        {
+          "body": "Justice Ujjal Bhuyan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Justice Aravind Kumar was named chairman of the Judicial Infrastructure Advisory Committee. The other three are genuine, prominent Supreme Court justices from the same period (covered in earlier National batches for other rulings) -- plausible but incorrect near-misses.",
+      "concept_group_id": "ca-awd1-judicial-infra-committee-aravind",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-014",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Two Indian contributors, Anand RK and Suparna Sharma, were among the winners of the 2026 Pulitzer Prize for:",
+      "options": [
+        {
+          "body": "International Reporting",
+          "isCorrect": false
+        },
+        {
+          "body": "Feature Photography",
+          "isCorrect": false
+        },
+        {
+          "body": "Illustrated Reporting and Commentary",
+          "isCorrect": true
+        },
+        {
+          "body": "Investigative Reporting",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Anand RK and Suparna Sharma were among the winners of the 2026 Pulitzer Prize for Illustrated Reporting and Commentary -- a category recognising graphic/illustrated journalism.",
+      "concept_group_id": "ca-awd1-pulitzer-illustrated-reporting",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-015",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2026 UNESCO/Guillermo Cano World Press Freedom Prize (4 May 2026) was awarded to:",
+      "options": [
+        {
+          "body": "Reporters Without Borders",
+          "isCorrect": false
+        },
+        {
+          "body": "a jailed Iranian journalist",
+          "isCorrect": false
+        },
+        {
+          "body": "the Sudanese Journalists Syndicate",
+          "isCorrect": true
+        },
+        {
+          "body": "the Committee to Protect Journalists",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Sudanese Journalists Syndicate received the 2026 UNESCO/Guillermo Cano World Press Freedom Prize, awarded around World Press Freedom Day (3 May).",
+      "concept_group_id": "ca-awd1-unesco-guillermo-cano-2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-016",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Lance Havildar Harbhajan Singh and Naib Subedar Sujit Kumar Pradhan were posthumously honoured with the Dag Hammarskjoeld Medal for their service with, respectively:",
+      "options": [
+        {
+          "body": "UNIFIL (Lebanon) and MINUSMA (Mali)",
+          "isCorrect": false
+        },
+        {
+          "body": "UNMISS (South Sudan) and MONUSCO (DR Congo)",
+          "isCorrect": false
+        },
+        {
+          "body": "both with MONUSCO (DR Congo)",
+          "isCorrect": false
+        },
+        {
+          "body": "MONUSCO (DR Congo) and UNMISS (South Sudan)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Harbhajan Singh served with MONUSCO (the UN Stabilisation Mission in the Democratic Republic of Congo), while Sujit Kumar Pradhan was deployed with UNMISS (the UN Mission in South Sudan) -- two different missions, easily reversed if not read carefully.",
+      "concept_group_id": "ca-awd1-hammarskjold-medal-missions",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: Tribune / GKToday / SSBCrack, May-Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-017",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Dag Hammarskjoeld Medal is a posthumous UN honour, named after the Organization's second Secretary-General, who died in a 1961 plane crash in present-day:",
+      "options": [
+        {
+          "body": "the Democratic Republic of Congo",
+          "isCorrect": false
+        },
+        {
+          "body": "South Sudan (Juba region)",
+          "isCorrect": false
+        },
+        {
+          "body": "Tanzania (Dar es Salaam)",
+          "isCorrect": false
+        },
+        {
+          "body": "Zambia (then Northern Rhodesia)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Dag Hammarskjoeld died in a plane crash near Ndola, in present-day Zambia (then Northern Rhodesia), in September 1961, while on a peace mission related to the Congo Crisis -- the DRC is where the CRISIS he was addressing occurred, not where he died.",
+      "concept_group_id": "ca-awd1-hammarskjold-death-zambia",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-018",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "President Droupadi Murmu presented the 'President of India's Police Colour' -- one of the force's highest honours -- to the police force of which state on 28 May 2026?",
+      "options": [
+        {
+          "body": "Nagaland Police",
+          "isCorrect": false
+        },
+        {
+          "body": "Manipur Police",
+          "isCorrect": false
+        },
+        {
+          "body": "Mizoram Police",
+          "isCorrect": false
+        },
+        {
+          "body": "Sikkim Police",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Sikkim Police received the President's Police Colour on 28 May 2026, a rare honour awarded for a force's long and distinguished service.",
+      "concept_group_id": "ca-awd1-sikkim-police-colour",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-019",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Three 16-year-old Indian teenagers -- Vivaan Chhawchharia, Ariana Agarwal and Avyana Mehta -- formed a team that was named the 2026 Global Winner of which international award?",
+      "options": [
+        {
+          "body": "The Diana Award",
+          "isCorrect": false
+        },
+        {
+          "body": "The Children's Climate Prize",
+          "isCorrect": false
+        },
+        {
+          "body": "The Google Science Fair Grand Prize",
+          "isCorrect": false
+        },
+        {
+          "body": "The Earth Prize",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The team was named the Global Winner of The Earth Prize 2026, an international award recognising youth-led environmental sustainability solutions.",
+      "concept_group_id": "ca-awd1-earth-prize-2026-indians",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd1-020",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Fatima Bosch of Mexico was crowned Miss Universe 2025 on 21 November 2025. Which country's representative won the pageant before her, in 2024?",
+      "options": [
+        {
+          "body": "the United States",
+          "isCorrect": false
+        },
+        {
+          "body": "Nicaragua",
+          "isCorrect": false
+        },
+        {
+          "body": "Colombia",
+          "isCorrect": false
+        },
+        {
+          "body": "Denmark",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Miss Universe 2024 was Victoria Kjaer Theilvig of Denmark; Fatima Bosch of Mexico succeeded her as Miss Universe 2025. (Nicaragua's Sheynnis Palacios was Miss Universe 2023, a genuine but earlier titleholder, used as a near-miss distractor.)",
+      "concept_group_id": "ca-awd1-miss-universe-2025-predecessor",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), PTR p.12; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

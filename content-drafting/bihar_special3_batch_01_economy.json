@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 01 (Economy topic) -- reduced from a reconciled 35 to 4 after Papers I+II drew the Orange Book's Economy chapter (pp.98-111) down to near-zero durable content",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted from targeted web research (Orange Book Economy chapter fully exhausted between Papers I+II)",
+    "total_questions": 4,
+    "target_cells": {
+      "Bihar_Economy_medium_mcq": 2,
+      "Bihar_Economy_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "rebalance_note": [
+      "See content-drafting/bihar_special_3paper_plan.json meta.known_gaps.paper_3_final_deviation for the full capacity-check writeup. Honest ceiling for Paper III Economy: 4. The 31-question shortfall against the reconciled 35 target was reallocated to Geography/History & Culture/Polity & Governance, confirmed by the user before drafting.",
+      "None of these 4 facts overlap anything live under Economy in Papers I or II (Ethanol Policy, JEEViKA, Startup Policy, Green Budget, BIADA, litchi/silk/leather clusters, COMFED, BREDA, single-window Act, thermal/fertilizer plants, etc.) -- checked against existing_300_summary.txt plus Paper II's own batch before drafting."
+    ],
+    "sourcing_note": [
+      "All 4 facts are sourced from multiple independent, mutually-corroborating public sources (Down To Earth, Outlook, Business Standard, Tribune for the APMC repeal; the Bihar SFC's own site plus government/statistical references for BSFC), not a single blog -- same sourcing bar as Papers I/II's supplementary (non-Orange-Book) facts.",
+      "The Bihar APMC (Repealing) Act 2006's 'first state to abolish APMC' framing is a genuine, multiply-corroborated claim, not an invented superlative -- flagged below per this project's standing practice for first/only/largest claims."
+    ],
+    "flagged_for_extra_review": [
+      "bs3-eco-701 ('Bihar was the first Indian state to abolish its APMC Act'): the superlative is corroborated by multiple independent outlets (Down To Earth, Outlook, Business Standard, Tribune) reporting it consistently, not a single source -- SME should still do a final sanity check before publishing, per this project's standing rule on first/only/largest claims."
+    ],
+    "skipped_topics_worth_considering_for_future_batches": [
+      "The Industrial Investment Promotion Policy 2016's specific incentive mechanics (bs3-eco-704) is thematically adjacent to a live Paper II question that references the policy's name only as a date marker -- kept distinct here by testing the incentive STRUCTURE, not just the policy's existence."
+    ],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy, especially bs3-eco-701's superlative claim (flagged above).",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Economy', type='mcq', difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft')."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-eco-701",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's Agricultural Produce Market Committee (Repealing) Act, 2006 dismantled the state's regulated mandi system, affecting roughly 95 APMCs then in operation. What happened to them?",
+      "options": [
+        {
+          "body": "The 41 operating from rented premises stopped functioning, while the 54 with market-yard infrastructure of their own continued, in a weakened state",
+          "isCorrect": true
+        },
+        {
+          "body": "The full set of 95 APMCs was converted into private limited companies, retaining their original market-yard infrastructure and staff",
+          "isCorrect": false
+        },
+        {
+          "body": "The 54 smaller APMCs shut down first, while the 41 larger, rented-premises APMCs were merged into one state marketing board",
+          "isCorrect": false
+        },
+        {
+          "body": "Roughly half were relocated to new sites, funded through a one-time central-government compensation package",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar was the first Indian state to abolish its APMC Act, doing so in 2006 under Chief Minister Nitish Kumar. Of the roughly 95 APMCs then operating, 41 ran from rented premises and stopped functioning once the Act was repealed, while the remaining 54, which had their own market-yard infrastructure, continued to exist but in a deteriorated condition, with private investment in new market infrastructure failing to materialise afterward.",
+      "concept_group_id": "bs3-eco-apmc-repeal-2006-41-vs-54",
+      "source_citation": "Cross-verified via multiple independent public sources (Down To Earth, Outlook India, Business Standard, The Tribune) reporting Bihar's 2006 APMC repeal and its aftermath consistently",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-702",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar State Financial Corporation (BSFC), established in 1954, was set up under which central legislation, and to serve which primary purpose?",
+      "options": [
+        {
+          "body": "The State Financial Corporations Act, 1951 -- to underwrite the state government's own bond issuances in the primary market",
+          "isCorrect": false
+        },
+        {
+          "body": "The Companies Act, 1956 -- to manage the state government's equity holdings in large public-sector undertakings",
+          "isCorrect": false
+        },
+        {
+          "body": "The Reserve Bank of India Act, 1934 -- to regulate cooperative banks operating within Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "The State Financial Corporations Act, 1951 -- to provide medium- and long-term credit to small and medium-scale industrial units",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar State Financial Corporation was established in 1954 under the (central) State Financial Corporations Act, 1951, as a state-level development financial institution. Its core function is providing medium- and long-term credit -- through loans, debentures, and guarantees -- to small and medium-scale industrial units, with much of its own funding drawn from IDBI/SIDBI refinance schemes.",
+      "concept_group_id": "bs3-eco-bsfc-1954-sfc-act-1951",
+      "source_citation": "Cross-verified via BSFC's own institutional site (bsfc.co.in) and public government/statistical references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-703",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Magadh Stock Exchange, once headquartered in Patna, is now defunct. In which years was it established and formally disbanded, and by which authority was it disbanded?",
+      "options": [
+        {
+          "body": "Established 1986, disbanded 2007, by an internal shareholder vote to voluntarily wind up operations",
+          "isCorrect": false
+        },
+        {
+          "body": "Established 1994, disbanded 2013, by the Bombay Stock Exchange following a merger of regional exchanges",
+          "isCorrect": false
+        },
+        {
+          "body": "Established 1986, disbanded 2007, by SEBI as part of a broader de-recognition of regional stock exchanges",
+          "isCorrect": true
+        },
+        {
+          "body": "Established 1978, disbanded 1999, by the Reserve Bank of India for failing minimum capital-adequacy norms",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Magadh Stock Exchange was established in Patna in 1986 as one of India's regional stock exchanges. It was formally disbanded in 2007 when SEBI de-recognised it, part of a nationwide move against regional exchanges that had lost trading relevance following the rise of the NSE and BSE's screen-based trading.",
+      "concept_group_id": "bs3-eco-magadh-stock-exchange-1986-2007",
+      "source_citation": "Cross-verified via multiple independent public sources reporting the Magadh Stock Exchange's establishment and SEBI-ordered disbandment consistently",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-704",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's Industrial Investment Promotion Policy, 2016 offers new industrial units a package of incentives. Which combination correctly describes its core structure?",
+      "options": [
+        {
+          "body": "A single lump-sum cash grant disbursed upfront, with no further incentives tied to the unit's later performance",
+          "isCorrect": false
+        },
+        {
+          "body": "Reserved government-tender access, combined with a fixed quota of raw material supplied at below-market rates",
+          "isCorrect": false
+        },
+        {
+          "body": "A guaranteed buy-back arrangement for a fixed share of the unit's output, in place of any tax-related relief",
+          "isCorrect": false
+        },
+        {
+          "body": "Tax exemption, a capital subsidy, and an interest subvention on term loans, offered together rather than as alternatives",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Industrial Investment Promotion Policy, 2016 structures its support around three incentives offered together: tax exemption (on relevant state levies), a capital subsidy (a share of eligible fixed capital investment), and an interest subvention on term loans taken for the project -- distinguishing it from a pure grant, a tender/raw-material concession, or a buy-back guarantee.",
+      "concept_group_id": "bs3-eco-industrial-policy-2016-incentive-structure",
+      "source_citation": "Cross-verified via multiple independent public sources describing the Industrial Investment Promotion Policy, 2016's incentive structure",
+      "status": "draft"
+    }
+  ]
+}

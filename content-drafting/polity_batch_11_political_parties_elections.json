@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "batch": "Polity Batch 11 -- Political Parties & Elections",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 2,
+    "target_cells": {
+      "Polity_Political Parties & Elections_medium_mcq": 1,
+      "Polity_Political Parties & Elections_medium_match_the_following": 1
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Smallest batch (2 questions) per the PYQ-derived target_cells -- this sub-topic was only 1.4% of the 70-row real Polity PYQ sample. No overlap risk vs. Bihar-Specific Polity & Governance (no live Bihar row covers national party-recognition rules or party-founding history).",
+      "The match_the_following format mirrors the real PYQ item this sub-topic was derived from (69th cycle Q109, matching parties to founding years) but uses a different set of four parties/years to avoid simply reproducing the source PYQ.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-pty-001",
+      "subject": "Polity",
+      "topic": "Political Parties & Elections",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under the Election Symbols (Reservation and Allotment) Order, 1968, a political party can qualify as a 'National Party' by satisfying one of several alternative criteria set by the Election Commission. Which of the following is one such recognized criterion?",
+      "options": [
+        {
+          "body": "Winning 6% of valid votes in 4+ states, plus at least 4 Lok Sabha seats won from any state(s)",
+          "isCorrect": true
+        },
+        {
+          "body": "Having a registered membership of at least 10 lakh individuals spread across the country",
+          "isCorrect": false
+        },
+        {
+          "body": "Contesting elections in at least 20 states, regardless of vote share or seats actually won",
+          "isCorrect": false
+        },
+        {
+          "body": "Being founded at least 25 years before the general election in which recognition is sought",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Election Symbols (Reservation and Allotment) Order, 1968 lays down alternative criteria for 'National Party' status, one of which is securing at least 6% of valid votes in four or more states in a Lok Sabha or Assembly general election, combined with winning at least 4 Lok Sabha seats from any state(s). A party can alternatively qualify by winning at least 2% of total Lok Sabha seats from at least 3 different states, or by being recognized as a 'State Party' in four or more states -- membership size, number of states contested, or a party's age are not part of these criteria.",
+      "concept_group_id": "pol-pty-national-party-criteria-eci-1968",
+      "source_citation": "Election Symbols (Reservation and Allotment) Order, 1968; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pty-002",
+      "subject": "Polity",
+      "topic": "Political Parties & Elections",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the political party in List-I with its year of founding in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Indian National Congress",
+          "b. Communist Party of India",
+          "c. Bharatiya Janata Party",
+          "d. Bahujan Samaj Party"
+        ],
+        "list_2": [
+          "1. 1885",
+          "2. 1925",
+          "3. 1980",
+          "4. 1984"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Indian National Congress (a) was founded in 1885, making it India's oldest political party (matches 1). The Communist Party of India (b) was founded in 1925, making it the oldest of the country's Left parties (matches 2). The Bharatiya Janata Party (c) was founded in 1980, emerging from the erstwhile Bharatiya Jana Sangh and the post-Emergency Janata experiment (matches 3). The Bahujan Samaj Party (d) was founded in 1984 by Kanshi Ram (matches 4) -- so a-1, b-2, c-3, d-4 is correct. The other options each swap one or two founding years to create a plausible-looking but incorrect near-miss.",
+      "concept_group_id": "pol-pty-parties-founding-years-match",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Political Parties",
+      "status": "draft"
+    }
+  ]
+}

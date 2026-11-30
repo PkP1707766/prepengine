@@ -1,0 +1,2278 @@
+{
+  "meta": {
+    "subject": "Environment & Ecology",
+    "topic": "Conservation & Policy",
+    "total_questions": 66,
+    "target_cells": {
+      "Environment & Ecology_Conservation & Policy_easy_mcq": 12,
+      "Environment & Ecology_Conservation & Policy_medium_mcq": 24,
+      "Environment & Ecology_Conservation & Policy_medium_statement_based": 12,
+      "Environment & Ecology_Conservation & Policy_medium_match_the_following": 6,
+      "Environment & Ecology_Conservation & Policy_hard_mcq": 12
+    },
+    "flagged_for_extra_review": [
+      "env-cvp-013: tests the Wildlife (Protection) Amendment Act, 2022's schedule restructuring (six schedules reduced to four, effective 1 April 2023) as a fixed, already-completed legislative change -- verified via web search, not a projection of a future or ongoing change.",
+      "env-cvp-015: tests the Forest (Conservation) Act, 1980's 2023 renaming to Van (Sanrakshan Evam Samvardhan) Adhiniyam as a completed, dated legislative event -- verified via web search (assented 4 August 2023), not framed as a 'recent' or 'current' name subject to further revision.",
+      "env-cvp-055: tests the same 2022 Wildlife Protection Act schedule restructuring at hard-tier depth (the specific 4-schedule structure), cross-verified against the same source as env-cvp-013."
+    ],
+    "skipped_topics_worth_considering_for_future_batches": []
+  },
+  "questions": [
+    {
+      "batch_ref": "env-cvp-001",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The primary Indian legislation providing legal protection to wild animals, birds and plants, and establishing the framework for national parks, wildlife sanctuaries, and protected-area categories, was enacted in the year:",
+      "options": [
+        {
+          "body": "1972, as the Wildlife (Protection) Act",
+          "isCorrect": true
+        },
+        {
+          "body": "1986, the year the broader Environment (Protection) Act was instead enacted",
+          "isCorrect": false
+        },
+        {
+          "body": "1980, the year the Forest (Conservation) Act was instead enacted",
+          "isCorrect": false
+        },
+        {
+          "body": "2002, the year the Biological Diversity Act was instead enacted",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Wildlife (Protection) Act, 1972 is India's primary wildlife legislation, establishing legal protection for wild animals, birds and plants and creating the statutory framework for national parks, wildlife sanctuaries and other protected-area categories. The Forest (Conservation) Act (1980), the Environment (Protection) Act (1986), and the Biological Diversity Act (2002) are each separate, later Indian environmental statutes addressing distinct subject matter -- forest land diversion, overall environmental protection, and biological-resource access respectively.",
+      "concept_group_id": "env-cvp-wildlife-protection-act-1972-year",
+      "source_citation": "Wildlife (Protection) Act, 1972",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-002",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A postgraduate wildlife biologist wants specialised training and research experience in wildlife management, conservation biology, and wildlife-crime forensic science, at a premier Indian government institution dedicated specifically to this field. This institution, headquartered in Dehradun, Uttarakhand, is the:",
+      "options": [
+        {
+          "body": "Wildlife Institute of India",
+          "isCorrect": true
+        },
+        {
+          "body": "National Biodiversity Authority, which instead regulates access to biological resources, not wildlife training",
+          "isCorrect": false
+        },
+        {
+          "body": "Forest Survey of India, also Dehradun-based, but focused on forest-cover satellite assessment, not wildlife training",
+          "isCorrect": false
+        },
+        {
+          "body": "Botanical Survey of India, which instead focuses on plant taxonomy, not wildlife research or training",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Wildlife Institute of India (WII), headquartered in Dehradun, Uttarakhand, is a premier autonomous institution under the Ministry of Environment, Forest and Climate Change, dedicated to wildlife research, training, and capacity building, including wildlife forensics and conservation biology. The Forest Survey of India, though also headquartered in the same city of Dehradun, has an entirely different mandate -- assessing forest and tree cover via satellite remote sensing, not wildlife training. The National Biodiversity Authority (Chennai) and Botanical Survey of India are each separate institutions with their own distinct, non-overlapping mandates.",
+      "concept_group_id": "env-cvp-wildlife-institute-india-dehradun",
+      "source_citation": "Wildlife Institute of India, Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-003",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Water (Prevention and Control of Pollution) Act, 1974 was India's first major environmental statute, enacted specifically to:",
+      "options": [
+        {
+          "body": "Regulate international trade in endangered species of wild fauna and flora",
+          "isCorrect": false
+        },
+        {
+          "body": "Provide legal protection to wild animals, birds and plants across India",
+          "isCorrect": false
+        },
+        {
+          "body": "Prevent and control water pollution and establish Pollution Control Boards",
+          "isCorrect": true
+        },
+        {
+          "body": "Establish a specialised tribunal for the resolution of environmental disputes",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Water (Prevention and Control of Pollution) Act, 1974 was enacted to prevent and control water pollution and to maintain or restore the wholesomeness of water, establishing the Central Pollution Control Board and State Pollution Control Boards as its implementing institutions. Regulating international species trade, protecting wildlife generally, and adjudicating environmental disputes are each the separate remit of CITES, the Wildlife (Protection) Act, and the National Green Tribunal respectively.",
+      "concept_group_id": "env-cvp-water-act-1974-purpose",
+      "source_citation": "Water (Prevention and Control of Pollution) Act, 1974",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-004",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Following India's participation in the 1972 Stockholm Conference on the Human Environment, Parliament enacted a specific law in 1981 to prevent and control a particular form of environmental pollution, establishing standards enforced through the same Pollution Control Boards created under the 1974 Water Act. This 1981 law is the:",
+      "options": [
+        {
+          "body": "Forest (Conservation) Act, enacted instead the year before, in 1980",
+          "isCorrect": false
+        },
+        {
+          "body": "Environment (Protection) Act, enacted instead five years later, in 1986",
+          "isCorrect": false
+        },
+        {
+          "body": "Wildlife (Protection) Act, enacted instead nearly a decade earlier, in 1972",
+          "isCorrect": false
+        },
+        {
+          "body": "Air (Prevention and Control of Pollution) Act",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Air (Prevention and Control of Pollution) Act, 1981 was enacted following India's commitments at the 1972 Stockholm Conference, extending the Pollution Control Board framework already established under the 1974 Water Act to also address air pollution. The Forest (Conservation) Act (1980) governs forest land diversion, the Environment (Protection) Act (1986) is the later, broader umbrella statute enacted after the Bhopal gas tragedy, and the Wildlife (Protection) Act (1972) addresses wildlife protection -- each a distinct piece of legislation.",
+      "concept_group_id": "env-cvp-air-act-1981-stockholm-origin",
+      "source_citation": "Air (Prevention and Control of Pollution) Act, 1981",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-005",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In the immediate aftermath of the December 1984 Bhopal gas tragedy, which exposed serious gaps in India's existing pollution-specific laws, Parliament enacted a broader umbrella law in 1986 empowering the central government to take comprehensive measures to protect and improve overall environmental quality. This law is the:",
+      "options": [
+        {
+          "body": "Environment (Protection) Act, 1986",
+          "isCorrect": true
+        },
+        {
+          "body": "Water (Prevention and Control of Pollution) Act, enacted instead over a decade earlier, in 1974",
+          "isCorrect": false
+        },
+        {
+          "body": "National Green Tribunal Act, enacted instead nearly a quarter-century later, in 2010",
+          "isCorrect": false
+        },
+        {
+          "body": "Biological Diversity Act, enacted instead over fifteen years later, in 2002",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Environment (Protection) Act, 1986 was enacted in direct response to the December 1984 Bhopal gas tragedy, which had revealed that India's earlier pollutant-specific laws (the 1974 Water Act and 1981 Air Act) left significant regulatory gaps for hazardous industrial accidents. It functions as a broad umbrella law, empowering the central government to set standards and take comprehensive measures across all forms of environmental degradation. The Water Act (1974) predates Bhopal; the National Green Tribunal Act (2010) and Biological Diversity Act (2002) are separate, later statutes addressing dispute resolution and biological-resource access respectively.",
+      "concept_group_id": "env-cvp-environment-protection-act-1986-bhopal",
+      "source_citation": "Environment (Protection) Act, 1986",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-006",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A litigant seeking rapid, specialised adjudication of a dispute relating to environmental protection, forest conservation, or compensation for environmental damage -- rather than pursuing the matter through an ordinary civil court -- would approach a body established specifically for this purpose in 2010. This specialised body is the:",
+      "options": [
+        {
+          "body": "National Biodiversity Authority, which instead regulates access to biological resources",
+          "isCorrect": false
+        },
+        {
+          "body": "National Green Tribunal",
+          "isCorrect": true
+        },
+        {
+          "body": "Central Pollution Control Board, which instead sets and monitors pollution standards",
+          "isCorrect": false
+        },
+        {
+          "body": "National Tiger Conservation Authority, which instead oversees tiger reserve policy",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Green Tribunal was established under the National Green Tribunal Act, 2010 as a specialised judicial body for the effective and expeditious disposal of cases relating to environmental protection, forest conservation, and compensation for environmental damage, offering faster and more technically-informed adjudication than an ordinary civil court. The National Biodiversity Authority, Central Pollution Control Board, and National Tiger Conservation Authority are each separate regulatory or advisory bodies with distinct, non-adjudicatory mandates.",
+      "concept_group_id": "env-cvp-national-green-tribunal-purpose",
+      "source_citation": "National Green Tribunal Act, 2010",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-007",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A pharmaceutical company wishing to access India's biological resources -- for instance, a medicinal plant extract -- for commercial research must seek approval and agree to fair benefit-sharing terms under a specific 2002 Indian law enacted to give effect to India's obligations under the Convention on Biological Diversity. This law is the:",
+      "options": [
+        {
+          "body": "Wildlife (Protection) Act, enacted instead three decades earlier, in 1972",
+          "isCorrect": false
+        },
+        {
+          "body": "Forest (Conservation) Act, enacted instead over two decades earlier, in 1980",
+          "isCorrect": false
+        },
+        {
+          "body": "Biological Diversity Act, 2002",
+          "isCorrect": true
+        },
+        {
+          "body": "Environment (Protection) Act, enacted instead sixteen years earlier, in 1986",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Biological Diversity Act, 2002 regulates access to India's biological resources and associated traditional knowledge, requiring prior approval and equitable benefit-sharing arrangements for commercial or research use, giving domestic legal effect to India's obligations under the 1992 Convention on Biological Diversity. The Wildlife (Protection) Act (1972), Forest (Conservation) Act (1980), and Environment (Protection) Act (1986) are each earlier statutes addressing different subject matter -- wildlife protection, forest land diversion, and overall environmental protection respectively.",
+      "concept_group_id": "env-cvp-biological-diversity-act-2002-purpose",
+      "source_citation": "Biological Diversity Act, 2002",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-008",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A customs officer intercepts a shipment attempting to export ivory carvings across an international border without the required permit. The international treaty most directly relevant to regulating this specific transaction is:",
+      "options": [
+        {
+          "body": "The Ramsar Convention, which instead concerns the conservation of wetlands",
+          "isCorrect": false
+        },
+        {
+          "body": "The Montreal Protocol, which instead concerns ozone-depleting substances",
+          "isCorrect": false
+        },
+        {
+          "body": "The Basel Convention, which instead concerns the movement of hazardous waste",
+          "isCorrect": false
+        },
+        {
+          "body": "CITES (Convention on International Trade in Endangered Species of Wild Fauna and Flora)",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "CITES (adopted 1973) specifically regulates and, in many cases restricts, international trade in specimens of endangered wild fauna and flora -- including ivory, which is subject to strict trade controls under the Convention's Appendix listings. The Ramsar Convention addresses wetland conservation, the Montreal Protocol addresses ozone-depleting substances, and the Basel Convention addresses hazardous waste movement -- none of which governs cross-border wildlife-product trade.",
+      "concept_group_id": "env-cvp-cites-purpose-ivory-trade",
+      "source_citation": "Convention on International Trade in Endangered Species of Wild Fauna and Flora, official text (1973)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-009",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A household decides to install a rooftop solar panel and a small wind turbine to generate its own electricity, reasoning that unlike a coal-fired power source, sunlight and wind will not be depleted no matter how much they are used. Solar and wind power are, for this reason, classified as:",
+      "options": [
+        {
+          "body": "Renewable energy sources, naturally replenished and not depleted by use",
+          "isCorrect": true
+        },
+        {
+          "body": "Non-renewable energy sources, which are instead depleted with continued use",
+          "isCorrect": false
+        },
+        {
+          "body": "Fossil fuels, a category defined by ancient organic origin, not by replenishment",
+          "isCorrect": false
+        },
+        {
+          "body": "Nuclear energy sources, which instead rely on radioactive fuel, not sunlight or wind",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Renewable energy sources -- solar, wind, hydro, geothermal, and biomass -- are naturally replenished on a human timescale and are not depleted by continued use, unlike non-renewable sources such as coal, petroleum, and natural gas, which took millions of years to form and are consumed faster than they can regenerate. Fossil fuels and nuclear energy (which relies on a mined, finite radioactive fuel source) are each distinct non-renewable categories.",
+      "concept_group_id": "env-cvp-renewable-energy-solar-wind-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 14 (Sources of Energy)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-010",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "PCRA, an organisation under India's Ministry of Petroleum and Natural Gas that promotes fuel-efficient driving habits and the judicious use of petroleum products, stands for:",
+      "options": [
+        {
+          "body": "Public Carbon Reduction Authority, a body with no such formal existence in India",
+          "isCorrect": false
+        },
+        {
+          "body": "Petroleum Conservation Research Association",
+          "isCorrect": true
+        },
+        {
+          "body": "Pollution Control and Regulation Agency, a description that does not match this body's actual name",
+          "isCorrect": false
+        },
+        {
+          "body": "Petroleum Certification and Refining Authority, a description that does not match this body's actual name",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "PCRA (Petroleum Conservation Research Association) is a body under the Ministry of Petroleum and Natural Gas dedicated to promoting energy conservation, particularly through fuel-efficient driving practices, judicious use of petroleum products, and public awareness campaigns on conserving fossil fuel resources. The other three options describe bodies that do not correspond to PCRA's actual name or function.",
+      "concept_group_id": "env-cvp-pcra-full-form",
+      "source_citation": "Petroleum Conservation Research Association, Ministry of Petroleum and Natural Gas",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-011",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "World Environment Day is observed every year on 5 June, a date chosen specifically because it marks the anniversary of:",
+      "options": [
+        {
+          "body": "The adoption of the Ramsar Convention on Wetlands in 1971",
+          "isCorrect": false
+        },
+        {
+          "body": "The adoption of the Paris Agreement on climate change in 2015",
+          "isCorrect": false
+        },
+        {
+          "body": "The opening of the 1972 UN Conference on the Human Environment in Stockholm",
+          "isCorrect": true
+        },
+        {
+          "body": "The launch of India's Project Tiger conservation programme in 1973",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "World Environment Day, observed annually on 5 June, marks the anniversary of the opening day of the 1972 United Nations Conference on the Human Environment in Stockholm -- the conference that also led to the creation of the UN Environment Programme. The Ramsar Convention (1971), the Paris Agreement (2015), and Project Tiger's launch (1973) are each separate environmental milestones observed or commemorated on their own distinct dates.",
+      "concept_group_id": "env-cvp-world-environment-day-5-june-stockholm",
+      "source_citation": "United Nations Environment Programme",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-012",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In 1973, in the Reni village area of what is now Uttarakhand, local villagers -- many of them women -- physically embraced trees marked for felling by a logging contractor, forcing the loggers to withdraw. This grassroots forest-conservation movement, which later spread across the region, is known as the:",
+      "options": [
+        {
+          "body": "Narmada Bachao Andolan, a later movement opposing a different dam-related issue",
+          "isCorrect": false
+        },
+        {
+          "body": "Silent Valley Movement, a separate later movement opposing a hydroelectric project in Kerala",
+          "isCorrect": false
+        },
+        {
+          "body": "Appiko Movement, a related but separate later movement based in Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Chipko Movement",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Chipko Movement began in 1973 in the Reni village area of present-day Uttarakhand, when local villagers, prominently including women led by figures such as Gaura Devi, embraced trees to physically prevent commercial logging, forcing contractors to withdraw. The movement's name comes from the Hindi word 'chipko' (to stick or cling). It inspired later, related but distinct movements, including the Appiko Movement in Karnataka in the 1980s; the Narmada Bachao Andolan and Silent Valley Movement are separate campaigns opposing different dam and hydroelectric projects.",
+      "concept_group_id": "env-cvp-chipko-movement-1973-reni",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-013",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Wildlife (Protection) Amendment Act, 2022, which received presidential assent in December 2022 and came into force on 1 April 2023, restructured the schedules of the original 1972 Act. As a result, the number of schedules under the Wildlife (Protection) Act was:",
+      "options": [
+        {
+          "body": "Reduced from six schedules to four schedules",
+          "isCorrect": true
+        },
+        {
+          "body": "Increased from six schedules to eight schedules",
+          "isCorrect": false
+        },
+        {
+          "body": "Left unchanged at six schedules, with just wording revised",
+          "isCorrect": false
+        },
+        {
+          "body": "Reduced from six schedules to just a single, consolidated schedule",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Wildlife (Protection) Amendment Act, 2022 reduced the number of schedules under the original 1972 Act from six to four, by consolidating the schedules for protected animals and removing the separate schedule that had listed vermin species. This restructuring, effective from 1 April 2023, is a completed legislative change, not an ongoing or future revision, and its current four-schedule structure is the fact relevant to any question about the Act today.",
+      "concept_group_id": "env-cvp-wpa-2022-amendment-schedules-six-to-four",
+      "source_citation": "Wildlife (Protection) Amendment Act, 2022",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-014",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Beyond setting general environmental quality standards, the Environment (Protection) Act, 1986 empowers the central government to take a specific set of direct regulatory actions. Which of the following is a power the Act confers on the central government?",
+      "options": [
+        {
+          "body": "Directly imposing criminal sentences on individual polluters without any judicial trial process",
+          "isCorrect": false
+        },
+        {
+          "body": "Restricting or prohibiting the location of industries in specified areas on environmental grounds",
+          "isCorrect": true
+        },
+        {
+          "body": "Amending state government land-revenue records without any separate enabling legislation",
+          "isCorrect": false
+        },
+        {
+          "body": "Unilaterally withdrawing India from an international environmental convention without parliamentary involvement",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Environment (Protection) Act, 1986 empowers the central government to take a wide range of measures for protecting and improving environmental quality, including restricting or prohibiting the location of industries in specified areas, laying down standards for emissions and discharges, and carrying out environmental impact assessment for certain categories of projects. It does not authorise the executive to impose criminal sentences without judicial trial, to amend state land-revenue records without separate legislation, or to unilaterally exit international agreements -- each of those falls outside this Act's regulatory scope.",
+      "concept_group_id": "env-cvp-epa-1986-central-govt-powers",
+      "source_citation": "Environment (Protection) Act, 1986",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-015",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Through the Forest (Conservation) Amendment Act, 2023, assented to by the President on 4 August 2023, Parliament formally renamed the Forest (Conservation) Act, 1980. The new name, which added an explicit augmentation and afforestation objective alongside the original conservation mandate, is:",
+      "options": [
+        {
+          "body": "Van Suraksha Adhiniyam, a name not actually adopted by the 2023 amendment",
+          "isCorrect": false
+        },
+        {
+          "body": "Paryavaran (Sanrakshan) Adhiniyam, a name not actually adopted by the 2023 amendment",
+          "isCorrect": false
+        },
+        {
+          "body": "Van (Sanrakshan Evam Samvardhan) Adhiniyam",
+          "isCorrect": true
+        },
+        {
+          "body": "Vanya Jeev Sanrakshan Adhiniyam, a name not actually adopted by the 2023 amendment",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Forest (Conservation) Amendment Act, 2023 renamed the Forest (Conservation) Act, 1980 as the Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 -- translating to the Forest (Conservation and Augmentation) Act. The added word 'Samvardhan' (augmentation) signalled Parliament's intent to add afforestation and carbon-sink objectives alongside the Act's original mandate of regulating the diversion of forest land for non-forest purposes. This is now a completed, dated legislative fact, not a proposal.",
+      "concept_group_id": "env-cvp-forest-conservation-act-renamed-2023",
+      "source_citation": "Forest (Conservation) Amendment Act, 2023",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-016",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The National Green Tribunal, headquartered in New Delhi, is designed to bring environmental adjudication closer to litigants across the country by maintaining regional benches beyond the capital. Its regional benches are located in:",
+      "options": [
+        {
+          "body": "Mumbai, Bengaluru, Hyderabad and Jaipur, cities that do not host an NGT regional bench",
+          "isCorrect": false
+        },
+        {
+          "body": "Lucknow, Patna, Guwahati and Bhubaneswar, cities that do not host an NGT regional bench",
+          "isCorrect": false
+        },
+        {
+          "body": "No regional benches, with New Delhi as the Tribunal's sole seat",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhopal, Pune, Kolkata and Chennai",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Green Tribunal maintains its principal bench in New Delhi and four regional benches -- in Bhopal, Pune, Kolkata and Chennai -- allowing litigants across different parts of the country to access environmental adjudication without necessarily travelling to the capital for every case. This distributed-bench structure is part of the Tribunal's original 2010 design, not a later addition.",
+      "concept_group_id": "env-cvp-ngt-regional-benches",
+      "source_citation": "National Green Tribunal Act, 2010",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-018",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under CITES, species listed in Appendix I are treated more strictly than those listed in Appendix II. The key practical difference between the two Appendices is that:",
+      "options": [
+        {
+          "body": "Appendix I species face an essentially total ban on international commercial trade, while Appendix II species may be traded internationally under a regulated permit system",
+          "isCorrect": true
+        },
+        {
+          "body": "Appendix I applies to plant species alone, while Appendix II applies to animal species alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Appendix I species may be freely traded, while Appendix II species face a total trade ban instead",
+          "isCorrect": false
+        },
+        {
+          "body": "The two Appendices differ in the language of the Convention text used to describe each, not in trade rules",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "CITES Appendix I lists species threatened with extinction, for which international commercial trade is essentially prohibited except in exceptional circumstances; Appendix II lists species not necessarily currently threatened with extinction, but for which trade must be strictly regulated through a permit system to avoid their becoming threatened. Both appendices cover animal and plant species, not one exclusively; and the practical trade consequences, not just the wording, differ substantially between the two -- reversing which appendix permits regulated trade versus which imposes a near-total ban is the standard confusion trap.",
+      "concept_group_id": "env-cvp-cites-appendix-i-vs-ii",
+      "source_citation": "Convention on International Trade in Endangered Species of Wild Fauna and Flora, official text (1973)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-019",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under the Ramsar Convention, a wetland that has undergone, is undergoing, or is likely to undergo an adverse change in its ecological character due to human interference can be placed on a specific record that flags it for priority conservation attention, distinct from the main List of Wetlands of International Importance. This record is called the:",
+      "options": [
+        {
+          "body": "Red Data Book, which instead lists threatened and extinct species, not wetland sites",
+          "isCorrect": false
+        },
+        {
+          "body": "Montreux Record",
+          "isCorrect": true
+        },
+        {
+          "body": "World Heritage in Danger List, which is instead a separate UNESCO mechanism",
+          "isCorrect": false
+        },
+        {
+          "body": "IUCN Green List, which instead recognises well-managed protected areas, not degraded wetlands",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Montreux Record, maintained under the Ramsar Convention, is a register of wetland sites on the main Ramsar List where an adverse change in ecological character has occurred, is occurring, or is likely to occur due to human interference -- flagging them for priority conservation and remedial action, though sites can later be removed from the record once the concerning conditions are addressed. This is distinct from the Red Data Book (a species-level, not site-level, threat inventory), UNESCO's World Heritage in Danger List (a separate convention's mechanism), and the IUCN Green List (which recognises well-managed protected areas rather than flagging degraded ones).",
+      "concept_group_id": "env-cvp-montreux-record-definition",
+      "source_citation": "Ramsar Convention on Wetlands, official Montreux Record documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-020",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's National Action Plan on Climate Change (NAPCC) structures the country's domestic climate response around a defined set of thematic missions, each addressing a specific sector such as solar energy or water-use efficiency. The total number of missions originally constituting the NAPCC is:",
+      "options": [
+        {
+          "body": "Five, an undercount of the actual number of missions",
+          "isCorrect": false
+        },
+        {
+          "body": "Twelve, an overcount of the actual number of missions",
+          "isCorrect": false
+        },
+        {
+          "body": "Eight",
+          "isCorrect": true
+        },
+        {
+          "body": "Three, a substantial undercount of the actual number of missions",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Action Plan on Climate Change, launched in 2008, is built around eight national missions, including the National Solar Mission, National Water Mission, National Mission for Enhanced Energy Efficiency, and Green India Mission, each assigned to a specific nodal ministry to coordinate India's domestic climate strategy across distinct sectors.",
+      "concept_group_id": "env-cvp-napcc-eight-missions-count",
+      "source_citation": "National Action Plan on Climate Change, 2008",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-021",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "While the National Action Plan on Climate Change sets India's overall climate strategy at the central government level, individual state governments are separately required to prepare their own corresponding plans that adapt the national missions to local conditions. These state-level plans are known as:",
+      "options": [
+        {
+          "body": "State Pollution Control Board Reports, which instead cover routine pollution monitoring",
+          "isCorrect": false
+        },
+        {
+          "body": "State Biodiversity Strategy and Action Plans, which instead address biodiversity conservation specifically",
+          "isCorrect": false
+        },
+        {
+          "body": "District Disaster Management Plans, which instead address disaster response, not climate strategy",
+          "isCorrect": false
+        },
+        {
+          "body": "State Action Plans on Climate Change (SAPCC)",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "State Action Plans on Climate Change (SAPCCs) are prepared by individual state governments to translate the National Action Plan on Climate Change's eight thematic missions into strategies suited to each state's specific climatic, geographic, and economic conditions. State Pollution Control Board Reports address routine pollution monitoring, State Biodiversity Strategy and Action Plans address biodiversity conservation specifically, and District Disaster Management Plans address disaster response -- each a distinct planning instrument with its own separate purpose.",
+      "concept_group_id": "env-cvp-sapcc-vs-napcc-state-level",
+      "source_citation": "National Action Plan on Climate Change, 2008",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-022",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A pharmaceutical company from one country wishes to access a plant's genetic resources located in another country for drug research, and international law requires it to obtain prior informed consent and agree to fairly share any resulting benefits with the resource's country of origin. The specific international instrument governing this access-and-benefit-sharing obligation, adopted under the Convention on Biological Diversity, is the:",
+      "options": [
+        {
+          "body": "Nagoya Protocol",
+          "isCorrect": true
+        },
+        {
+          "body": "Cartagena Protocol, which instead governs the safe handling of genetically modified organisms",
+          "isCorrect": false
+        },
+        {
+          "body": "Kyoto Protocol, which instead governs greenhouse gas emission-reduction targets",
+          "isCorrect": false
+        },
+        {
+          "body": "Montreal Protocol, which instead governs the phase-out of ozone-depleting substances",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Nagoya Protocol, adopted in 2010 under the Convention on Biological Diversity, governs access to genetic resources and the fair and equitable sharing of benefits arising from their use, requiring prior informed consent from the resource's country of origin. India ratified it in 2012. The Cartagena Protocol (also under the CBD, but addressing biosafety of living modified organisms), the Kyoto Protocol (greenhouse gas targets), and the Montreal Protocol (ozone-depleting substances) each govern entirely different subject matter despite the shared 'Protocol' terminology.",
+      "concept_group_id": "env-cvp-nagoya-protocol-abs-purpose",
+      "source_citation": "Nagoya Protocol on Access and Benefit-Sharing, official text (2010)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-023",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A country wishes to import a genetically modified crop seed variety for field trials and, under international law, must comply with a specific protocol governing the safe transboundary movement, handling, and use of such 'living modified organisms' resulting from modern biotechnology. This protocol, adopted under the Convention on Biological Diversity, is the:",
+      "options": [
+        {
+          "body": "Nagoya Protocol, which instead governs access to genetic resources and benefit-sharing",
+          "isCorrect": false
+        },
+        {
+          "body": "Cartagena Protocol on Biosafety",
+          "isCorrect": true
+        },
+        {
+          "body": "Kyoto Protocol, which instead governs greenhouse gas emission-reduction targets",
+          "isCorrect": false
+        },
+        {
+          "body": "Basel Convention, which instead governs the transboundary movement of hazardous waste",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Cartagena Protocol on Biosafety, adopted in 2000 under the Convention on Biological Diversity, specifically governs the safe transfer, handling, and use of living modified organisms (LMOs) resulting from modern biotechnology, particularly regulating their transboundary movement to prevent adverse effects on biodiversity. This is distinct from the Nagoya Protocol (also under the CBD, but addressing genetic-resource access and benefit-sharing rather than biosafety), the Kyoto Protocol (climate change), and the Basel Convention (hazardous waste, not living organisms).",
+      "concept_group_id": "env-cvp-cartagena-protocol-biosafety-purpose",
+      "source_citation": "Cartagena Protocol on Biosafety, official text (2000)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-025",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A country wants to export used electronic scrap containing toxic heavy metals to another country for informal recycling, but international law requires prior notification and consent from the importing country before such a hazardous shipment can proceed. This requirement arises under the:",
+      "options": [
+        {
+          "body": "Ramsar Convention, which instead concerns the conservation of wetlands",
+          "isCorrect": false
+        },
+        {
+          "body": "Cartagena Protocol, which instead concerns living modified organisms, not waste",
+          "isCorrect": false
+        },
+        {
+          "body": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes",
+          "isCorrect": true
+        },
+        {
+          "body": "CITES, which instead concerns trade in endangered wild fauna and flora, not waste",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Basel Convention, adopted in 1989, governs the transboundary movement of hazardous wastes, requiring prior informed consent from the importing country before such wastes -- including toxic electronic scrap -- can be legally shipped across borders, aiming to prevent wealthier nations from offloading hazardous waste onto countries less equipped to handle it safely. The Ramsar Convention, Cartagena Protocol, and CITES each address entirely different subject matter -- wetlands, living modified organisms, and endangered-species trade respectively -- none of which governs hazardous waste shipments.",
+      "concept_group_id": "env-cvp-basel-convention-hazardous-waste",
+      "source_citation": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes, official text (1989)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-026",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A specific global treaty, adopted in 2001 and entering into force in 2004, targets the elimination or restriction of a defined list of chemicals -- including certain pesticides and industrial by-products -- that persist in the environment for long periods, accumulate in living tissue, and can travel long distances from their source. This treaty is the:",
+      "options": [
+        {
+          "body": "Montreal Protocol, which instead targets substances that deplete the stratospheric ozone layer",
+          "isCorrect": false
+        },
+        {
+          "body": "Kyoto Protocol, which instead targets greenhouse gas emissions, not persistent chemicals",
+          "isCorrect": false
+        },
+        {
+          "body": "Rotterdam Convention, which instead governs prior informed consent for hazardous chemical trade, not a persistent-pollutant elimination list",
+          "isCorrect": false
+        },
+        {
+          "body": "Stockholm Convention on Persistent Organic Pollutants",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Stockholm Convention on Persistent Organic Pollutants (POPs), adopted in 2001, targets the elimination or restriction of specific long-lasting, bioaccumulative chemicals -- including certain pesticides like DDT and industrial by-products like dioxins -- that persist in the environment and can travel long distances from their point of release. The Montreal Protocol targets a different class of substances (ozone-depleting chemicals); the Kyoto Protocol targets greenhouse gases; the Rotterdam Convention governs prior-consent procedures for hazardous chemical trade rather than an elimination list.",
+      "concept_group_id": "env-cvp-stockholm-convention-pops-2001",
+      "source_citation": "Stockholm Convention on Persistent Organic Pollutants, official text (2001)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-027",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The National Board for Wild Life, the apex advisory body under the Wildlife (Protection) Act, 1972 responsible for matters such as recommending changes to a national park's boundary, is chaired by the:",
+      "options": [
+        {
+          "body": "Prime Minister of India",
+          "isCorrect": true
+        },
+        {
+          "body": "Chief Justice of India, a judicial rather than executive office",
+          "isCorrect": false
+        },
+        {
+          "body": "Union Minister for Environment, Forest and Climate Change, who instead serves as Vice-Chairperson",
+          "isCorrect": false
+        },
+        {
+          "body": "Director General of the National Tiger Conservation Authority, a distinct, separate body",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Board for Wild Life is chaired by the Prime Minister of India, with the Union Minister for Environment, Forest and Climate Change serving as Vice-Chairperson. Among its functions is reviewing and recommending proposals to alter the boundaries of a national park or wildlife sanctuary, a matter the Wildlife (Protection) Act specifically requires to be routed through this Board before any final approval. The Chief Justice of India holds a judicial office unrelated to this Board, and the National Tiger Conservation Authority is a separate statutory body with its own distinct tiger-focused mandate.",
+      "concept_group_id": "env-cvp-national-board-wildlife-pm-chair",
+      "source_citation": "Wildlife (Protection) Act, 1972",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-028",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "When a state government diverts forest land for a non-forest purpose such as a mining project, the monetary compensation collected from the project proponent is channelled into a dedicated fund used specifically to carry out afforestation elsewhere, to compensate for the ecological loss. The institutional framework managing this fund, established under a 2016 Act, is:",
+      "options": [
+        {
+          "body": "The National Green Tribunal, which instead adjudicates environmental disputes, not fund management",
+          "isCorrect": false
+        },
+        {
+          "body": "CAMPA (Compensatory Afforestation Fund Management and Planning Authority)",
+          "isCorrect": true
+        },
+        {
+          "body": "The National Biodiversity Authority, which instead regulates biological-resource access, not afforestation funds",
+          "isCorrect": false
+        },
+        {
+          "body": "The Central Pollution Control Board, which instead sets and monitors pollution standards, not afforestation funds",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Compensatory Afforestation Fund Act, 2016 (CAF Act) established CAMPA -- the Compensatory Afforestation Fund Management and Planning Authority -- as the institutional mechanism, both at the central and state level, to ensure funds collected from developers diverting forest land are efficiently and transparently used for compensatory afforestation and related ecological restoration activities. The National Green Tribunal, National Biodiversity Authority, and Central Pollution Control Board are each separate bodies with entirely different, non-fund-management mandates.",
+      "concept_group_id": "env-cvp-campa-caf-act-2016-purpose",
+      "source_citation": "Compensatory Afforestation Fund Act, 2016",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-029",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A forest department, instead of managing a forest area unilaterally, formally partners with local village communities living around that forest, granting them a defined role and share of benefits (such as non-timber forest produce) in exchange for their participation in protecting and regenerating the forest. This participatory approach to forest governance is known as:",
+      "options": [
+        {
+          "body": "Social forestry, which instead refers specifically to tree plantation on non-forest public and private land",
+          "isCorrect": false
+        },
+        {
+          "body": "Afforestation, which refers instead simply to the planting of trees, not a governance-partnership model",
+          "isCorrect": false
+        },
+        {
+          "body": "Joint Forest Management (JFM)",
+          "isCorrect": true
+        },
+        {
+          "body": "Reserved forest declaration, which refers instead to a unilateral state notification, not community partnership",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Joint Forest Management (JFM), formalised through a Government of India resolution in 1990, is a participatory approach in which forest departments partner with local village communities, typically through Village Forest Committees, sharing responsibility for forest protection and regeneration in exchange for a defined share of usufruct benefits like non-timber forest produce. Social forestry (tree plantation on non-forest land), plain afforestation (tree planting generally), and unilateral reserved-forest declaration are each distinct concepts that do not involve this specific community-partnership governance model.",
+      "concept_group_id": "env-cvp-joint-forest-management-concept",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, Joint Forest Management Resolution, 1990",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-030",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A state government wishes to divert a stretch of forest land currently under its jurisdiction for a non-forest infrastructure project. Under the current Van (Sanrakshan Evam Samvardhan) Adhiniyam framework (the renamed Forest Conservation Act, 1980), the state government must first:",
+      "options": [
+        {
+          "body": "Simply notify the central government after the diversion has already taken place",
+          "isCorrect": false
+        },
+        {
+          "body": "Obtain approval from the National Green Tribunal alone, bypassing the central government",
+          "isCorrect": false
+        },
+        {
+          "body": "Proceed without any central government or judicial involvement whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "Obtain the prior approval of the central government before diverting the forest land",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Under the Van (Sanrakshan Evam Samvardhan) Adhiniyam (the renamed Forest (Conservation) Act, 1980), a state government must obtain the PRIOR approval of the central government before diverting any forest land for a non-forest purpose -- the Act's original 1980 rationale was precisely to curb unchecked state-level deforestation for development projects by centralising this approval power. Simply notifying after the fact, routing the matter solely through the National Green Tribunal, or proceeding without any central oversight would each defeat the Act's core prior-approval mechanism.",
+      "concept_group_id": "env-cvp-forest-land-diversion-central-approval",
+      "source_citation": "Van (Sanrakshan Evam Samvardhan) Adhiniyam (Forest (Conservation) Act, 1980, as renamed 2023)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-031",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Biological Diversity Act, 2002 establishes a three-tier institutional structure to implement access and benefit-sharing across different levels of governance. Arranged from the national level down to the local level, this structure consists of the:",
+      "options": [
+        {
+          "body": "National Biodiversity Authority, State Biodiversity Boards, and Biodiversity Management Committees",
+          "isCorrect": true
+        },
+        {
+          "body": "Ministry of Environment, National Green Tribunal, and Central Pollution Control Board",
+          "isCorrect": false
+        },
+        {
+          "body": "National Tiger Conservation Authority, State Forest Departments, and Village Forest Committees",
+          "isCorrect": false
+        },
+        {
+          "body": "Forest Survey of India, State Biodiversity Boards, and Panchayati Raj Institutions",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Biological Diversity Act, 2002 establishes a three-tier institutional structure: the National Biodiversity Authority (NBA) at the national level (Section 8), State Biodiversity Boards (SBBs) at the state level (Section 22), and local Biodiversity Management Committees (BMCs) at the level of local bodies (Section 41), each with defined roles in regulating access to biological resources and documenting local biodiversity. The other option sets mix in bodies -- the National Green Tribunal, Central Pollution Control Board, National Tiger Conservation Authority, Forest Survey of India -- that belong to entirely separate institutional frameworks, not this Act's specific three-tier structure.",
+      "concept_group_id": "env-cvp-bd-act-three-tier-nba-sbb-bmc",
+      "source_citation": "Biological Diversity Act, 2002",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-032",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Launched in 1992, a conservation programme focuses on protecting a large herbivore species by securing its migratory corridors between fragmented forest patches and addressing conflict arising when the animal raids agricultural fields near forest boundaries. This programme is:",
+      "options": [
+        {
+          "body": "Project Tiger, launched almost two decades earlier, in 1973",
+          "isCorrect": false
+        },
+        {
+          "body": "Project Elephant",
+          "isCorrect": true
+        },
+        {
+          "body": "Project Snow Leopard, launched considerably later, in 2009",
+          "isCorrect": false
+        },
+        {
+          "body": "Project Dolphin, launched considerably later, in 2020",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Project Elephant, launched in 1992, focuses specifically on the conservation of elephants, their habitats, and migratory corridors, and on addressing human-elephant conflict, which frequently arises when elephants raid agricultural fields adjoining fragmented forest patches. Project Tiger (1973), Project Snow Leopard (2009), and Project Dolphin (2020) are each separate species-focused conservation programmes launched in different years for entirely different target species.",
+      "concept_group_id": "env-cvp-project-elephant-1992-corridors",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, Project Elephant documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-033",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among the eight missions of the National Action Plan on Climate Change, one is specifically dedicated to increasing forest and tree cover, improving ecosystem services, and enhancing carbon sinks through afforestation of degraded forest land. This mission is the:",
+      "options": [
+        {
+          "body": "National Solar Mission, which instead targets solar energy capacity expansion",
+          "isCorrect": false
+        },
+        {
+          "body": "National Water Mission, which instead targets water-use efficiency",
+          "isCorrect": false
+        },
+        {
+          "body": "Green India Mission",
+          "isCorrect": true
+        },
+        {
+          "body": "National Mission for Sustainable Agriculture, which instead targets climate-resilient farming practices",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Green India Mission, one of the eight missions under the National Action Plan on Climate Change, specifically targets increasing forest and tree cover on degraded forest land, improving ecosystem services, and enhancing carbon sequestration, functioning as the NAPCC's dedicated forestry-and-carbon-sink mission. The National Solar Mission (solar capacity), National Water Mission (water-use efficiency), and National Mission for Sustainable Agriculture (climate-resilient farming) are each separate missions addressing different sectors within the same eight-mission framework.",
+      "concept_group_id": "env-cvp-green-india-mission-napcc",
+      "source_citation": "National Action Plan on Climate Change, 2008",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-034",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under India's Plastic Waste Management Rules, manufacturers, importers, and brand owners of plastic packaging are made legally responsible for ensuring the environmentally sound collection, recycling, or disposal of the plastic waste generated from their products, even after the product has been sold to and used by the consumer. This regulatory obligation is known as:",
+      "options": [
+        {
+          "body": "The Polluter Pays Principle, a broader legal doctrine rather than this specific producer obligation",
+          "isCorrect": false
+        },
+        {
+          "body": "The Precautionary Principle, a broader legal doctrine rather than this specific producer obligation",
+          "isCorrect": false
+        },
+        {
+          "body": "Compensatory Afforestation, an obligation relating instead to forest land diversion, not plastic waste",
+          "isCorrect": false
+        },
+        {
+          "body": "Extended Producer Responsibility (EPR)",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Extended Producer Responsibility (EPR), embedded in India's Plastic Waste Management Rules, makes manufacturers, importers, and brand owners of plastic packaging legally responsible for the environmentally sound end-of-life management of the plastic waste their products generate, shifting responsibility upstream to the producer rather than leaving it solely with municipal waste-management systems or the consumer. The Polluter Pays Principle and Precautionary Principle are broader, more general environmental-law doctrines rather than this specific producer-focused regulatory obligation; Compensatory Afforestation is an unrelated obligation tied to forest land diversion.",
+      "concept_group_id": "env-cvp-epr-plastic-waste-management",
+      "source_citation": "Plastic Waste Management Rules, Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-035",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among the eight missions of the National Action Plan on Climate Change, one is specifically dedicated to optimising water use through integrated water resource management, promoting basin-level management strategies, and improving water use efficiency by a defined percentage target. This mission is the:",
+      "options": [
+        {
+          "body": "National Water Mission",
+          "isCorrect": true
+        },
+        {
+          "body": "National Mission for a Green India, which instead targets forest and tree cover expansion",
+          "isCorrect": false
+        },
+        {
+          "body": "National Mission on Sustainable Habitat, which instead targets urban planning and energy efficiency in buildings",
+          "isCorrect": false
+        },
+        {
+          "body": "National Mission for Enhanced Energy Efficiency, which instead targets industrial energy consumption",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Water Mission, one of the eight missions under the National Action Plan on Climate Change, is specifically dedicated to conserving water, minimising wastage, and ensuring more equitable distribution through integrated water resource management and basin-level approaches, with a stated goal of improving water use efficiency by 20%. The Green India Mission (forestry), National Mission on Sustainable Habitat (urban planning/building energy efficiency), and National Mission for Enhanced Energy Efficiency (industrial energy consumption) are each separate missions within the same eight-mission NAPCC framework.",
+      "concept_group_id": "env-cvp-national-water-mission-napcc",
+      "source_citation": "National Action Plan on Climate Change, 2008",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-036",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A wildlife official notes that a particular protected area's core function, once notified as a Tiger Reserve under the Wildlife (Protection) Act, is overseen at the national policy level by a specific statutory authority created by a 2006 amendment, distinct from the authority that manages any individual state's forest department. This national-level statutory authority is the:",
+      "options": [
+        {
+          "body": "National Biodiversity Authority, which instead regulates access to biological resources generally",
+          "isCorrect": false
+        },
+        {
+          "body": "National Tiger Conservation Authority (NTCA)",
+          "isCorrect": true
+        },
+        {
+          "body": "Central Pollution Control Board, which instead sets and monitors national pollution standards",
+          "isCorrect": false
+        },
+        {
+          "body": "Forest Survey of India, which instead conducts periodic forest-cover assessment via satellite imagery",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Tiger Conservation Authority (NTCA), constituted through Chapter IV-B inserted by the Wildlife (Protection) Amendment Act, 2006, provides statutory, national-level oversight of India's tiger reserves and tiger conservation policy, distinct from any individual state forest department's day-to-day management role. The National Biodiversity Authority, Central Pollution Control Board, and Forest Survey of India are each separate statutory or advisory bodies with their own distinct, non-tiger-specific mandates.",
+      "concept_group_id": "env-cvp-ntca-national-authority-role",
+      "source_citation": "Wildlife (Protection) Amendment Act, 2006",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-037",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Wildlife (Protection) Amendment Act, 2022: 1. It reduced the number of schedules under the parent 1972 Act from six to four. 2. It came into force with effect from 1 April 2023. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Wildlife (Protection) Amendment Act, 2022 reduced the schedules under the Wildlife (Protection) Act, 1972 from six to four, consolidating protected-species schedules and removing the separate vermin schedule, and it came into force from 1 April 2023 after receiving presidential assent in December 2022.",
+      "concept_group_id": "env-cvp-wpa-2022-amendment-statements",
+      "source_citation": "Wildlife (Protection) Amendment Act, 2022",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-038",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Forest (Conservation) Act, 1980: 1. It was renamed the Van (Sanrakshan Evam Samvardhan) Adhiniyam through a 2023 amendment. 2. The renaming was intended to add afforestation and carbon-sink objectives alongside its original conservation mandate. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Forest (Conservation) Amendment Act, 2023 renamed the 1980 Act as the Van (Sanrakshan Evam Samvardhan) Adhiniyam, with the added word 'Samvardhan' (augmentation) reflecting Parliament's stated intent to add afforestation and carbon-sink enhancement objectives alongside the Act's original mandate of regulating forest-land diversion.",
+      "concept_group_id": "env-cvp-forest-act-renamed-2023-statements",
+      "source_citation": "Forest (Conservation) Amendment Act, 2023",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-039",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the National Green Tribunal: 1. It was established under the National Green Tribunal Act, 2010. 2. Besides its principal bench in New Delhi, it maintains regional benches in Bhopal, Pune, Kolkata and Chennai. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The National Green Tribunal was established under the National Green Tribunal Act, 2010, and maintains a principal bench in New Delhi alongside four regional benches in Bhopal, Pune, Kolkata and Chennai, allowing more accessible environmental adjudication across different parts of the country.",
+      "concept_group_id": "env-cvp-ngt-establishment-benches-statements",
+      "source_citation": "National Green Tribunal Act, 2010",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-040",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the National Biodiversity Authority: 1. It was established in 2003 under the Biological Diversity Act, 2002. 2. It is headquartered in Chennai. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The National Biodiversity Authority was established in 2003 under the Biological Diversity Act, 2002, and is headquartered in Chennai, from where it regulates access to India's biological resources and oversees the three-tier structure of State Biodiversity Boards and Biodiversity Management Committees.",
+      "concept_group_id": "env-cvp-nba-2003-chennai-statements",
+      "source_citation": "Biological Diversity Act, 2002; National Biodiversity Authority",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-041",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Convention on Biological Diversity: 1. It was adopted at the 1992 Rio Earth Summit. 2. Its three core objectives are the conservation of biological diversity, the sustainable use of its components, and the fair and equitable sharing of benefits from genetic resources. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Convention on Biological Diversity was adopted at the 1992 Rio Earth Summit and rests on three co-equal core objectives: conserving biological diversity, ensuring the sustainable use of its components, and achieving fair and equitable sharing of the benefits arising from the use of genetic resources.",
+      "concept_group_id": "env-cvp-cbd-1992-objectives-statements",
+      "source_citation": "Convention on Biological Diversity, official text (1992)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-042",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Ramsar Convention's Montreux Record: 1. It flags wetland sites on the main Ramsar List where an adverse ecological change has occurred, is occurring, or is likely to occur. 2. A site placed on the Montreux Record can later be removed from it once the concerning conditions have been addressed. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Montreux Record flags Ramsar-listed wetlands experiencing or likely to experience adverse ecological change due to human interference, for priority conservation attention -- and a site's placement on the record is not necessarily permanent, since it can be removed once the underlying conditions causing concern have been addressed and the site's ecological character restored.",
+      "concept_group_id": "env-cvp-montreux-record-mechanism-statements",
+      "source_citation": "Ramsar Convention on Wetlands, official Montreux Record documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-043",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding India's species-specific conservation programmes: 1. Project Tiger was launched in 1973 from Jim Corbett National Park. 2. Project Elephant was launched in the same year as Project Tiger, in 1973. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Statement 1 is correct: Project Tiger was launched on 1 April 1973 from Jim Corbett National Park. Statement 2 is incorrect: Project Elephant was launched considerably later, in 1992, nearly two decades after Project Tiger -- not in the same year. Conflating the launch years of India's various species-specific conservation programmes is a common examination trap.",
+      "concept_group_id": "env-cvp-project-tiger-elephant-year-statements",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, Project Tiger and Project Elephant documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-044",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the National Action Plan on Climate Change: 1. It is structured around eight thematic national missions. 2. The National Solar Mission and the Green India Mission are two of these eight missions. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The National Action Plan on Climate Change, launched in 2008, is structured around eight national missions, of which the National Solar Mission (targeting solar energy capacity expansion) and the Green India Mission (targeting forest and tree cover enhancement) are two, alongside others such as the National Water Mission and the National Mission for Enhanced Energy Efficiency.",
+      "concept_group_id": "env-cvp-napcc-solar-green-india-statements",
+      "source_citation": "National Action Plan on Climate Change, 2008",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-045",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding three international climate agreements: 1. The Montreal Protocol (1987) addresses substances that deplete the stratospheric ozone layer. 2. The Kyoto Protocol (1997) was the first treaty to set legally binding greenhouse gas emission-reduction targets for industrialised countries. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Montreal Protocol (1987) specifically addresses ozone-depleting substances such as CFCs, an entirely separate subject from greenhouse gas emissions. The Kyoto Protocol (1997), adopted under the UNFCCC framework, was the first international treaty to impose legally binding greenhouse gas emission-reduction targets on industrialised countries, later followed by the more universally applicable Paris Agreement (2015).",
+      "concept_group_id": "env-cvp-montreal-kyoto-distinguishing-statements",
+      "source_citation": "Montreal Protocol (1987); Kyoto Protocol (1997), official texts",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-046",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Compensatory Afforestation Fund Act, 2016: 1. It established CAMPA to manage funds collected from developers diverting forest land for non-forest purposes. 2. These funds are used to carry out afforestation and related ecological restoration activities to compensate for the diverted forest land. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Compensatory Afforestation Fund Act, 2016 established CAMPA (the Compensatory Afforestation Fund Management and Planning Authority) as the institutional mechanism, at both central and state level, to ensure funds collected from project developers diverting forest land are efficiently and transparently used for compensatory afforestation and related ecological restoration, offsetting the ecological loss from the diversion.",
+      "concept_group_id": "env-cvp-caf-act-campa-statements",
+      "source_citation": "Compensatory Afforestation Fund Act, 2016",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-047",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding Extended Producer Responsibility (EPR) under India's Plastic Waste Management Rules: 1. It makes manufacturers, importers, and brand owners responsible for the environmentally sound end-of-life management of the plastic waste their products generate. 2. It applies only to plastic waste generated by government-run manufacturing units, not private companies. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Statement 1 is correct: Extended Producer Responsibility makes manufacturers, importers, and brand owners of plastic packaging responsible for the environmentally sound collection, recycling, or disposal of the plastic waste their products generate. Statement 2 is incorrect: this obligation applies broadly to private-sector manufacturers, importers, and brand owners under the Plastic Waste Management Rules, not exclusively to government-run manufacturing units, which the Rules do not carve out as a special exempt or exclusive category.",
+      "concept_group_id": "env-cvp-epr-scope-statements",
+      "source_citation": "Plastic Waste Management Rules, Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-048",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Biological Diversity Act, 2002's three-tier institutional structure: 1. State Biodiversity Boards function at the state level, below the National Biodiversity Authority. 2. Biodiversity Management Committees, the most local tier, are tasked with preparing People's Biodiversity Registers documenting local bioresources and traditional knowledge. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. State Biodiversity Boards (SBBs) operate at the state level, below the National Biodiversity Authority in the Act's three-tier structure, regulating access requests within their jurisdiction. Biodiversity Management Committees (BMCs), constituted by local bodies as the most local tier, are tasked with preparing People's Biodiversity Registers -- documenting local biological resources, their uses, and associated traditional knowledge -- supporting both conservation and equitable benefit-sharing at the grassroots level.",
+      "concept_group_id": "env-cvp-sbb-bmc-peoples-biodiversity-register-statements",
+      "source_citation": "Biological Diversity Act, 2002",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-049",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the Indian environmental legislation in List-I with the specific subject matter it regulates in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-2, d-1",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-2, c-4, d-1",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-3, c-1, d-4",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {
+        "list_1": [
+          "a. Wildlife (Protection) Act, 1972",
+          "b. Water (Prevention and Control of Pollution) Act, 1974",
+          "c. Air (Prevention and Control of Pollution) Act, 1981",
+          "d. Biological Diversity Act, 2002"
+        ],
+        "list_2": [
+          "1. Access to and benefit-sharing of biological resources",
+          "2. Prevention and control of water pollution",
+          "3. Protection of wild animals, birds and plants, and protected areas",
+          "4. Prevention and control of air pollution"
+        ]
+      },
+      "explanation": "The Wildlife (Protection) Act, 1972 (a) protects wild animals, birds and plants and establishes protected areas (matches 3). The Water Act, 1974 (b) governs prevention and control of water pollution (matches 2). The Air Act, 1981 (c) governs prevention and control of air pollution (matches 4). The Biological Diversity Act, 2002 (d) regulates access to biological resources and benefit-sharing (matches 1). So the correct mapping is a-3, b-2, c-4, d-1.",
+      "concept_group_id": "env-cvp-match-acts-subject-matter",
+      "source_citation": "Wildlife (Protection) Act, 1972; Water Act, 1974; Air Act, 1981; Biological Diversity Act, 2002",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-050",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the international treaty or convention in List-I with its core subject matter in List-II.",
+      "options": [
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {
+        "list_1": [
+          "a. Ramsar Convention",
+          "b. CITES",
+          "c. Convention on Biological Diversity",
+          "d. Basel Convention"
+        ],
+        "list_2": [
+          "1. Conservation and wise use of wetlands",
+          "2. International trade in endangered species of wild fauna and flora",
+          "3. Conservation of biological diversity, sustainable use, and benefit-sharing",
+          "4. Transboundary movement of hazardous wastes"
+        ]
+      },
+      "explanation": "The Ramsar Convention (a) concerns the conservation and wise use of wetlands (matches 1). CITES (b) regulates international trade in endangered species of wild fauna and flora (matches 2). The Convention on Biological Diversity (c) addresses conservation, sustainable use, and benefit-sharing of biodiversity (matches 3). The Basel Convention (d) governs the transboundary movement of hazardous wastes (matches 4). So the correct mapping is a-1, b-2, c-3, d-4.",
+      "concept_group_id": "env-cvp-match-treaties-subject-matter",
+      "source_citation": "Ramsar Convention (1971); CITES (1973); Convention on Biological Diversity (1992); Basel Convention (1989)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-051",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the Indian environmental institution in List-I with its primary role in List-II.",
+      "options": [
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-4, c-1, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-1, c-2, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-2, c-4, d-1",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {
+        "list_1": [
+          "a. National Tiger Conservation Authority",
+          "b. National Biodiversity Authority",
+          "c. Central Pollution Control Board",
+          "d. Forest Survey of India"
+        ],
+        "list_2": [
+          "1. Assessing forest and tree cover through satellite remote sensing",
+          "2. Regulating access to biological resources and benefit-sharing",
+          "3. Setting and monitoring national pollution control standards",
+          "4. Overseeing India's tiger reserves and tiger conservation policy"
+        ]
+      },
+      "explanation": "The National Tiger Conservation Authority (a) oversees India's tiger reserves and tiger conservation policy (matches 4). The National Biodiversity Authority (b) regulates access to biological resources and benefit-sharing (matches 2). The Central Pollution Control Board (c) sets and monitors national pollution control standards (matches 3). The Forest Survey of India (d) assesses forest and tree cover via satellite remote sensing for its periodic State of Forest Report (matches 1). So the correct mapping is a-4, b-2, c-3, d-1.",
+      "concept_group_id": "env-cvp-match-institutions-roles",
+      "source_citation": "Wildlife (Protection) Amendment Act, 2006; Biological Diversity Act, 2002; Water Act, 1974; Forest Survey of India documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-052",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the Ramsar-designated wetland site in List-I with the Indian state in which it is located, in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-4, c-3, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-1, c-2, d-3",
+          "isCorrect": true
+        },
+        {
+          "body": "a-4, b-2, c-1, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-1, c-4, d-2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {
+        "list_1": [
+          "a. Wular Lake",
+          "b. Sasthamkotta Lake",
+          "c. Point Calimere",
+          "d. Bhitarkanika"
+        ],
+        "list_2": [
+          "1. Kerala",
+          "2. Tamil Nadu",
+          "3. Odisha",
+          "4. Jammu and Kashmir"
+        ]
+      },
+      "explanation": "Wular Lake (a), one of Asia's largest freshwater lakes, is located in Jammu and Kashmir (matches 4). Sasthamkotta Lake (b), Kerala's largest freshwater lake and a key drinking-water source, is in Kerala (matches 1). Point Calimere (c), a wildlife and bird sanctuary on the Palk Strait, is in Tamil Nadu (matches 2). Bhitarkanika (d), a mangrove and saltwater crocodile sanctuary, is in Odisha (matches 3). So the correct mapping is a-4, b-1, c-2, d-3.",
+      "concept_group_id": "env-cvp-match-ramsar-sites-states",
+      "source_citation": "Ramsar Convention on Wetlands, List of Wetlands of International Importance",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-053",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the species-specific conservation programme in List-I with its launch year in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-1, c-4, d-2",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {
+        "list_1": [
+          "a. Project Tiger",
+          "b. Project Elephant",
+          "c. Project Snow Leopard",
+          "d. Project Dolphin"
+        ],
+        "list_2": [
+          "1. 1992",
+          "2. 2020",
+          "3. 1973",
+          "4. 2009"
+        ]
+      },
+      "explanation": "Project Tiger (a) was launched in 1973 (matches 3). Project Elephant (b) was launched in 1992 (matches 1). Project Snow Leopard (c), focused on conserving the high-altitude Himalayan ecosystem and its apex predator, was launched in 2009 (matches 4). Project Dolphin (d), focused on the Gangetic Dolphin, was launched in 2020 (matches 2). So the correct mapping is a-3, b-1, c-4, d-2.",
+      "concept_group_id": "env-cvp-match-projects-launch-years",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, species conservation programme documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-054",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the environmental policy term in List-I with its correct definition in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-4, c-3, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-2, c-1, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-3, c-4, d-1",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-1, c-2, d-3",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {
+        "list_1": [
+          "a. Carbon Footprint",
+          "b. Carbon Sink",
+          "c. Carbon Credit",
+          "d. 3Rs Principle"
+        ],
+        "list_2": [
+          "1. A reservoir, such as a forest or ocean, that absorbs more carbon than it releases",
+          "2. A tradable certificate representing a reduction of one tonne of carbon dioxide emissions",
+          "3. The waste-management hierarchy of Reduce, Reuse, and Recycle",
+          "4. The total greenhouse gas emissions attributable to a person, product, or organisation"
+        ]
+      },
+      "explanation": "A Carbon Footprint (a) is the total greenhouse gas emissions attributable to a person, product, or organisation (matches 4). A Carbon Sink (b) is a reservoir, such as a forest or ocean, that absorbs more carbon than it releases (matches 1). A Carbon Credit (c) is a tradable certificate representing a reduction of one tonne of carbon dioxide emissions (matches 2). The 3Rs Principle (d) refers to the waste-management hierarchy of Reduce, Reuse, and Recycle (matches 3). So the correct mapping is a-4, b-1, c-2, d-3.",
+      "concept_group_id": "env-cvp-match-terms-definitions",
+      "source_citation": "Intergovernmental Panel on Climate Change (IPCC); Solid Waste Management Rules, standard terminology",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-055",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Following the Wildlife (Protection) Amendment Act, 2022's restructuring of the Act's schedules from six to four, the current four-schedule structure is organised as follows:",
+      "options": [
+        {
+          "body": "Schedule I (highest protection), Schedule II (lesser protection), Schedule III (protected plants), Schedule IV (CITES-scheduled specimens)",
+          "isCorrect": true
+        },
+        {
+          "body": "Schedule I through IV, each dedicated to a single named species with no broader categorisation",
+          "isCorrect": false
+        },
+        {
+          "body": "Schedule I (protected plants), Schedule II (protected animals), Schedule III (vermin species), Schedule IV (CITES-scheduled specimens)",
+          "isCorrect": false
+        },
+        {
+          "body": "A single unified schedule listing all protected species, with three further schedules addressing habitat types rather than species",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Under the post-2022 four-schedule structure, Schedule I lists species accorded the highest degree of legal protection; Schedule II lists species afforded a lesser, though still substantial, degree of protection; Schedule III enumerates protected plant species; and the new Schedule IV reproduces the CITES appendices, listing 'scheduled specimens' subject to international-trade regulation. This restructuring eliminated the pre-2022 separate schedule for vermin species and consolidated what had previously been multiple animal-protection schedules. Reversing which schedule covers plants versus which reproduces the CITES list is the specific hard-tier trap here.",
+      "concept_group_id": "env-cvp-wpa-2022-four-schedule-structure",
+      "source_citation": "Wildlife (Protection) Amendment Act, 2022",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-056",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Two international environmental instruments share the same city name in their title -- one from 1972 and one from 2001 -- despite governing entirely different subject matter. The 1972 instrument was a foundational conference on the human environment, while the 2001 instrument is a legally binding treaty on persistent organic pollutants. These two instruments are, respectively, the:",
+      "options": [
+        {
+          "body": "Stockholm Conference (1972) on Persistent Organic Pollutants, and the Stockholm Convention (2001) on the Human Environment",
+          "isCorrect": false
+        },
+        {
+          "body": "Stockholm Conference (1972) on the Human Environment, and the Stockholm Convention (2001) on Persistent Organic Pollutants",
+          "isCorrect": true
+        },
+        {
+          "body": "Two names for the exact same 1972 conference, with 2001 being an unrelated later anniversary commemoration",
+          "isCorrect": false
+        },
+        {
+          "body": "Geneva Conference (1972) on the Human Environment, and the Geneva Convention (2001) on Persistent Organic Pollutants",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The United Nations Conference on the Human Environment (the 'Stockholm Conference') was held in Stockholm, Sweden, in 1972, marking the start of modern international environmental diplomacy. Decades later, and covering entirely different subject matter, the Stockholm Convention on Persistent Organic Pollutants was adopted -- also in Stockholm -- in 2001, targeting the elimination of specific long-lasting toxic chemicals. Sharing only the host city's name, these are two distinct instruments separated by nearly three decades and addressing unrelated subjects; conflating the two, or assigning either subject matter to the wrong instrument, is a genuine hard-tier trap. Neither instrument is associated with Geneva.",
+      "concept_group_id": "env-cvp-stockholm-conference-vs-convention",
+      "source_citation": "United Nations Conference on the Human Environment (1972); Stockholm Convention on Persistent Organic Pollutants (2001)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-057",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Two protocols, both adopted under the framework of the Convention on Biological Diversity, are frequently confused with one another because both address a facet of biotechnology-related biological resources. One governs the safe transboundary handling of genetically modified organisms; the other governs fair access to, and benefit-sharing from, genetic resources generally. These are, respectively, the:",
+      "options": [
+        {
+          "body": "Nagoya Protocol (biosafety of living modified organisms) and the Cartagena Protocol (access and benefit-sharing)",
+          "isCorrect": false
+        },
+        {
+          "body": "Kyoto Protocol (biosafety of living modified organisms) and the Montreal Protocol (access and benefit-sharing)",
+          "isCorrect": false
+        },
+        {
+          "body": "Cartagena Protocol (biosafety of living modified organisms) and the Nagoya Protocol (access and benefit-sharing)",
+          "isCorrect": true
+        },
+        {
+          "body": "A single protocol covering both functions together, with no separate second instrument",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Cartagena Protocol on Biosafety (adopted 2000) governs the safe transboundary transfer, handling, and use of living modified organisms resulting from modern biotechnology. The Nagoya Protocol (adopted 2010) governs access to genetic resources generally and the fair and equitable sharing of benefits arising from their use, requiring prior informed consent. Both operate under the CBD framework but address distinct facets of biological-resource governance -- reversing which protocol covers biosafety versus benefit-sharing is the specific trap here. The Kyoto and Montreal Protocols are unrelated treaties governing greenhouse gases and ozone-depleting substances respectively, under entirely different parent conventions.",
+      "concept_group_id": "env-cvp-cartagena-vs-nagoya-protocol",
+      "source_citation": "Cartagena Protocol on Biosafety (2000); Nagoya Protocol on Access and Benefit-Sharing (2010)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-058",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A litigant approaches the National Green Tribunal seeking to prosecute an individual for a criminal offence of poaching under the Wildlife (Protection) Act, and separately files a civil environmental compensation claim more than a year after the cause of action arose, with no explanation for the delay. Based on the Tribunal's actual jurisdictional limits, which of these two matters can the Tribunal validly entertain?",
+      "options": [
+        {
+          "body": "Both matters without any restriction, since the Tribunal's jurisdiction is unlimited in scope and time",
+          "isCorrect": false
+        },
+        {
+          "body": "The criminal poaching prosecution alone, since the Tribunal specialises specifically in criminal wildlife offences",
+          "isCorrect": false
+        },
+        {
+          "body": "The compensation claim alone, regardless of how long after the cause of action it was filed",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither matter: the Tribunal has no criminal jurisdiction, and the compensation claim exceeds its ordinary filing limitation period without a satisfactory explanation for the delay",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Green Tribunal has no criminal jurisdiction at all -- criminal offences under statutes like the Wildlife (Protection) Act must be pursued through ordinary criminal courts, not the Tribunal. Separately, under Section 14(3) of the NGT Act, a civil claim must ordinarily be filed within 60 days of the cause of action arising, though the Tribunal may condone limited delay in exceptional, satisfactorily explained circumstances -- an unexplained delay of over a year would typically fall outside what the Tribunal can entertain. Both scenarios described therefore fall outside the Tribunal's validly exercisable jurisdiction as posed.",
+      "concept_group_id": "env-cvp-ngt-jurisdictional-limits-criminal-limitation",
+      "source_citation": "National Green Tribunal Act, 2010",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-059",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The National Tiger Conservation Authority was constituted with statutory backing in 2006, directly traceable to a specific chain of events: the confirmed local extinction of tigers in a particular reserve around 2004-05, which led to the constitution of a task force whose recommendations directly resulted in the Authority's creation. This reserve, and the task force, were respectively:",
+      "options": [
+        {
+          "body": "Sariska Tiger Reserve, and the Tiger Task Force (2005)",
+          "isCorrect": true
+        },
+        {
+          "body": "Ranthambore Tiger Reserve, and the National Wildlife Board (a body that did not produce this specific recommendation)",
+          "isCorrect": false
+        },
+        {
+          "body": "Corbett Tiger Reserve, and the Wildlife Crime Control Bureau (a body focused on enforcement, not this specific policy recommendation)",
+          "isCorrect": false
+        },
+        {
+          "body": "Kaziranga Tiger Reserve, and the Forest Advisory Committee (a body focused on forest-land diversion, not this specific recommendation)",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The confirmed local extinction of tigers in Sariska Tiger Reserve, Rajasthan, around 2004-05 (attributed to poaching) exposed serious gaps in India's tiger-conservation institutional framework, prompting the constitution of the Tiger Task Force in 2005. The Task Force's recommendations directly led to the Wildlife (Protection) Amendment Act, 2006, which created the National Tiger Conservation Authority as a statutory body with dedicated national oversight powers. Ranthambore, Corbett, and Kaziranga are separate, still-functioning tiger reserves unconnected to this specific local-extinction episode; the National Wildlife Board, Wildlife Crime Control Bureau, and Forest Advisory Committee are each real bodies but did not produce the specific recommendation that created the NTCA.",
+      "concept_group_id": "env-cvp-ntca-sariska-tiger-task-force-origin",
+      "source_citation": "Tiger Task Force Report (2005); Wildlife (Protection) Amendment Act, 2006",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-060",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India enacted its Biological Diversity Act in 2002, giving domestic effect to its obligations under the 1992 Convention on Biological Diversity. When the Nagoya Protocol on Access and Benefit-Sharing was later adopted internationally in 2010 and India ratified it in 2012, this created a specific sequencing consequence for India's domestic law, namely that:",
+      "options": [
+        {
+          "body": "India's 2002 Act was rendered void from the moment the Nagoya Protocol was adopted internationally in 2010",
+          "isCorrect": false
+        },
+        {
+          "body": "India's existing 2002 Act predated the Nagoya Protocol, so domestic Access and Benefit-Sharing Rules had to be separately notified in 2014 to align India's implementation with the newer international protocol",
+          "isCorrect": true
+        },
+        {
+          "body": "The Nagoya Protocol required India to repeal the Biological Diversity Act, 2002 and replace it with a new statute",
+          "isCorrect": false
+        },
+        {
+          "body": "No sequencing consequence arose, since the 2002 Act and the 2010 Protocol addressed unrelated subject matter",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "India's Biological Diversity Act, 2002 was enacted eight years before the Nagoya Protocol was even adopted internationally in 2010, and India ratified the Protocol only in 2012. Since the 2002 Act's provisions predated the more detailed international access-and-benefit-sharing framework the Protocol established, India separately notified domestic Access and Benefit-Sharing (ABS) Rules in 2014 to better align its existing legal framework with the Nagoya Protocol's requirements, rather than needing to void or fully repeal the original 2002 Act. This kind of legislation-preceding-the-treaty-it-later-aligns-with sequencing is a genuine chronology trap.",
+      "concept_group_id": "env-cvp-bd-act-2002-nagoya-protocol-sequencing",
+      "source_citation": "Biological Diversity Act, 2002; Nagoya Protocol (2010); Access and Benefit-Sharing Rules, 2014",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-061",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Secretariat of the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), which coordinates the Convention's implementation and organises meetings of its Conference of the Parties, is administered by the United Nations Environment Programme and is physically located in:",
+      "options": [
+        {
+          "body": "Nairobi, Kenya, the headquarters city of the United Nations Environment Programme itself, not this Secretariat",
+          "isCorrect": false
+        },
+        {
+          "body": "New York, United States, the headquarters city of the United Nations itself, not this Secretariat",
+          "isCorrect": false
+        },
+        {
+          "body": "Geneva, Switzerland",
+          "isCorrect": true
+        },
+        {
+          "body": "The Hague, Netherlands, the seat of several international courts, not this Secretariat",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The CITES Secretariat, though administered by the United Nations Environment Programme (UNEP), is physically located in Geneva, Switzerland -- not at UNEP's own headquarters city of Nairobi, Kenya. This distinction between the administering organisation's headquarters and the Secretariat's actual physical seat is a specific, easily-confused detail. New York (UN headquarters) and The Hague (seat of the International Court of Justice and other international courts) are each unrelated to CITES entirely.",
+      "concept_group_id": "env-cvp-cites-secretariat-geneva-unep",
+      "source_citation": "Convention on International Trade in Endangered Species of Wild Fauna and Flora, Secretariat documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-062",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In its landmark 1996 judgment in Vellore Citizens Welfare Forum v. Union of India, arising from pollution caused by tanneries in Tamil Nadu, the Supreme Court of India formally recognised two specific doctrines as essential features of sustainable development and part of Indian environmental jurisprudence. One doctrine held that polluters must bear the cost of remedying the damage they cause; the other held that a lack of full scientific certainty should not be used as a reason to postpone preventive measures against environmental degradation. These two doctrines are, respectively, the:",
+      "options": [
+        {
+          "body": "Precautionary Principle and the Polluter Pays Principle, in that specific reversed order",
+          "isCorrect": false
+        },
+        {
+          "body": "Public Trust Doctrine and the Doctrine of Sustainable Development, distinct doctrines from later, different cases",
+          "isCorrect": false
+        },
+        {
+          "body": "Absolute Liability Principle and the Doctrine of Vicarious Liability, distinct doctrines from a different area of tort law",
+          "isCorrect": false
+        },
+        {
+          "body": "Polluter Pays Principle and the Precautionary Principle",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "In Vellore Citizens Welfare Forum v. Union of India (1996), the Supreme Court of India formally recognised the Polluter Pays Principle (requiring polluters to bear the cost of remedying environmental damage they cause) and the Precautionary Principle (holding that scientific uncertainty should not delay preventive environmental measures) as essential features of sustainable development, incorporating them into Indian environmental jurisprudence. The Public Trust Doctrine was separately articulated in a different landmark case (M.C. Mehta v. Kamal Nath, 1997); Absolute Liability arose from the earlier M.C. Mehta v. Union of India (Oleum Gas Leak) case (1987) -- each a distinct doctrine from a different judgment.",
+      "concept_group_id": "env-cvp-vellore-citizens-polluter-pays-precautionary",
+      "source_citation": "Vellore Citizens Welfare Forum v. Union of India, Supreme Court of India (1996)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-063",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A biologist distinguishes between a species that has vanished entirely from a specific defined region while surviving in the wild elsewhere in the world, and a species that has vanished from every part of the wild globally with no surviving wild population anywhere. The technically correct terms for these two distinct situations are, respectively:",
+      "options": [
+        {
+          "body": "Extirpated (or 'locally extinct'), and Extinct in the Wild (or fully Extinct)",
+          "isCorrect": true
+        },
+        {
+          "body": "Extinct in the Wild, and Extirpated -- the reverse of the correct pairing",
+          "isCorrect": false
+        },
+        {
+          "body": "Both situations are described by the single identical term 'Extinct', with no distinction drawn between them",
+          "isCorrect": false
+        },
+        {
+          "body": "Endangered, and Critically Endangered -- terms describing ongoing decline risk, not a completed local or global loss",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "A species that has vanished from a specific region but survives in the wild elsewhere is termed 'extirpated' or 'locally extinct' -- the cheetah in India before its 2022 reintroduction was a textbook case, since cheetahs continued to survive in parts of Africa throughout. A species with no surviving wild population anywhere in the world is termed 'Extinct in the Wild' (if it survives only in captivity) or fully 'Extinct' (if no individuals survive at all). 'Endangered' and 'Critically Endangered' are IUCN Red List categories describing ongoing extinction RISK for species that still have surviving wild populations, not a completed local or global loss -- conflating risk categories with completed-loss categories is the specific trap here.",
+      "concept_group_id": "env-cvp-extirpated-vs-extinct-vocabulary",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation); IUCN Red List categories and criteria",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-064",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A state pollution control board wants to legally compel a specific industrial unit to install pollution-control equipment, and separately wants to independently monitor ambient air and water quality across the state, coordinating with a parallel apex body at the national level. This state-level board operates under the combined statutory framework of the:",
+      "options": [
+        {
+          "body": "Wildlife (Protection) Act, 1972 alone, which does not establish any pollution control board",
+          "isCorrect": false
+        },
+        {
+          "body": "Water (Prevention and Control of Pollution) Act, 1974 and the Air (Prevention and Control of Pollution) Act, 1981",
+          "isCorrect": true
+        },
+        {
+          "body": "Biological Diversity Act, 2002 alone, which does not establish any pollution control board",
+          "isCorrect": false
+        },
+        {
+          "body": "National Green Tribunal Act, 2010 alone, which adjudicates disputes rather than establishing the boards themselves",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "State Pollution Control Boards derive their statutory powers from both the Water (Prevention and Control of Pollution) Act, 1974 (their original enabling legislation, establishing water-pollution monitoring and enforcement powers) and the Air (Prevention and Control of Pollution) Act, 1981 (which extended the same board structure to also cover air pollution), working alongside the Central Pollution Control Board at the national level. The Wildlife (Protection) Act and Biological Diversity Act do not establish pollution control boards at all, and while the National Green Tribunal adjudicates environmental disputes, it does not itself constitute the boards.",
+      "concept_group_id": "env-cvp-state-pollution-control-board-legal-basis",
+      "source_citation": "Water (Prevention and Control of Pollution) Act, 1974; Air (Prevention and Control of Pollution) Act, 1981",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-065",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A company seeking to set up a new thermal power plant must, before commencing construction, obtain prior clearance based on a systematic study predicting the likely effects of the proposed project on air quality, water resources, and local ecology, along with proposed mitigation measures. This mandatory pre-project study and clearance process is called:",
+      "options": [
+        {
+          "body": "Compensatory Afforestation, a post-diversion forest-restoration obligation, not a pre-project predictive study",
+          "isCorrect": false
+        },
+        {
+          "body": "Access and Benefit-Sharing, a biological-resource-access mechanism, not a pre-project predictive study",
+          "isCorrect": false
+        },
+        {
+          "body": "Environmental Impact Assessment (EIA)",
+          "isCorrect": true
+        },
+        {
+          "body": "Joint Forest Management, a community forest-governance partnership, not a pre-project predictive study",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Environmental Impact Assessment (EIA), mandated under the Environment (Protection) Act, 1986 framework for specified categories of projects including thermal power plants, is a systematic pre-construction study predicting a proposed project's likely environmental effects -- on air quality, water resources, and local ecology -- along with proposed mitigation measures, forming the basis for granting or denying environmental clearance. Compensatory Afforestation, Access and Benefit-Sharing, and Joint Forest Management are each separate mechanisms addressing forest-land compensation, biological-resource access, and community forest governance respectively, not this specific pre-project predictive clearance process.",
+      "concept_group_id": "env-cvp-environmental-impact-assessment-eia",
+      "source_citation": "Environment (Protection) Act, 1986; Environmental Impact Assessment Notification",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-067",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Both Keoladeo National Park (Rajasthan) and Chilika Lake (Odisha) were, at different times, placed on the Ramsar Convention's Montreux Record, but for different underlying ecological reasons. Chilika Lake, listed in 1993 due to siltation choking its sea-mouth, was successfully removed from the Record in 2002 after dredging restored its ecological character. Keoladeo National Park, by contrast, was listed in 1990 primarily because of:",
+      "options": [
+        {
+          "body": "The identical siltation problem that had earlier affected Chilika Lake's sea-mouth",
+          "isCorrect": false
+        },
+        {
+          "body": "An invasive aquatic weed infestation unrelated to any water-supply issue",
+          "isCorrect": false
+        },
+        {
+          "body": "A sudden, severe outbreak of avian influenza among its resident migratory bird population",
+          "isCorrect": false
+        },
+        {
+          "body": "Acute water scarcity caused by the upstream construction of the Ajan Dam, reducing the wetland's water inflow",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Chilika Lake (Odisha) was placed on the Montreux Record in 1993 because of siltation and sedimentation choking the lake's sea-mouth, and was removed in 2002 after remedial dredging restored its ecological character, earning the Chilika Development Authority the Ramsar Wetland Conservation Award. Keoladeo National Park (Rajasthan), by contrast, was listed in 1990 for an entirely different reason: acute water scarcity caused by the upstream construction of the Ajan Dam, which reduced the wetland's water inflow and caused recurring droughts. The two sites' listings stemmed from different threat categories -- sedimentation versus water-supply disruption -- a distinction this question specifically tests.",
+      "concept_group_id": "env-cvp-montreux-keoladeo-vs-chilika-reasons",
+      "source_citation": "Ramsar Convention on Wetlands, official Montreux Record documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-068",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the 15th Conference of Parties to the Convention on Biological Diversity (COP15), chaired by China and hosted in Montreal, Canada, in December 2022, parties adopted a new global framework of four goals and 23 targets for 2030, including a widely-cited commitment to effectively conserve and manage at least 30% of the world's terrestrial, inland water, and coastal and marine areas by 2030. This framework, which succeeded an earlier, largely unmet 2010 framework, is known as the:",
+      "options": [
+        {
+          "body": "Kunming-Montreal Global Biodiversity Framework",
+          "isCorrect": true
+        },
+        {
+          "body": "Kyoto Protocol, a much earlier climate treaty unrelated to this biodiversity-conservation target",
+          "isCorrect": false
+        },
+        {
+          "body": "Ramsar Strategic Plan, a separate wetlands-focused planning document, not this CBD framework",
+          "isCorrect": false
+        },
+        {
+          "body": "Aichi Biodiversity Targets, the earlier 2010 framework that this new framework itself succeeded",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Kunming-Montreal Global Biodiversity Framework, adopted at COP15 (chaired by China, hosted in Montreal, Canada, on 19 December 2022) under the Convention on Biological Diversity, sets four goals and 23 targets for 2030, including the widely-cited '30x30' target of conserving at least 30% of terrestrial, inland water, and coastal/marine areas by 2030. It succeeded the earlier Aichi Biodiversity Targets (agreed in 2010, targeting 2020), most of which were not fully achieved -- making the Aichi Targets the wrong answer here, since the question asks for the SUCCEEDING framework, not its predecessor. The Kyoto Protocol and Ramsar Strategic Plan are unrelated instruments.",
+      "concept_group_id": "env-cvp-kunming-montreal-gbf-30x30",
+      "source_citation": "Convention on Biological Diversity, COP15 official records (2022)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-cvp-069",
+      "subject": "Environment & Ecology",
+      "topic": "Conservation & Policy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Indian Forest Act, 1927, two categories of state-controlled forest land are distinguished primarily by which default legal principle governs permitted activity inside them. In a Reserved Forest, all activities are prohibited UNLESS expressly permitted by the Forest Department. In a Protected Forest, by contrast:",
+      "options": [
+        {
+          "body": "The identical 'prohibited unless permitted' default rule applies as in a Reserved Forest, with no meaningful legal distinction between the two",
+          "isCorrect": false
+        },
+        {
+          "body": "All activities are permitted UNLESS expressly prohibited by the Forest Department -- the reverse default rule from a Reserved Forest",
+          "isCorrect": true
+        },
+        {
+          "body": "No human activity of any kind is permitted, an even stricter regime than that of a Reserved Forest",
+          "isCorrect": false
+        },
+        {
+          "body": "The land is not under state control, but is instead privately owned and managed by individuals",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Indian Forest Act, 1927 draws a specific reverse-logic distinction between a Reserved Forest, where all activities are prohibited unless expressly permitted (the strictest default), and a Protected Forest, where all activities are permitted unless expressly prohibited (a comparatively more permissive default), even though both categories remain under state government control. Confusing which of the two carries the stricter default rule is a classic hard-tier forest-law trap; a Village Forest is a separate third category, assigned by the state government to a village community, distinct from both.",
+      "concept_group_id": "env-cvp-reserved-vs-protected-forest-1927-act",
+      "source_citation": "Indian Forest Act, 1927",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

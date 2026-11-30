@@ -1,0 +1,1098 @@
+{
+  "meta": {
+    "batch": "scitech_batch_02_fresh",
+    "purpose": "Fresh Science & Technology questions (Task 2) to support 8 Full-Length GS papers; weighted toward the underrepresented Tech & Innovation sub-topic, with genuine gap-filling in Physics/Chemistry/Biology not covered in the existing ~150-question bank.",
+    "difficulty_policy": "standard mix, 60% medium / 20% hard / 20% easy",
+    "excluded_unverifiable": []
+  },
+  "questions": [
+    {
+      "batch_ref": "st02-001",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "NavIC, India's own regional satellite navigation system developed by ISRO as an alternative to GPS, stands for:",
+      "options": [
+        {
+          "body": "Navigation with Indian Constellation",
+          "isCorrect": true
+        },
+        {
+          "body": "National Indian Communication System",
+          "isCorrect": false
+        },
+        {
+          "body": "Navigation Indian Coordinates",
+          "isCorrect": false
+        },
+        {
+          "body": "Network for Indian Cartography",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NavIC stands for 'Navigation with Indian Constellation', India's own regional satellite navigation system (formerly IRNSS), providing accurate positioning services over India and surrounding regions, independent of foreign systems like GPS or GLONASS.",
+      "concept_group_id": "st-tec-navic-full-form",
+      "source_citation": "ISRO official website; NCERT Class XI Geography (Remote Sensing and GIS chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-002",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Compared with 4G networks, 5G mobile technology primarily achieves much higher data speeds and lower latency chiefly by operating on:",
+      "options": [
+        {
+          "body": "the same frequency bands as 4G, using better software compression alone",
+          "isCorrect": false
+        },
+        {
+          "body": "higher-frequency radio bands, including millimetre-wave spectrum",
+          "isCorrect": true
+        },
+        {
+          "body": "exclusively wired fibre connections to end-user devices",
+          "isCorrect": false
+        },
+        {
+          "body": "satellite-only relay, bypassing terrestrial towers entirely",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "5G achieves substantially higher speeds and lower latency by using higher-frequency radio spectrum, including millimetre-wave bands, alongside denser small-cell networks -- unlike 4G, which operates on comparatively lower frequency bands with lower carrying capacity.",
+      "concept_group_id": "st-tec-5g-higher-frequency-bands",
+      "source_citation": "Department of Telecommunications, Government of India, official 5G resources; standard telecommunications references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-003",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A key defining feature of blockchain technology, distinguishing it from a conventional centralised database, is that:",
+      "options": [
+        {
+          "body": "it can only be read by a single authorised administrator",
+          "isCorrect": false
+        },
+        {
+          "body": "it requires no computing power to verify new entries",
+          "isCorrect": false
+        },
+        {
+          "body": "records are distributed across multiple nodes and, once added, are extremely difficult to alter",
+          "isCorrect": true
+        },
+        {
+          "body": "data is stored exclusively on a single central government server",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Blockchain is a distributed ledger maintained across multiple independent nodes, where each new block is cryptographically linked to the previous one, making past records extremely difficult to alter without detection -- unlike a conventional centralised database controlled by one entity.",
+      "concept_group_id": "st-tec-blockchain-distributed-immutable",
+      "source_citation": "NITI Aayog discussion papers on blockchain; standard computer science references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-004",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The term 'Internet of Things' (IoT) refers to a network of:",
+      "options": [
+        {
+          "body": "only personal computers connected via the internet",
+          "isCorrect": false
+        },
+        {
+          "body": "satellites communicating only with each other",
+          "isCorrect": false
+        },
+        {
+          "body": "government servers exclusively used for data storage",
+          "isCorrect": false
+        },
+        {
+          "body": "everyday physical devices and objects embedded with sensors that connect and exchange data over the internet",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Internet of Things (IoT) describes a network of everyday physical objects -- from home appliances to industrial sensors -- embedded with the capability to connect to the internet and exchange data, extending connectivity well beyond conventional computers.",
+      "concept_group_id": "st-tec-iot-definition",
+      "source_citation": "MeitY (Ministry of Electronics and IT) IoT policy documents; standard computer science references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-005",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The gene-editing technology CRISPR-Cas9 achieves precise, targeted modification of DNA primarily through the combined action of:",
+      "options": [
+        {
+          "body": "a guide RNA that locates the target sequence, and the Cas9 enzyme that cuts the DNA there",
+          "isCorrect": true
+        },
+        {
+          "body": "ultraviolet radiation that randomly mutates the genome",
+          "isCorrect": false
+        },
+        {
+          "body": "a retrovirus that inserts entirely new chromosomes",
+          "isCorrect": false
+        },
+        {
+          "body": "heat-induced denaturation of the double helix alone",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "CRISPR-Cas9 uses a synthetic guide RNA to precisely locate a specific target sequence within the genome, after which the Cas9 enzyme cuts the DNA at that exact location, allowing genes to be edited, disabled or replaced with far greater precision than earlier, more random mutagenesis techniques.",
+      "concept_group_id": "st-tec-crispr-cas9-mechanism",
+      "source_citation": "NCERT Class XII Biology (Biotechnology chapter); standard molecular biology references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-006",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 2020 Nobel Prize in Chemistry, awarded for the development of the CRISPR-Cas9 genetic-scissors technology, was jointly won by Jennifer Doudna and:",
+      "options": [
+        {
+          "body": "Katalin Kariko",
+          "isCorrect": false
+        },
+        {
+          "body": "Emmanuelle Charpentier",
+          "isCorrect": true
+        },
+        {
+          "body": "Craig Venter",
+          "isCorrect": false
+        },
+        {
+          "body": "Feng Zhang",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 2020 Nobel Prize in Chemistry was jointly awarded to Emmanuelle Charpentier and Jennifer Doudna for their development of the CRISPR-Cas9 method for genome editing -- one of the few Nobel science prizes awarded to an all-women pairing.",
+      "concept_group_id": "st-tec-crispr-nobel-2020-charpentier-doudna",
+      "source_citation": "Nobel Prize official announcement, 2020; standard science references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-007",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In stem-cell biology, a 'pluripotent' stem cell is best described as one that can:",
+      "options": [
+        {
+          "body": "develop into an entire, complete organism on its own",
+          "isCorrect": false
+        },
+        {
+          "body": "only ever become a single specific tissue type, such as blood cells",
+          "isCorrect": false
+        },
+        {
+          "body": "differentiate into almost any cell type of the body, but cannot alone form a complete organism",
+          "isCorrect": true
+        },
+        {
+          "body": "no longer divide or differentiate at all",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Pluripotent stem cells can differentiate into almost any of the body's cell types but, unlike totipotent cells (found only in the earliest embryonic stages), cannot by themselves develop into a complete organism.",
+      "concept_group_id": "st-tec-pluripotent-vs-totipotent",
+      "source_citation": "NCERT Class XII Biology; standard cell biology references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-008",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In nanotechnology, materials and devices are engineered at a scale measured in nanometres, where one nanometre equals:",
+      "options": [
+        {
+          "body": "10^-6 metre",
+          "isCorrect": false
+        },
+        {
+          "body": "10^-12 metre",
+          "isCorrect": false
+        },
+        {
+          "body": "10^-3 metre",
+          "isCorrect": false
+        },
+        {
+          "body": "10^-9 metre",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "One nanometre equals 10^-9 metre (one-billionth of a metre) -- the characteristic scale (roughly 1-100 nm) at which nanotechnology manipulates matter, exploiting properties that differ from those of the same material in bulk form.",
+      "concept_group_id": "st-tec-nanometre-scale-definition",
+      "source_citation": "NCERT Class XI Physics (Units and Measurement chapter); standard science references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-009",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "3D printing, also known as additive manufacturing, builds a physical object primarily by:",
+      "options": [
+        {
+          "body": "depositing material layer by layer according to a digital design",
+          "isCorrect": true
+        },
+        {
+          "body": "carving away material from a larger solid block",
+          "isCorrect": false
+        },
+        {
+          "body": "melting and recasting an existing object in a new mould",
+          "isCorrect": false
+        },
+        {
+          "body": "photographing an object from multiple angles to reproduce it",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "3D printing (additive manufacturing) constructs objects by depositing material layer by layer based on a digital 3D model -- the opposite approach to traditional 'subtractive' manufacturing, which removes material by cutting, drilling or milling from a larger block.",
+      "concept_group_id": "st-tec-3d-printing-additive-manufacturing",
+      "source_citation": "Department of Science and Technology, Government of India, resources on advanced manufacturing; standard engineering references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-010",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In modern semiconductor manufacturing, process-node labels such as '7 nanometre' or '5 nanometre' are best understood as:",
+      "options": [
+        {
+          "body": "an exact, literal measurement of the physical transistor gate length",
+          "isCorrect": false
+        },
+        {
+          "body": "largely a marketing/generation label that no longer corresponds precisely to any single physical feature size",
+          "isCorrect": true
+        },
+        {
+          "body": "the diameter of the silicon wafer used in fabrication",
+          "isCorrect": false
+        },
+        {
+          "body": "the wavelength of light used to package the finished chip",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "While early process-node names did correspond roughly to transistor feature size, modern node labels (like '7nm' or '5nm') have become largely a marketing/generational convention, since actual transistor geometries no longer scale in a simple one-to-one way with the quoted number.",
+      "concept_group_id": "st-tec-semiconductor-node-naming-convention",
+      "source_citation": "Standard semiconductor industry references; India Semiconductor Mission technical briefings",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-011",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A satellite placed in geostationary orbit appears fixed over a single point on the Earth's surface because it:",
+      "options": [
+        {
+          "body": "orbits at a very low altitude with extremely high speed",
+          "isCorrect": false
+        },
+        {
+          "body": "is tethered to the ground by a physical cable",
+          "isCorrect": false
+        },
+        {
+          "body": "orbits directly above the equator with a period matching Earth's own rotation",
+          "isCorrect": true
+        },
+        {
+          "body": "uses continuous thruster firing to counter Earth's rotation",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A geostationary satellite orbits directly above the equator at an altitude of about 36,000 km, with an orbital period exactly matching Earth's 24-hour rotation, so it appears stationary relative to a fixed point on the ground -- unlike low-Earth-orbit (LEO) satellites, which circle the planet much faster and are not fixed over one location.",
+      "concept_group_id": "st-tec-geostationary-orbit-mechanism",
+      "source_citation": "NCERT Class XI Physics (Gravitation chapter); ISRO official website",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-012",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Mission Divyastra' (March 2024) marked India's first successful flight-test of indigenous Multiple Independently targetable Re-entry Vehicle (MIRV) technology on which missile?",
+      "options": [
+        {
+          "body": "Prithvi-II",
+          "isCorrect": false
+        },
+        {
+          "body": "Akash",
+          "isCorrect": false
+        },
+        {
+          "body": "BrahMos",
+          "isCorrect": false
+        },
+        {
+          "body": "Agni-V",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mission Divyastra, conducted by DRDO in March 2024, was India's first successful flight-test of MIRV technology on the Agni-V missile, allowing a single missile to deliver multiple warheads to different targets -- a significant indigenous strategic capability milestone.",
+      "concept_group_id": "st-tec-mission-divyastra-agni-v-mirv",
+      "source_citation": "DRDO official press release, March 2024",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-013",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's PARAM series of supercomputers, a landmark indigenous high-performance computing programme dating back to 1991, has been developed primarily by:",
+      "options": [
+        {
+          "body": "the Centre for Development of Advanced Computing (C-DAC)",
+          "isCorrect": true
+        },
+        {
+          "body": "the Indian Institute of Science (IISc), Bengaluru",
+          "isCorrect": false
+        },
+        {
+          "body": "the Indian Space Research Organisation (ISRO)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Council of Scientific and Industrial Research (CSIR)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The PARAM series of supercomputers has been developed primarily by the Centre for Development of Advanced Computing (C-DAC), starting with PARAM 8000 in 1991 -- a programme initiated partly in response to export restrictions on supercomputing technology to India at the time.",
+      "concept_group_id": "st-tec-param-supercomputer-cdac",
+      "source_citation": "C-DAC official website; Ministry of Electronics and Information Technology resources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-014",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Aadhaar number issued by the UIDAI to Indian residents is a unique identity number consisting of:",
+      "options": [
+        {
+          "body": "8 digits",
+          "isCorrect": false
+        },
+        {
+          "body": "12 digits",
+          "isCorrect": true
+        },
+        {
+          "body": "10 digits",
+          "isCorrect": false
+        },
+        {
+          "body": "16 digits",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aadhaar is a 12-digit unique identity number issued by the Unique Identification Authority of India (UIDAI), based on residents' demographic and biometric data, distinct from the 14-digit ABHA health ID used under the Ayushman Bharat Digital Mission.",
+      "concept_group_id": "st-tec-aadhaar-12-digit-uidai",
+      "source_citation": "UIDAI official website; standard government e-governance references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-015",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The apparent rise in the pitch of an ambulance siren as it approaches an observer, followed by a drop in pitch as it moves away, is an example of:",
+      "options": [
+        {
+          "body": "mechanical resonance",
+          "isCorrect": false
+        },
+        {
+          "body": "wave diffraction",
+          "isCorrect": false
+        },
+        {
+          "body": "the Doppler effect",
+          "isCorrect": true
+        },
+        {
+          "body": "total internal reflection",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Doppler effect describes the change in observed frequency (pitch) of a wave when the source and observer are in relative motion -- frequency appears higher as the source approaches and lower as it recedes, applicable to both sound and light waves.",
+      "concept_group_id": "st-phy-doppler-effect-siren",
+      "source_citation": "NCERT Class XI Physics (Waves chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-016",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The heat absorbed or released by a substance during a change of physical state (such as ice melting into water), without any accompanying change in temperature, is called:",
+      "options": [
+        {
+          "body": "specific heat capacity",
+          "isCorrect": false
+        },
+        {
+          "body": "radiant heat",
+          "isCorrect": false
+        },
+        {
+          "body": "sensible heat",
+          "isCorrect": false
+        },
+        {
+          "body": "latent heat",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Latent heat is the heat energy absorbed or released during a phase change (melting, freezing, boiling, condensation) at constant temperature, used to break or form intermolecular bonds rather than to raise or lower temperature -- distinct from specific heat capacity, which governs temperature change without a phase change.",
+      "concept_group_id": "st-phy-latent-heat-phase-change",
+      "source_citation": "NCERT Class IX Science (Matter in Our Surroundings chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-017",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The rule used to determine the direction of the force experienced by a current-carrying conductor placed in a magnetic field (the basic operating principle of an electric motor) is:",
+      "options": [
+        {
+          "body": "Fleming's left-hand rule",
+          "isCorrect": true
+        },
+        {
+          "body": "Fleming's right-hand rule",
+          "isCorrect": false
+        },
+        {
+          "body": "Lenz's law",
+          "isCorrect": false
+        },
+        {
+          "body": "the right-hand thumb rule",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Fleming's left-hand rule gives the direction of the force (motor effect) on a current-carrying conductor in a magnetic field; Fleming's right-hand rule, by contrast, applies to the direction of induced current in a generator -- a common point of confusion between the two.",
+      "concept_group_id": "st-phy-flemings-left-hand-rule-motor",
+      "source_citation": "NCERT Class X Science (Magnetic Effects of Electric Current chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-018",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A superconductor is a material that, below a certain critical temperature, exhibits:",
+      "options": [
+        {
+          "body": "extremely high electrical resistance",
+          "isCorrect": false
+        },
+        {
+          "body": "exactly zero electrical resistance",
+          "isCorrect": true
+        },
+        {
+          "body": "resistance that increases sharply with current",
+          "isCorrect": false
+        },
+        {
+          "body": "resistance identical to that of a typical insulator",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A superconductor exhibits exactly zero electrical resistance below its characteristic critical temperature, allowing electric current to flow without energy loss -- a property with applications ranging from MRI magnets to (potentially) highly efficient power transmission.",
+      "concept_group_id": "st-phy-superconductor-zero-resistance",
+      "source_citation": "NCERT Class XII Physics (Current Electricity chapter); standard physics references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-019",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In semiconductor doping, adding a pentavalent impurity such as phosphorus to pure silicon produces a semiconductor with an excess of free electrons, known as:",
+      "options": [
+        {
+          "body": "an intrinsic semiconductor",
+          "isCorrect": false
+        },
+        {
+          "body": "a p-type semiconductor",
+          "isCorrect": false
+        },
+        {
+          "body": "an n-type semiconductor",
+          "isCorrect": true
+        },
+        {
+          "body": "a superconductor",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Doping pure (intrinsic) silicon with a pentavalent element like phosphorus introduces extra free electrons, creating an n-type semiconductor; doping instead with a trivalent element like boron creates electron 'holes', producing a p-type semiconductor.",
+      "concept_group_id": "st-phy-n-type-semiconductor-doping",
+      "source_citation": "NCERT Class XII Physics (Semiconductor Electronics chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-020",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "For a wave travelling at a constant speed, its wavelength and frequency are related such that, if the frequency increases, the wavelength must:",
+      "options": [
+        {
+          "body": "increase proportionally as well",
+          "isCorrect": false
+        },
+        {
+          "body": "become undefined",
+          "isCorrect": false
+        },
+        {
+          "body": "remain completely unchanged",
+          "isCorrect": false
+        },
+        {
+          "body": "decrease proportionally",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since wave speed = frequency x wavelength, for a wave travelling at constant speed, frequency and wavelength are inversely proportional -- as frequency increases, wavelength must decrease correspondingly, and vice versa.",
+      "concept_group_id": "st-phy-wave-speed-frequency-wavelength-relation",
+      "source_citation": "NCERT Class XI Physics (Waves chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-021",
+      "subject": "Science & Technology",
+      "topic": "Physics",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The minimum speed an object must be given, from the Earth's surface and ignoring air resistance, to permanently escape Earth's gravitational pull without further propulsion is known as escape velocity, whose approximate value is:",
+      "options": [
+        {
+          "body": "11.2 km/s",
+          "isCorrect": true
+        },
+        {
+          "body": "7.9 km/s",
+          "isCorrect": false
+        },
+        {
+          "body": "1.2 km/s",
+          "isCorrect": false
+        },
+        {
+          "body": "29.8 km/s",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Earth's escape velocity is approximately 11.2 km/s -- distinct from orbital velocity (about 7.9 km/s, needed to maintain a stable low-Earth orbit rather than escape entirely) and Earth's own orbital speed around the Sun (about 29.8 km/s).",
+      "concept_group_id": "st-phy-earth-escape-velocity-value",
+      "source_citation": "NCERT Class XI Physics (Gravitation chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-022",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Polyvinyl chloride (PVC), one of the most widely used plastics for pipes and cable insulation, is a polymer built up from repeating units of the monomer:",
+      "options": [
+        {
+          "body": "ethylene gas",
+          "isCorrect": false
+        },
+        {
+          "body": "vinyl chloride",
+          "isCorrect": true
+        },
+        {
+          "body": "styrene monomer",
+          "isCorrect": false
+        },
+        {
+          "body": "tetrafluoroethylene",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PVC (polyvinyl chloride) is formed by the polymerisation of the vinyl chloride monomer; polythene is instead formed from ethylene, polystyrene from styrene, and Teflon from tetrafluoroethylene -- each a distinct monomer-polymer pairing.",
+      "concept_group_id": "st-chm-pvc-vinyl-chloride-monomer",
+      "source_citation": "NCERT Class XII Chemistry (Polymers chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-023",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Aluminium metal is industrially extracted from its principal ore, bauxite, through a process that involves:",
+      "options": [
+        {
+          "body": "simple heating of the ore in an open furnace with charcoal alone",
+          "isCorrect": false
+        },
+        {
+          "body": "dissolving the ore directly in water at room temperature",
+          "isCorrect": false
+        },
+        {
+          "body": "purification of the ore followed by electrolytic reduction (the Hall-Heroult process)",
+          "isCorrect": true
+        },
+        {
+          "body": "distillation of the molten ore under high pressure",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aluminium is extracted from bauxite ore by first purifying it (commonly via the Bayer process) and then subjecting the purified alumina to electrolytic reduction (the Hall-Heroult process), since aluminium is too reactive to be extracted by simple carbon reduction alone, unlike metals such as iron.",
+      "concept_group_id": "st-chm-aluminium-bauxite-hall-heroult",
+      "source_citation": "NCERT Class XII Chemistry (General Principles of Metallurgy chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-024",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Temporary hardness of water, caused chiefly by dissolved calcium and magnesium bicarbonates, can be removed simply by:",
+      "options": [
+        {
+          "body": "adding ordinary table salt",
+          "isCorrect": false
+        },
+        {
+          "body": "exposing the water to sunlight",
+          "isCorrect": false
+        },
+        {
+          "body": "adding hydrochloric acid",
+          "isCorrect": false
+        },
+        {
+          "body": "boiling the water",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Temporary hardness, caused by dissolved calcium and magnesium bicarbonates, can be removed simply by boiling, which decomposes the bicarbonates into insoluble carbonates that precipitate out; permanent hardness (from sulphates/chlorides) requires chemical treatment such as ion-exchange softening instead.",
+      "concept_group_id": "st-chm-temporary-hardness-boiling",
+      "source_citation": "NCERT Class X Science (Acids, Bases and Salts / Chemistry references)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-025",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Le Chatelier's principle states that if a system at chemical equilibrium is subjected to a change in conditions (such as concentration, pressure or temperature), the system will respond by:",
+      "options": [
+        {
+          "body": "shifting its equilibrium position to partially counteract the imposed change",
+          "isCorrect": true
+        },
+        {
+          "body": "immediately and permanently halting the reaction",
+          "isCorrect": false
+        },
+        {
+          "body": "reversing the reaction completely, regardless of the nature of the change",
+          "isCorrect": false
+        },
+        {
+          "body": "remaining entirely unaffected under all circumstances",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Le Chatelier's principle predicts that a system at equilibrium, when disturbed by a change in concentration, pressure or temperature, will shift its position in the direction that partially counteracts (opposes) that change, re-establishing a new equilibrium -- a key concept underlying industrial processes like the Haber process.",
+      "concept_group_id": "st-chm-le-chateliers-principle-statement",
+      "source_citation": "NCERT Class XI Chemistry (Equilibrium chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-026",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The depletion of the stratospheric ozone layer has been chiefly attributed to the release of:",
+      "options": [
+        {
+          "body": "carbon monoxide",
+          "isCorrect": false
+        },
+        {
+          "body": "chlorofluorocarbons (CFCs)",
+          "isCorrect": true
+        },
+        {
+          "body": "sulphur dioxide",
+          "isCorrect": false
+        },
+        {
+          "body": "methane alone",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Chlorofluorocarbons (CFCs), once widely used in refrigerants and aerosol propellants, release chlorine atoms in the stratosphere that catalytically break down ozone molecules, chiefly driving the depletion of the ozone layer -- the concern that led to the Montreal Protocol phasing out their use.",
+      "concept_group_id": "st-chm-cfc-ozone-depletion",
+      "source_citation": "NCERT Class XI Chemistry (Environmental Chemistry chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-027",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Acid rain is primarily formed when atmospheric moisture reacts with pollutant gases, chiefly:",
+      "options": [
+        {
+          "body": "carbon dioxide and oxygen",
+          "isCorrect": false
+        },
+        {
+          "body": "chlorofluorocarbons and methane",
+          "isCorrect": false
+        },
+        {
+          "body": "sulphur dioxide and oxides of nitrogen",
+          "isCorrect": true
+        },
+        {
+          "body": "ozone and hydrogen",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Acid rain forms mainly when sulphur dioxide and oxides of nitrogen -- released chiefly by burning fossil fuels -- react with water vapour in the atmosphere, forming dilute sulphuric and nitric acids that fall as precipitation.",
+      "concept_group_id": "st-chm-acid-rain-so2-nox",
+      "source_citation": "NCERT Class XI Chemistry (Environmental Chemistry chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-028",
+      "subject": "Science & Technology",
+      "topic": "Chemistry",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the activity (reactivity) series of metals, a metal placed above hydrogen will typically:",
+      "options": [
+        {
+          "body": "is typically found in its pure, uncombined form in nature",
+          "isCorrect": false
+        },
+        {
+          "body": "fail to react with any acid under any conditions",
+          "isCorrect": false
+        },
+        {
+          "body": "spontaneously convert into a noble gas",
+          "isCorrect": false
+        },
+        {
+          "body": "displace hydrogen gas from dilute acids",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Metals positioned above hydrogen in the reactivity series are capable of displacing hydrogen gas from dilute acids, forming the corresponding salt; metals below hydrogen (such as copper, silver and gold) generally cannot do so, which is why gold and platinum -- placed at the very bottom -- are often found in nature in their free, uncombined state.",
+      "concept_group_id": "st-chm-reactivity-series-hydrogen-displacement",
+      "source_citation": "NCERT Class X Science (Metals and Non-metals chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-029",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In photosynthesis, the light-dependent reactions (which trap solar energy and produce ATP and NADPH) take place in the:",
+      "options": [
+        {
+          "body": "thylakoid membrane",
+          "isCorrect": true
+        },
+        {
+          "body": "stroma of the chloroplast",
+          "isCorrect": false
+        },
+        {
+          "body": "mitochondrial matrix",
+          "isCorrect": false
+        },
+        {
+          "body": "the cell's nucleus",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The light-dependent reactions of photosynthesis occur in the thylakoid membranes of the chloroplast, generating ATP and NADPH; the subsequent light-independent reactions (Calvin cycle), which use these products to fix carbon dioxide into sugars, take place in the surrounding stroma.",
+      "concept_group_id": "st-bio-photosynthesis-light-reaction-thylakoid",
+      "source_citation": "NCERT Class XI Biology (Photosynthesis in Higher Plants chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-030",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A reflex action, such as instantly withdrawing a hand from a hot object, is characterised chiefly by the fact that it:",
+      "options": [
+        {
+          "body": "requires conscious decision-making by the brain before the response occurs",
+          "isCorrect": false
+        },
+        {
+          "body": "is an involuntary, rapid response typically mediated through the spinal cord",
+          "isCorrect": true
+        },
+        {
+          "body": "occurs only in response to visual stimuli",
+          "isCorrect": false
+        },
+        {
+          "body": "generally takes several seconds to complete",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A reflex action is an involuntary, rapid, and largely automatic response to a stimulus, typically processed through a reflex arc in the spinal cord without requiring conscious deliberation by the brain, allowing for a much faster protective response than a consciously willed action.",
+      "concept_group_id": "st-bio-reflex-action-spinal-cord",
+      "source_citation": "NCERT Class X Science (Control and Coordination chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-031",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The bending of a plant's shoot towards a source of light (phototropism) is primarily brought about by the differential distribution of the plant growth hormone:",
+      "options": [
+        {
+          "body": "gibberellin",
+          "isCorrect": false
+        },
+        {
+          "body": "cytokinin",
+          "isCorrect": false
+        },
+        {
+          "body": "auxin (IAA)",
+          "isCorrect": true
+        },
+        {
+          "body": "abscisic acid",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Phototropism results from an uneven distribution of the hormone auxin, which accumulates on the shaded side of the shoot and promotes greater cell elongation there, causing the shoot to bend toward the light source.",
+      "concept_group_id": "st-bio-phototropism-auxin-mechanism",
+      "source_citation": "NCERT Class X Science (Control and Coordination chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-032",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Mendel's Law of Independent Assortment, demonstrated through a dihybrid cross tracking two traits simultaneously, predicts a phenotypic ratio in the F2 generation of approximately:",
+      "options": [
+        {
+          "body": "3:1",
+          "isCorrect": false
+        },
+        {
+          "body": "1:1:1:1",
+          "isCorrect": false
+        },
+        {
+          "body": "1:2:1",
+          "isCorrect": false
+        },
+        {
+          "body": "9:3:3:1",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A dihybrid cross tracking two independently assorting traits yields an F2 phenotypic ratio of approximately 9:3:3:1, illustrating Mendel's Law of Independent Assortment -- distinct from the simpler 3:1 ratio obtained from a monohybrid cross tracking just one trait.",
+      "concept_group_id": "st-bio-dihybrid-cross-9-3-3-1-ratio",
+      "source_citation": "NCERT Class X Science (Heredity and Evolution chapter)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-033",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Down syndrome, a genetic disorder associated with distinctive physical features and developmental delay, is caused by:",
+      "options": [
+        {
+          "body": "the presence of an extra copy of chromosome 21 (trisomy 21)",
+          "isCorrect": true
+        },
+        {
+          "body": "a bacterial infection acquired during infancy",
+          "isCorrect": false
+        },
+        {
+          "body": "a deficiency of vitamin D during pregnancy",
+          "isCorrect": false
+        },
+        {
+          "body": "exposure to ultraviolet radiation in early childhood",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Down syndrome results from a chromosomal abnormality -- the presence of an extra copy of chromosome 21 (trisomy 21) -- rather than from any infection, nutritional deficiency or environmental exposure.",
+      "concept_group_id": "st-bio-down-syndrome-trisomy-21",
+      "source_citation": "NCERT Class XII Biology (Human Health and Disease / Genetics chapters)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st02-034",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among the different ecological pyramids constructed for an ecosystem, the pyramid that is always upright, regardless of the ecosystem type, is the pyramid of:",
+      "options": [
+        {
+          "body": "numbers",
+          "isCorrect": false
+        },
+        {
+          "body": "energy",
+          "isCorrect": true
+        },
+        {
+          "body": "biomass",
+          "isCorrect": false
+        },
+        {
+          "body": "matter",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The pyramid of energy is always upright, since energy is progressively lost (chiefly as heat) at each successive trophic level (the '10% rule'), meaning energy available at any level must always be less than at the level below it -- unlike pyramids of numbers or biomass, which can sometimes be inverted in certain ecosystems.",
+      "concept_group_id": "st-bio-ecological-pyramid-energy-always-upright",
+      "source_citation": "NCERT Class XII Biology (Ecosystem chapter)",
+      "status": "draft"
+    }
+  ]
+}

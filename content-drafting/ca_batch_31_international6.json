@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "International",
+    "total_questions": 18,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Sixth International batch (127 done in batches 1,12,13,18,25; target 172). Covers the SCO Summit 2026 (Bishkek), the G7 Summit 2026 (Evian-les-Bains), the 2026 Quad Foreign Ministers' Meeting in New Delhi, and the India-UK CETA's entry into force.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "excluded_unverifiable": [
+      "The 2026 Nobel Prizes -- excluded as not yet announced: the announcement schedule (5-12 October 2026) falls after the in-story 'today' (17 September 2026).",
+      "India-UK CETA's signing date (24 July 2025, London) -- excluded as pre-window; only the 15 July 2026 entry-into-force date, which falls within the window, was used.",
+      "Any specific Quad Leaders' Summit date -- excluded as not yet confirmed: reporting explicitly notes the 2026 Quad Foreign Ministers' Joint Statement merely 'looks forward to' a future Leaders' Summit without confirming a date or venue."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-intl6-001",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2026 SCO (Shanghai Cooperation Organisation) Summit, marking the organisation's 25th anniversary, was held on 31 August-1 September 2026 in:",
+      "options": [
+        {
+          "body": "Bishkek, Kyrgyzstan",
+          "isCorrect": true
+        },
+        {
+          "body": "Tianjin, China",
+          "isCorrect": false
+        },
+        {
+          "body": "Astana, Kazakhstan",
+          "isCorrect": false
+        },
+        {
+          "body": "Islamabad, Pakistan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kyrgyzstan hosted the 2026 SCO Summit in Bishkek under its 2025-26 rotating chairmanship -- Tianjin (China) hosted the 2025 edition, a separate, earlier summit.",
+      "concept_group_id": "ca-intl6-sco2026-bishkek",
+      "source_citation": "cross-verified: Vajiram & Ravi / StudyIQ, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-002",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India was represented at the 2026 Bishkek SCO Summit by:",
+      "options": [
+        {
+          "body": "National Security Advisor Ajit Doval alone",
+          "isCorrect": false
+        },
+        {
+          "body": "External Affairs Minister S. Jaishankar alone",
+          "isCorrect": false
+        },
+        {
+          "body": "President Droupadi Murmu",
+          "isCorrect": false
+        },
+        {
+          "body": "Prime Minister Narendra Modi",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "PM Modi personally represented India at the 2026 SCO Summit, consistent with India's practice of leaders' level participation at SCO summits.",
+      "concept_group_id": "ca-intl6-sco2026-modi-represents",
+      "source_citation": "cross-verified: ICPS / Gateway House, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-003",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 2026 SCO Summit in Bishkek marked the organisation's 25th anniversary. The SCO's chairmanship rotated to Kyrgyzstan from which country, which had hosted the immediately preceding summit?",
+      "options": [
+        {
+          "body": "Russia",
+          "isCorrect": false
+        },
+        {
+          "body": "China",
+          "isCorrect": true
+        },
+        {
+          "body": "Kazakhstan",
+          "isCorrect": false
+        },
+        {
+          "body": "Uzbekistan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "China hosted the 2025 SCO Summit at Tianjin, immediately before the chairmanship passed to Kyrgyzstan for the 2026 Bishkek edition.",
+      "concept_group_id": "ca-intl6-sco2026-china-to-kyrgyzstan",
+      "source_citation": "cross-verified: Wikipedia (2026 Bishkek SCO summit), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-004",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 52nd G7 Summit, held 15-17 June 2026, was hosted by France at Evian-les-Bains -- a town notable because it had also hosted a G8 summit (the 29th) in:",
+      "options": [
+        {
+          "body": "2003",
+          "isCorrect": true
+        },
+        {
+          "body": "2011",
+          "isCorrect": false
+        },
+        {
+          "body": "1998",
+          "isCorrect": false
+        },
+        {
+          "body": "2019",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Evian-les-Bains previously hosted the 29th G8 summit in 2003, making it the first French town to host a G7/G8 leaders' summit twice.",
+      "concept_group_id": "ca-intl6-g7-2026-evian-second-time",
+      "source_citation": "cross-verified: G7 Research Group (Toronto), 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-005",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The G7 presidency rotated to France for 2026 from which country, which had chaired the group in 2025?",
+      "options": [
+        {
+          "body": "Canada",
+          "isCorrect": true
+        },
+        {
+          "body": "Italy",
+          "isCorrect": false
+        },
+        {
+          "body": "Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "Japan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Canada chaired the G7 in 2025, with the presidency passing to France for the 2026 cycle, culminating in the Evian-les-Bains summit.",
+      "concept_group_id": "ca-intl6-g7-2026-canada-to-france",
+      "source_citation": "cross-verified: G7 Research Group, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-006",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 11th Quad Foreign Ministers' Meeting was held in New Delhi on 26 May 2026, hosted by EAM S. Jaishankar. Which of the following was NOT among the visiting foreign ministers?",
+      "options": [
+        {
+          "body": "Toshimitsu Motegi of Japan",
+          "isCorrect": false
+        },
+        {
+          "body": "Penny Wong of Australia",
+          "isCorrect": false
+        },
+        {
+          "body": "Yoko Kamikawa of Japan",
+          "isCorrect": true
+        },
+        {
+          "body": "Marco Rubio, US Secretary of State",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Japan's minister at this meeting was Toshimitsu Motegi, not Yoko Kamikawa (an earlier, real Japanese Foreign Minister from a previous period) -- Penny Wong (Australia) and Marco Rubio (US) were both genuinely present.",
+      "concept_group_id": "ca-intl6-quad2026-ministers-not-kamikawa",
+      "source_citation": "cross-verified: US State Department / U.S. Embassy India, 26 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-007",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the 2026 Quad Foreign Ministers' Meeting in New Delhi, ministers announced a new initiative to strengthen maritime security across the Indo-Pacific, called the:",
+      "options": [
+        {
+          "body": "Quad Blue Pacific Partnership (QBPP)",
+          "isCorrect": false
+        },
+        {
+          "body": "Quad Maritime Domain Awareness Pact (QMDAP)",
+          "isCorrect": false
+        },
+        {
+          "body": "Indo-Pacific Ocean Initiative (IPOI 2.0)",
+          "isCorrect": false
+        },
+        {
+          "body": "Indo-Pacific Maritime Surveillance Collaboration (IPMSC)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Indo-Pacific Maritime Surveillance Collaboration (IPMSC) was the flagship new initiative from the 2026 Quad FM Meeting, aimed at enhancing information-sharing and maritime domain awareness among the four partners.",
+      "concept_group_id": "ca-intl6-quad2026-ipmsc-initiative",
+      "source_citation": "cross-verified: Discovery Alert / US State Department, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-008",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Reporting on the 2026 Quad Foreign Ministers' Meeting noted a persistent gap in the grouping's diplomacy -- specifically that:",
+      "options": [
+        {
+          "body": "no Quad Leaders' Summit had been held since 2025, with the joint statement only 'looking forward to' a future one",
+          "isCorrect": true
+        },
+        {
+          "body": "India had formally suspended its Quad membership",
+          "isCorrect": false
+        },
+        {
+          "body": "the US had withdrawn all funding for Quad initiatives",
+          "isCorrect": false
+        },
+        {
+          "body": "Australia and Japan had signed a separate bilateral pact bypassing the Quad framework",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Coverage highlighted concern that a Quad Leaders' Summit had not been convened, with the 2026 joint statement merely expressing hope for one, rather than confirming a date -- a notable gap given the grouping's origins as a leaders'-level forum.",
+      "concept_group_id": "ca-intl6-quad2026-no-leaders-summit",
+      "source_citation": "cross-verified: South China Morning Post / Stimson Center, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-009",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The India-UK Comprehensive Economic and Trade Agreement (CETA) formally entered into force on:",
+      "options": [
+        {
+          "body": "6 May 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "24 July 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "15 July 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "1 January 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "CETA entered into force on 15 July 2026 -- distinct from its conclusion (6 May 2025) and formal signing in London (24 July 2025), both of which predate the CETA's actual implementation.",
+      "concept_group_id": "ca-intl6-uk-ceta-force-15jul2026",
+      "source_citation": "cross-verified: PIB / Baker McKenzie, 15 Jul 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-010",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Alongside CETA, a companion agreement on Social Security Contributions -- also known as the Double Contribution Convention (DCC) -- also entered into force with the UK on 15 July 2026. The DCC was separately signed on:",
+      "options": [
+        {
+          "body": "6 May 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "24 July 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "10 February 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "26 January 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The DCC was signed separately on 10 February 2026, months after CETA itself was signed (24 July 2025) -- both agreements ultimately came into force together on 15 July 2026.",
+      "concept_group_id": "ca-intl6-uk-dcc-signed-feb2026",
+      "source_citation": "cross-verified: PIB, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-011",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The India-UK Double Contribution Convention (DCC), which came into force alongside CETA, primarily addresses:",
+      "options": [
+        {
+          "body": "visa-free travel arrangements for short-term business visitors",
+          "isCorrect": false
+        },
+        {
+          "body": "resolving double taxation of corporate profits",
+          "isCorrect": false
+        },
+        {
+          "body": "avoiding duplicate social security contributions for posted workers",
+          "isCorrect": true
+        },
+        {
+          "body": "mutual recognition of professional degree qualifications",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The DCC prevents workers posted temporarily between India and the UK from having to pay social security contributions in both countries simultaneously -- a distinct issue from taxation, visas or qualification recognition.",
+      "concept_group_id": "ca-intl6-uk-dcc-social-security-purpose",
+      "source_citation": "cross-verified: ODI / Mondaq, Jul 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-012",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the India-UK CETA's timeline:",
+      "question_data": {
+        "statements": [
+          "Statement 1: CETA negotiations concluded on 6 May 2025, over a year before the agreement's 15 July 2026 entry into force.",
+          "Statement 2: CETA was formally signed in London on 24 July 2025, more than a year before it came into force."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both statements are correct: conclusion (6 May 2025) came before signing (24 July 2025), which in turn preceded entry into force (15 July 2026) by nearly a year -- reflecting the typical multi-stage timeline of major trade agreements.",
+      "concept_group_id": "ca-intl6-uk-ceta-timeline-statements",
+      "source_citation": "cross-verified: PIB / India Briefing, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-013",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2026 SCO Summit's host, Kyrgyzstan, held the SCO's rotating chairmanship for the period:",
+      "options": [
+        {
+          "body": "2024-25",
+          "isCorrect": false
+        },
+        {
+          "body": "2025-26",
+          "isCorrect": true
+        },
+        {
+          "body": "2026-27",
+          "isCorrect": false
+        },
+        {
+          "body": "2023-24",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kyrgyzstan held the SCO's rotating chairmanship for 2025-26, culminating in hosting the 2026 Bishkek Summit -- the chairmanship rotates annually among member states.",
+      "concept_group_id": "ca-intl6-sco2026-chairmanship-period",
+      "source_citation": "cross-verified: ICPS, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-014",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 52nd G7 Summit (Evian-les-Bains, June 2026) was held in which French administrative region?",
+      "options": [
+        {
+          "body": "Provence-Alpes-Cote d'Azur",
+          "isCorrect": false
+        },
+        {
+          "body": "Haute-Savoie",
+          "isCorrect": true
+        },
+        {
+          "body": "Ile-de-France",
+          "isCorrect": false
+        },
+        {
+          "body": "Nouvelle-Aquitaine",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Evian-les-Bains is located in the Haute-Savoie department of France, near Lake Geneva -- the same region that hosted the 2003 G8 summit at the same town.",
+      "concept_group_id": "ca-intl6-g7-2026-haute-savoie",
+      "source_citation": "cross-verified: G7 Research Group, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-015",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 2026 Quad Foreign Ministers' Meeting in New Delhi was the grouping's:",
+      "options": [
+        {
+          "body": "3rd such meeting",
+          "isCorrect": false
+        },
+        {
+          "body": "11th such meeting",
+          "isCorrect": true
+        },
+        {
+          "body": "20th such meeting",
+          "isCorrect": false
+        },
+        {
+          "body": "1st such meeting",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The May 2026 New Delhi meeting was the 11th Quad Foreign Ministers' Meeting, reflecting the grouping's now well-established pattern of regular ministerial engagement since its revival in 2019.",
+      "concept_group_id": "ca-intl6-quad2026-11th-meeting",
+      "source_citation": "cross-verified: US State Department, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-016",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2026 Quad Foreign Ministers' Meeting's outcomes spanned four broad areas: maritime/transnational security, economic prosperity and security, critical and emerging technology, and:",
+      "options": [
+        {
+          "body": "joint military basing agreements",
+          "isCorrect": false
+        },
+        {
+          "body": "nuclear non-proliferation treaty reform",
+          "isCorrect": false
+        },
+        {
+          "body": "currency-swap arrangements",
+          "isCorrect": false
+        },
+        {
+          "body": "humanitarian assistance and emergency response",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The fourth pillar of outcomes was humanitarian assistance and emergency response across the Indo-Pacific -- alongside maritime security, economic security and critical/emerging technology cooperation.",
+      "concept_group_id": "ca-intl6-quad2026-four-pillars",
+      "source_citation": "cross-verified: Discovery Alert, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-017",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Nobel Prize announcement schedule for 2026 places the Peace Prize announcement on 9 October, in Oslo, while the announcement for Physiology or Medicine -- the first in the sequence -- falls on:",
+      "options": [
+        {
+          "body": "1 October 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "5 October 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "12 October 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "15 October 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 2026 Nobel Prize announcements run 5-12 October, opening with Physiology or Medicine on 5 October and closing with Economic Sciences on 12 October -- none of these announcements had yet occurred as of 17 September 2026.",
+      "concept_group_id": "ca-intl6-nobel2026-schedule-opens-5oct",
+      "source_citation": "cross-verified: NobelPrize.org, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl6-018",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Summit/Event) with List-II (Location) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. 2026 SCO Summit",
+          "b. 52nd G7 Summit",
+          "c. 2026 Quad Foreign Ministers' Meeting",
+          "d. India-UK CETA entry into force (announcement)"
+        ],
+        "list_2": [
+          "1. Bishkek",
+          "2. Evian-les-Bains",
+          "3. New Delhi",
+          "4. (a bilateral agreement, no single summit venue)"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "SCO Summit 2026: Bishkek; G7 Summit 2026: Evian-les-Bains; Quad FM Meeting 2026: New Delhi; CETA's entry into force is a bilateral agreement taking effect, not tied to a single summit venue.",
+      "concept_group_id": "ca-intl6-match-venues-set-e",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

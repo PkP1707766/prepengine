@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "National",
+    "total_questions": 18,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fourth National batch (70 done in batches 1-4 i.e. 2,3,4 plus original batch 1; target 126). Covers the Supreme Court's interim verdict on the Waqf (Amendment) Act 2025, the DPDP Rules 2025 notification, the One Nation One Election JPC's extended timeline, the Pooja Pal/Yogendra Kumar Singh judgment on women officers' Permanent Commission, India's first Vande Bharat Sleeper train, and Mission Karmayogi's Sadhana Saptah 2026 -- all distinct from the 131st Amendment Bill and Harish Rana euthanasia facts already tested in batch 3.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-nat4-001",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 15 September 2025, the Supreme Court delivered an interim verdict on petitions challenging the Waqf (Amendment) Act, 2025. The Court:",
+      "options": [
+        {
+          "body": "struck down the Act in its entirety as unconstitutional",
+          "isCorrect": false
+        },
+        {
+          "body": "declined to stay the Act in its entirety, but stayed select provisions and capped non-Muslim members on Waqf bodies",
+          "isCorrect": true
+        },
+        {
+          "body": "fully upheld the Act with no provisions stayed",
+          "isCorrect": false
+        },
+        {
+          "body": "referred the entire matter to a Constitution Bench without any interim relief",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The bench of CJI B.R. Gavai and Justice A.G. Masih found no case to stay the entire statute, but stayed specific provisions (including one requiring proof of 'practising Islam for at least five years') and capped the number of non-Muslim members permitted on the Central Waqf Council and State Waqf Boards -- leaving the final constitutional question pending.",
+      "concept_group_id": "ca-nat4-waqf-act-interim-verdict",
+      "source_citation": "cross-verified: SCC Online / iPleaders, 15 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-002",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "As of the Supreme Court's interim verdict, one specific provision of the Waqf (Amendment) Act, 2025 was stayed until state governments frame implementing rules -- this was the requirement that a person:",
+      "options": [
+        {
+          "body": "obtain a no-objection certificate from the district magistrate before donating property as waqf",
+          "isCorrect": false
+        },
+        {
+          "body": "register all waqf properties with the local municipal corporation",
+          "isCorrect": false
+        },
+        {
+          "body": "show they have been 'professing Islam for at least five years' to create a waqf",
+          "isCorrect": true
+        },
+        {
+          "body": "pay a registration fee equal to 2% of the property's value",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 'practising Islam for at least five years' requirement in Section 3's Clause (r) was stayed until state governments frame a rules-based mechanism to determine such practice -- a narrow, specific stay rather than a blanket suspension of the Act.",
+      "concept_group_id": "ca-nat4-waqf-act-five-year-clause-stay",
+      "source_citation": "cross-verified: SCC Online, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-003",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Digital Personal Data Protection (DPDP) Rules were notified by MeitY on 14 November 2025, initiating a phased rollout. Which of the following became effective immediately, in Phase 1?",
+      "options": [
+        {
+          "body": "definitions under the DPDPA and the establishment of the Data Protection Board of India",
+          "isCorrect": true
+        },
+        {
+          "body": "the mandatory 72-hour data-breach notification requirement",
+          "isCorrect": false
+        },
+        {
+          "body": "registration and operation of consent managers",
+          "isCorrect": false
+        },
+        {
+          "body": "full enforcement of all data principal rights",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Phase 1 (immediate) covered definitions and the Data Protection Board's establishment; consent-manager registration follows in Phase 2 (13 November 2026), and full compliance obligations including 72-hour breach notification arrive only in Phase 3 (13 May 2027).",
+      "concept_group_id": "ca-nat4-dpdp-rules-phase1",
+      "source_citation": "cross-verified: PIB / IAPP, Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-004",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the DPDP Rules 2025's phased rollout, full operational compliance -- including mandatory notice requirements and enforcement of all data principal rights -- comes into force on:",
+      "options": [
+        {
+          "body": "13 November 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "13 May 2027",
+          "isCorrect": true
+        },
+        {
+          "body": "14 November 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "1 January 2027",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The DPDP Rules envisage an 18-month phased implementation from their November 2025 notification, with full compliance obligations (Phase 3) becoming enforceable from 13 May 2027.",
+      "concept_group_id": "ca-nat4-dpdp-phase3-date",
+      "source_citation": "cross-verified: Atlas Systems, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-005",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Joint Parliamentary Committee (JPC) examining the 'One Nation, One Election' Bills is specifically reviewing the Constitution (129th Amendment) Bill, 2024, and:",
+      "options": [
+        {
+          "body": "the Representation of the People (Amendment) Bill, 2024",
+          "isCorrect": false
+        },
+        {
+          "body": "the Union Territories Laws (Amendment) Bill, 2024",
+          "isCorrect": true
+        },
+        {
+          "body": "the Election Commission (Powers) Amendment Bill, 2024",
+          "isCorrect": false
+        },
+        {
+          "body": "the Delimitation (Simultaneous Polls) Bill, 2024",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The JPC reviews two bills together: the Constitution (129th Amendment) Bill, 2024, and the Union Territories Laws (Amendment) Bill, 2024 -- aimed at enabling simultaneous Lok Sabha and state assembly elections.",
+      "concept_group_id": "ca-nat4-one-election-jpc-bills",
+      "source_citation": "cross-verified: Manorama Yearbook, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-006",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of mid-2026, the JPC on 'One Nation, One Election' had its reporting deadline extended multiple times, with nationwide consultations targeting a rollout of simultaneous elections by:",
+      "options": [
+        {
+          "body": "2029",
+          "isCorrect": true
+        },
+        {
+          "body": "2027",
+          "isCorrect": false
+        },
+        {
+          "body": "2034",
+          "isCorrect": false
+        },
+        {
+          "body": "2030",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The JPC's nationwide consultations have targeted a 2029 rollout for simultaneous Lok Sabha, state assembly and local body elections -- with the committee's own reporting deadline repeatedly extended, being unlikely to report even by the Monsoon Session 2026.",
+      "concept_group_id": "ca-nat4-one-election-2029-target",
+      "source_citation": "cross-verified: The Statesman, Jul 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-007",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In its 24 March 2026 judgment in Lt. Col. Pooja Pal & Ors. v. Union of India, the Supreme Court found that denial of Permanent Commission to several women officers stemmed from:",
+      "options": [
+        {
+          "body": "the officers' own written requests to remain on Short Service Commission",
+          "isCorrect": false
+        },
+        {
+          "body": "a shortage of Permanent Commission vacancies across all three services",
+          "isCorrect": false
+        },
+        {
+          "body": "a statutory age-limit bar applicable only to women officers",
+          "isCorrect": false
+        },
+        {
+          "body": "a systemic bias reflected in Annual Confidential Reports and career-course criteria, not individual merit",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Court, in a bench led by CJI Surya Kant, found systemic bias embedded in evaluation criteria and career-enhancing course access -- not individual merit shortfalls -- had disadvantaged women Short Service Commission Officers across the Army, Navy and Air Force.",
+      "concept_group_id": "ca-nat4-pooja-pal-systemic-bias",
+      "source_citation": "cross-verified: LiveLaw / Down To Earth, 24 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-008",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The companion case to Pooja Pal, decided the same term and addressing Permanent Commission for naval officers, was:",
+      "options": [
+        {
+          "body": "Annie Nagaraja v. Union of India",
+          "isCorrect": false
+        },
+        {
+          "body": "Babita Puniya v. Union of India",
+          "isCorrect": false
+        },
+        {
+          "body": "Priya Jhingan v. Union of India",
+          "isCorrect": false
+        },
+        {
+          "body": "Yogendra Kumar Singh v. Union of India",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Yogendra Kumar Singh v. Union of India (2026 INSC 282) addressed Permanent Commission issues specific to naval officers, decided alongside Pooja Pal's Army-focused matter -- Babita Puniya and Priya Jhingan are real, earlier landmark cases on the same broader issue, but from previous years.",
+      "concept_group_id": "ca-nat4-yogendra-singh-companion-case",
+      "source_citation": "cross-verified: LiveLaw, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-009",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "PM Modi flagged off India's first Vande Bharat Sleeper train service on 17 January 2026, connecting Howrah with:",
+      "options": [
+        {
+          "body": "Kamakhya (Guwahati)",
+          "isCorrect": true
+        },
+        {
+          "body": "Patna Junction",
+          "isCorrect": false
+        },
+        {
+          "body": "New Delhi Junction",
+          "isCorrect": false
+        },
+        {
+          "body": "Bengaluru",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's first Vande Bharat Sleeper service ran between Howrah and Kamakhya (Guwahati), covering 968 km in about 14 hours, with AC First Class, AC Two-Tier and AC Three-Tier accommodation across 16 coaches.",
+      "concept_group_id": "ca-nat4-vande-bharat-sleeper-howrah-guwahati",
+      "source_citation": "cross-verified: News on Air, 17 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-010",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's first Vande Bharat Sleeper trainset carries approximately how many passengers across its 16 coaches?",
+      "options": [
+        {
+          "body": "500",
+          "isCorrect": false
+        },
+        {
+          "body": "1,200",
+          "isCorrect": false
+        },
+        {
+          "body": "823",
+          "isCorrect": true
+        },
+        {
+          "body": "650",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The first Vande Bharat Sleeper trainset carries around 823 passengers across 16 coaches -- its inaugural commercial run saw all seats booked within hours of reservations opening.",
+      "concept_group_id": "ca-nat4-vande-bharat-sleeper-capacity",
+      "source_citation": "cross-verified: News on Air, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-011",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Sadhana Saptah 2026,' one of the largest capacity-building drives under Mission Karmayogi, was observed from 2-8 April 2026, organised by:",
+      "options": [
+        {
+          "body": "the Capacity Building Commission",
+          "isCorrect": true
+        },
+        {
+          "body": "the Union Public Service Commission",
+          "isCorrect": false
+        },
+        {
+          "body": "NITI Aayog's HR wing",
+          "isCorrect": false
+        },
+        {
+          "body": "the Department of Personnel and Training alone",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Capacity Building Commission (CBC) organised Sadhana Saptah 2026, a week-long, AI-enabled skill-building programme for government officials under the Mission Karmayogi umbrella.",
+      "concept_group_id": "ca-nat4-sadhana-saptah-2026-cbc",
+      "source_citation": "cross-verified: Devdiscourse, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-012",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "As of April 2026, Mission Karmayogi's iGOT platform had registered over 1.5 crore learners, with course completions exceeding:",
+      "options": [
+        {
+          "body": "8 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "2 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "50 lakh",
+          "isCorrect": false
+        },
+        {
+          "body": "15 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The iGOT (Integrated Government Online Training) platform crossed 8 crore course completions by April 2026, spanning over 4,600 courses in multiple languages.",
+      "concept_group_id": "ca-nat4-igot-8crore-completions",
+      "source_citation": "cross-verified: News on Air, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-013",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about Mission Karmayogi's international engagement in 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Mission Karmayogi partnered with Coursera Inc. on 11 March 2026 to offer upskilling courses via iGOT.",
+          "Statement 2: Mission Karmayogi's AI-enabled learning tools were showcased at the India AI Impact Summit 2026, held 16-20 February 2026 at Bharat Mandapam."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both statements are correct: the Coursera partnership was announced 11 March 2026, and Mission Karmayogi's AI tools were showcased jointly by the Capacity Building Commission and Karmayogi Bharat at the India AI Impact Summit 2026 (16-20 Feb 2026) at Bharat Mandapam, New Delhi.",
+      "concept_group_id": "ca-nat4-karmayogi-international-statements",
+      "source_citation": "cross-verified: PIB, Feb-Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-014",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A second Vande Bharat Sleeper rake, undergoing final testing at SMVT Bengaluru as of 2026, is intended for which route?",
+      "options": [
+        {
+          "body": "Howrah-Kamakhya",
+          "isCorrect": false
+        },
+        {
+          "body": "Delhi-Amritsar",
+          "isCorrect": false
+        },
+        {
+          "body": "Chennai-Hyderabad",
+          "isCorrect": false
+        },
+        {
+          "body": "KSR Bengaluru-Mumbai CSMT",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The second Vande Bharat Sleeper rake was in final testing for the KSR Bengaluru-Mumbai CSMT route -- a separate Delhi-Amritsar sleeper service (via Chandigarh, Ludhiana and Jalandhar) was separately announced in February 2026 for a winter launch.",
+      "concept_group_id": "ca-nat4-vande-bharat-second-rake-bengaluru-mumbai",
+      "source_citation": "cross-verified: StayVista / News on Air, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-015",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Delhi-Amritsar Vande Bharat Sleeper service, announced in February 2026 for a winter launch, is planned to run via Chandigarh, Ludhiana and:",
+      "options": [
+        {
+          "body": "Bathinda",
+          "isCorrect": false
+        },
+        {
+          "body": "Pathankot",
+          "isCorrect": false
+        },
+        {
+          "body": "Jalandhar",
+          "isCorrect": true
+        },
+        {
+          "body": "Ferozepur",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The planned Delhi-Amritsar sleeper route runs via Chandigarh, Ludhiana and Jalandhar, announced by Union Minister Ravneet Bittu in February 2026.",
+      "concept_group_id": "ca-nat4-vande-bharat-delhi-amritsar-route",
+      "source_citation": "cross-verified: News on Air, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-016",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Supreme Court bench that delivered the interim verdict on the Waqf (Amendment) Act, 2025, in September 2025 was headed by:",
+      "options": [
+        {
+          "body": "then-CJI D.Y. Chandrachud",
+          "isCorrect": false
+        },
+        {
+          "body": "then-CJI B.R. Gavai",
+          "isCorrect": true
+        },
+        {
+          "body": "CJI Surya Kant",
+          "isCorrect": false
+        },
+        {
+          "body": "Justice Sanjiv Khanna",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The bench was headed by then-CJI B.R. Gavai (who retired in November 2025), alongside Justice A.G. Masih -- distinct from Justice Surya Kant, who became CJI only later, in November 2025.",
+      "concept_group_id": "ca-nat4-waqf-verdict-cji-gavai",
+      "source_citation": "cross-verified: SCC Online, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-017",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under the DPDP Rules 2025, Phase 2 of the rollout -- covering registration and operation of consent managers -- takes effect on:",
+      "options": [
+        {
+          "body": "1 January 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "13 May 2027",
+          "isCorrect": false
+        },
+        {
+          "body": "13 November 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "14 November 2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Phase 2 (consent-manager registration and operation) takes effect one year after the rules' notification, on 13 November 2026 -- Phase 3's full compliance obligations follow later, on 13 May 2027.",
+      "concept_group_id": "ca-nat4-dpdp-phase2-date",
+      "source_citation": "cross-verified: Atlas Systems, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat4-018",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Development) with List-II (Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Waqf Amendment Act interim SC verdict",
+          "b. DPDP Rules 2025 notified",
+          "c. Vande Bharat Sleeper (Howrah-Kamakhya) flagged off",
+          "d. Pooja Pal judgment"
+        ],
+        "list_2": [
+          "1. 15 September 2025",
+          "2. 14 November 2025",
+          "3. 17 January 2026",
+          "4. 24 March 2026"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Waqf Act interim verdict: 15 Sep 2025; DPDP Rules notified: 14 Nov 2025; Vande Bharat Sleeper flag-off: 17 Jan 2026; Pooja Pal judgment: 24 Mar 2026.",
+      "concept_group_id": "ca-nat4-match-dates-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

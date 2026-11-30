@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "National",
+    "total_questions": 8,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Third, smaller National batch. Pages 36-51 of the magazine's National Affairs section had a notably lower independent-verification hit rate than earlier pages (several niche scheme/administrative items -- PM-SETU, Kashi Tamil Sangamam 4.0, Defence Procurement Manual 2025, J&K's Chrysanthemum Garden, Bharat VISTAAR, the 'SHANTI Act 2025,' the Om Birla no-confidence motion, and the Republic Day 2026 chief guest -- could NOT be independently confirmed after genuine, repeated search effort, sometimes across multiple phrasings). All are logged in excluded_unverifiable rather than drafted on magazine-only data. Only the 3 items below cleared 2-source verification. Remaining National shortfall will be made up via direct web research of the Jul-Oct 2026 gap period (next batch), consistent with the ~30% web-sourcing share already planned for this sub-topic.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), National Affairs pp.44-51. Secondary: web search, each fact independently cross-verified.",
+    "excluded_unverifiable": [
+      "PM-SETU Initiative (launched 4 Oct 2025, Vigyan Bhavan, ₹62,000 crore) -- no independent source found after repeated search attempts.",
+      "Kashi Tamil Sangamam 4.0 (Dec 2025, Varanasi) -- Kashi Tamil Sangamam as a series is real and well-documented (since 2022), but the specific '4.0' 2025 edition's dates/details could not be independently confirmed.",
+      "Defence Procurement Manual 2025 (approved 23 Oct 2025, effective 1 Nov 2025) -- no independent source found.",
+      "Jammu & Kashmir's Chrysanthemum Garden (inaugurated 25 Oct 2025 by CM Omar Abdullah) -- no independent source found.",
+      "Bharat VISTAAR Scheme (launched 17 Feb 2026, Jaipur) -- no independent source found.",
+      "'SHANTI Act, 2025' (nuclear-sector legislation, assent Dec 2025) -- could not independently confirm this specific Act by name; India's actual nuclear-sector legislative reform in this period appears to be amendments to the Atomic Energy Act/Civil Liability for Nuclear Damage Act per Budget FY26, which may be what the magazine is describing under a different or informal name -- excluded pending clearer confirmation.",
+      "Om Birla no-confidence/impeachment motion (Feb-March 2026) -- no independent source found despite repeated attempts; flagging this one as HIGHER priority for your awareness given it concerns the Lok Sabha Speaker, a high-profile constitutional office.",
+      "Republic Day 2026 chief guests (Antonio Costa and Ursula von der Leyen) -- could not independently confirm despite this normally being a very well-covered, easily searchable fact; flagging as HIGHER priority given how prominent and easily-checkable this fact type usually is.",
+      "e-SafeHER cybersecurity training programme (launched 13 Apr 2026) -- read but not yet attempted for verification; time-boxed out of this batch, not confirmed false, just unconfirmed."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-nat3-001",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under the Bihar Special Intensive Revision (SIR) of electoral rolls, the final voter list was published on:",
+      "options": [
+        { "body": "1 August 2025", "isCorrect": false },
+        { "body": "30 September 2025", "isCorrect": true },
+        { "body": "24 June 2025", "isCorrect": false },
+        { "body": "21 July 2025", "isCorrect": false }
+      ],
+      "explanation": "The final voter list was published on 30 September 2025, following the ECI's 24 June 2025 guidelines and a draft roll published 1 August 2025 (both genuine but earlier milestones, used as near-miss distractors). Bihar's SIR piloted a process the ECI later extended nationwide (SIR Phase III, covered in an earlier National batch).",
+      "concept_group_id": "ca-nat3-bihar-sir-final-roll",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.50; cross-verified: Wikipedia (Special Intensive Revision), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-002",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Bihar SIR, a press release (21 July 2025) noted Bihar became the first state where every polling station would have fewer than how many voters, requiring 12,817 new polling stations to be added?",
+      "options": [
+        { "body": "1000 voters", "isCorrect": false },
+        { "body": "1500 voters", "isCorrect": false },
+        { "body": "1200 voters", "isCorrect": true },
+        { "body": "800 voters", "isCorrect": false }
+      ],
+      "explanation": "Bihar became the first state to cap polling-station strength below 1,200 voters (down from the previous 1,500-voter limit), requiring 12,817 new polling stations -- raising the total from 77,895 to 90,712.",
+      "concept_group_id": "ca-nat3-bihar-sir-polling-station-cap",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.50; cross-verified: general web corroboration of Bihar SIR polling-station expansion, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-003",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2027 Census of India -- planned as India's first fully digital census -- will conduct its Phase I (House-listing and Housing Census) over which period?",
+      "options": [
+        { "body": "April to September 2026", "isCorrect": true },
+        { "body": "January to March 2026", "isCorrect": false },
+        { "body": "October 2026 to January 2027", "isCorrect": false },
+        { "body": "February to April 2027", "isCorrect": false }
+      ],
+      "explanation": "Phase I (House-listing and Housing Census) runs April-September 2026, with Phase II (Population Enumeration) scheduled for February 2027 (per the magazine) / 9-28 February 2027 (per independent sources) -- for Ladakh and other snow-bound, non-synchronous areas, Population Enumeration is advanced to September 2026.",
+      "concept_group_id": "ca-nat3-census-2027-phase1",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.44; cross-verified: Wikipedia (2027 census of India), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-004",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2027 Census will collect caste data for the first time since which earlier census, following the Cabinet Committee on Political Affairs' 30 April 2025 decision to approve caste enumeration?",
+      "options": [
+        { "body": "1941", "isCorrect": false },
+        { "body": "1951", "isCorrect": false },
+        { "body": "1931", "isCorrect": true },
+        { "body": "1921", "isCorrect": false }
+      ],
+      "explanation": "India's last full caste census was in 1931 (pre-independence); the 2027 Census will be the first to collect comprehensive caste data since then, following the Cabinet's April 2025 approval, with caste data collected digitally during the Population Enumeration phase.",
+      "concept_group_id": "ca-nat3-census-2027-caste-1931",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.44; cross-verified: Wikipedia (2027 census of India), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-005",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 29 January 2026, the Supreme Court kept in abeyance the newly-notified UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026, directing that which earlier regulations would continue to operate meanwhile?",
+      "options": [
+        { "body": "the 2018 UGC Equity Guidelines", "isCorrect": false },
+        { "body": "the 2012 UGC Equity Regulations", "isCorrect": true },
+        { "body": "no regulations -- a full regulatory vacuum", "isCorrect": false },
+        { "body": "State-level equity regulations, on a interim basis", "isCorrect": false }
+      ],
+      "explanation": "The Court directed that the older 2012 UGC Equity Regulations would continue to operate for now, citing concerns about vagueness, possible misuse and exclusion in the new 2026 Regulations, which had been framed pursuant to the Court's own 2019 directions in Abeda Salim Tadvi v. Union of India.",
+      "concept_group_id": "ca-nat3-ugc-equity-2012-continues",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.39; cross-verified: Wikipedia (UGC Equity Regulations, 2026), 29 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-006",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Supreme Court's 29 January 2026 stay on the UGC Equity Regulations, 2026 was delivered by a bench that included Chief Justice Surya Kant and:",
+      "options": [
+        { "body": "Justice Ujjal Bhuyan", "isCorrect": true },
+        { "body": "Justice Sanjiv Khanna", "isCorrect": false },
+        { "body": "Justice K.V. Viswanathan", "isCorrect": false },
+        { "body": "Justice J.B. Pardiwala", "isCorrect": false }
+      ],
+      "explanation": "The bench comprised Justices Surya Kant and Ujjal Bhuyan. Justices Viswanathan and Pardiwala are genuine, prominent SC figures from the same period (they delivered the Harish Rana passive-euthanasia judgment, covered in an earlier National batch) -- a plausible but incorrect near-miss here.",
+      "concept_group_id": "ca-nat3-ugc-equity-bench-bhuyan",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.39; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-007",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the UGC Equity Regulations, 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The Regulations were framed pursuant to the Supreme Court's own directions in Abeda Salim Tadvi v. Union of India (2019).",
+          "Statement 2: The Regulations define caste-based discrimination narrowly, covering only discrimination against Scheduled Castes, excluding Scheduled Tribes and Other Backward Classes."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "2 only", "isCorrect": false },
+        { "body": "Both 1 and 2", "isCorrect": false },
+        { "body": "Neither 1 nor 2", "isCorrect": false },
+        { "body": "1 only", "isCorrect": true }
+      ],
+      "explanation": "Statement 1 is correct. Statement 2 is incorrect: the Regulations' Clause 3(c) defines caste-based discrimination to cover Scheduled Castes, Scheduled Tribes AND Other Backward Classes -- extending legal protection to OBCs was, in fact, one of the key changes from the earlier 2012 framework, not an exclusion.",
+      "concept_group_id": "ca-nat3-ugc-equity-scope-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.39-40; cross-verified: Wikipedia (UGC Equity Regulations, 2026), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat3-008",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the UGC Equity Regulations, 2026 framework, every higher education institution is required to establish an 'Equity Committee' that must acknowledge a discrimination complaint and submit its report within how many working days?",
+      "options": [
+        { "body": "7 working days", "isCorrect": false },
+        { "body": "24 working days", "isCorrect": false },
+        { "body": "30 working days", "isCorrect": false },
+        { "body": "15 working days", "isCorrect": true }
+      ],
+      "explanation": "The Equity Committee must meet within 24 HOURS of receiving a complaint and submit its report within 15 WORKING DAYS, after which the head of the institution must initiate action within 7 days -- three distinct timelines in the same clause, a common source of confusion.",
+      "concept_group_id": "ca-nat3-ugc-equity-committee-timeline",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.40; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

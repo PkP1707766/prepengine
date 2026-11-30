@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Sports",
+    "total_questions": 14,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Second Sports batch (16 done in batch 1; target 63). Covers the Winter Olympics 2026 (Milan-Cortina), the Candidates Tournament/World Chess Championship 2026 cycle, the ongoing 2026 Chess Olympiad, and badminton.",
+    "sourcing": "Web-sourced directly, each fact independently cross-verified across 2+ sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "note_on_ongoing_events": "The 46th Chess Olympiad (Samarkand) is still in progress as of this batch's drafting date (17 Sep 2026, tournament runs 15-27 Sep 2026) -- questions are restricted to pre-tournament/settled facts (venue, dates, squad composition, defending-champion status), per the standing instruction to prefer settled facts over still-evolving ones. No question tests the tournament's outcome."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sp2-001",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 2026 Winter Olympics (25th edition) were held at Milan-Cortina, Italy, with the Opening Ceremony at San Siro Stadium, Milan on:",
+      "options": [
+        {
+          "body": "6 February 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "22 February 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "1 February 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "14 February 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Opening Ceremony was held on 6 February 2026 at San Siro Stadium, Milan; the Closing Ceremony followed on 22 February 2026 at the ancient Verona Arena -- a genuine but different date, used as a near-miss distractor.",
+      "concept_group_id": "ca-sp2-winter-olympics-2026-opening",
+      "source_citation": "Cross-verified: Drishti IAS / Olympics.com, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-002",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India was represented at the 2026 Winter Olympics by two athletes across two disciplines -- alpine skiing and cross-country skiing. Its alpine skiing representative, competing in the slalom event, was:",
+      "options": [
+        {
+          "body": "Stanzin Lundup",
+          "isCorrect": false
+        },
+        {
+          "body": "Arif Khan",
+          "isCorrect": true
+        },
+        {
+          "body": "Aanchal Thakur",
+          "isCorrect": false
+        },
+        {
+          "body": "Shiva Keshavan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Arif Khan competed in alpine skiing (slalom), also having represented India at the 2022 Beijing Winter Olympics. Stanzin Lundup represented India in cross-country skiing -- the OTHER discipline, a plausible near-miss.",
+      "concept_group_id": "ca-sp2-winter-olympics-2026-arif-khan",
+      "source_citation": "Cross-verified: TII Magazine / Wikipedia, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-003",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's cross-country skiing representative at the 2026 Winter Olympics, competing under India's quota allocation, was:",
+      "options": [
+        {
+          "body": "Arif Khan",
+          "isCorrect": false
+        },
+        {
+          "body": "Tashi Chewang",
+          "isCorrect": false
+        },
+        {
+          "body": "Stanzin Lundup",
+          "isCorrect": true
+        },
+        {
+          "body": "Karma Angmo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Stanzin Lundup represented India in cross-country skiing at Milan-Cortina 2026 -- India fielded just two athletes total across the two disciplines.",
+      "concept_group_id": "ca-sp2-winter-olympics-2026-stanzin-lundup",
+      "source_citation": "Cross-verified: TII Magazine, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-004",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Going into the 2026 Winter Olympics, India's historical Winter Olympics medal record (having participated intermittently since 1964) stood at:",
+      "options": [
+        {
+          "body": "exactly one bronze medal, won in 1988",
+          "isCorrect": false
+        },
+        {
+          "body": "two medals, both in luge",
+          "isCorrect": false
+        },
+        {
+          "body": "one silver medal, won in 2014",
+          "isCorrect": false
+        },
+        {
+          "body": "zero medals ever won",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "India has never won a Winter Olympics medal, despite participating intermittently since 1964 -- reflecting the still-nascent state of winter sports development in the country.",
+      "concept_group_id": "ca-sp2-winter-olympics-india-zero-medals",
+      "source_citation": "Cross-verified: Nextgen Gpost, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-005",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Candidates Tournament 2026, held 28 March-16 April 2026 in Pegeia, Cyprus, was won by Javokhir Sindarov, who thereby earned the right to challenge the reigning World Chess Champion. Sindarov represents which country?",
+      "options": [
+        {
+          "body": "Uzbekistan",
+          "isCorrect": true
+        },
+        {
+          "body": "Azerbaijan",
+          "isCorrect": false
+        },
+        {
+          "body": "Kazakhstan",
+          "isCorrect": false
+        },
+        {
+          "body": "Iran",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Javokhir Sindarov represents Uzbekistan. He won the Candidates Tournament with a round to spare, setting a points record for the event.",
+      "concept_group_id": "ca-sp2-candidates2026-sindarov-uzbekistan",
+      "source_citation": "Cross-verified: Chess.com / Wikipedia, Mar-Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-006",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The World Chess Championship 2026 (24 November-12 December 2026, Geneva) pits defending champion D Gukesh against challenger Javokhir Sindarov. This match is notable as:",
+      "options": [
+        {
+          "body": "the first World Championship match held in Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "the youngest World Championship match the sport has ever seen",
+          "isCorrect": true
+        },
+        {
+          "body": "the first rematch of the same two players in consecutive cycles",
+          "isCorrect": false
+        },
+        {
+          "body": "the first World Championship decided entirely by rapid tiebreaks",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Since both players turn 20 before a single move is played, this is the youngest World Championship match ever -- not necessarily Switzerland's first (a claim not established by available sources), not a rematch (Sindarov is a new challenger, Gukesh's first defence was against Ding Liren), and the format is up to 14 classical games, not decided by rapid tiebreaks by design.",
+      "concept_group_id": "ca-sp2-wcc2026-youngest-match",
+      "source_citation": "Cross-verified: GeekVibesNation / WorldChess.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-007",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "D Gukesh became World Chess Champion in December 2024 by defeating:",
+      "options": [
+        {
+          "body": "Magnus Carlsen",
+          "isCorrect": false
+        },
+        {
+          "body": "Ian Nepomniachtchi",
+          "isCorrect": false
+        },
+        {
+          "body": "Ding Liren",
+          "isCorrect": true
+        },
+        {
+          "body": "Fabiano Caruana",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Gukesh defeated defending champion Ding Liren in Singapore in December 2024, becoming the youngest-ever undisputed World Chess Champion at 18 -- breaking Garry Kasparov's longstanding record. His 2026 title defence against Sindarov is his first.",
+      "concept_group_id": "ca-sp2-gukesh-2024-title-ding-liren",
+      "source_citation": "Cross-verified: WorldChess.com, Dec 2024-2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-008",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 46th Chess Olympiad (15-27 September 2026) is being held at:",
+      "options": [
+        {
+          "body": "Budapest, Hungary",
+          "isCorrect": false
+        },
+        {
+          "body": "Chennai, India",
+          "isCorrect": false
+        },
+        {
+          "body": "Baku, Azerbaijan",
+          "isCorrect": false
+        },
+        {
+          "body": "Samarkand, Uzbekistan",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The 46th Chess Olympiad is being held in Samarkand, Uzbekistan, with a record 400 teams participating. (Budapest hosted the 2024 edition -- India's title-winning edition -- a genuine but different location, used as a near-miss distractor.)",
+      "concept_group_id": "ca-sp2-chess-olympiad-2026-samarkand",
+      "source_citation": "Cross-verified: ESPN / WorldChess.com, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-009",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Going into the 46th Chess Olympiad, India entered as the defending champion in which section(s), following its historic 2024 performance in Budapest?",
+      "options": [
+        {
+          "body": "both the Open and Women's sections",
+          "isCorrect": true
+        },
+        {
+          "body": "the Open section only",
+          "isCorrect": false
+        },
+        {
+          "body": "the Women's section only",
+          "isCorrect": false
+        },
+        {
+          "body": "neither -- first-time contender",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India won a historic double gold (both Open and Women's sections) at the 2024 Chess Olympiad in Budapest, entering the 2026 edition as defending champion in both sections simultaneously -- a first for the country.",
+      "concept_group_id": "ca-sp2-chess-olympiad-india-double-defending",
+      "source_citation": "Cross-verified: Al Jazeera / ESPN, Sep 2024 background, cited ahead of 2026 edition (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-010",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the provisional starting rankings for the 46th Chess Olympiad's Open section, which country was seeded 1st, ahead of defending champion India and host nation Uzbekistan?",
+      "options": [
+        {
+          "body": "China",
+          "isCorrect": false
+        },
+        {
+          "body": "the United States",
+          "isCorrect": true
+        },
+        {
+          "body": "Norway",
+          "isCorrect": false
+        },
+        {
+          "body": "Armenia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The United States held the provisional number-one seed in the Open section, ahead of defending champion India and host Uzbekistan.",
+      "concept_group_id": "ca-sp2-chess-olympiad-usa-top-seed",
+      "source_citation": "Cross-verified: WorldChess.com, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-011",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In India's Women's squad for the 46th Chess Olympiad, which of the following grandmasters was NOT part of the five-member team?",
+      "options": [
+        {
+          "body": "Koneru Humpy",
+          "isCorrect": false
+        },
+        {
+          "body": "Divya Deshmukh",
+          "isCorrect": false
+        },
+        {
+          "body": "Tania Sachdev",
+          "isCorrect": true
+        },
+        {
+          "body": "R Vaishali",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's Women's squad comprised GM Koneru Humpy, GM Divya Deshmukh, GM R Vaishali, IM Vantika Agrawal and IM Savitha Shri B -- three of the world's seven highest-rated women players. Tania Sachdev, a well-known Indian WGM and commentator, was not part of this particular five-member playing squad.",
+      "concept_group_id": "ca-sp2-chess-olympiad-womens-squad",
+      "source_citation": "Cross-verified: ESPN, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-012",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Lakshya Sen won the Australian Open 2025 badminton title (in Sydney, 23 November 2025), his sixth BWF World Tour title, by defeating:",
+      "options": [
+        {
+          "body": "Viktor Axelsen (Denmark)",
+          "isCorrect": false
+        },
+        {
+          "body": "Anthony Ginting (Indonesia)",
+          "isCorrect": false
+        },
+        {
+          "body": "Kunlavut Vitidsarn (Thailand)",
+          "isCorrect": false
+        },
+        {
+          "body": "Yushi Tanaka (Japan)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Lakshya Sen defeated 26th-ranked Yushi Tanaka of Japan 21-15, 21-11 in the final, capping his season with a confidence-boosting title.",
+      "concept_group_id": "ca-sp2-lakshya-sen-australian-open-2025",
+      "source_citation": "Cross-verified: Olympics.com / ESPN, 23 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-013",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "This was Lakshya Sen's sixth title on which circuit?",
+      "options": [
+        {
+          "body": "the BWF World Tour",
+          "isCorrect": true
+        },
+        {
+          "body": "the BWF World Championships",
+          "isCorrect": false
+        },
+        {
+          "body": "the Badminton Asia Championships circuit",
+          "isCorrect": false
+        },
+        {
+          "body": "the Thomas Cup circuit",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Australian Open is a BWF World Tour event (Super 500 level) -- the World Championships, Badminton Asia Championships and Thomas Cup are separate, distinct competitions on India's badminton calendar.",
+      "concept_group_id": "ca-sp2-lakshya-sen-bwf-world-tour",
+      "source_citation": "Cross-verified: Utkarsh, Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp2-014",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about Gayatri Gopichand and Treesa Jolly at the 2025 Syed Modi International:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The pair successfully defended their women's doubles title, having won the previous edition as well.",
+          "Statement 2: The Syed Modi International is a BWF World Tour tournament held in India."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both statements are correct: Gayatri Gopichand and Treesa Jolly successfully defended their women's doubles title at the 2025 Syed Modi International, an Indian-hosted BWF World Tour event.",
+      "concept_group_id": "ca-sp2-syed-modi-doubles-statements",
+      "source_citation": "Cross-verified: Outlook India, 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

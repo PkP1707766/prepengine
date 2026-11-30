@@ -1,0 +1,700 @@
+{
+  "meta": {
+    "batch": "Economy Batch 04 -- Industry & Infrastructure, Government Schemes (National)",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 21,
+    "target_cells": {
+      "Economy_Industry & Infrastructure_medium_mcq": 9,
+      "Economy_Industry & Infrastructure_hard_mcq": 2,
+      "Economy_Industry & Infrastructure_hard_statement_based": 5,
+      "Economy_Government Schemes (National)_medium_mcq": 3,
+      "Economy_Government Schemes (National)_medium_statement_based": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Currency-risk discipline: eco-ind-001 and eco-ind-012 (MSME 2020 reform) deliberately test the STRUCTURAL changes (composite criteria; manufacturing/services unification) rather than the specific rupee thresholds, since web research confirmed a further threshold revision took effect in April 2025 (superseding the 2020 figures) -- exactly the kind of periodically-revised statistic the durability filter is meant to catch. No current PSU count (Maharatna/Navratna/Miniratna totals) or current PLI outlay figure is tested, only the structural hierarchy/mechanism.",
+      "Web-verified before drafting: MSME 2020 reform's two structural changes and its 2025 threshold update (informing what NOT to test), PLI's 2020 launch and incremental-sales incentive design, Maharatna/Navratna/Miniratna's cumulative eligibility ladder, IPR 1956's three schedules and 1954 'socialistic pattern' link, Digital India's 2015 launch and nine pillars, MGNREGA's 100-day guarantee, PMJDY (2014) and Ayushman Bharat (2018) launch years.",
+      "No overlap with Bihar-Specific's Economy content (JEEViKA, Bihar Startup Policy, Bihar's own industrial policies) -- this batch covers only national-level schemes/policies (PMJDY, MGNREGA, Ayushman Bharat, Atmanirbhar Bharat, Digital India, PLI, national industrial policy resolutions)."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "eco-ind-001",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Since the 2020 revision, the classification of an enterprise as Micro, Small, or Medium (MSME) in India is based on:",
+      "options": [
+        {
+          "body": "A composite criterion combining investment and turnover, with no manufacturing-vs-services split",
+          "isCorrect": true
+        },
+        {
+          "body": "Investment in plant and machinery alone, with a separate, stricter set of limits for service enterprises",
+          "isCorrect": false
+        },
+        {
+          "body": "The enterprise's annual turnover alone, with investment playing no role whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "The total number of employees on the enterprise's full payroll register, and nothing else at all",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 2020 MSME classification reform introduced two structural changes: it made the criteria COMPOSITE (both investment AND turnover jointly decide the category, not either alone), and it abolished the earlier separate, stricter thresholds that had applied to service enterprises, unifying manufacturing and services under one common classification framework -- both aspects are durable structural facts, even though the specific rupee thresholds within this framework have themselves been revised more than once since 2020.",
+      "concept_group_id": "eco-ind-msme-2020-composite-criteria",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-002",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The primary objective of the Special Economic Zones (SEZ) Act, 2005 was to:",
+      "options": [
+        {
+          "body": "Nationalise all existing private industrial estates located anywhere across India",
+          "isCorrect": false
+        },
+        {
+          "body": "Cap the maximum land area any single industrial unit could occupy nationwide",
+          "isCorrect": false
+        },
+        {
+          "body": "Abolish all export duties on goods manufactured anywhere in the country",
+          "isCorrect": false
+        },
+        {
+          "body": "Create tax-favoured enclaves treated as foreign territory for trade purposes",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "SEZs are specially designated enclaves treated as 'foreign territory' for trade and tariff purposes, offering tax incentives, simplified customs procedures, and world-class infrastructure to attract export-oriented investment and boost manufacturing/employment. The Act does not nationalise existing industrial estates, does not impose any land-area cap (SEZs instead often require a MINIMUM area), and its duty benefits apply only WITHIN designated zones, not as a blanket nationwide export-duty abolition.",
+      "concept_group_id": "eco-ind-sez-act-2005-objective",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-003",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Industrial Policy Resolution, 1956, which came to be regarded as the country's 'Economic Constitution', classified industries into how many schedules?",
+      "options": [
+        {
+          "body": "Three",
+          "isCorrect": true
+        },
+        {
+          "body": "Five",
+          "isCorrect": false
+        },
+        {
+          "body": "Four",
+          "isCorrect": false
+        },
+        {
+          "body": "Two",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The IPR 1956 classified industries into three schedules: Schedule A (industries exclusively reserved for the state, such as atomic energy and railways), Schedule B (industries where the state would take the lead but private participation was allowed), and Schedule C (all remaining industries, left open to private enterprise but subject to government licensing). This three-way classification operationalised the 'socialistic pattern of society' goal that Parliament had adopted in 1954, superseding the more basic framework of the earlier 1948 policy.",
+      "concept_group_id": "eco-ind-ipr-1956-three-schedules",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-004",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Disinvestment', as a government policy tool used in India since the 1990s reforms, refers to:",
+      "options": [
+        {
+          "body": "The government selling part or all of its equity/shareholding in Public Sector Undertakings (PSUs)",
+          "isCorrect": true
+        },
+        {
+          "body": "Private companies withdrawing all foreign investment from the Indian stock market",
+          "isCorrect": false
+        },
+        {
+          "body": "The RBI reducing the total money supply in circulation in the economy",
+          "isCorrect": false
+        },
+        {
+          "body": "The government increasing its total capital investment in loss-making PSUs",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Disinvestment means the government reducing or fully exiting its ownership stake in a PSU by selling shares (to private investors, other PSUs, or through public offers), a policy tool used to raise revenue, improve PSU efficiency via reduced government control, and reduce the fiscal burden of running loss-making enterprises. It is the opposite of increasing government investment in PSUs, is unrelated to foreign portfolio capital flows, and is not a monetary-policy tool used by the RBI.",
+      "concept_group_id": "eco-ind-disinvestment-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-005",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among Central Public Sector Enterprises (CPSEs), the status hierarchy (from highest to lowest) is correctly ordered as:",
+      "options": [
+        {
+          "body": "Navratna, then Maharatna, then Miniratna",
+          "isCorrect": false
+        },
+        {
+          "body": "Maharatna, then Miniratna, then Navratna",
+          "isCorrect": false
+        },
+        {
+          "body": "Miniratna, then Maharatna, then Navratna",
+          "isCorrect": false
+        },
+        {
+          "body": "Maharatna, then Navratna, then Miniratna",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Department of Public Enterprises grants these statuses in a strict hierarchy: Maharatna (the highest, requiring a company to already hold Navratna status plus stringent turnover/net-worth/profit thresholds and global presence) sits above Navratna (which itself requires prior Miniratna-I status plus a strong composite performance score), which in turn sits above Miniratna (granted to consistently profitable CPSEs with a positive net worth) -- each tier requires meeting the criteria of the tier below it first, making this a genuinely cumulative ladder, not an arbitrary ranking.",
+      "concept_group_id": "eco-ind-maharatna-navratna-miniratna-hierarchy",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-006",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's shift from an industrial-licensing ('License Raj') regime to substantial industrial delicensing took place chiefly as part of the reforms of which year?",
+      "options": [
+        {
+          "body": "1956",
+          "isCorrect": false
+        },
+        {
+          "body": "1991",
+          "isCorrect": true
+        },
+        {
+          "body": "1969",
+          "isCorrect": false
+        },
+        {
+          "body": "2005",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 1991 New Industrial Policy, launched amid that year's balance-of-payments crisis, abolished industrial licensing for all but a small list of strategic/environmentally sensitive industries, ending the decades-long 'License-Permit-Quota Raj' and opening most sectors to private investment without prior government approval. 1956 instead marks the IPR that had originally entrenched extensive state control and licensing; 1969 is the bank nationalisation year; 2005 is the SEZ Act, a later and distinct trade-facilitation measure.",
+      "concept_group_id": "eco-ind-industrial-delicensing-1991",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-007",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Eastern Dedicated Freight Corridor (DFC), built to move freight rail traffic off congested passenger lines, connects:",
+      "options": [
+        {
+          "body": "Chennai (Tamil Nadu) to Vizag (Andhra Pradesh)",
+          "isCorrect": false
+        },
+        {
+          "body": "Delhi to Guwahati (Assam)",
+          "isCorrect": false
+        },
+        {
+          "body": "Dadri (Uttar Pradesh) to Jawaharlal Nehru Port (Mumbai)",
+          "isCorrect": false
+        },
+        {
+          "body": "Ludhiana (Punjab) to Dankuni (West Bengal)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Eastern DFC runs from near Ludhiana in Punjab through Haryana, Uttar Pradesh, Bihar, and Jharkhand to Dankuni in West Bengal, built primarily to move coal and other bulk freight efficiently off the busy Grand Chord passenger line. The Dadri-to-JNPT (Mumbai) route instead describes the separate Western DFC; the Chennai-Vizag and Delhi-Guwahati options describe no actual Dedicated Freight Corridor project at all.",
+      "concept_group_id": "eco-ind-eastern-dfc-ludhiana-dankuni",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-008",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Sagarmala' programme is a national initiative focused on:",
+      "options": [
+        {
+          "body": "Providing subsidised solar-powered irrigation pumps directly to small farmers nationwide",
+          "isCorrect": false
+        },
+        {
+          "body": "Setting up dedicated freight rail corridors exclusively for coal transport",
+          "isCorrect": false
+        },
+        {
+          "body": "Building a national network of Himalayan mountain-pass tunnels for defence logistics",
+          "isCorrect": false
+        },
+        {
+          "body": "Port-led development, including port modernisation, connectivity, and coastal economic zones",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sagarmala is the Ministry of Ports, Shipping and Waterways' flagship programme for port-led development -- modernising ports, improving port connectivity (road/rail/waterway links), promoting port-linked industrialisation, and coastal community development -- entirely distinct from mountain-pass infrastructure, agricultural irrigation schemes, or the separate Dedicated Freight Corridor rail projects (which, while real, are not coal-exclusive and are not called Sagarmala).",
+      "concept_group_id": "eco-ind-sagarmala-port-led-development",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-009",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Make in India' initiative, aimed at transforming India into a global manufacturing hub, was launched in which year?",
+      "options": [
+        {
+          "body": "2020",
+          "isCorrect": false
+        },
+        {
+          "body": "2014",
+          "isCorrect": true
+        },
+        {
+          "body": "2005",
+          "isCorrect": false
+        },
+        {
+          "body": "1991",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Make in India was launched in September 2014, seeking to boost domestic manufacturing, attract foreign and domestic investment, and improve ease of doing business across 25 identified sectors. 2005 is instead the SEZ Act's year; 1991 marks the broader liberalisation reforms that preceded and enabled such sector-specific initiatives decades later; 2020 is when the more narrowly-targeted Production Linked Incentive (PLI) scheme -- a complementary but distinct, later initiative -- was introduced.",
+      "concept_group_id": "eco-ind-make-in-india-2014",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-010",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's Industrial Policy Resolutions of 1948 and 1956: 1. The 1948 Resolution first laid down that India would follow a 'Mixed Economy' model, with roles for both the state and private enterprise. 2. The 1956 Resolution revised this framework specifically to align industrial policy with the 'socialistic pattern of society' goal adopted by Parliament in 1954. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Industrial Policy Resolution of 1948 first articulated India's Mixed Economy approach, defining the state's role as both entrepreneur and regulator alongside private industry; the 1956 Resolution then substantially revised this framework -- expanding the state's reserved role via its three-schedule classification -- specifically to give effect to the 'socialistic pattern of society' resolution that Parliament had passed in 1954, which is why 1956 (not 1948) is often called India's 'Economic Constitution'.",
+      "concept_group_id": "eco-ind-ipr-1948-vs-1956-socialistic-pattern",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-011",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Production Linked Incentive (PLI) scheme: 1. It was first introduced in 2020 for sectors including mobile phone manufacturing and electronics. 2. Under PLI, eligible companies receive an incentive calculated as a percentage of their incremental sales of goods manufactured in India. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The PLI scheme was first rolled out in April 2020 for mobile phone/electronics manufacturing, before expanding to 14 sectors (including pharmaceuticals, telecom, solar modules, and advanced batteries); its core mechanism ties the incentive payout directly to a company's INCREMENTAL sales performance (a percentage, typically in the 4-6% range, of eligible sales growth) over a multi-year window, rather than being a flat one-time subsidy -- this performance-linked design is what distinguishes PLI from older, less-conditional industrial subsidy schemes.",
+      "concept_group_id": "eco-ind-pli-scheme-2020-incremental-sales",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-012",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the MSME classification reform of 2020: 1. It removed the earlier distinction between manufacturing enterprises and service enterprises, unifying them under one set of criteria. 2. It made the classification criteria composite, based jointly on investment in plant/machinery or equipment AND annual turnover. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Before 2020, manufacturing and service MSMEs were classified under separate (and for services, stricter) investment-only thresholds; the 2020 reform unified both categories under one common framework and, simultaneously, made the classification criteria composite -- requiring BOTH investment and turnover to be assessed jointly, rather than investment (or, under the old service-sector rule, equipment value) being the sole determining factor. These two structural changes remain true even as the specific rupee thresholds within this framework have themselves been revised more than once since 2020.",
+      "concept_group_id": "eco-ind-msme-2020-reform-two-structural-changes",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-013",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Index of Industrial Production (IIP): 1. It is a composite indicator that measures short-term changes in the volume of industrial production. 2. It is compiled by the National Statistical Office (NSO) using a fixed base year, with weights assigned to different industry groups. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. IIP tracks month-on-month changes in the physical VOLUME (not value) of production across mining, manufacturing, and electricity, making it a key high-frequency indicator of industrial activity released well before slower annual GDP data; it is compiled by the NSO against a fixed base year (currently 2011-12), with each industry group/item assigned a fixed weight reflecting its relative importance in total industrial output during that base year.",
+      "concept_group_id": "eco-ind-iip-composite-indicator-nso",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-014",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the grant of 'Maharatna' status to a Central Public Sector Enterprise (CPSE): 1. A CPSE must already hold Navratna status before it can be considered for Maharatna status. 2. Maharatna status requires the CPSE to have a significant global presence or international operations. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Maharatna is the apex tier in the CPSE status ladder, and eligibility requires the enterprise to ALREADY be a Navratna, in addition to meeting stringent three-year-average financial thresholds (turnover, net worth, and net profit) and demonstrating a significant global footprint or international operations -- reflecting that Maharatna status is reserved for India's largest and most internationally engaged public sector giants, not merely its most profitable ones.",
+      "concept_group_id": "eco-ind-maharatna-prerequisite-navratna-global-presence",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-015",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's cement industry is geographically concentrated close to its raw material sources chiefly because:",
+      "options": [
+        {
+          "body": "Government policy legally prohibits the transport of cement clinker across state borders",
+          "isCorrect": false
+        },
+        {
+          "body": "Cement plants require a coastal location for the compulsory import of all raw materials",
+          "isCorrect": false
+        },
+        {
+          "body": "Limestone, its principal raw material, is heavy and uneconomical to transport long distances",
+          "isCorrect": true
+        },
+        {
+          "body": "Cement, unlike most industries, cannot legally be manufactured by the private sector",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since limestone (cement's principal raw material) is a heavy, low-value-to-weight, bulky mineral, transporting it long distances is uneconomical, so cement plants are characteristically located near limestone deposits (in states like Rajasthan, Madhya Pradesh, and Andhra Pradesh) rather than near consumption centres -- this is a classic 'raw-material-oriented' (weight-losing) industry location pattern. There is no coastal-location mandate, no interstate clinker-transport prohibition, and cement manufacturing has long been open to private enterprise (in fact it is predominantly private-sector today).",
+      "concept_group_id": "eco-ind-cement-industry-limestone-location",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-ind-016",
+      "subject": "Economy",
+      "topic": "Industry & Infrastructure",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A Special Economic Zone (SEZ) differs from an Export Oriented Unit (EOU) mainly in that an SEZ is:",
+      "options": [
+        {
+          "body": "Exempt from all environmental regulations, while an EOU must comply with them in full",
+          "isCorrect": false
+        },
+        {
+          "body": "A designated geographical zone, while an EOU is an individual unit set up anywhere, zone or not",
+          "isCorrect": true
+        },
+        {
+          "body": "Permitted to sell its entire output in the domestic market with no export obligation at all",
+          "isCorrect": false
+        },
+        {
+          "body": "Open only to foreign-owned companies, while an EOU is reserved exclusively for Indian-owned companies",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "An SEZ is a demarcated geographical area/zone benefiting from special trade and tax provisions, whereas an EOU is an individual export-focused UNIT that can be established at any location (inside or outside a formal SEZ), subject to its own export-obligation conditions -- the SEZ-vs-EOU distinction is fundamentally about zone-based versus unit-based designation, not about ownership nationality (both permit foreign and Indian ownership), environmental-compliance exemption (neither is exempt from environmental law), or export obligations (both categories carry export-performance conditions, not a free pass to sell entirely domestically).",
+      "concept_group_id": "eco-ind-sez-vs-eou-zone-vs-unit",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-sch-001",
+      "subject": "Economy",
+      "topic": "Government Schemes (National)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Pradhan Mantri Jan Dhan Yojana (PMJDY), India's flagship financial inclusion scheme, was launched in which year?",
+      "options": [
+        {
+          "body": "2005",
+          "isCorrect": false
+        },
+        {
+          "body": "2019",
+          "isCorrect": false
+        },
+        {
+          "body": "2014",
+          "isCorrect": true
+        },
+        {
+          "body": "2016",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PMJDY was launched on 28 August 2014, aiming to provide universal access to banking services -- particularly a bank account for every unbanked household -- along with basic savings, remittance, credit, insurance, and pension access. 2005 is instead MGNREGA's launch year; 2016 and 2019 are unrelated to PMJDY's own founding, though various scheme enhancements have occurred across these years.",
+      "concept_group_id": "eco-sch-pmjdy-launch-2014",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-sch-002",
+      "subject": "Economy",
+      "topic": "Government Schemes (National)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) legally guarantees rural households a minimum of how many days of wage employment per financial year?",
+      "options": [
+        {
+          "body": "100 days",
+          "isCorrect": true
+        },
+        {
+          "body": "150 days",
+          "isCorrect": false
+        },
+        {
+          "body": "200 days",
+          "isCorrect": false
+        },
+        {
+          "body": "50 days",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "MGNREGA, enacted in 2005, legally guarantees at least 100 days of wage employment per financial year to every rural household whose adult members volunteer for unskilled manual work -- a legally enforceable entitlement, backed by an unemployment allowance if work is not provided within 15 days of an application. 50, 150, and 200 days are all plausible-sounding but incorrect figures relative to this specific statutory guarantee.",
+      "concept_group_id": "eco-sch-mgnrega-100-days",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-sch-003",
+      "subject": "Economy",
+      "topic": "Government Schemes (National)",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY), the world's largest government-funded health insurance scheme, was launched in which year?",
+      "options": [
+        {
+          "body": "2018",
+          "isCorrect": true
+        },
+        {
+          "body": "2005",
+          "isCorrect": false
+        },
+        {
+          "body": "2014",
+          "isCorrect": false
+        },
+        {
+          "body": "2020",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ayushman Bharat - PMJAY was launched in September 2018, aiming to provide health cover to economically vulnerable families for secondary and tertiary hospitalisation. 2014 is instead PMJDY's (financial inclusion, not health insurance) launch year; 2005 is MGNREGA's launch year; 2020 is unrelated to AB-PMJAY's own founding, though it was the year the PLI industrial scheme was introduced.",
+      "concept_group_id": "eco-sch-ayushman-bharat-2018",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-sch-004",
+      "subject": "Economy",
+      "topic": "Government Schemes (National)",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Atmanirbhar Bharat Abhiyan (Self-Reliant India Mission): 1. It aims to make India more self-reliant by boosting domestic manufacturing and reducing import dependence in strategic sectors. 2. It explicitly seeks greater domestic self-reliance while still supporting India's continued participation in global trade, not economic isolation. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Atmanirbhar Bharat, launched in 2020, focuses on strengthening domestic manufacturing capability and reducing reliance on imports in strategically sensitive sectors (like defence and electronics), but its official framing has consistently emphasised that 'self-reliance' means building genuine domestic competitiveness while remaining engaged with global trade and supply chains -- not retreating into protectionist self-isolation, a distinction the scheme's own government communications have repeatedly stressed.",
+      "concept_group_id": "eco-sch-atmanirbhar-bharat-self-reliance-not-isolation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-sch-005",
+      "subject": "Economy",
+      "topic": "Government Schemes (National)",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Digital India programme: 1. It was launched in 2015. 2. It is structured around nine identified pillars, including Broadband Highways and e-Governance. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Digital India was launched on 1 July 2015, structured around nine foundational pillars -- Broadband Highways, Universal Access to Mobile Connectivity, Public Internet Access Programme, e-Governance, e-Kranti (electronic service delivery), Information for All, Electronics Manufacturing, IT for Jobs, and Early Harvest Programmes -- collectively aimed at transforming India into a digitally empowered society and knowledge economy.",
+      "concept_group_id": "eco-sch-digital-india-2015-nine-pillars",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    }
+  ]
+}

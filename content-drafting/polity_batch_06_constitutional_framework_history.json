@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "batch": "Polity Batch 06 -- Constitutional Framework & History",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 11,
+    "target_cells": {
+      "Polity_Constitutional Framework & History_easy_mcq": 2,
+      "Polity_Constitutional Framework & History_medium_mcq": 8,
+      "Polity_Constitutional Framework & History_hard_mcq": 1
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk found vs. Bihar-Specific Polity & Governance -- none of the 30 live Bihar rows cover Constituent Assembly history, the Preamble, or general constitutional-source facts.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-hist-001",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "How long did the Constituent Assembly of India take to complete the drafting of the Constitution, from its first sitting to the Constitution's adoption?",
+      "options": [
+        {
+          "body": "3 years and 6 months",
+          "isCorrect": false
+        },
+        {
+          "body": "1 year and 9 months",
+          "isCorrect": false
+        },
+        {
+          "body": "4 years and 2 months",
+          "isCorrect": false
+        },
+        {
+          "body": "2 years, 11 months, and 18 days",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Constituent Assembly, which first met on 9 December 1946, took 2 years, 11 months, and 18 days to complete its work, finally adopting the Constitution on 26 November 1949 -- a date now observed as Constitution Day (Samvidhan Diwas). The Constitution itself came into full force on 26 January 1950, chosen to coincide with the anniversary of the 1930 Purna Swaraj declaration.",
+      "concept_group_id": "pol-hist-constituent-assembly-duration",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Making of the Constitution",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-002",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Who served as the Chairman of the Drafting Committee of the Constituent Assembly, principally responsible for piloting the draft Constitution through the Assembly?",
+      "options": [
+        {
+          "body": "Dr. Rajendra Prasad",
+          "isCorrect": false
+        },
+        {
+          "body": "Jawaharlal Nehru",
+          "isCorrect": false
+        },
+        {
+          "body": "Dr. B.R. Ambedkar",
+          "isCorrect": true
+        },
+        {
+          "body": "Sardar Vallabhbhai Patel",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Dr. B.R. Ambedkar chaired the seven-member Drafting Committee, constituted on 29 August 1947, which was tasked with scrutinizing and refining the draft Constitution prepared by the Constitutional Adviser, B.N. Rau. Dr. Rajendra Prasad, by contrast, was the President of the Constituent Assembly as a whole, a distinct role from chairing this particular committee.",
+      "concept_group_id": "pol-hist-ambedkar-drafting-committee-chairman",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Making of the Constitution",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-003",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Preamble to the Indian Constitution originally described India as a 'Sovereign Democratic Republic'. Which Amendment added the words 'Socialist' and 'Secular' to this description?",
+      "options": [
+        {
+          "body": "The 44th Amendment Act, 1978",
+          "isCorrect": false
+        },
+        {
+          "body": "The 24th Amendment Act, 1971",
+          "isCorrect": false
+        },
+        {
+          "body": "The original Constitution of 1950 already included these words",
+          "isCorrect": false
+        },
+        {
+          "body": "The 42nd Amendment Act, 1976",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 42nd Amendment Act, 1976 -- enacted during the Emergency and often called the 'Mini-Constitution' for its sweeping scope -- inserted 'Socialist' and 'Secular' (along with 'Integrity' after 'Unity') into the Preamble, which since then describes India as a 'Sovereign Socialist Secular Democratic Republic'.",
+      "concept_group_id": "pol-hist-preamble-socialist-secular-42nd-caa",
+      "source_citation": "42nd Amendment Act, 1976; Preamble; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-004",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "From which source did the Indian Constitution's framers borrow the parliamentary form of government, including the concepts of the Cabinet system and bicameralism?",
+      "options": [
+        {
+          "body": "The United States Constitution",
+          "isCorrect": false
+        },
+        {
+          "body": "The Constitution of Canada",
+          "isCorrect": false
+        },
+        {
+          "body": "The Weimar Constitution of Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "The British Constitution",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The parliamentary system of government -- including the Cabinet system, the concept of a nominal head of state distinct from the real executive, and the general framework of bicameralism -- was borrowed from Britain. This is one of several such borrowings, alongside the American Bill of Rights (Fundamental Rights), the Irish DPSPs, and the Canadian federal scheme, that together make the Indian Constitution a distinctive synthesis of multiple constitutional traditions.",
+      "concept_group_id": "pol-hist-parliamentary-system-borrowed-britain",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Sources of the Constitution",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-005",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The concept of a federal scheme with a strong Centre, along with the office of Governor and the distribution of powers into three lists, was substantially borrowed from which earlier legislation?",
+      "options": [
+        {
+          "body": "The Government of India Act, 1935",
+          "isCorrect": true
+        },
+        {
+          "body": "The Indian Councils Act, 1909",
+          "isCorrect": false
+        },
+        {
+          "body": "The Indian Independence Act, 1947",
+          "isCorrect": false
+        },
+        {
+          "body": "The Regulating Act, 1773",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Government of India Act, 1935 is often called the single most significant structural source of the Indian Constitution, contributing the federal scheme with a strong Centre, the office of Governor, the three-list division of legislative powers (Union, State, Concurrent), and much of the administrative and judicial machinery that the Constituent Assembly subsequently adapted.",
+      "concept_group_id": "pol-hist-federal-scheme-goi-act-1935",
+      "source_citation": "Government of India Act, 1935; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-006",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Preamble declares India to be a 'Republic'. What does this term signify about the office of the head of state?",
+      "options": [
+        {
+          "body": "That the head of state is hereditary, as in a monarchy",
+          "isCorrect": false
+        },
+        {
+          "body": "That the country is headed by a rotating collective presidency rather than a single individual",
+          "isCorrect": false
+        },
+        {
+          "body": "That the head of state is an elected functionary, not a hereditary monarch",
+          "isCorrect": true
+        },
+        {
+          "body": "That the head of state must belong to the ruling party in the Lok Sabha",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Describing India as a 'Republic' signifies that its head of state -- the President -- holds office through election (indirectly, via the electoral college under Article 54), for a fixed term, rather than by heredity as in a monarchy. This stands in contrast to constitutional monarchies such as the United Kingdom, where the head of state's office passes by succession.",
+      "concept_group_id": "pol-hist-preamble-republic-elected-head-of-state",
+      "source_citation": "Preamble; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-007",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Objectives Resolution, moved by Jawaharlal Nehru on 13 December 1946 and adopted by the Constituent Assembly on 22 January 1947, is significant for what reason?",
+      "options": [
+        {
+          "body": "It formally declared India's complete independence from British colonial rule",
+          "isCorrect": false
+        },
+        {
+          "body": "It laid down the fundamental philosophy and values later reflected in the Constitution's Preamble",
+          "isCorrect": true
+        },
+        {
+          "body": "It formally announced the partition of British India into India and Pakistan",
+          "isCorrect": false
+        },
+        {
+          "body": "It abolished the erstwhile princely states' remaining accession privileges",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Objectives Resolution outlined the underlying philosophy -- a sovereign, independent republic guaranteeing justice, equality, and freedom to all its people -- that the Constituent Assembly intended the future Constitution to embody. Once adopted, this Resolution substantially shaped the content and spirit of the Preamble that was eventually finalized with the completed Constitution.",
+      "concept_group_id": "pol-hist-objectives-resolution-preamble-basis",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Making of the Constitution",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-008",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Fundamental Rights enshrined in Part III of the Constitution were significantly influenced by which country's constitutional tradition, particularly its Bill of Rights?",
+      "options": [
+        {
+          "body": "France",
+          "isCorrect": false
+        },
+        {
+          "body": "The United States of America",
+          "isCorrect": true
+        },
+        {
+          "body": "South Africa",
+          "isCorrect": false
+        },
+        {
+          "body": "Japan",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's Fundamental Rights draw substantially on the American Bill of Rights tradition -- both in the idea of justiciable, enforceable rights against the state, and in specific concepts like due process (later reinterpreted through Indian case law as 'procedure established by law', itself later given a due-process-like reading in Maneka Gandhi). This is distinct from the Directive Principles, which were borrowed from Ireland instead.",
+      "concept_group_id": "pol-hist-fundamental-rights-influenced-usa",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Sources of the Constitution",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-009",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The scheme of Fundamental Duties added by the 42nd Amendment Act, 1976 was inspired, at least in part, by the constitutional model of which country?",
+      "options": [
+        {
+          "body": "The United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "The United States of America",
+          "isCorrect": false
+        },
+        {
+          "body": "The erstwhile Union of Soviet Socialist Republics (USSR)",
+          "isCorrect": true
+        },
+        {
+          "body": "Australia",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Swaran Singh Committee, on whose recommendation the 42nd Amendment added Article 51A's Fundamental Duties, drew partial inspiration from the erstwhile USSR's constitution, which similarly listed citizens' duties toward the state alongside their rights -- a departure from the primarily rights-oriented British and American models that had shaped most of the rest of Part III.",
+      "concept_group_id": "pol-hist-fundamental-duties-ussr-inspiration",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Fundamental Duties",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-010",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'procedure established by law' phrase used in Article 21, as opposed to the American 'due process of law', was drawn from which country's constitution?",
+      "options": [
+        {
+          "body": "Japan",
+          "isCorrect": true
+        },
+        {
+          "body": "Canada",
+          "isCorrect": false
+        },
+        {
+          "body": "Ireland",
+          "isCorrect": false
+        },
+        {
+          "body": "South Africa",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The framers deliberately chose the narrower Japanese phrase 'procedure established by law' over the American 'due process of law', to avoid giving courts the wide power to review the substantive fairness (and not just the legislative validity) of laws restricting life and liberty. This choice was significantly, though not entirely, diluted decades later by the Supreme Court's Maneka Gandhi (1978) ruling, which read a fairness requirement back into the procedure itself.",
+      "concept_group_id": "pol-hist-procedure-established-by-law-japan",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Sources of the Constitution",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-hist-011",
+      "subject": "Polity",
+      "topic": "Constitutional Framework & History",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indian Constitution's amendment procedure under Article 368 -- with its three distinct routes (simple majority, special majority, and special majority plus state ratification) -- is often said to combine features of which two other constitutions' amendment philosophies?",
+      "options": [
+        {
+          "body": "The rigid amendment procedure of the United States and the highly flexible procedure of the United Kingdom",
+          "isCorrect": true
+        },
+        {
+          "body": "The judiciary-driven amendment procedure of Australia and the executive-driven procedure of France",
+          "isCorrect": false
+        },
+        {
+          "body": "The referendum-based procedure of Switzerland and the provincial-veto procedure of Canada",
+          "isCorrect": false
+        },
+        {
+          "body": "The unamendable-core doctrine of Germany and the sunset-clause system of South Africa",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's amendment procedure is frequently described as synthesizing the American model's rigidity (a formal, difficult amending process for fundamental matters) with the British model's flexibility (ordinary legislative-majority amendment for less critical provisions) -- since Article 368 itself provides for simple-majority changes to certain provisions, special-majority amendment for most of the Constitution, and special-majority-plus-state-ratification for core federal provisions, rather than adopting only one of these extremes.",
+      "concept_group_id": "pol-hist-amendment-procedure-us-uk-synthesis",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Amendment of the Constitution",
+      "status": "draft"
+    }
+  ]
+}

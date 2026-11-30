@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Sports",
+    "total_questions": 18,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Third Sports batch (30 done in batches 11, 17; target 63). Covers Khelo India Youth Games 2026 (distinct from the Khelo India Winter Games already tested in batch 11), the Junior Hockey Asia Cup 2026 double gold, the 2025 World Wrestling Championships, IPL 2026 auction/season dates, and fresh badminton and javelin results (distinct tournaments from those already tested in batch 17).",
+    "sourcing": "Fully web-sourced (this batch is entirely outside the magazine's coverage, per the agreed near-total web-sourcing approach for Sports); each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sp3-001",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 8th Khelo India Youth Games, scheduled for late 2026, will be hosted by:",
+      "options": [
+        {
+          "body": "Telangana",
+          "isCorrect": true
+        },
+        {
+          "body": "Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Uttar Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Tamil Nadu",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Telangana was announced as host of the 8th Khelo India Youth Games 2026, becoming the second southern state to host the event within three years, with venues spread across Hyderabad, Warangal, Karimnagar and Mahabubnagar.",
+      "concept_group_id": "ca-sp3-kiyg2026-telangana-host",
+      "source_citation": "cross-verified: Telangana Today / The Hawk, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-002",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 8th Khelo India Youth Games 2026 (Telangana) will have host venues spread across Hyderabad, Warangal, Mahabubnagar and:",
+      "options": [
+        {
+          "body": "Khammam",
+          "isCorrect": false
+        },
+        {
+          "body": "Nizamabad",
+          "isCorrect": false
+        },
+        {
+          "body": "Karimnagar",
+          "isCorrect": true
+        },
+        {
+          "body": "Adilabad",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Karimnagar rounds out the four designated host venues for the 8th Khelo India Youth Games -- alongside Hyderabad, Warangal and Mahabubnagar.",
+      "concept_group_id": "ca-sp3-kiyg2026-venues",
+      "source_citation": "cross-verified: The Hans India, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-003",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's men's hockey team won a record sixth Junior Asia Cup title on 13 September 2026, defeating South Korea 4-1 in the final at:",
+      "options": [
+        {
+          "body": "Moqi Training Base, Moqi, China",
+          "isCorrect": true
+        },
+        {
+          "body": "Rajgir, Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Muscat, Oman",
+          "isCorrect": false
+        },
+        {
+          "body": "Salalah, Oman",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's Junior Men's Hockey Team, playing under newly appointed coach Frederic Soyez and remaining unbeaten through their title defence, won 4-1 against South Korea at the Moqi Training Base in China.",
+      "concept_group_id": "ca-sp3-junior-hockey-men-sixth-title",
+      "source_citation": "cross-verified: Olympics.com / FIH Hockey, 13 Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-004",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's top goal-scorer at the Men's Junior Hockey Asia Cup 2026, with 17 goals in the tournament, was:",
+      "options": [
+        {
+          "body": "Araijeet Singh Hundal",
+          "isCorrect": false
+        },
+        {
+          "body": "Anmol Ekka",
+          "isCorrect": true
+        },
+        {
+          "body": "Uttam Singh",
+          "isCorrect": false
+        },
+        {
+          "body": "Rohit Kumar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Anmol Ekka was the tournament's most prolific scorer, netting 17 goals as India remained unbeaten en route to their sixth Junior Asia Cup title.",
+      "concept_group_id": "ca-sp3-junior-hockey-anmol-ekka",
+      "source_citation": "cross-verified: IndiaSportsHub, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-005",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's women's junior hockey team completed a hat-trick of Junior Asia Cup titles in September 2026, beating hosts China 1-0 in the final -- the winning goal was scored by:",
+      "options": [
+        {
+          "body": "Deepika Soreng",
+          "isCorrect": false
+        },
+        {
+          "body": "Mumtaz Khan",
+          "isCorrect": false
+        },
+        {
+          "body": "Vaishnavi Vitthal Phalke",
+          "isCorrect": false
+        },
+        {
+          "body": "Sanika Chandrakant Mane",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Sanika Chandrakant Mane scored the only goal of the final, in the 17th minute, securing India's women's team a third consecutive Junior Asia Cup title.",
+      "concept_group_id": "ca-sp3-junior-hockey-women-mane-goal",
+      "source_citation": "cross-verified: Olympics.com, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-006",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "At the World Wrestling Championships 2025 in Zagreb, Croatia, India's sole medal -- a bronze in the women's 53kg freestyle category -- was won by:",
+      "options": [
+        {
+          "body": "Antim Panghal",
+          "isCorrect": true
+        },
+        {
+          "body": "Vinesh Phogat",
+          "isCorrect": false
+        },
+        {
+          "body": "Nisha Dahiya",
+          "isCorrect": false
+        },
+        {
+          "body": "Anshu Malik",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Antim Panghal's bronze was India's only medal at the 2025 Worlds, but it extended the country's streak of podium finishes at the senior World Wrestling Championships to every edition since 2018.",
+      "concept_group_id": "ca-sp3-worlds2025-panghal-bronze",
+      "source_citation": "cross-verified: Olympics.com, 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-007",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's bronze medal via Antim Panghal at the World Wrestling Championships 2025 extended the country's streak of podium finishes at the event to every edition since:",
+      "options": [
+        {
+          "body": "2015",
+          "isCorrect": false
+        },
+        {
+          "body": "2012",
+          "isCorrect": false
+        },
+        {
+          "body": "2021",
+          "isCorrect": false
+        },
+        {
+          "body": "2018",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "India has won at least one medal at every senior World Wrestling Championships since 2018 -- Panghal's 2025 bronze kept that streak alive despite it being India's only medal that year.",
+      "concept_group_id": "ca-sp3-worlds2025-streak-since2018",
+      "source_citation": "cross-verified: Olympics.com / IndiaSportsHub, 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-008",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The IPL 2026 player auction is scheduled for 16 December 2025 at the Etihad Arena in:",
+      "options": [
+        {
+          "body": "Dubai",
+          "isCorrect": false
+        },
+        {
+          "body": "Abu Dhabi",
+          "isCorrect": true
+        },
+        {
+          "body": "Doha",
+          "isCorrect": false
+        },
+        {
+          "body": "Riyadh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The IPL 2026 auction, held at Abu Dhabi's Etihad Arena, saw 240 Indian and 110 overseas players go under the hammer for a maximum of 77 available slots across all ten franchises, with a combined purse of Rs 237.55 crore.",
+      "concept_group_id": "ca-sp3-ipl2026-auction-abudhabi",
+      "source_citation": "cross-verified: ESPN Africa / Olympics.com, Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-009",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Ahead of the IPL 2026 auction, the ten franchises combined retained a total of 173 players, including how many overseas cricketers?",
+      "options": [
+        {
+          "body": "49",
+          "isCorrect": true
+        },
+        {
+          "body": "77",
+          "isCorrect": false
+        },
+        {
+          "body": "25",
+          "isCorrect": false
+        },
+        {
+          "body": "110",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Of the 173 retained players across all ten IPL franchises, 49 were overseas cricketers -- leaving 77 slots open for the auction, for which 240 Indian and 110 overseas players were listed.",
+      "concept_group_id": "ca-sp3-ipl2026-retained-overseas",
+      "source_citation": "cross-verified: ESPN Africa, Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-010",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The IPL 2026 season is reported to run from 26 March to a final on:",
+      "options": [
+        {
+          "body": "15 May 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "31 May 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "30 April 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "7 June 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "IPL 2026 is reported to begin on 26 March 2026, with the final scheduled for 31 May 2026.",
+      "concept_group_id": "ca-sp3-ipl2026-season-dates",
+      "source_citation": "cross-verified: Gulf News, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-011",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the All England Open 2026 badminton championships (8 March 2026), Lakshya Sen finished runner-up in the Men's Singles final, losing in straight games to:",
+      "options": [
+        {
+          "body": "Viktor Axelsen",
+          "isCorrect": false
+        },
+        {
+          "body": "Lin Chun-Yi",
+          "isCorrect": true
+        },
+        {
+          "body": "Kunlavut Vitidsarn",
+          "isCorrect": false
+        },
+        {
+          "body": "Shi Yu Qi",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lakshya Sen lost the All England Open 2026 final to Lin Chun-Yi 15-21, 20-22 -- distinct from his Australian Open 2025 title win (already tested separately), this was a runner-up finish at a different, higher-tier tournament.",
+      "concept_group_id": "ca-sp3-all-england-2026-sen-runnerup",
+      "source_citation": "cross-verified: News on Air, 8 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-012",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The exact scoreline by which Lakshya Sen lost the All England Open 2026 Men's Singles final was:",
+      "options": [
+        {
+          "body": "17-21, 21-19, 19-21",
+          "isCorrect": false
+        },
+        {
+          "body": "21-18, 15-21, 18-21",
+          "isCorrect": false
+        },
+        {
+          "body": "15-21, 20-22",
+          "isCorrect": true
+        },
+        {
+          "body": "12-21, 14-21",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sen lost 15-21, 20-22 in straight games to Lin Chun-Yi, a narrow second-game margin that reflected a closely contested final.",
+      "concept_group_id": "ca-sp3-all-england-2026-sen-score",
+      "source_citation": "cross-verified: News on Air, 8 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-013",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the Lausanne Diamond League 2026, Neeraj Chopra finished runner-up with a season-best javelin throw of 88.05m, narrowly behind Sri Lanka's Rumesh Pathirage, who won with:",
+      "options": [
+        {
+          "body": "90.23m",
+          "isCorrect": false
+        },
+        {
+          "body": "88.14m",
+          "isCorrect": true
+        },
+        {
+          "body": "85.50m",
+          "isCorrect": false
+        },
+        {
+          "body": "89.94m",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pathirage won Lausanne 2026 with 88.14m, edging out Chopra's season-best 88.05m by just nine centimetres.",
+      "concept_group_id": "ca-sp3-lausanne2026-pathirage-8814",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-014",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Neeraj Chopra qualified for the Diamond League 2026 Final, held on 5 September 2026 at King Baudouin Stadium in:",
+      "options": [
+        {
+          "body": "Paris, France",
+          "isCorrect": false
+        },
+        {
+          "body": "Zurich, Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "Lausanne, Switzerland",
+          "isCorrect": false
+        },
+        {
+          "body": "Brussels, Belgium",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Chopra qualified for the Diamond League 2026 Final in Brussels after finishing sixth overall in points during the qualifying series -- the Final was held at King Baudouin Stadium on 5 September 2026.",
+      "concept_group_id": "ca-sp3-diamond-league-2026-final-brussels",
+      "source_citation": "cross-verified: NewsX, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-015",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's Junior Hockey Asia Cup 2026 campaign in China:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Both the men's and women's Indian junior teams won their respective Asia Cup 2026 titles without losing a single match.",
+          "Statement 2: Both teams' Asia Cup 2026 victories also secured their qualification for the FIH Junior World Cup."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Both statements are correct: the men's team remained unbeaten through their title defence, and both the men's and women's title wins secured qualification for the FIH Junior World Cup.",
+      "concept_group_id": "ca-sp3-junior-hockey-statements",
+      "source_citation": "cross-verified: FIH Hockey / LatestLY, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-016",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "India's Men's Junior Hockey team won their sixth Junior Asia Cup title in September 2026 under newly appointed head coach:",
+      "options": [
+        {
+          "body": "Frederic Soyez",
+          "isCorrect": true
+        },
+        {
+          "body": "Craig Fulton",
+          "isCorrect": false
+        },
+        {
+          "body": "Graham Reid",
+          "isCorrect": false
+        },
+        {
+          "body": "Harendra Singh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Frederic Soyez led India's Junior Men's team to the title in his first tournament in charge, with the side remaining unbeaten throughout.",
+      "concept_group_id": "ca-sp3-junior-hockey-coach-soyez",
+      "source_citation": "cross-verified: LatestLY, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-017",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the IPL 2026 auction, the combined purse available across all ten franchises was approximately:",
+      "options": [
+        {
+          "body": "Rs 500 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 100 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 237.55 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 90 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The ten IPL franchises together had a combined purse of Rs 237.55 crore for the 16 December 2025 auction in Abu Dhabi.",
+      "concept_group_id": "ca-sp3-ipl2026-purse",
+      "source_citation": "cross-verified: ESPN Africa, Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp3-018",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Event) with List-II (Host City/Venue) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Junior Men's Hockey Asia Cup 2026 final",
+          "b. IPL 2026 auction",
+          "c. All England Open 2026 final",
+          "d. Diamond League Final 2026"
+        ],
+        "list_2": [
+          "1. Moqi, China",
+          "2. Abu Dhabi",
+          "3. Birmingham, England",
+          "4. Brussels, Belgium"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Junior Men's Hockey Asia Cup final: Moqi, China; IPL 2026 auction: Abu Dhabi; All England Open: Birmingham, England (its traditional venue); Diamond League Final 2026: Brussels, Belgium.",
+      "concept_group_id": "ca-sp3-match-venues-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

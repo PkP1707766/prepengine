@@ -1,0 +1,729 @@
+{
+  "meta": {
+    "batch": "Geography Batch 05 -- Rivers, Lakes & Islands of India",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 22,
+    "target_cells": {
+      "Geography_Rivers, Lakes & Islands of India_easy_mcq": 4,
+      "Geography_Rivers, Lakes & Islands of India_medium_mcq": 14,
+      "Geography_Rivers, Lakes & Islands of India_hard_mcq": 4
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Overlap-avoidance vs. Bihar-Specific Geography (131 live rows): this batch deliberately covers OTHER major Indian rivers/lakes (Godavari, Krishna, Kaveri, Narmada, Tapi, Chilika, Wular, Dal, Loktak) and national-scale facts about the Ganga-Brahmaputra system (Sundarbans, sources) rather than Bihar's own Kosi/Gandak/Ghaghra/Son/Punpun/Burhi Gandak rows. Where a shared river (the Ganga) is tested, the specific fact used (source glacier, Sundarbans delta) is distinct from any Bihar-specific angle (entry/exit points within Bihar, tributary asymmetry) already covered by bs2-geo-ganga-entry-chausa-exit-katihar and bs2-geo-ganga-tributary-asymmetry.",
+      "Options written at comparable length across all 4 choices per question; answer position and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-riv-001",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the longest river within India?",
+      "options": [
+        {
+          "body": "Godavari",
+          "isCorrect": false
+        },
+        {
+          "body": "Ganga",
+          "isCorrect": true
+        },
+        {
+          "body": "Brahmaputra",
+          "isCorrect": false
+        },
+        {
+          "body": "Yamuna",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ganga, at roughly 2,525 km, is the longest river flowing within India, ahead of the Godavari (the longest Peninsular river) and the Brahmaputra, much of whose total length lies outside India in Tibet and Bangladesh.",
+      "concept_group_id": "geo-riv-longest-river-india-ganga",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-002",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which river system drains the largest river basin in India?",
+      "options": [
+        {
+          "body": "The Godavari",
+          "isCorrect": false
+        },
+        {
+          "body": "The Krishna",
+          "isCorrect": false
+        },
+        {
+          "body": "The Ganga",
+          "isCorrect": true
+        },
+        {
+          "body": "The Narmada",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ganga basin is India's largest river basin by drainage area, covering roughly a quarter of the country's total land area across several northern and eastern states -- far larger than the Godavari basin, itself the largest among the Peninsular rivers.",
+      "concept_group_id": "geo-riv-largest-river-basin-ganga",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-003",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which river, known for its devastating floods and shifting course, is traditionally called the 'Sorrow of Bengal'?",
+      "options": [
+        {
+          "body": "The Hooghly",
+          "isCorrect": false
+        },
+        {
+          "body": "The Mahananda",
+          "isCorrect": false
+        },
+        {
+          "body": "The Damodar",
+          "isCorrect": true
+        },
+        {
+          "body": "The Teesta",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Damodar river, flowing through Jharkhand and West Bengal, was historically nicknamed the 'Sorrow of Bengal' for its recurring destructive floods -- a problem substantially (though not entirely) addressed after the Damodar Valley Corporation's multi-purpose dam projects, modelled on the American Tennessee Valley Authority.",
+      "concept_group_id": "geo-riv-damodar-sorrow-of-bengal",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-004",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Majuli, in the Brahmaputra river in Assam, holds which distinction?",
+      "options": [
+        {
+          "body": "It is India's sole active volcanic island",
+          "isCorrect": false
+        },
+        {
+          "body": "It is India's largest coral-reef island",
+          "isCorrect": false
+        },
+        {
+          "body": "It is the world's largest river island",
+          "isCorrect": true
+        },
+        {
+          "body": "It is India's northernmost inhabited island",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Majuli, formed by the Brahmaputra river in Assam, is recognized as the world's largest river island, though its area has shrunk considerably over recent decades due to ongoing riverbank erosion.",
+      "concept_group_id": "geo-riv-majuli-largest-river-island",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-005",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ganga river is conventionally regarded as originating from which glacier?",
+      "options": [
+        {
+          "body": "Siachen Glacier",
+          "isCorrect": false
+        },
+        {
+          "body": "Gangotri Glacier",
+          "isCorrect": true
+        },
+        {
+          "body": "Yamunotri Glacier",
+          "isCorrect": false
+        },
+        {
+          "body": "Pindari Glacier",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ganga is conventionally traced to the Gangotri Glacier in Uttarakhand, emerging at Gaumukh as the Bhagirathi river, which later joins the Alaknanda at Devprayag to take on the name Ganga.",
+      "concept_group_id": "geo-riv-ganga-source-gangotri",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-006",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Yamuna river originates from which glacier?",
+      "options": [
+        {
+          "body": "Gangotri Glacier",
+          "isCorrect": false
+        },
+        {
+          "body": "Milam Glacier",
+          "isCorrect": false
+        },
+        {
+          "body": "Yamunotri Glacier",
+          "isCorrect": true
+        },
+        {
+          "body": "Zemu Glacier",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Yamuna originates from the Yamunotri Glacier, close to Banderpoonch peak in Uttarakhand, and flows roughly parallel to the Ganga before finally merging with it at Prayagraj (Allahabad).",
+      "concept_group_id": "geo-riv-yamuna-source-yamunotri",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-007",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Brahmaputra river is known by which name during its course through Tibet, before entering India?",
+      "options": [
+        {
+          "body": "Jamuna",
+          "isCorrect": false
+        },
+        {
+          "body": "Padma",
+          "isCorrect": false
+        },
+        {
+          "body": "Tsangpo",
+          "isCorrect": true
+        },
+        {
+          "body": "Meghna",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Brahmaputra is known as the Tsangpo in Tibet, where it flows eastward along the Himalayas before sharply bending south to enter India through Arunachal Pradesh. In Bangladesh, downstream, it is instead known as the Jamuna.",
+      "concept_group_id": "geo-riv-brahmaputra-tsangpo-tibet",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-008",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Godavari, the largest of the Peninsular rivers, is traditionally given which honorific title?",
+      "options": [
+        {
+          "body": "'Sorrow of the South'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Mother of Waters'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Dakshin Ganga' (Ganga of the South)",
+          "isCorrect": true
+        },
+        {
+          "body": "'River of Gold'",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Godavari is traditionally honoured as the 'Dakshin Ganga' (the Ganga of the South) for its length and cultural significance, being the longest river entirely within Peninsular India, rising in Maharashtra's Western Ghats and flowing across the Deccan to the Bay of Bengal.",
+      "concept_group_id": "geo-riv-godavari-dakshin-ganga",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-009",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Krishna river, one of the major Peninsular rivers, originates near which location?",
+      "options": [
+        {
+          "body": "Amarkantak, in the Maikal Range",
+          "isCorrect": false
+        },
+        {
+          "body": "Talakaveri, in the Western Ghats",
+          "isCorrect": false
+        },
+        {
+          "body": "Brahmagiri Hills, in Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Mahabaleshwar, in the Western Ghats",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Krishna river originates near Mahabaleshwar in Maharashtra's Western Ghats, and flows eastward across Maharashtra, Karnataka, Telangana, and Andhra Pradesh before draining into the Bay of Bengal.",
+      "concept_group_id": "geo-riv-krishna-source-mahabaleshwar",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-010",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Kaveri (Cauvery) river, source of a long-standing inter-state water dispute, originates at Talakaveri in which state?",
+      "options": [
+        {
+          "body": "Tamil Nadu",
+          "isCorrect": false
+        },
+        {
+          "body": "Kerala",
+          "isCorrect": false
+        },
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Karnataka",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kaveri originates at Talakaveri in Karnataka's Western Ghats (Kodagu district), then flows south-east through Karnataka into Tamil Nadu before reaching the Bay of Bengal -- its shared course between these two states underlies the long-running Cauvery water-sharing dispute.",
+      "concept_group_id": "geo-riv-kaveri-source-talakaveri-karnataka",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-011",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Narmada river is geographically unusual among major Indian rivers chiefly because:",
+      "options": [
+        {
+          "body": "It is a major Indian river confined to a single state's territory",
+          "isCorrect": false
+        },
+        {
+          "body": "It is a major Indian river with no tributaries joining it whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "It is a major Indian river fed solely by glacial meltwater",
+          "isCorrect": false
+        },
+        {
+          "body": "It flows westward through a rift valley, unlike most Peninsular rivers which flow east",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Narmada flows westward through a rift valley between the Vindhya and Satpura ranges, emptying into the Arabian Sea via the Gulf of Khambhat -- an unusual direction compared to most Peninsular rivers (like the Godavari, Krishna, and Kaveri), which flow eastward into the Bay of Bengal.",
+      "concept_group_id": "geo-riv-narmada-westward-rift-valley",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-012",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Like the Narmada, the Tapi (Tapti) river also flows westward through a rift valley. Into which body of water does it drain?",
+      "options": [
+        {
+          "body": "The Bay of Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "The Gulf of Kutch",
+          "isCorrect": false
+        },
+        {
+          "body": "Lake Chilika",
+          "isCorrect": false
+        },
+        {
+          "body": "The Gulf of Khambhat (Arabian Sea)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Tapi, like the Narmada, flows westward through a rift valley (between the Satpura and Ajanta ranges) and empties into the Arabian Sea via the Gulf of Khambhat, near Surat -- the two rivers are the most prominent exceptions to the general eastward flow of Peninsular rivers.",
+      "concept_group_id": "geo-riv-tapi-gulf-of-khambhat",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-013",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Chilika Lake, India's largest brackish-water lagoon, is located in which state?",
+      "options": [
+        {
+          "body": "West Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Tamil Nadu",
+          "isCorrect": false
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Chilika Lake, on Odisha's coast, is India's largest brackish-water lagoon and one of the largest in the world, and is an important wintering ground for migratory birds from as far as the Caspian Sea and Siberia.",
+      "concept_group_id": "geo-riv-chilika-lake-odisha",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-014",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Wular Lake, India's largest freshwater lake, is located in which Union Territory?",
+      "options": [
+        {
+          "body": "Ladakh",
+          "isCorrect": false
+        },
+        {
+          "body": "Jammu and Kashmir",
+          "isCorrect": true
+        },
+        {
+          "body": "Puducherry",
+          "isCorrect": false
+        },
+        {
+          "body": "Chandigarh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Wular Lake, formed by a tectonic depression along the Jhelum river in Jammu and Kashmir, is India's largest freshwater lake, and plays a significant role in flood moderation for the Kashmir Valley.",
+      "concept_group_id": "geo-riv-wular-lake-jammu-kashmir",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-015",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Sundarbans, the world's largest mangrove forest, is formed at the joint delta of which two river systems?",
+      "options": [
+        {
+          "body": "The Godavari and the Krishna",
+          "isCorrect": false
+        },
+        {
+          "body": "The Mahanadi and the Godavari",
+          "isCorrect": false
+        },
+        {
+          "body": "The Narmada and the Tapi",
+          "isCorrect": false
+        },
+        {
+          "body": "The Ganga and the Brahmaputra",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sundarbans, straddling India (West Bengal) and Bangladesh, is formed at the combined delta of the Ganga and Brahmaputra rivers as they empty into the Bay of Bengal, and is also home to the Sundarbans Tiger Reserve.",
+      "concept_group_id": "geo-riv-sundarbans-ganga-brahmaputra-delta",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-016",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Barren Island, in the Andaman Sea, holds which distinction?",
+      "options": [
+        {
+          "body": "It is India's only confirmed active volcano",
+          "isCorrect": true
+        },
+        {
+          "body": "It is India's largest coral-reef island",
+          "isCorrect": false
+        },
+        {
+          "body": "It is India's northernmost inhabited island",
+          "isCorrect": false
+        },
+        {
+          "body": "It is India's largest river-delta island",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Barren Island, part of the Andaman and Nicobar Islands, is home to India's only confirmed active volcano, which has erupted intermittently in recent decades -- a rare feature given the otherwise largely non-volcanic geology of India's mainland and island territories.",
+      "concept_group_id": "geo-riv-barren-island-active-volcano",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-017",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Dal Lake, famous for its houseboats and floating gardens, is located in which city?",
+      "options": [
+        {
+          "body": "Srinagar",
+          "isCorrect": true
+        },
+        {
+          "body": "Shimla",
+          "isCorrect": false
+        },
+        {
+          "body": "Nainital",
+          "isCorrect": false
+        },
+        {
+          "body": "Udaipur",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Dal Lake, in Srinagar, Jammu and Kashmir, is renowned for its houseboats and floating vegetable gardens (locally called 'raad'), and is a central feature of Kashmir Valley's tourism and local economy.",
+      "concept_group_id": "geo-riv-dal-lake-srinagar",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-018",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Loktak Lake, the largest freshwater lake in north-east India, is notable for containing which unusual feature?",
+      "options": [
+        {
+          "body": "Floating masses of vegetation and soil called 'phumdis'",
+          "isCorrect": true
+        },
+        {
+          "body": "A permanently frozen surface throughout the year",
+          "isCorrect": false
+        },
+        {
+          "body": "India's sole underwater freshwater coral formations",
+          "isCorrect": false
+        },
+        {
+          "body": "A naturally occurring whirlpool at its centre",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Loktak Lake, in Manipur, is known for its 'phumdis' -- floating masses of vegetation, soil, and organic matter -- some large enough to support the Keibul Lamjao National Park, the world's only floating national park, home to the endangered Sangai deer.",
+      "concept_group_id": "geo-riv-loktak-lake-phumdis-manipur",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-019",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indus river, one of the longest rivers in Asia, originates near which location?",
+      "options": [
+        {
+          "body": "Near Lake Mansarovar in Tibet",
+          "isCorrect": true
+        },
+        {
+          "body": "Near Gangotri Glacier in Uttarakhand",
+          "isCorrect": false
+        },
+        {
+          "body": "Near the Zoji La pass in Ladakh",
+          "isCorrect": false
+        },
+        {
+          "body": "Near the Nanda Devi peak in Uttarakhand",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Indus originates near Lake Mansarovar in Tibet, flows north-west then bends sharply south-west through Ladakh, entering India only briefly before flowing onward through Pakistan to the Arabian Sea -- most of its total course lies outside Indian territory.",
+      "concept_group_id": "geo-riv-indus-source-mansarovar-tibet",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-020",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The long-running Cauvery (Kaveri) water-sharing dispute is chiefly between which two states?",
+      "options": [
+        {
+          "body": "Karnataka and Tamil Nadu",
+          "isCorrect": true
+        },
+        {
+          "body": "Andhra Pradesh and Telangana",
+          "isCorrect": false
+        },
+        {
+          "body": "Maharashtra and Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Kerala and Tamil Nadu",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Cauvery water dispute is primarily between Karnataka (the upper riparian state) and Tamil Nadu (the lower riparian state, historically dependent on the river for its Thanjavur delta agriculture), though Kerala and Puducherry are also parties to the tribunal's award as minor riparian stakeholders.",
+      "concept_group_id": "geo-riv-cauvery-dispute-karnataka-tamil-nadu",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-021",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among India's major Peninsular rivers, which one has the largest drainage basin lying entirely within Peninsular India?",
+      "options": [
+        {
+          "body": "The Krishna",
+          "isCorrect": false
+        },
+        {
+          "body": "The Godavari",
+          "isCorrect": true
+        },
+        {
+          "body": "The Mahanadi",
+          "isCorrect": false
+        },
+        {
+          "body": "The Kaveri",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Godavari's basin is the largest among the Peninsular rivers, covering parts of Maharashtra, Telangana, Andhra Pradesh, Chhattisgarh, and Odisha -- larger than the basins of the Krishna, Mahanadi, or Kaveri, though still far smaller than the Ganga's overall basin.",
+      "concept_group_id": "geo-riv-godavari-largest-peninsular-basin",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-riv-022",
+      "subject": "Geography",
+      "topic": "Rivers, Lakes & Islands of India",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Sardar Sarovar Dam, one of India's largest and most contested dam projects, is built across which river?",
+      "options": [
+        {
+          "body": "The Tapi",
+          "isCorrect": false
+        },
+        {
+          "body": "The Narmada",
+          "isCorrect": true
+        },
+        {
+          "body": "The Mahi",
+          "isCorrect": false
+        },
+        {
+          "body": "The Sabarmati",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sardar Sarovar Dam is built across the Narmada river in Gujarat, forming a key part of the larger Narmada Valley Development Project -- a project long marked by dispute over the resettlement of communities displaced by the reservoir it created.",
+      "concept_group_id": "geo-riv-sardar-sarovar-dam-narmada",
+      "source_citation": "NCERT Class XI India: Physical Environment",
+      "status": "draft"
+    }
+  ]
+}

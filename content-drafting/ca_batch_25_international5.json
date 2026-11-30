@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "International",
+    "total_questions": 18,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fifth International batch (109 done in batches 1,12,13,18; target 172). Covers the BRICS Sherpas Meeting (distinct from the FM Meeting already tested in batch 13), the Pakistan-Afghanistan escalation, the Women, Peace and Security Index 2025/26, India's UNSC reform push (G4), and the postponed 4th India-Africa Forum Summit.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-intl5-001",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India hosted the first BRICS Sherpas and Sous-Sherpas Meeting of its 2026 chairship in New Delhi on 9-10 February 2026, chaired by India's BRICS Sherpa:",
+      "options": [
+        {
+          "body": "S. Jaishankar",
+          "isCorrect": false
+        },
+        {
+          "body": "Sudhakar Dalela",
+          "isCorrect": true
+        },
+        {
+          "body": "Vikram Misri",
+          "isCorrect": false
+        },
+        {
+          "body": "Harish Parvathaneni",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sudhakar Dalela, India's BRICS Sherpa and Secretary (Economic Relations), chaired the meeting alongside Sous-Sherpa Shambhu L. Hakki -- distinct from the later BRICS Foreign Ministers' Meeting (14-15 May 2026), which EAM S. Jaishankar chaired.",
+      "concept_group_id": "ca-intl5-brics-sherpa-dalela",
+      "source_citation": "cross-verified: Drishti IAS / Business Standard, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-002",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The first BRICS Sherpas Meeting (February 2026) prepared the ground for the 18th BRICS Summit, held under India's chairship at Bharat Mandapam, New Delhi, on:",
+      "options": [
+        {
+          "body": "26 January 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "14-15 May 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "9-10 February 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "12-13 September 2026",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The 18th BRICS Summit was held at Bharat Mandapam on 12-13 September 2026 -- the culmination of India's 2026 chairship, distinct from the earlier Sherpas Meeting (Feb) and Foreign Ministers' Meeting (May) that prepared for it.",
+      "concept_group_id": "ca-intl5-18th-brics-summit-dates",
+      "source_citation": "cross-verified: BRICS2026.gov.in, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-003",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The October 2025 round of Pakistan-Afghanistan border clashes began after Pakistan conducted an air strike in Kabul targeting the leader of:",
+      "options": [
+        {
+          "body": "the Haqqani Network",
+          "isCorrect": false
+        },
+        {
+          "body": "al-Qaeda's regional affiliate",
+          "isCorrect": false
+        },
+        {
+          "body": "the Islamic State-Khorasan Province (ISKP)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Tehreek-e-Taliban Pakistan (TTP)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The strike targeted the TTP (Pakistani Taliban) leadership, whom Pakistan accuses of operating from Afghan soil -- clashes followed along the border before international mediation produced a tenuous ceasefire later in October 2025.",
+      "concept_group_id": "ca-intl5-pak-afghan-oct2025-ttp-strike",
+      "source_citation": "cross-verified: Britannica / Al Jazeera, Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-004",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A major escalation in the Pakistan-Afghanistan conflict occurred on 26-27 February 2026, when:",
+      "options": [
+        {
+          "body": "the UN Security Council imposed sanctions on both countries",
+          "isCorrect": false
+        },
+        {
+          "body": "the two countries signed a comprehensive peace treaty mediated by Qatar",
+          "isCorrect": false
+        },
+        {
+          "body": "Afghan forces launched a cross-border offensive, and Pakistan responded with air and ground strikes on Kabul and Kandahar",
+          "isCorrect": true
+        },
+        {
+          "body": "Pakistan formally annexed border districts of Afghanistan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Afghan forces launched a cross-border offensive on 26 February 2026, prompting coordinated Pakistani air and ground strikes the next day on military installations in Kabul, Kandahar and border areas -- marking a shift from proxy conflict to open hostilities.",
+      "concept_group_id": "ca-intl5-pak-afghan-feb2026-escalation",
+      "source_citation": "cross-verified: Small Wars Journal / Peace Direct, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-005",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In response to the Pakistan-Afghanistan border crisis, which UN body issued an urgent call for lasting peace in March 2026?",
+      "options": [
+        {
+          "body": "the UN Security Council, via a binding resolution",
+          "isCorrect": false
+        },
+        {
+          "body": "the Office of the High Commissioner for Human Rights (OHCHR), via UN human rights experts",
+          "isCorrect": true
+        },
+        {
+          "body": "the International Court of Justice, via an advisory opinion",
+          "isCorrect": false
+        },
+        {
+          "body": "the UN General Assembly, via an emergency special session",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "UN human rights experts, operating under OHCHR, issued an urgent call for lasting peace on the Afghan-Pakistani border in March 2026 -- a statement of concern rather than a binding Security Council resolution or ICJ opinion.",
+      "concept_group_id": "ca-intl5-pak-afghan-ohchr-call",
+      "source_citation": "cross-verified: OHCHR, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-006",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Women, Peace and Security (WPS) Index 2025/26, jointly produced by the Georgetown Institute for Women, Peace and Security and the Peace Research Institute Oslo (PRIO), ranked India:",
+      "options": [
+        {
+          "body": "95th out of 181 countries",
+          "isCorrect": false
+        },
+        {
+          "body": "45th out of 181 countries",
+          "isCorrect": false
+        },
+        {
+          "body": "131st out of 181 countries",
+          "isCorrect": true
+        },
+        {
+          "body": "160th out of 181 countries",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India ranked 131st with a score of 0.607, reflecting steady but uneven progress -- the index measures women's inclusion, justice, and security across 181 countries.",
+      "concept_group_id": "ca-intl5-wps-index-india-131st",
+      "source_citation": "cross-verified: GKToday / Sarkari Pariksha, 2025-26 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-007",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The top three countries in the Women, Peace and Security (WPS) Index 2025/26 were Denmark, Iceland, and:",
+      "options": [
+        {
+          "body": "Norway",
+          "isCorrect": true
+        },
+        {
+          "body": "Sweden",
+          "isCorrect": false
+        },
+        {
+          "body": "Finland",
+          "isCorrect": false
+        },
+        {
+          "body": "Switzerland",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Denmark, Iceland and Norway occupied the top three positions in the WPS Index 2025/26, consistent with the Nordic countries' typical dominance of gender-focused global indices.",
+      "concept_group_id": "ca-intl5-wps-top3-norway",
+      "source_citation": "cross-verified: GKToday, 2025-26 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-008",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Permanent Representative to the UN, Ambassador Harish Parvathaneni, warned in 2026 that UN Security Council reform would be 'grossly inadequate, bordering on failure' if expansion were limited to:",
+      "options": [
+        {
+          "body": "only countries without existing veto power",
+          "isCorrect": false
+        },
+        {
+          "body": "only regional groupings from the Global South",
+          "isCorrect": false
+        },
+        {
+          "body": "only the non-permanent category of membership",
+          "isCorrect": true
+        },
+        {
+          "body": "only members of the G20",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Parvathaneni argued that expanding only non-permanent seats would not change the P5's underlying decision-making power structure -- India insists permanent-seat expansion is essential to genuine reform.",
+      "concept_group_id": "ca-intl5-unsc-reform-parvathaneni",
+      "source_citation": "cross-verified: Daily Pioneer, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-009",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's push for a permanent UN Security Council seat is pursued jointly with Brazil, Germany and Japan, under the grouping known as:",
+      "options": [
+        {
+          "body": "the Quad grouping",
+          "isCorrect": false
+        },
+        {
+          "body": "the G4 nations",
+          "isCorrect": true
+        },
+        {
+          "body": "the Uniting for Consensus group",
+          "isCorrect": false
+        },
+        {
+          "body": "the BASIC group",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The G4 (Brazil, Germany, India, Japan) have jointly pushed for UNSC permanent-seat expansion for years -- distinct from the Quad (India, US, Japan, Australia, an Indo-Pacific security grouping) and the 'Uniting for Consensus' group, which actually opposes G4-style expansion.",
+      "concept_group_id": "ca-intl5-g4-nations-unsc",
+      "source_citation": "cross-verified: Insights on India, Jul 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-010",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 4th India-Africa Forum Summit, originally scheduled for 31 May 2026 in New Delhi under the theme 'IA SPIRIT,' marked a return to the summit format after a gap of approximately:",
+      "options": [
+        {
+          "body": "11 years",
+          "isCorrect": true
+        },
+        {
+          "body": "5 years",
+          "isCorrect": false
+        },
+        {
+          "body": "20 years",
+          "isCorrect": false
+        },
+        {
+          "body": "3 years",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 4th IAFS was set to be held 11 years after the 3rd edition, with leaders from more than 40 African nations expected -- 'IA SPIRIT' stood for India Africa Strategic Partnership for Innovation, Resilience, and Inclusive Transformation.",
+      "concept_group_id": "ca-intl5-iafs4-11year-gap",
+      "source_citation": "cross-verified: The Diplomat / IOL, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-011",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "On 21 May 2026, the 4th India-Africa Forum Summit (originally set for 31 May 2026) was postponed to a later date. The stated reason was:",
+      "options": [
+        {
+          "body": "an Ebola outbreak in Central Africa",
+          "isCorrect": true
+        },
+        {
+          "body": "a diplomatic boycott by several African Union members",
+          "isCorrect": false
+        },
+        {
+          "body": "a scheduling conflict with the African Union Summit",
+          "isCorrect": false
+        },
+        {
+          "body": "a budgetary shortfall on the Indian side",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The summit's postponement, announced 21 May 2026, was attributed to an Ebola outbreak in Central Africa -- a public-health-driven delay rather than a diplomatic or budgetary one.",
+      "concept_group_id": "ca-intl5-iafs4-postponed-ebola",
+      "source_citation": "cross-verified: IOL, 21 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-012",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'IA SPIRIT,' the theme of the 4th India-Africa Forum Summit, stands for India Africa Strategic Partnership for Innovation, Resilience, and:",
+      "options": [
+        {
+          "body": "Integrated Trust",
+          "isCorrect": false
+        },
+        {
+          "body": "Industrial Trade",
+          "isCorrect": false
+        },
+        {
+          "body": "Infrastructure Technology",
+          "isCorrect": false
+        },
+        {
+          "body": "Inclusive Transformation",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "'IA SPIRIT' expands to India Africa Strategic Partnership for Innovation, Resilience, and Inclusive Transformation -- meant to align joint priorities with the African Union's own Agenda 2063.",
+      "concept_group_id": "ca-intl5-iafs4-theme-fullform",
+      "source_citation": "cross-verified: Insights on India, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-013",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the BRICS Sherpas Meeting (February 2026):",
+      "question_data": {
+        "statements": [
+          "Statement 1: It was held under the theme 'Building for Resilience, Innovation, Cooperation and Sustainability,' the same theme later carried into the May 2026 Foreign Ministers' Meeting.",
+          "Statement 2: Participants included officials from Brazil, China, Egypt, Ethiopia, Indonesia, Iran, Russia, Saudi Arabia, South Africa and the UAE."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both statements are correct: India's overarching 2026 chairship theme ran consistently across both the Sherpas Meeting and the later Foreign Ministers' Meeting, and the same set of BRICS member and partner countries' officials took part in the Sherpas discussions.",
+      "concept_group_id": "ca-intl5-brics-sherpa-statements",
+      "source_citation": "cross-verified: Drishti IAS / TV BRICS, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-014",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's demand for UNSC reform notes that India is the world's most populous country, the fifth-largest economy, and the largest contributor to:",
+      "options": [
+        {
+          "body": "the UN's regular operating budget",
+          "isCorrect": false
+        },
+        {
+          "body": "UN peacekeeping",
+          "isCorrect": true
+        },
+        {
+          "body": "the UN Climate Fund",
+          "isCorrect": false
+        },
+        {
+          "body": "the UN Refugee Agency's budget",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India is consistently cited as the largest troop-contributing country to UN peacekeeping operations historically -- a key plank of its case for a permanent UNSC seat, alongside its population and economic size.",
+      "concept_group_id": "ca-intl5-unsc-india-peacekeeping-largest",
+      "source_citation": "cross-verified: NewKerala, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-015",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The WPS Index 2025/26 assesses countries on three broad dimensions: security, justice, and:",
+      "options": [
+        {
+          "body": "economic growth",
+          "isCorrect": false
+        },
+        {
+          "body": "inclusion",
+          "isCorrect": true
+        },
+        {
+          "body": "climate resilience",
+          "isCorrect": false
+        },
+        {
+          "body": "digital access",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The WPS Index measures women's inclusion, justice, and security -- three pillars capturing economic, social, legal and physical-safety dimensions of women's wellbeing.",
+      "concept_group_id": "ca-intl5-wps-three-dimensions",
+      "source_citation": "cross-verified: GKToday, 2025-26 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-016",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Casualty estimates for the February 2026 Pakistan-Afghanistan escalation included a widely reported strike in which over 400 people were killed at a:",
+      "options": [
+        {
+          "body": "drug rehabilitation hospital in Kabul",
+          "isCorrect": true
+        },
+        {
+          "body": "refugee camp near the Durand Line",
+          "isCorrect": false
+        },
+        {
+          "body": "girls' school in Kandahar",
+          "isCorrect": false
+        },
+        {
+          "body": "marketplace in Jalalabad",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Taliban reported over 400 deaths in a Pakistani air strike on a drug rehabilitation hospital in Kabul -- one of the deadliest single incidents of the escalation, underscoring the conflict's heavy civilian toll.",
+      "concept_group_id": "ca-intl5-pak-afghan-hospital-strike",
+      "source_citation": "cross-verified: Peace Direct, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-017",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Pakistan has justified its military actions against Afghanistan by citing a surge in attacks linked to actors operating from Afghan territory, attributed primarily to:",
+      "options": [
+        {
+          "body": "Indian-backed militant cells",
+          "isCorrect": false
+        },
+        {
+          "body": "the Balochistan Liberation Army (BLA) alone",
+          "isCorrect": false
+        },
+        {
+          "body": "the Tehreek-e-Taliban Pakistan (TTP)",
+          "isCorrect": true
+        },
+        {
+          "body": "remnants of the former Afghan Republic's army",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Pakistan links the surge in cross-border attacks primarily to the TTP, whose activity has escalated since 2021, with hundreds of deaths in 2025 and tens of thousands displaced in the conflict.",
+      "concept_group_id": "ca-intl5-ttp-attacks-justification",
+      "source_citation": "cross-verified: Small Wars Journal, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl5-018",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Event) with List-II (Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. BRICS Sherpas Meeting (New Delhi)",
+          "b. Pakistan-Afghanistan major escalation begins",
+          "c. 18th BRICS Summit (Bharat Mandapam)",
+          "d. 4th India-Africa Forum Summit postponed"
+        ],
+        "list_2": [
+          "1. 26 February 2026",
+          "2. 21 May 2026",
+          "3. 9-10 February 2026",
+          "4. 12-13 September 2026"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-1, c-4, d-2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "BRICS Sherpas Meeting: 9-10 Feb 2026; Pakistan-Afghanistan major escalation: 26 Feb 2026; 18th BRICS Summit: 12-13 Sep 2026; 4th India-Africa Forum Summit postponed: 21 May 2026.",
+      "concept_group_id": "ca-intl5-match-dates-set-d",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

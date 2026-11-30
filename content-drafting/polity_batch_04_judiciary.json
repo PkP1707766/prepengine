@@ -1,0 +1,506 @@
+{
+  "meta": {
+    "batch": "Polity Batch 04 -- Judiciary",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 15,
+    "target_cells": {
+      "Polity_Judiciary_easy_mcq": 3,
+      "Polity_Judiciary_medium_mcq": 8,
+      "Polity_Judiciary_medium_statement_based": 2,
+      "Polity_Judiciary_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk found vs. Bihar-Specific Polity & Governance -- the only Judiciary-adjacent Bihar rows (bs1-pol-patna-hc-1916-hardinge, bs3-pol-patna-hc-chief-justices-match, bs3-pol-judicial-service-2026-domicile-reservation) are all Bihar-specific institutional history/names, not general constitutional-provision facts about the Supreme Court/High Courts/Collegium/judicial review, so no angle collision.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-jud-001",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 124, at what age does a Judge of the Supreme Court of India retire?",
+      "options": [
+        {
+          "body": "62 years",
+          "isCorrect": false
+        },
+        {
+          "body": "60 years",
+          "isCorrect": false
+        },
+        {
+          "body": "70 years",
+          "isCorrect": false
+        },
+        {
+          "body": "65 years",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 124(2) fixes the retirement age of a Supreme Court Judge at 65 years. This is higher than the 62-year retirement age fixed for High Court Judges under Article 217(1) -- a distinction occasionally tested by asking which figure applies to which court.",
+      "concept_group_id": "pol-jud-supreme-court-retirement-age-65",
+      "source_citation": "Article 124(2); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-002",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 217, at what age does a Judge of a High Court retire?",
+      "options": [
+        {
+          "body": "65 years, the same as a Supreme Court Judge",
+          "isCorrect": false
+        },
+        {
+          "body": "60 years",
+          "isCorrect": false
+        },
+        {
+          "body": "58 years",
+          "isCorrect": false
+        },
+        {
+          "body": "62 years",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 217(1) fixes a High Court Judge's retirement age at 62 years, three years earlier than the 65-year threshold for Supreme Court Judges under Article 124(2). A sitting High Court Judge elevated to the Supreme Court thus gains three additional years of eligible tenure.",
+      "concept_group_id": "pol-jud-high-court-retirement-age-62",
+      "source_citation": "Article 217(1); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-003",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 124(2), who formally appoints a Judge of the Supreme Court of India?",
+      "options": [
+        {
+          "body": "The President of India",
+          "isCorrect": true
+        },
+        {
+          "body": "The Chief Justice of India, acting independently",
+          "isCorrect": false
+        },
+        {
+          "body": "The Prime Minister, on the recommendation of the Law Minister",
+          "isCorrect": false
+        },
+        {
+          "body": "A joint sitting of both Houses of Parliament, by resolution",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 124(2) vests the formal power to appoint Supreme Court Judges in the President, who acts after such consultation as deemed necessary -- in practice, following the Collegium system's binding recommendation process that evolved through Supreme Court rulings rather than from the constitutional text itself.",
+      "concept_group_id": "pol-jud-sc-judge-appointment-president",
+      "source_citation": "Article 124(2); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-004",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Collegium system' governs appointments and transfers of judges to the higher judiciary in India today. What best describes its constitutional status?",
+      "options": [
+        {
+          "body": "It is explicitly named and defined under Article 124 of the Constitution's text itself",
+          "isCorrect": false
+        },
+        {
+          "body": "It exists purely as a matter of statute, enacted through a dedicated Judges (Appointment) Act",
+          "isCorrect": false
+        },
+        {
+          "body": "It has no textual basis in the Constitution -- it evolved through Supreme Court rulings on 'consultation'",
+          "isCorrect": true
+        },
+        {
+          "body": "It was created by a Presidential Ordinance in 1993 and has faced no court challenge to date",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Collegium system has no explicit mention anywhere in the constitutional text. It emerged through the Supreme Court's own interpretation of the word 'consultation' in Articles 124 and 217 across the First, Second, and Third Judges Cases (1981, 1993, 1998) -- with the Second Judges Case holding that the Chief Justice of India's recommendation, formed collectively with senior judges, is effectively binding on the President.",
+      "concept_group_id": "pol-jud-collegium-system-judicial-origin",
+      "source_citation": "Second and Third Judges Cases; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-005",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Basic Structure' doctrine, holding that Parliament cannot amend the Constitution so as to destroy its fundamental framework, was propounded in which landmark case?",
+      "options": [
+        {
+          "body": "Kesavananda Bharati v. State of Kerala (1973)",
+          "isCorrect": true
+        },
+        {
+          "body": "Golaknath v. State of Punjab (1967)",
+          "isCorrect": false
+        },
+        {
+          "body": "Minerva Mills v. Union of India (1980)",
+          "isCorrect": false
+        },
+        {
+          "body": "S.R. Bommai v. Union of India (1994)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A 13-judge Constitution Bench -- the largest ever assembled by the Supreme Court -- laid down the Basic Structure doctrine in Kesavananda Bharati (1973), holding that while Parliament's amending power under Article 368 is wide, it cannot be used to alter the Constitution's 'basic structure' or framework. Golaknath (1967) had earlier held Fundamental Rights entirely unamendable, a position Kesavananda Bharati itself partially overruled by permitting their amendment so long as the basic structure survives.",
+      "concept_group_id": "pol-jud-basic-structure-kesavananda-bharati",
+      "source_citation": "Kesavananda Bharati v. State of Kerala (1973); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-006",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The power of judicial review -- courts examining the constitutionality of legislative and executive action -- is exercised by Indian courts on what textual basis?",
+      "options": [
+        {
+          "body": "A single, explicitly-named 'Judicial Review' article inserted by the 42nd Amendment",
+          "isCorrect": false
+        },
+        {
+          "body": "It is not grounded in the constitutional text whatsoever, but purely in British common-law tradition inherited at Independence",
+          "isCorrect": false
+        },
+        {
+          "body": "It flows implicitly from several provisions read together -- including Articles 13, 32, 226, and 245 -- rather than from any single dedicated article",
+          "isCorrect": true
+        },
+        {
+          "body": "It exists only for High Courts under Article 226, with the Supreme Court possessing no independent judicial review power of its own",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Constitution has no single article titled 'judicial review'; the power is instead derived from reading several provisions together -- Article 13 (voiding laws inconsistent with Fundamental Rights), Articles 32 and 226 (writ jurisdiction of the Supreme Court and High Courts), and Article 245 (Parliament and state legislatures' law-making power being 'subject to the provisions of this Constitution'). Both the Supreme Court and High Courts independently exercise this power.",
+      "concept_group_id": "pol-jud-judicial-review-textual-basis",
+      "source_citation": "Articles 13, 32, 226, 245; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-007",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 131 grants the Supreme Court 'original jurisdiction' over a specific category of disputes. What does this jurisdiction cover?",
+      "options": [
+        {
+          "body": "Disputes between the Centre and states, or between states, involving a question on which a legal right depends",
+          "isCorrect": true
+        },
+        {
+          "body": "Any private civil dispute between two individuals who happen to reside in different states",
+          "isCorrect": false
+        },
+        {
+          "body": "Criminal appeals against a High Court's confirmation of a death sentence in a criminal case",
+          "isCorrect": false
+        },
+        {
+          "body": "Election petitions challenging the return of a candidate as a Member of Parliament",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 131 confines the Supreme Court's original jurisdiction to disputes between the Centre and one or more states, between the Centre and states on one side and other states on the other, or between two or more states -- provided the dispute involves a question on which the existence or extent of a legal right depends. Ordinary private disputes between individuals, even across state lines, fall outside this jurisdiction entirely.",
+      "concept_group_id": "pol-jud-original-jurisdiction-art131",
+      "source_citation": "Article 131; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-008",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Both Article 32 and Article 226 empower courts to issue writs. What is the key difference in the scope of these two provisions?",
+      "options": [
+        {
+          "body": "Article 32 (Supreme Court) can be invoked only for enforcement of Fundamental Rights, while Article 226 (High Courts) extends to Fundamental Rights AND other legal rights",
+          "isCorrect": true
+        },
+        {
+          "body": "Article 226 (High Courts) can be invoked only for Fundamental Rights, while Article 32 (Supreme Court) extends more broadly to any legal right",
+          "isCorrect": false
+        },
+        {
+          "body": "Both articles are identical in scope, differing only in which court a petitioner happens to approach first",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 32 covers civil matters exclusively, while Article 226 covers criminal matters exclusively",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 32, itself a Fundamental Right, allows the Supreme Court to issue writs solely for enforcing Fundamental Rights. Article 226 gives High Courts a wider writ jurisdiction, covering both Fundamental Rights and 'any other purpose' -- meaning ordinary legal rights as well -- which is why Article 226 is often described as broader in scope even though Article 32's remedy is itself constitutionally guaranteed in a way Article 226 is not.",
+      "concept_group_id": "pol-jud-article32-vs-article226-scope",
+      "source_citation": "Article 32; Article 226; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-009",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 143, the President may refer certain matters to the Supreme Court for its opinion. What is the legal character of the opinion the Court renders in such a reference?",
+      "options": [
+        {
+          "body": "It is binding on the President and the Union government, exactly like a judgment in an ordinary case",
+          "isCorrect": false
+        },
+        {
+          "body": "It automatically becomes law upon being rendered, without any further governmental action",
+          "isCorrect": false
+        },
+        {
+          "body": "The Supreme Court can decline to answer only if fewer than five judges are available to hear the reference",
+          "isCorrect": false
+        },
+        {
+          "body": "It is advisory in nature and not binding, though it carries significant persuasive weight",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 143 lets the President seek the Supreme Court's opinion on a question of law or fact of public importance. Unlike the Court's ordinary adjudicatory judgments, this advisory opinion is not binding on the President or the government, and the Court itself may even decline to answer a reference in appropriate circumstances -- though such opinions are, in practice, rarely disregarded.",
+      "concept_group_id": "pol-jud-advisory-jurisdiction-art143-not-binding",
+      "source_citation": "Article 143; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-010",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 222, the power to transfer a Judge from one High Court to another rests with whom, and subject to what requirement?",
+      "options": [
+        {
+          "body": "The Chief Justice of the High Court the judge is being transferred from, acting alone",
+          "isCorrect": false
+        },
+        {
+          "body": "The President, after consultation with the Chief Justice of India",
+          "isCorrect": true
+        },
+        {
+          "body": "The Governor of the state the judge is being transferred to",
+          "isCorrect": false
+        },
+        {
+          "body": "The Rajya Sabha, by a resolution passed with a special majority",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 222(1) empowers the President to transfer a High Court Judge to another High Court after consulting the Chief Justice of India -- a power that has occasionally been controversial when perceived as a means of pressuring individual judges, which is part of why the consultation requirement (and, since the Second Judges Case, the effectively binding nature of the CJI's Collegium view) matters so much in practice.",
+      "concept_group_id": "pol-jud-hc-judge-transfer-art222",
+      "source_citation": "Article 222(1); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-011",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 124(2)'s original text describes the appointment of a Supreme Court Judge other than the Chief Justice as requiring consultation with the Chief Justice of India 'as the President may deem necessary'. Whose interpretation of the word 'consultation' ultimately prevailed in practice?",
+      "options": [
+        {
+          "body": "The Union Government's, treating the CJI's view as just one factor among many to be carefully weighed",
+          "isCorrect": false
+        },
+        {
+          "body": "The Supreme Court's own -- the CJI's Collegium recommendation is effectively binding on the President",
+          "isCorrect": true
+        },
+        {
+          "body": "The state Governors', who were held to have a co-equal say alongside the CJI",
+          "isCorrect": false
+        },
+        {
+          "body": "Parliament's, through a specific statute overriding both the government's and the Court's readings",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Although the First Judges Case (1981) initially read 'consultation' as not requiring concurrence, the Second Judges Case (1993) reversed this, holding that the CJI's recommendation -- arrived at collectively through the Collegium of senior judges -- is effectively binding, since 'consultation' in this context was held to mean 'concurrence'. The Third Judges Case (1998) further refined the Collegium's composition and procedure.",
+      "concept_group_id": "pol-jud-consultation-means-concurrence-second-judges-case",
+      "source_citation": "Second Judges Case (1993); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-012",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about writ jurisdiction in India:\n1. Article 32 empowers the Supreme Court to issue writs only for the enforcement of Fundamental Rights.\n2. Article 226 empowers High Courts to issue writs for the enforcement of Fundamental Rights as well as for any other legal purpose.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 32 confines the Supreme Court's writ power strictly to Fundamental Rights enforcement, while Article 226 gives High Courts a broader mandate extending to Fundamental Rights and 'any other purpose' -- i.e., the enforcement of ordinary legal rights as well, making the High Courts' writ jurisdiction wider in subject-matter even though it is not itself a Fundamental Right the way Article 32 is.",
+      "concept_group_id": "pol-jud-writ-jurisdiction-statements",
+      "source_citation": "Article 32; Article 226; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-013",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the removal of a Supreme Court or High Court Judge under Article 124(4):\n1. A Judge can be removed only on the grounds of 'proved misbehaviour or incapacity'.\n2. The removal resolution must be passed by each House of Parliament with a special majority -- a majority of the total membership and a two-thirds majority of members present and voting.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 124(4) restricts removal to 'proved misbehaviour or incapacity' and requires the removal address to be passed by each House by a majority of that House's total membership and a two-thirds majority of members present and voting -- the same special-majority formula used for a Constitution Amendment Bill, reflecting how deliberately difficult judicial removal ('impeachment') is designed to be.",
+      "concept_group_id": "pol-jud-removal-grounds-special-majority-statements",
+      "source_citation": "Article 124(4); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-014",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Judges (Inquiry) Act, 1968 lays down the procedural mechanics for a Judge's removal beyond what Article 124(4) itself states. What is this procedure?",
+      "options": [
+        {
+          "body": "A removal motion needs only a simple majority present in either House, then Presidential assent directly",
+          "isCorrect": false
+        },
+        {
+          "body": "A motion signed by 100 Lok Sabha (or 50 Rajya Sabha) members is admitted, then a 3-member committee inquires before the House votes",
+          "isCorrect": true
+        },
+        {
+          "body": "The Chief Justice of India alone conducts the inquiry and forwards a binding recommendation to the President",
+          "isCorrect": false
+        },
+        {
+          "body": "The Election Commission supervises the inquiry, exactly as it does for legislator disqualification cases",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Judges (Inquiry) Act, 1968 requires a removal motion to be signed by at least 100 Lok Sabha members or 50 Rajya Sabha members before the Speaker or Chairman can admit it. Once admitted, a three-member committee (comprising a Supreme Court/High Court judge and a distinguished jurist) investigates the charges, and only if it finds them substantiated does the motion go forward for the special-majority vote required under Article 124(4) in each House.",
+      "concept_group_id": "pol-jud-judges-inquiry-act-1968-procedure",
+      "source_citation": "Judges (Inquiry) Act, 1968; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-jud-015",
+      "subject": "Polity",
+      "topic": "Judiciary",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The National Judicial Appointments Commission (NJAC), created by the 99th Constitutional Amendment Act, 2014 to replace the Collegium system, met what fate?",
+      "options": [
+        {
+          "body": "It was upheld by the Supreme Court and still functions today as the current appointment mechanism",
+          "isCorrect": false
+        },
+        {
+          "body": "It was struck down by the Court in 2015 for violating judicial independence, and the Collegium was restored",
+          "isCorrect": true
+        },
+        {
+          "body": "It was repealed by Parliament itself in 2016, before the Supreme Court could rule on its validity",
+          "isCorrect": false
+        },
+        {
+          "body": "It remains under an unresolved Supreme Court reference, with Collegium and NJAC operating in parallel since 2015",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 99th Amendment Act and the accompanying NJAC Act, 2014 sought to replace the Collegium with a commission including the CJI, two senior SC judges, the Union Law Minister, and two eminent persons. In the Fourth Judges Case (2015), the Supreme Court struck down both as unconstitutional, holding that the executive's enhanced role in appointments threatened judicial independence -- an essential feature of the Basic Structure -- and restored the pre-existing Collegium system.",
+      "concept_group_id": "pol-jud-njac-struck-down-2015",
+      "source_citation": "Supreme Court Advocates-on-Record Association v. Union of India (2015, 'Fourth Judges Case'); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    }
+  ]
+}

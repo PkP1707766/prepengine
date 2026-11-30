@@ -1,0 +1,700 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 02 -- Direction Sense & Blood Relations",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 21,
+    "target_cells": {
+      "Reasoning & Aptitude_Direction Sense_easy_mcq": 3,
+      "Reasoning & Aptitude_Direction Sense_medium_mcq": 7,
+      "Reasoning & Aptitude_Direction Sense_hard_mcq": 3,
+      "Reasoning & Aptitude_Blood Relations_medium_mcq": 5,
+      "Reasoning & Aptitude_Blood Relations_hard_mcq": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "All 13 Direction Sense final positions/distances were computed with a Python coordinate-geometry simulation (not hand arithmetic) before being written into this batch, including the turn-by-turn heading tracked in degrees.",
+      "All 8 Blood Relations chains were checked for the classic 'only son / only daughter' referential-ambiguity trap: 'only daughter of my father' is unambiguous (a direct, non-branching relation to the speaker), but 'only son of my grandfather' is NOT unambiguous on its own (a grandfather can have both an only son and multiple daughters, so a descendant is not guaranteed to be on the son's branch) -- apt-br-001 was deliberately phrased as 'my father, who is the only son of my grandfather' to remove this ambiguity rather than leaving it as the classic underspecified textbook phrasing.",
+      "Direction Sense options are reported as compound distance+direction strings where both matter (apt-ds-005, 008, 011, 012, 013); pure heading or pure distance questions report only the relevant quantity."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-ds-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Rahul walks 5 km towards North, then turns right and walks 3 km. In which direction is he now facing?",
+      "options": [
+        {
+          "body": "West",
+          "isCorrect": false
+        },
+        {
+          "body": "North",
+          "isCorrect": false
+        },
+        {
+          "body": "South",
+          "isCorrect": false
+        },
+        {
+          "body": "East",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Facing North and turning right (clockwise) means Rahul now faces East -- the distance walked (5 km, then 3 km) does not change this, only the turn does. The mistake of turning left instead of right gives West; the mistake of treating the turn as a full about-turn gives South; forgetting that he turned at all gives North.",
+      "concept_group_id": "apt-ds-facing-after-one-right-turn",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Priya starts walking towards South. After walking some distance, she turns left. In which direction is she now walking?",
+      "options": [
+        {
+          "body": "East",
+          "isCorrect": true
+        },
+        {
+          "body": "South",
+          "isCorrect": false
+        },
+        {
+          "body": "West",
+          "isCorrect": false
+        },
+        {
+          "body": "North",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Facing South and turning left (counter-clockwise) means Priya now faces East. The mistake of turning right instead of left gives West; the mistake of treating 'turns left' as reversing direction entirely (a 180-degree turn) gives North; forgetting that she turned at all gives South.",
+      "concept_group_id": "apt-ds-facing-after-one-left-turn",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A man walks facing East. He turns 180 degrees. Which direction is he facing now?",
+      "options": [
+        {
+          "body": "North",
+          "isCorrect": false
+        },
+        {
+          "body": "West",
+          "isCorrect": true
+        },
+        {
+          "body": "South",
+          "isCorrect": false
+        },
+        {
+          "body": "East",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A 180-degree turn always means facing the exact opposite direction, so East becomes West. Confusing 180 degrees with a 90-degree clockwise turn gives South; confusing it with a 90-degree anticlockwise turn gives North; forgetting that turning 180 degrees changes direction at all gives East.",
+      "concept_group_id": "apt-ds-facing-after-180-turn",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Gaurav walks 8 m towards North, then turns right and walks 6 m. How far is he from his starting point?",
+      "options": [
+        {
+          "body": "2 m",
+          "isCorrect": false
+        },
+        {
+          "body": "10 m",
+          "isCorrect": true
+        },
+        {
+          "body": "14 m",
+          "isCorrect": false
+        },
+        {
+          "body": "48 m",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The North leg and the East leg (after the right turn) are perpendicular, so the straight-line distance from the start is the hypotenuse of a right triangle with legs 8 m and 6 m: sqrt(8^2+6^2) = sqrt(100) = 10 m (the classic 6-8-10 triple). The mistake of simply adding the two legs (8+6) gives 14 m; wrongly subtracting them gives 2 m; wrongly multiplying them gives 48 m -- none of these apply the Pythagorean theorem correctly.",
+      "concept_group_id": "apt-ds-pythagoras-8-6-10",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Raj walks 30 m towards East, then turns right and walks 40 m, then turns right again and walks 30 m. How far and in which direction is he from his starting point?",
+      "options": [
+        {
+          "body": "100 m, South",
+          "isCorrect": false
+        },
+        {
+          "body": "10 m, North",
+          "isCorrect": false
+        },
+        {
+          "body": "40 m, South",
+          "isCorrect": true
+        },
+        {
+          "body": "40 m, North",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Track the path on a grid from (0,0) facing East: East 30 m -> (30,0); turn right (now facing South), 40 m -> (30,-40); turn right again (now facing West), 30 m -> (0,-40). The first (East 30) and third (West 30) legs are equal and opposite, so they exactly cancel out, leaving only the middle leg: 40 m due South of the start. Simply adding all three distances (30+40+30) gives the wrong answer 100 m, South; miscomputing the net vertical distance as 40-30=10 gives 10 m, North (also the wrong direction); getting the correct distance but the wrong direction (sign error) gives 40 m, North.",
+      "concept_group_id": "apt-ds-cancel-pattern-raj-40-south",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A person walks 12 km towards North, then turns left and walks 5 km. How far is the person from the starting point?",
+      "options": [
+        {
+          "body": "13 km",
+          "isCorrect": true
+        },
+        {
+          "body": "60 km",
+          "isCorrect": false
+        },
+        {
+          "body": "17 km",
+          "isCorrect": false
+        },
+        {
+          "body": "7 km",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The North leg and the leg after turning left are perpendicular, so the distance from the start is sqrt(12^2+5^2) = sqrt(169) = 13 km (the classic 5-12-13 triple). The mistake of adding the two legs (12+5) gives 17 km; wrongly subtracting them gives 7 km; wrongly multiplying them gives 60 km.",
+      "concept_group_id": "apt-ds-pythagoras-5-12-13",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A man faces North. He turns 90 degrees clockwise, then another 90 degrees clockwise, and finally 90 degrees anti-clockwise. Which direction is he facing now?",
+      "options": [
+        {
+          "body": "North",
+          "isCorrect": false
+        },
+        {
+          "body": "West",
+          "isCorrect": false
+        },
+        {
+          "body": "South",
+          "isCorrect": false
+        },
+        {
+          "body": "East",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Starting at North (0 degrees) and measuring clockwise as positive: +90 gives East, +90 more gives South, and a final -90 (anti-clockwise) gives East again. Treating the last turn as clockwise instead of anti-clockwise gives West (0+90+90+90=270); counting only the first two turns and stopping gives South; incorrectly assuming two clockwise turns and one anti-clockwise turn cancel out completely gives North.",
+      "concept_group_id": "apt-ds-rotation-composition-three-turns",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Sunita walks 7 km towards West, then turns left and walks 7 km, then turns left again and walks 7 km. How far and in which direction is she from her starting point?",
+      "options": [
+        {
+          "body": "7 km, South",
+          "isCorrect": true
+        },
+        {
+          "body": "7 km, North",
+          "isCorrect": false
+        },
+        {
+          "body": "21 km, South",
+          "isCorrect": false
+        },
+        {
+          "body": "0 km, at the starting point",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Track the path from (0,0) facing West: West 7 km -> (-7,0); turn left (now facing South), 7 km -> (-7,-7); turn left again (now facing East), 7 km -> (0,-7). The first (West) and third (East) legs are equal and opposite and cancel out, leaving only the middle leg: 7 km due South. Simply adding all three legs gives the wrong answer 21 km, South; getting the right distance with a sign error on direction gives 7 km, North; wrongly assuming all three equal-length legs cancel out completely gives 0 km.",
+      "concept_group_id": "apt-ds-cancel-pattern-sunita-7-south",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-009",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A boy walks 15 m North and then 20 m East to reach a park. What is the shortest (straight-line) distance between his starting point and the park?",
+      "options": [
+        {
+          "body": "35 m",
+          "isCorrect": false
+        },
+        {
+          "body": "25 m",
+          "isCorrect": true
+        },
+        {
+          "body": "5 m",
+          "isCorrect": false
+        },
+        {
+          "body": "300 m",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The two legs are perpendicular, so the straight-line distance is sqrt(15^2+20^2) = sqrt(625) = 25 m (a 3-4-5 triple scaled by 5). The mistake of adding the two legs (15+20) gives 35 m; wrongly subtracting them gives 5 m; wrongly multiplying them gives 300 m.",
+      "concept_group_id": "apt-ds-pythagoras-15-20-25",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-010",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A man is facing South. He turns 45 degrees in the clockwise direction. Which direction is he now facing (to the nearest standard compass direction)?",
+      "options": [
+        {
+          "body": "South-East",
+          "isCorrect": false
+        },
+        {
+          "body": "West",
+          "isCorrect": false
+        },
+        {
+          "body": "North-West",
+          "isCorrect": false
+        },
+        {
+          "body": "South-West",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "South is at 180 degrees (measuring clockwise from North); turning 45 degrees further clockwise gives 225 degrees, which is South-West. Turning anti-clockwise instead of clockwise gives South-East; taking the mirror-image direction gives North-West; rounding the 45-degree turn down to the nearest cardinal direction instead of recognising the intercardinal direction gives West.",
+      "concept_group_id": "apt-ds-intercardinal-45-south-west",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-011",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A man starts from his house and walks 10 km towards North. He then turns right and walks 10 km, turns right again and walks 5 km, turns left and walks 5 km, and finally turns left again and walks 15 km. How far is he from his house?",
+      "options": [
+        {
+          "body": "45 km",
+          "isCorrect": false
+        },
+        {
+          "body": "20 km",
+          "isCorrect": false
+        },
+        {
+          "body": "25 km",
+          "isCorrect": true
+        },
+        {
+          "body": "15 km",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tracking each leg from (0,0) facing North: North 10 -> (0,10); turn right (East), 10 -> (10,10); turn right (South), 5 -> (10,5); turn left (East), 5 -> (15,5); turn left (North), 15 -> (15,20). The final position (15,20) is at distance sqrt(15^2+20^2) = sqrt(625) = 25 km from the house (another 3-4-5 triple, scaled by 5) -- to the North-East. The mistake of simply adding all five distances (10+10+5+5+15) gives 45 km; wrongly counting only the final leg gives 15 km; a partial miscount of the intermediate legs gives 20 km.",
+      "concept_group_id": "apt-ds-five-leg-turn-tracking-25km",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-012",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A person walks 6 km towards East, turns right and walks 8 km, turns left and walks 4 km, and finally turns left again and walks 8 km. How far and in which direction is the person from the starting point?",
+      "options": [
+        {
+          "body": "4 km, South",
+          "isCorrect": false
+        },
+        {
+          "body": "26 km, East",
+          "isCorrect": false
+        },
+        {
+          "body": "10 km, East",
+          "isCorrect": true
+        },
+        {
+          "body": "18 km, East",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tracking each leg from (0,0) facing East: East 6 -> (6,0); turn right (South), 8 -> (6,-8); turn left (East), 4 -> (10,-8); turn left (North), 8 -> (10,0). The final position (10,0) is exactly 10 km due East of the start -- the two North-South legs (8 km South, then 8 km North) exactly cancel out. Simply adding all four distances gives the wrong answer 26 km, East; adding only three of the four legs (6+8+4=18) without noticing the cancellation gives 18 km, East; mis-tracking the turns so the net motion appears vertical instead of horizontal gives 4 km, South.",
+      "concept_group_id": "apt-ds-four-leg-cancel-10km-east",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ds-013",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Direction Sense",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A cyclist starts from point P and rides 10*sqrt(2) km towards the North-East, then 10*sqrt(2) km towards the South-East, and finally 10 km towards the West. What is the shortest distance between the cyclist's final position and point P?",
+      "options": [
+        {
+          "body": "10 km, East of P",
+          "isCorrect": true
+        },
+        {
+          "body": "10 km, West of P",
+          "isCorrect": false
+        },
+        {
+          "body": "20 km, East of P",
+          "isCorrect": false
+        },
+        {
+          "body": "0 km (back at P)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Resolving each intercardinal leg into North-South and East-West components: 10*sqrt(2) km North-East = 10 km East + 10 km North; 10*sqrt(2) km South-East = 10 km East + 10 km South. Adding these two legs, the North and South components (10 km each) cancel exactly, leaving 20 km East. The final 10 km West leg then reduces this to 10 km East of P. Forgetting to apply the final West leg gives the wrong answer 20 km, East of P; flipping the sign of the net displacement gives 10 km, West of P; wrongly assuming all three legs cancel out completely gives 0 km.",
+      "concept_group_id": "apt-ds-intercardinal-vector-10km-east",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rohan says, 'She is the daughter of my father, who is the only son of my grandfather.' How is the girl related to Rohan?",
+      "options": [
+        {
+          "body": "Sister",
+          "isCorrect": true
+        },
+        {
+          "body": "Daughter",
+          "isCorrect": false
+        },
+        {
+          "body": "Cousin",
+          "isCorrect": false
+        },
+        {
+          "body": "Aunt",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'My father, who is the only son of my grandfather' is simply Rohan's father (the 'only son' detail just confirms Rohan's father has no brothers). 'She is the daughter of my father' therefore makes the girl Rohan's sister. Treating her as a cousin wrongly assumes she descends from an uncle who doesn't exist here; calling her an aunt confuses the generation; calling her a daughter wrongly shifts the generation the other way, as if Rohan were one level higher up the family tree.",
+      "concept_group_id": "apt-br-grandfather-only-son-sister",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A is a boy and is B's brother. C is B's mother. D is C's father. How is D related to A?",
+      "options": [
+        {
+          "body": "D is A's father",
+          "isCorrect": false
+        },
+        {
+          "body": "D is A's paternal grandfather",
+          "isCorrect": false
+        },
+        {
+          "body": "D is A's maternal uncle",
+          "isCorrect": false
+        },
+        {
+          "body": "D is A's maternal grandfather",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A is B's brother, so A and B share the same mother, C. D is C's father, which makes D the father of A's mother -- i.e. A's maternal grandfather. Skipping a generation and treating D as A's own father is wrong; treating D as being of A's mother's generation (an uncle) instead of one generation above her is wrong; and since D is reached through C, who is the mother's side, calling D the paternal grandfather puts him on the wrong side of the family.",
+      "concept_group_id": "apt-br-sibling-mother-grandfather-chain",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Introducing a man, a woman said, 'His wife is the only daughter of my father.' How is the woman related to the man?",
+      "options": [
+        {
+          "body": "Sister-in-law",
+          "isCorrect": false
+        },
+        {
+          "body": "Daughter",
+          "isCorrect": false
+        },
+        {
+          "body": "Wife",
+          "isCorrect": true
+        },
+        {
+          "body": "Sister",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'The only daughter of my father' can only be the woman herself, since she is necessarily a daughter of her own father and 'only' rules out any other candidate. So 'his wife' = the woman herself, which means the man is her husband and she is his wife. Mistaking this self-reference for a sibling relation gives sister; shifting the generation gives daughter; treating the connection as an in-law relation rather than recognising it describes the woman herself gives sister-in-law.",
+      "concept_group_id": "apt-br-only-daughter-of-my-father-wife",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "P is the son of Q. Q and R are siblings. S is R's mother. How is S related to P?",
+      "options": [
+        {
+          "body": "Aunt",
+          "isCorrect": false
+        },
+        {
+          "body": "Great-grandmother",
+          "isCorrect": false
+        },
+        {
+          "body": "Grandmother",
+          "isCorrect": true
+        },
+        {
+          "body": "Mother",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Q and R are siblings, so they share the same mother; since S is R's mother, S is also Q's mother. P is Q's son, so Q's mother S is P's grandmother. The mistake of skipping a generation and calling S the mother confuses S with Q's own mother-relation to P; wrongly treating S as being on Q's own generation gives aunt, one generation too low; wrongly extending one generation too far gives great-grandmother.",
+      "concept_group_id": "apt-br-sibling-shared-mother-grandmother",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Meena introduces Raj as 'the son of the only brother of my mother.' How is Raj related to Meena?",
+      "options": [
+        {
+          "body": "Brother-in-law",
+          "isCorrect": false
+        },
+        {
+          "body": "Cousin",
+          "isCorrect": true
+        },
+        {
+          "body": "Brother",
+          "isCorrect": false
+        },
+        {
+          "body": "Nephew",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'The only brother of my mother' is Meena's maternal uncle (mama). Raj, being that uncle's son, is therefore Meena's cousin. Treating Raj as a direct sibling ignores that he descends from the uncle's branch, not Meena's own parents, so 'brother' is wrong; 'nephew' reverses the direction of the relationship (that would make Meena older/senior, which isn't established); 'brother-in-law' wrongly applies an in-law label to a blood relation.",
+      "concept_group_id": "apt-br-maternal-uncle-son-cousin",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "If 'A + B' means A is the father of B, 'A - B' means A is the wife of B, 'A x B' means A is the brother of B, and 'A / B' means A is the mother of B, which expression means 'M is the maternal grandfather of N'?",
+      "options": [
+        {
+          "body": "M / K + N",
+          "isCorrect": false
+        },
+        {
+          "body": "M + K / N",
+          "isCorrect": true
+        },
+        {
+          "body": "M x K / N",
+          "isCorrect": false
+        },
+        {
+          "body": "K + M / N",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "To make M the MATERNAL grandfather of N, M must be the father of N's mother. Let K be N's mother: 'M + K' means M is the father of K, and 'K / N' means K is the mother of N -- together, M + K / N correctly builds 'M is father of K, who is the mother of N', i.e. M is N's maternal grandfather. the mistake in 'M x K / N' is making M the brother of K (K's mother) instead of her father, which wrongly makes M a maternal uncle, not a grandfather; the mistake in 'M / K + N' is making M the mother of K and K the father of N, contradicting M being a 'grandfather'; the mistake in 'K + M / N' is making K the father of M and M the mother of N, wrongly putting M one generation too low (M would be N's mother, not grandfather).",
+      "concept_group_id": "apt-br-symbolic-relation-maternal-grandfather",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Pointing to a man, Sneha says, 'His mother is the only daughter of my mother's mother.' How is the man related to Sneha?",
+      "options": [
+        {
+          "body": "Maternal uncle",
+          "isCorrect": false
+        },
+        {
+          "body": "Cousin",
+          "isCorrect": false
+        },
+        {
+          "body": "Nephew",
+          "isCorrect": false
+        },
+        {
+          "body": "Brother",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'My mother's mother' is Sneha's maternal grandmother. 'The only daughter of my mother's mother' can only be Sneha's own mother, since Sneha's mother is necessarily a daughter of that grandmother and 'only' rules out any other candidate. So 'his mother' = Sneha's mother, meaning the man and Sneha share the same mother -- he is her brother. Treating the 'only daughter' as some other relative Sneha's mother's branch produces a cousin instead of recognising the self-reference; shifting the generation up gives maternal uncle; reversing the direction of seniority gives nephew.",
+      "concept_group_id": "apt-br-only-daughter-of-grandmother-brother",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-br-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Blood Relations",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Kavita's father has only one son, and that son has only one sister. Pointing to a man, Kavita says, 'His mother is the only sister of my father's son.' How is the man related to Kavita?",
+      "options": [
+        {
+          "body": "Son",
+          "isCorrect": true
+        },
+        {
+          "body": "Nephew",
+          "isCorrect": false
+        },
+        {
+          "body": "Grandson",
+          "isCorrect": false
+        },
+        {
+          "body": "Brother",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'My father's son' is Kavita's one and only brother (Kavita herself is a daughter, not a son, so this cannot refer to her). That brother's 'only sister' can only be Kavita herself, since she is given as his one and only sister. So 'his mother' = Kavita, which makes the man Kavita's own son. The common trap is stopping at 'brother's only sister' and treating her as some other relative, which produces nephew; stopping one step earlier and answering as if the chain ended at the brother gives brother; over-extending the generation gives grandson.",
+      "concept_group_id": "apt-br-brother-only-sister-loops-to-self-son",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    }
+  ]
+}

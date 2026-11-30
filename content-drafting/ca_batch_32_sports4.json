@@ -1,0 +1,546 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Sports",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fourth Sports batch (48 done in batches 11, 17, 22; target 63). Covers the World Athletics Championships 2025 (Tokyo), ISSF World Cup 2026 shooting medals across multiple legs, and the ISL 2025-26 football title.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sp4-001",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the World Athletics Championships 2025 (Tokyo, 13-21 September 2025), defending champion Neeraj Chopra finished the javelin throw final in:",
+      "options": [
+        {
+          "body": "8th place, with a best effort of 84.03m",
+          "isCorrect": true
+        },
+        {
+          "body": "2nd place, with a season-best throw",
+          "isCorrect": false
+        },
+        {
+          "body": "1st place, defending his title",
+          "isCorrect": false
+        },
+        {
+          "body": "4th place, narrowly missing bronze",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Chopra finished a disappointing 8th with a best effort of 84.03m -- his first finish outside the podium at a global championship since 2018, and his first result outside the top two in any competition since the 2021 Kuortane Games.",
+      "concept_group_id": "ca-sp4-wac2025-chopra-8th",
+      "source_citation": "cross-verified: Olympics.com, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-002",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's standout javelin performance at the World Athletics Championships 2025, given Neeraj Chopra's below-par result, came from:",
+      "options": [
+        {
+          "body": "Sachin Yadav, who finished 4th",
+          "isCorrect": true
+        },
+        {
+          "body": "Kishore Jena, who won bronze",
+          "isCorrect": false
+        },
+        {
+          "body": "Rohit Yadav, who won silver",
+          "isCorrect": false
+        },
+        {
+          "body": "DP Manu, who finished 2nd",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sachin Yadav's 4th-place finish emerged as India's standout javelin performance at the 2025 Worlds, narrowly missing the podium -- Kishore Jena, Rohit Yadav and DP Manu are genuine Indian javelin throwers but did not medal at this particular championship.",
+      "concept_group_id": "ca-sp4-wac2025-sachin-yadav-4th",
+      "source_citation": "cross-verified: Olympics.com, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-003",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Before his 8th-place finish at the World Athletics Championships 2025, Neeraj Chopra's last result outside the top two in any competition had been at the:",
+      "options": [
+        {
+          "body": "2023 Asian Games",
+          "isCorrect": false
+        },
+        {
+          "body": "2019 Doha World Championships",
+          "isCorrect": false
+        },
+        {
+          "body": "2021 Kuortane Games",
+          "isCorrect": true
+        },
+        {
+          "body": "2022 Commonwealth Games",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Chopra had not finished outside the top two in any competition since the 2021 Kuortane Games -- making his Tokyo 2025 result a notable, multi-year-long streak-breaking setback.",
+      "concept_group_id": "ca-sp4-wac2025-chopra-streak-kuortane",
+      "source_citation": "cross-verified: Olympics.com, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-004",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The World Athletics Championships 2025, where Neeraj Chopra finished 8th, were held in:",
+      "options": [
+        {
+          "body": "Budapest, Hungary",
+          "isCorrect": false
+        },
+        {
+          "body": "Tokyo, Japan",
+          "isCorrect": true
+        },
+        {
+          "body": "Eugene, USA",
+          "isCorrect": false
+        },
+        {
+          "body": "Doha, Qatar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 2025 World Athletics Championships were held at the National Stadium, Tokyo, from 13-21 September 2025.",
+      "concept_group_id": "ca-sp4-wac2025-tokyo-venue",
+      "source_citation": "cross-verified: Olympics.com, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-005",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the ISSF World Cup 2026 in Hangzhou, Esha Singh won India's gold medal in which event?",
+      "options": [
+        {
+          "body": "women's 10m air pistol",
+          "isCorrect": false
+        },
+        {
+          "body": "women's 25m pistol",
+          "isCorrect": true
+        },
+        {
+          "body": "women's 10m air rifle",
+          "isCorrect": false
+        },
+        {
+          "body": "women's 50m rifle 3 positions",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Esha Singh won gold in the women's 25m pistol event at the Hangzhou leg -- India finished with four medals (1 gold, 1 silver, 2 bronze) at this particular World Cup leg.",
+      "concept_group_id": "ca-sp4-issf2026-esha-singh-gold",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-006",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the same ISSF World Cup 2026 Hangzhou leg, veteran shooter Manu Bhaker won bronze in the women's 25m pistol -- while Sainyam Vij won silver in:",
+      "options": [
+        {
+          "body": "the women's skeet event",
+          "isCorrect": false
+        },
+        {
+          "body": "the women's 25m pistol (the same event as Bhaker)",
+          "isCorrect": false
+        },
+        {
+          "body": "the women's 10m air pistol",
+          "isCorrect": true
+        },
+        {
+          "body": "the 10m air rifle mixed team event",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sainyam Vij's silver came in the women's 10m air pistol -- a different event from Bhaker's 25m pistol bronze, together with a further bronze in the 10m air rifle mixed team event (Sonam Maskar and Himanshu Dhillon) rounding out India's four Hangzhou medals.",
+      "concept_group_id": "ca-sp4-issf2026-sainyam-vij-silver",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-007",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At an earlier leg of the ISSF World Cup 2026, held in Granada, Mukesh Nelavalli and Palak Gulia won gold in the 10m air pistol mixed team event, notably:",
+      "options": [
+        {
+          "body": "as India's only medal of that entire World Cup season",
+          "isCorrect": false
+        },
+        {
+          "body": "coming from a wildcard entry",
+          "isCorrect": false
+        },
+        {
+          "body": "setting a world record score",
+          "isCorrect": true
+        },
+        {
+          "body": "in a shoot-off against a Chinese pair",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Nelavalli-Gulia pairing set a world record score en route to gold at the Granada leg -- a standout mixed-team performance distinct from the later Hangzhou and Munich legs.",
+      "concept_group_id": "ca-sp4-issf2026-granada-world-record",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-008",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the ISSF World Cup 2026 Munich leg, Esha Singh broke a world record en route to gold, while Suruchi Singh and Esha Singh recorded an India 1-2 finish in:",
+      "options": [
+        {
+          "body": "the skeet mixed team event",
+          "isCorrect": false
+        },
+        {
+          "body": "the 25m pistol event",
+          "isCorrect": false
+        },
+        {
+          "body": "the 50m rifle prone event",
+          "isCorrect": false
+        },
+        {
+          "body": "the 10m air pistol event",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Suruchi Singh and Esha Singh finished 1-2 in the 10m air pistol at the Munich leg -- Esha Singh's world-record gold came in a separate event at the same leg.",
+      "concept_group_id": "ca-sp4-issf2026-munich-onetwo",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-009",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "East Bengal FC won the Indian Super League (ISL) 2025-26 title, beating Inter Kashi 2-1 on the final matchday -- ending a league title drought of:",
+      "options": [
+        {
+          "body": "10 years",
+          "isCorrect": false
+        },
+        {
+          "body": "5 years",
+          "isCorrect": false
+        },
+        {
+          "body": "22 years",
+          "isCorrect": true
+        },
+        {
+          "body": "35 years",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "East Bengal's title win ended a 22-year wait for a national top-flight league championship -- their first-ever ISL title and fourth Indian top-flight title overall.",
+      "concept_group_id": "ca-sp4-isl2526-eastbengal-22years",
+      "source_citation": "cross-verified: Outlook India, 21 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-010",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The ISL 2025-26 season concluded on 21 May 2026, using a format where East Bengal entered the final matchday tied at the top of the table with:",
+      "options": [
+        {
+          "body": "Mohun Bagan Super Giant",
+          "isCorrect": true
+        },
+        {
+          "body": "Bengaluru FC",
+          "isCorrect": false
+        },
+        {
+          "body": "Mumbai City FC",
+          "isCorrect": false
+        },
+        {
+          "body": "Kerala Blasters",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "East Bengal entered the single-leg round-robin finale level on points with arch-rivals Mohun Bagan Super Giant, ultimately prevailing to claim the title.",
+      "concept_group_id": "ca-sp4-isl2526-tied-mohun-bagan",
+      "source_citation": "cross-verified: Outlook India, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-011",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In East Bengal's 2-1 ISL 2025-26 title-winning match, after Inter Kashi took a 1-0 lead, the winning goal for East Bengal was scored (in the 72nd minute) by:",
+      "options": [
+        {
+          "body": "Cleiton Silva",
+          "isCorrect": false
+        },
+        {
+          "body": "Mohammed Rashid",
+          "isCorrect": true
+        },
+        {
+          "body": "Naorem Mahesh Singh",
+          "isCorrect": false
+        },
+        {
+          "body": "Sauvik Chakrabarti",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mohammed Rashid scored the 72nd-minute winner after East Bengal had equalised Inter Kashi's initial lead, sealing the 2-1 victory and the title.",
+      "concept_group_id": "ca-sp4-isl2526-rashid-winning-goal",
+      "source_citation": "cross-verified: Outlook India, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-012",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "East Bengal's ISL 2025-26 triumph was managed by head coach:",
+      "options": [
+        {
+          "body": "Igor Stimac",
+          "isCorrect": false
+        },
+        {
+          "body": "Carles Cuadrat",
+          "isCorrect": false
+        },
+        {
+          "body": "Khalid Jamil",
+          "isCorrect": false
+        },
+        {
+          "body": "Oscar Bruzon",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Spanish coach Oscar Bruzon led East Bengal to their first-ever ISL title -- Carles Cuadrat and Khalid Jamil are genuine ISL-associated coaches, included as plausible distractors.",
+      "concept_group_id": "ca-sp4-isl2526-bruzon-coach",
+      "source_citation": "cross-verified: Outlook India, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-013",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's shooting performances across the ISSF World Cup 2026 season:",
+      "question_data": {
+        "statements": [
+          "Statement 1: India won medals at multiple legs of the ISSF World Cup 2026, including Granada, Munich and Hangzhou.",
+          "Statement 2: Esha Singh won gold medals at more than one of these legs during the 2026 season."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Both statements are correct: India medalled across Granada, Munich and Hangzhou legs in 2026, and Esha Singh won gold at both the Munich leg (with a world-record performance) and the Hangzhou leg (25m pistol).",
+      "concept_group_id": "ca-sp4-issf2026-season-statements",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-014",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the ISSF Junior World Cup 2026 in Cairo, Divyanshu Dewangan and Shambhavi Kshirsagar won a gold medal, with a world record score, in which event?",
+      "options": [
+        {
+          "body": "10m air rifle mixed team",
+          "isCorrect": true
+        },
+        {
+          "body": "10m air pistol mixed team",
+          "isCorrect": false
+        },
+        {
+          "body": "25m pistol individual",
+          "isCorrect": false
+        },
+        {
+          "body": "50m rifle 3 positions",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Dewangan and Kshirsagar set a world record in winning the 10m air rifle mixed team gold at the Junior World Cup in Cairo -- a separate event from Shiva Narwal's individual 10m air pistol gold at the same competition.",
+      "concept_group_id": "ca-sp4-issf-junior2026-dewangan-kshirsagar",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-015",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the same ISSF Junior World Cup 2026 in Cairo, Shiva Narwal won gold on the opening day in:",
+      "options": [
+        {
+          "body": "men's 50m rifle 3 positions",
+          "isCorrect": false
+        },
+        {
+          "body": "men's 10m air rifle",
+          "isCorrect": false
+        },
+        {
+          "body": "men's 25m rapid fire pistol",
+          "isCorrect": false
+        },
+        {
+          "body": "men's 10m air pistol",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Shiva Narwal won gold in men's 10m air pistol on the opening day at Cairo, with Panaah Bhugra and Chirag Sharma also reaching the podium in the same event category.",
+      "concept_group_id": "ca-sp4-issf-junior2026-narwal-gold",
+      "source_citation": "cross-verified: Olympics.com, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp4-016",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Athlete) with List-II (2026 Achievement) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Esha Singh",
+          "b. Mukesh Nelavalli & Palak Gulia",
+          "c. Shiva Narwal",
+          "d. Sachin Yadav (2025)"
+        ],
+        "list_2": [
+          "1. Gold, women's 25m pistol, Hangzhou",
+          "2. World-record gold, mixed team, Granada",
+          "3. Gold, men's 10m air pistol, Junior World Cup Cairo",
+          "4. 4th place, javelin, World Athletics Championships"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-2, c-1, d-3",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Esha Singh: 25m pistol gold, Hangzhou; Nelavalli-Gulia: world-record mixed-team gold, Granada; Narwal: 10m air pistol gold, Junior World Cup Cairo; Sachin Yadav: 4th in javelin, World Athletics Championships 2025.",
+      "concept_group_id": "ca-sp4-match-achievements-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

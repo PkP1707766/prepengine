@@ -1,0 +1,1208 @@
+{
+  "meta": {
+    "batch": "Geography Batch 01 -- World Geography",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 36,
+    "target_cells": {
+      "Geography_World Geography_easy_mcq": 13,
+      "Geography_World Geography_medium_mcq": 14,
+      "Geography_World Geography_hard_mcq": 5,
+      "Geography_World Geography_hard_statement_based": 2,
+      "Geography_World Geography_hard_match_the_following": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "World Geography has zero Bihar-Specific overlap by definition -- no live Bihar row touches non-Indian geography.",
+      "Options deliberately written at comparable length/specificity across all 4 choices per question (proper nouns vs proper nouns, full-sentence explanations vs full-sentence explanations) to keep the length-gap check clean from the first draft, per this batch's explicit instruction.",
+      "marks_correct=1, marks_wrong=0.33 throughout."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-world-001",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the largest continent in the world by area?",
+      "options": [
+        {
+          "body": "Africa",
+          "isCorrect": false
+        },
+        {
+          "body": "North America",
+          "isCorrect": false
+        },
+        {
+          "body": "Europe",
+          "isCorrect": false
+        },
+        {
+          "body": "Asia",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Asia is the largest continent by both area (about 44.6 million sq km) and population, covering roughly 30% of the Earth's land surface. Africa is the second-largest continent by area.",
+      "concept_group_id": "geo-world-largest-continent-asia",
+      "source_citation": "NCERT Class VI Geography; Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-002",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the smallest continent in the world by area?",
+      "options": [
+        {
+          "body": "Antarctica",
+          "isCorrect": false
+        },
+        {
+          "body": "Europe",
+          "isCorrect": false
+        },
+        {
+          "body": "South America",
+          "isCorrect": false
+        },
+        {
+          "body": "Australia",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Australia is the smallest of the seven continents by land area, at about 7.7 million sq km -- smaller even than Antarctica, which is often excluded from such rankings due to its ice-covered, uninhabited status.",
+      "concept_group_id": "geo-world-smallest-continent-australia",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-003",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which river is generally regarded as the longest in the world by length?",
+      "options": [
+        {
+          "body": "Amazon",
+          "isCorrect": false
+        },
+        {
+          "body": "Yangtze",
+          "isCorrect": false
+        },
+        {
+          "body": "Mississippi",
+          "isCorrect": false
+        },
+        {
+          "body": "Nile",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Nile, flowing through north-eastern Africa, is conventionally regarded as the world's longest river at about 6,650 km. The Amazon, though longer by some newer measurements and far larger by discharge volume, is traditionally ranked second in most standard references.",
+      "concept_group_id": "geo-world-longest-river-nile",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-004",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the largest ocean in the world by area?",
+      "options": [
+        {
+          "body": "Atlantic Ocean",
+          "isCorrect": false
+        },
+        {
+          "body": "Indian Ocean",
+          "isCorrect": false
+        },
+        {
+          "body": "Pacific Ocean",
+          "isCorrect": true
+        },
+        {
+          "body": "Arctic Ocean",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Pacific Ocean is the largest and deepest ocean, covering roughly one-third of the Earth's surface -- larger than all the continents' land area combined.",
+      "concept_group_id": "geo-world-largest-ocean-pacific",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-005",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the largest hot desert in the world?",
+      "options": [
+        {
+          "body": "Gobi Desert",
+          "isCorrect": false
+        },
+        {
+          "body": "Kalahari Desert",
+          "isCorrect": false
+        },
+        {
+          "body": "Thar Desert",
+          "isCorrect": false
+        },
+        {
+          "body": "Sahara Desert",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sahara, spanning much of North Africa, is the world's largest hot desert at roughly 9.2 million sq km. The Gobi and Antarctic/Arctic deserts are larger overall but are classified as cold deserts.",
+      "concept_group_id": "geo-world-largest-hot-desert-sahara",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-006",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Mount Everest, the world's highest peak above sea level, lies on the border of which two countries?",
+      "options": [
+        {
+          "body": "India and Nepal",
+          "isCorrect": false
+        },
+        {
+          "body": "India and China (Tibet)",
+          "isCorrect": false
+        },
+        {
+          "body": "Nepal and Bhutan",
+          "isCorrect": false
+        },
+        {
+          "body": "Nepal and China (Tibet)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mount Everest, at 8,849 metres, sits on the border between Nepal and the Tibet Autonomous Region of China, in the Mahalangur Himal section of the Himalayas. It does not touch India's border at any point.",
+      "concept_group_id": "geo-world-mount-everest-nepal-china-border",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-007",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the largest country in the world by total area?",
+      "options": [
+        {
+          "body": "Canada",
+          "isCorrect": false
+        },
+        {
+          "body": "China",
+          "isCorrect": false
+        },
+        {
+          "body": "Russia",
+          "isCorrect": true
+        },
+        {
+          "body": "United States",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Russia is the largest country by area at about 17.1 million sq km, spanning 11 time zones across Europe and Asia -- nearly twice the size of Canada, the second-largest country.",
+      "concept_group_id": "geo-world-largest-country-russia",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-008",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the smallest country in the world by area?",
+      "options": [
+        {
+          "body": "Monaco",
+          "isCorrect": false
+        },
+        {
+          "body": "San Marino",
+          "isCorrect": false
+        },
+        {
+          "body": "Liechtenstein",
+          "isCorrect": false
+        },
+        {
+          "body": "Vatican City",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vatican City, an independent city-state enclaved within Rome, is the smallest sovereign country in the world at just 0.49 sq km -- far smaller than Monaco, the next-smallest, at about 2 sq km.",
+      "concept_group_id": "geo-world-smallest-country-vatican",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-009",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Suez Canal provides a direct shipping link between which two seas?",
+      "options": [
+        {
+          "body": "The Mediterranean Sea and the Red Sea",
+          "isCorrect": true
+        },
+        {
+          "body": "The Mediterranean Sea and the Black Sea",
+          "isCorrect": false
+        },
+        {
+          "body": "The Red Sea and the Arabian Sea",
+          "isCorrect": false
+        },
+        {
+          "body": "The Black Sea and the Caspian Sea",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Suez Canal, in Egypt, links the Mediterranean Sea to the Red Sea, allowing ships to avoid the much longer route around the southern tip of Africa via the Cape of Good Hope.",
+      "concept_group_id": "geo-world-suez-canal-mediterranean-red-sea",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-010",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Panama Canal provides a direct shipping link between which two oceans?",
+      "options": [
+        {
+          "body": "The Atlantic Ocean and the Indian Ocean",
+          "isCorrect": false
+        },
+        {
+          "body": "The Pacific Ocean and the Indian Ocean",
+          "isCorrect": false
+        },
+        {
+          "body": "The Atlantic Ocean and the Pacific Ocean",
+          "isCorrect": true
+        },
+        {
+          "body": "The Arctic Ocean and the Pacific Ocean",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Panama Canal, cutting across the Isthmus of Panama in Central America, links the Atlantic and Pacific Oceans, saving ships the long voyage around South America's Cape Horn.",
+      "concept_group_id": "geo-world-panama-canal-atlantic-pacific",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-011",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Strait of Gibraltar separates which two land masses?",
+      "options": [
+        {
+          "body": "Spain (Europe) and Morocco (Africa)",
+          "isCorrect": true
+        },
+        {
+          "body": "Italy (Europe) and Tunisia (Africa)",
+          "isCorrect": false
+        },
+        {
+          "body": "Greece (Europe) and Turkey (Asia)",
+          "isCorrect": false
+        },
+        {
+          "body": "France (Europe) and Algeria (Africa)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Strait of Gibraltar separates Spain at the southern tip of Europe from Morocco in north-western Africa, connecting the Atlantic Ocean to the Mediterranean Sea at its narrowest point.",
+      "concept_group_id": "geo-world-strait-gibraltar-spain-morocco",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-012",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Prime Meridian, from which longitude is measured, passes through which city?",
+      "options": [
+        {
+          "body": "Paris",
+          "isCorrect": false
+        },
+        {
+          "body": "Amsterdam",
+          "isCorrect": false
+        },
+        {
+          "body": "Lisbon",
+          "isCorrect": false
+        },
+        {
+          "body": "Greenwich (London)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Prime Meridian (0° longitude) passes through the Royal Observatory in Greenwich, London, and serves as the reference line from which all other longitudes and the world's standard time zones are measured.",
+      "concept_group_id": "geo-world-prime-meridian-greenwich",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-013",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the largest freshwater lake in the world by surface area?",
+      "options": [
+        {
+          "body": "Lake Victoria",
+          "isCorrect": false
+        },
+        {
+          "body": "Lake Baikal",
+          "isCorrect": false
+        },
+        {
+          "body": "Lake Superior",
+          "isCorrect": true
+        },
+        {
+          "body": "Lake Michigan",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Lake Superior, the largest of North America's Great Lakes, is the world's largest freshwater lake by surface area (about 82,100 sq km). Lake Baikal in Russia holds far more water by volume, being the world's deepest lake, but covers less surface area.",
+      "concept_group_id": "geo-world-largest-freshwater-lake-superior",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-014",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Sargasso Sea is a distinctive sea because of what unusual feature?",
+      "options": [
+        {
+          "body": "It has no coastline -- its boundary is instead formed by encircling ocean currents",
+          "isCorrect": true
+        },
+        {
+          "body": "It lies below sea level, similar in concept to the Dead Sea",
+          "isCorrect": false
+        },
+        {
+          "body": "It freezes over completely during the winter months",
+          "isCorrect": false
+        },
+        {
+          "body": "It was formed by the delta deposits of a major river",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sargasso Sea, in the North Atlantic Ocean, is unique in having no land boundary at all -- it is instead defined by four surrounding ocean currents (the North Atlantic Gyre), and is named for the floating Sargassum seaweed that accumulates there.",
+      "concept_group_id": "geo-world-sargasso-sea-no-coastline",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-015",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The winds nicknamed the 'Roaring Forties', 'Furious Fifties', and 'Shrieking Sixties' blow predominantly in which hemisphere?",
+      "options": [
+        {
+          "body": "The Northern Hemisphere",
+          "isCorrect": false
+        },
+        {
+          "body": "Along the Equator in both hemispheres",
+          "isCorrect": false
+        },
+        {
+          "body": "Close to the polar circles in both hemispheres",
+          "isCorrect": false
+        },
+        {
+          "body": "The Southern Hemisphere",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "These strong, consistent westerly winds occur in the Southern Hemisphere's 40-60 degree latitude belts, where there is little landmass to obstruct their flow -- unlike the Northern Hemisphere at the same latitudes, which has extensive continents that break up the wind pattern.",
+      "concept_group_id": "geo-world-roaring-forties-southern-hemisphere",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-016",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Strait of Hormuz, a critical route for global oil shipments, connects which two water bodies?",
+      "options": [
+        {
+          "body": "The Persian Gulf and the Gulf of Oman",
+          "isCorrect": true
+        },
+        {
+          "body": "The Red Sea and the Gulf of Aden",
+          "isCorrect": false
+        },
+        {
+          "body": "The Persian Gulf and the Arabian Sea directly",
+          "isCorrect": false
+        },
+        {
+          "body": "The Gulf of Oman and the Arabian Sea",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman, and onward to the Arabian Sea. A large share of the world's seaborne crude oil exports passes through this narrow strait, making it a strategically vital chokepoint.",
+      "concept_group_id": "geo-world-strait-hormuz-persian-gulf-oman",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-017",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Strait of Malacca, one of the world's busiest shipping lanes, links which two water bodies?",
+      "options": [
+        {
+          "body": "The South China Sea and the Bay of Bengal directly",
+          "isCorrect": false
+        },
+        {
+          "body": "The Java Sea and the Pacific Ocean",
+          "isCorrect": false
+        },
+        {
+          "body": "The Bay of Bengal and the Arabian Sea",
+          "isCorrect": false
+        },
+        {
+          "body": "The Andaman Sea and the South China Sea",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Strait of Malacca, between the Malay Peninsula and the Indonesian island of Sumatra, links the Andaman Sea to the South China Sea, and is the shortest sea route connecting the Indian Ocean to the Pacific Ocean for much of Asia's trade.",
+      "concept_group_id": "geo-world-strait-malacca-andaman-south-china",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-018",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'Dalmatian Coast', named after the Croatian coastline where it is classically seen, forms through which process?",
+      "options": [
+        {
+          "body": "Glacial erosion carving deep U-shaped valleys later flooded by the sea",
+          "isCorrect": false
+        },
+        {
+          "body": "Submergence of a coast where mountain ranges run parallel to the shoreline",
+          "isCorrect": true
+        },
+        {
+          "body": "Deposition of river sediment building a triangular delta at the coast",
+          "isCorrect": false
+        },
+        {
+          "body": "Volcanic eruptions building a chain of coastal islands over time",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A Dalmatian Coast forms when a coastline with mountain ranges running parallel to the shore is submerged by rising sea levels, leaving a series of long, narrow islands and channels running parallel to the coast -- as seen along Croatia's Adriatic coastline.",
+      "concept_group_id": "geo-world-dalmatian-coast-formation",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-019",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Pacific Ring of Fire' is significant for which reason?",
+      "options": [
+        {
+          "body": "It marks the boundary of the world's largest coral reef systems",
+          "isCorrect": false
+        },
+        {
+          "body": "It is a horseshoe-shaped belt around the Pacific Ocean with intense volcanic and seismic activity",
+          "isCorrect": true
+        },
+        {
+          "body": "It marks the boundary between the Earth's tropical and temperate climate zones",
+          "isCorrect": false
+        },
+        {
+          "body": "It is the belt of ocean currents responsible for El Nino events",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Pacific Ring of Fire is a roughly horseshoe-shaped zone tracing the edges of the Pacific Ocean, where a large share of the world's earthquakes and active volcanoes occur, due to the many tectonic plate boundaries that line it.",
+      "concept_group_id": "geo-world-pacific-ring-of-fire",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-020",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'fjord' coastline, such as Norway's, is formed primarily through which geomorphological process?",
+      "options": [
+        {
+          "body": "Wind erosion shaping long, narrow sand ridges along the coast",
+          "isCorrect": false
+        },
+        {
+          "body": "Glacial erosion carving deep valleys later flooded by the sea",
+          "isCorrect": true
+        },
+        {
+          "body": "Coral growth building a barrier of reefs parallel to the coast",
+          "isCorrect": false
+        },
+        {
+          "body": "River deposition building a wide, fan-shaped delta at the coast",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Fjords are long, narrow, deep inlets carved by glacial erosion during past ice ages, later flooded by rising sea levels once the glaciers retreated -- Norway's western coast is the classic example, alongside similar coasts in Chile, New Zealand, and Alaska.",
+      "concept_group_id": "geo-world-fjord-glacial-formation",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-021",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Sahel is a transitional geographic zone in Africa lying between which two regions?",
+      "options": [
+        {
+          "body": "The Sahara Desert to the north and the Sudanian savanna to the south",
+          "isCorrect": true
+        },
+        {
+          "body": "The Congo rainforest to the north and the Kalahari Desert to the south",
+          "isCorrect": false
+        },
+        {
+          "body": "The Atlas Mountains to the north and the Sahara Desert to the south",
+          "isCorrect": false
+        },
+        {
+          "body": "The Nile Valley to the east and the Atlantic coast to the west",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sahel is a semi-arid transitional belt stretching across Africa, marking the ecological boundary between the Sahara Desert to the north and the wetter Sudanian savanna region to the south -- and is especially prone to drought and desertification pressure.",
+      "concept_group_id": "geo-world-sahel-transition-zone",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-022",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Amazon rainforest, often called the 'lungs of the Earth', lies predominantly within which country?",
+      "options": [
+        {
+          "body": "Peru",
+          "isCorrect": false
+        },
+        {
+          "body": "Colombia",
+          "isCorrect": false
+        },
+        {
+          "body": "Brazil",
+          "isCorrect": true
+        },
+        {
+          "body": "Venezuela",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "About 60% of the Amazon rainforest lies within Brazil, with the remainder spread across Peru, Colombia, and several other South American countries -- making it the world's largest tropical rainforest and a major global carbon sink.",
+      "concept_group_id": "geo-world-amazon-rainforest-brazil",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-023",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Great Barrier Reef, the world's largest coral reef system, lies off the coast of which country?",
+      "options": [
+        {
+          "body": "Indonesia",
+          "isCorrect": false
+        },
+        {
+          "body": "Australia",
+          "isCorrect": true
+        },
+        {
+          "body": "Philippines",
+          "isCorrect": false
+        },
+        {
+          "body": "Papua New Guinea",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Great Barrier Reef stretches over 2,300 km along the north-eastern coast of Australia, in the Coral Sea, and is large enough to be visible from space -- making it the world's most extensive coral reef ecosystem.",
+      "concept_group_id": "geo-world-great-barrier-reef-australia",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-024",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following is classified as a cold desert rather than a hot desert?",
+      "options": [
+        {
+          "body": "Sahara Desert",
+          "isCorrect": false
+        },
+        {
+          "body": "Kalahari Desert",
+          "isCorrect": false
+        },
+        {
+          "body": "Gobi Desert",
+          "isCorrect": true
+        },
+        {
+          "body": "Thar Desert",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Gobi Desert, spanning Mongolia and northern China, is a cold desert -- experiencing freezing winters alongside its dry conditions, unlike the Sahara, Kalahari, and Thar, which are all classified as hot deserts.",
+      "concept_group_id": "geo-world-gobi-cold-desert",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-025",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Maginot Line', a fortified defensive line built before World War II, was constructed along the border between which two countries?",
+      "options": [
+        {
+          "body": "France and Germany",
+          "isCorrect": true
+        },
+        {
+          "body": "Germany and Poland",
+          "isCorrect": false
+        },
+        {
+          "body": "France and Belgium",
+          "isCorrect": false
+        },
+        {
+          "body": "Germany and Belgium",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Maginot Line was a line of concrete fortifications built by France along its border with Germany in the 1930s, intended to deter a German invasion -- though it famously failed to prevent the 1940 invasion, which instead came through Belgium to the north.",
+      "concept_group_id": "geo-world-maginot-line-france-germany",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-026",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which country is traditionally nicknamed the 'Playground of Europe' for its Alpine tourism?",
+      "options": [
+        {
+          "body": "Austria",
+          "isCorrect": false
+        },
+        {
+          "body": "Switzerland",
+          "isCorrect": true
+        },
+        {
+          "body": "Italy",
+          "isCorrect": false
+        },
+        {
+          "body": "Slovenia",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Switzerland is nicknamed the 'Playground of Europe' because of its Alpine mountain scenery and long-standing popularity as a destination for skiing, mountaineering, and scenic tourism, centred on the Swiss Alps.",
+      "concept_group_id": "geo-world-switzerland-playground-of-europe",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-027",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The United Arab Emirates (UAE) is a federation of how many emirates?",
+      "options": [
+        {
+          "body": "Five",
+          "isCorrect": false
+        },
+        {
+          "body": "Seven",
+          "isCorrect": true
+        },
+        {
+          "body": "Nine",
+          "isCorrect": false
+        },
+        {
+          "body": "Six",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The UAE is a federation of seven emirates -- Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Fujairah, and Ras Al Khaimah -- which united in 1971, with Abu Dhabi as the federal capital.",
+      "concept_group_id": "geo-world-uae-seven-emirates",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-028",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Taurus mountain range, running along the Mediterranean coast of Asia Minor, is located primarily in which country?",
+      "options": [
+        {
+          "body": "Greece",
+          "isCorrect": false
+        },
+        {
+          "body": "Turkey",
+          "isCorrect": true
+        },
+        {
+          "body": "Syria",
+          "isCorrect": false
+        },
+        {
+          "body": "Georgia",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Taurus range runs along Turkey's southern coast, roughly parallel to the Mediterranean Sea, separating the Anatolian plateau from the narrow Mediterranean coastal strip.",
+      "concept_group_id": "geo-world-taurus-mountains-turkey",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-029",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The International Date Line, roughly following the 180° meridian, deviates from a straight line chiefly for what reason?",
+      "options": [
+        {
+          "body": "To align with major ocean current boundaries in the Pacific",
+          "isCorrect": false
+        },
+        {
+          "body": "To avoid splitting island nations and territories across two different calendar dates",
+          "isCorrect": true
+        },
+        {
+          "body": "To follow the boundary between the Pacific and Indian tectonic plates",
+          "isCorrect": false
+        },
+        {
+          "body": "To align with the original shipping routes used by 19th-century navigators",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The International Date Line zigzags away from a straight 180° meridian at several points specifically to keep island groups and countries -- such as Kiribati and parts of Russia's Chukotka -- entirely on one side, avoiding the confusion of a single nation being split across two calendar dates.",
+      "concept_group_id": "geo-world-international-date-line-deviation",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-030",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Aswan High Dam, a major hydroelectric and irrigation project, is built across which river?",
+      "options": [
+        {
+          "body": "The Niger",
+          "isCorrect": false
+        },
+        {
+          "body": "The Congo",
+          "isCorrect": false
+        },
+        {
+          "body": "The Nile",
+          "isCorrect": true
+        },
+        {
+          "body": "The Zambezi",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Aswan High Dam, completed in 1970, is built across the Nile in southern Egypt, creating Lake Nasser and providing flood control, irrigation, and hydroelectric power for the country.",
+      "concept_group_id": "geo-world-aswan-high-dam-nile",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-031",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bering Strait, separating two continents, lies between which two landmasses?",
+      "options": [
+        {
+          "body": "Asia (Russia) and North America (Alaska)",
+          "isCorrect": true
+        },
+        {
+          "body": "Europe (Norway) and North America (Greenland)",
+          "isCorrect": false
+        },
+        {
+          "body": "Asia (Japan) and North America (Canada)",
+          "isCorrect": false
+        },
+        {
+          "body": "Asia (Russia) and Europe (Scandinavia)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bering Strait separates the far eastern tip of Russia (Asia) from Alaska (North America), and is believed to have been the land-bridge route by which early humans first migrated from Asia into the Americas during the last Ice Age.",
+      "concept_group_id": "geo-world-bering-strait-asia-north-america",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-032",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The East African Rift Valley is a textbook example of which kind of tectonic plate boundary?",
+      "options": [
+        {
+          "body": "Convergent boundary, where two plates collide",
+          "isCorrect": false
+        },
+        {
+          "body": "Divergent boundary, where two plates move apart",
+          "isCorrect": true
+        },
+        {
+          "body": "Transform boundary, where two plates slide past each other",
+          "isCorrect": false
+        },
+        {
+          "body": "Passive margin, with no plate boundary activity present",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The East African Rift is a classic divergent plate boundary, where the African Plate is slowly splitting into the Somali and Nubian sub-plates -- a process that, over millions of years, could eventually form a new ocean basin as the rift widens.",
+      "concept_group_id": "geo-world-east-african-rift-divergent-boundary",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-033",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about Lake Victoria:\n1. It is the largest lake in Africa by surface area.\n2. It is the primary source of the White Nile.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Lake Victoria, shared by Uganda, Kenya, and Tanzania, is Africa's largest lake by surface area and the world's largest tropical lake, and it is the principal source of the White Nile, one of the Nile's two main tributaries (the other being the Blue Nile, which originates in Ethiopia's highlands).",
+      "concept_group_id": "geo-world-lake-victoria-white-nile-statements",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-034",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about world deserts:\n1. The Atacama Desert in South America is generally regarded as the driest non-polar desert in the world.\n2. The Kalahari Desert is located in southern Africa, not South America.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Atacama Desert, lying in the rain shadow of the Andes along Chile's Pacific coast, is widely cited as the driest non-polar desert on Earth, with some weather stations having recorded no rainfall for decades. The Kalahari, by contrast, lies in southern Africa (spanning Botswana, Namibia, and South Africa), a pairing occasionally confused in exam distractors that misplace it in South America.",
+      "concept_group_id": "geo-world-atacama-kalahari-statements",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-035",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the strait in List-I with the two water bodies it connects in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Strait of Hormuz",
+          "b. Strait of Malacca",
+          "c. Strait of Gibraltar",
+          "d. Bering Strait"
+        ],
+        "list_2": [
+          "1. Atlantic Ocean and Mediterranean Sea",
+          "2. Persian Gulf and Gulf of Oman",
+          "3. Andaman Sea and South China Sea",
+          "4. Pacific Ocean and Arctic Ocean"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-2, b-3, c-1, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-2, c-1, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-3, c-4, d-1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Strait of Hormuz (a) connects the Persian Gulf to the Gulf of Oman (matches 2). The Strait of Malacca (b) connects the Andaman Sea to the South China Sea (matches 3). The Strait of Gibraltar (c) connects the Atlantic Ocean to the Mediterranean Sea (matches 1). The Bering Strait (d) connects the Pacific Ocean to the Arctic Ocean (matches 4) -- so a-2, b-3, c-1, d-4 is correct.",
+      "concept_group_id": "geo-world-straits-match-hormuz-malacca-gibraltar-bering",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-world-036",
+      "subject": "Geography",
+      "topic": "World Geography",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the explorer in List-I with their nationality in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Christopher Columbus",
+          "b. Vasco da Gama",
+          "c. Ferdinand Magellan",
+          "d. Roald Amundsen"
+        ],
+        "list_2": [
+          "1. Portuguese",
+          "2. Norwegian",
+          "3. Italian (sailing for Spain)",
+          "4. Portuguese (sailing for Spain)"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-3, b-1, c-4, d-2",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-3, c-4, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Christopher Columbus (a) was Italian-born (Genoa) but sailed under the Spanish crown to reach the Americas in 1492 (matches 3). Vasco da Gama (b) was Portuguese, and found the first sea route from Europe to India in 1498 (matches 1). Ferdinand Magellan (c) was Portuguese but sailed for Spain, leading the expedition that first circumnavigated the globe (matches 4). Roald Amundsen (d) was Norwegian, the first person to reach the South Pole in 1911 (matches 2) -- so a-3, b-1, c-4, d-2 is correct.",
+      "concept_group_id": "geo-world-explorers-nationality-match",
+      "source_citation": "Certificate Physical and Human Geography (Goh Cheng Leong)",
+      "status": "draft"
+    }
+  ]
+}

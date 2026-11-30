@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Environment CA",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Second Environment CA batch (9 done in batch 1; target 34). Web-sourced directly (Environmental Affairs magazine section deliberately excluded from CA sourcing per Step 1, since recent-science/environment PYQ facts get tagged under the static Environment & Ecology subject, not Current Affairs). Covers COP31 host arrangements, India's 2026 Tiger Census, Project Cheetah's 2025-26 milestones, and Glaw Lake's Ramsar designation. Checked against the 150-row static Environment & Ecology bank -- all items are dated events, not durable facts.",
+    "sourcing": "Web-sourced directly, each fact independently cross-verified across 2+ sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "excluded_unverifiable": [
+      "Madhav National Park's declaration as India's 58th Tiger Reserve -- confirmed dated 9-10 March 2025, before the window. Excluded despite being a genuine, well-documented fact."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-env2-001",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In November 2025, an agreement was reached on COP31 (the 2026 UN Climate Change Conference), ending months of stalemate. Under this arrangement, Turkiye will host the conference at Antalya, while which country leads the actual negotiations, representing Pacific nations' interests?",
+      "options": [
+        {
+          "body": "Australia",
+          "isCorrect": true
+        },
+        {
+          "body": "New Zealand",
+          "isCorrect": false
+        },
+        {
+          "body": "Fiji (Pacific representative)",
+          "isCorrect": false
+        },
+        {
+          "body": "the United Kingdom",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Australia will serve as 'President of Negotiations,' advancing Pacific nations' interests, while Turkiye handles the conference's logistics and hosting as the formal COP31 President -- a split-role arrangement reached in November 2025 after a prolonged bidding stalemate.",
+      "concept_group_id": "ca-env2-cop31-australia-negotiations",
+      "source_citation": "Cross-verified: Climate Change News / Al Jazeera, 20 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-002",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "COP31, hosted at the Antalya Expo Center, Turkiye, is scheduled to be held in:",
+      "options": [
+        {
+          "body": "March 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "November 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "June 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "January 2027",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "COP31 is scheduled for 9-20 November 2026 at the Antalya Expo Center -- the hosting/negotiation-leadership arrangement was itself announced back in November 2025, well ahead of the conference.",
+      "concept_group_id": "ca-env2-cop31-november-2026-dates",
+      "source_citation": "Cross-verified: cop31.tr official site, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-003",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's ongoing 2026 All India Tiger Estimation -- described as the world's largest wildlife survey -- covers over 400,000 sq km of forest across 20+ states, involving more than 60,000 forest staff. The exercise began in late 2025, with the final report expected in:",
+      "options": [
+        {
+          "body": "December 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "March 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "July 2027",
+          "isCorrect": true
+        },
+        {
+          "body": "July 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The final report of the 2026 All India Tiger Estimation is expected only in July 2027 -- the survey itself runs through 2026, but data compilation and analysis extend well beyond, reflecting the exercise's scale across all 58 tiger reserves.",
+      "concept_group_id": "ca-env2-tiger-census-2026-report-2027",
+      "source_citation": "Cross-verified: The Print / Current Affairs Adda247, Oct 2025-2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-004",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Union Environment Minister Bhupender Yadav, discussing India's tiger conservation goals on 8 October 2025, referenced a long-term vision framework called:",
+      "options": [
+        {
+          "body": "Project Tiger 2.0",
+          "isCorrect": false
+        },
+        {
+          "body": "Vyaghra Vision 2050",
+          "isCorrect": false
+        },
+        {
+          "body": "National Tiger Mission",
+          "isCorrect": false
+        },
+        {
+          "body": "Tiger2047",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Minister Yadav referenced 'Tiger2047' -- aiming to protect every tiger habitat by India's centenary of independence, aligning conservation goals with the broader 'Viksit Bharat @2047' vision.",
+      "concept_group_id": "ca-env2-tiger2047-framework",
+      "source_citation": "Cross-verified: newsonair.gov.in, 8 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-005",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 21 November 2025, a first-generation India-born cheetah named Mukhi gave birth to 5 cubs at Kuno National Park -- a milestone described as:",
+      "options": [
+        {
+          "body": "the arrival of a second generation of cheetahs born in the Indian wild",
+          "isCorrect": true
+        },
+        {
+          "body": "the first cheetah birth in India since Project Cheetah began",
+          "isCorrect": false
+        },
+        {
+          "body": "the first cheetah birth outside a South African-origin mother",
+          "isCorrect": false
+        },
+        {
+          "body": "the first cheetah triplet birth recorded in India",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Since Mukhi was herself born in India (to a relocated founder cheetah), her cubs represent India's SECOND generation of wild-born cheetahs -- not the first birth overall (earlier litters had already occurred) and not specifically the first non-South-African-mother birth.",
+      "concept_group_id": "ca-env2-mukhi-second-generation-cheetahs",
+      "source_citation": "Cross-verified: newsonair.gov.in, 21 Nov-12 Dec 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-006",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "On 18 February 2026, the South African-origin cheetah Gamini gave birth to 3 cubs at Kuno National Park, taking India's total cheetah population (as reported at the time) to:",
+      "options": [
+        {
+          "body": "32",
+          "isCorrect": false
+        },
+        {
+          "body": "38",
+          "isCorrect": true
+        },
+        {
+          "body": "48",
+          "isCorrect": false
+        },
+        {
+          "body": "28",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Gamini's litter took the total to 38 cheetahs as of February 2026 -- the population continued rising through the year with further Botswana arrivals (reaching 48 by later reports, a genuine but chronologically LATER figure used as a near-miss distractor here).",
+      "concept_group_id": "ca-env2-gamini-cubs-38-total",
+      "source_citation": "Cross-verified: newsonair.gov.in, 18 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-007",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 28 February 2026, Kuno National Park received a fresh batch of cheetahs from Botswana, comprising:",
+      "options": [
+        {
+          "body": "3 females and 6 males",
+          "isCorrect": false
+        },
+        {
+          "body": "5 females and 5 males",
+          "isCorrect": false
+        },
+        {
+          "body": "6 females and 3 males",
+          "isCorrect": true
+        },
+        {
+          "body": "9 females only",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The February 2026 Botswana consignment comprised 6 female and 3 male cheetahs -- part of Project Cheetah's ongoing effort to widen the founder population's genetic diversity.",
+      "concept_group_id": "ca-env2-botswana-cheetahs-6female-3male",
+      "source_citation": "Cross-verified: newsonair.gov.in, 28 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-008",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Project Cheetah's long-term goal, per its own stated targets, is to establish a self-sustaining metapopulation of 60-70 cheetahs across the Kuno-Gandhi Sagar landscape by which year?",
+      "options": [
+        {
+          "body": "2028",
+          "isCorrect": false
+        },
+        {
+          "body": "2040",
+          "isCorrect": false
+        },
+        {
+          "body": "2035",
+          "isCorrect": false
+        },
+        {
+          "body": "2032",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The project's stated long-term target is a self-sustaining metapopulation of 60-70 cheetahs across the linked Kuno-Gandhi Sagar landscape by 2032.",
+      "concept_group_id": "ca-env2-cheetah-metapopulation-2032-target",
+      "source_citation": "Cross-verified: Mongabay India, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-009",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about Project Cheetah's 2025-26 progress:",
+      "question_data": {
+        "statements": [
+          "Statement 1: All cheetah cub litters born during this period survived without any losses.",
+          "Statement 2: India's expanding cheetah population, as of the most recent 2026 reports, includes both South African/Namibian founder-stock descendants and India-born second-generation cheetahs."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Statement 1 is incorrect: the project faced real setbacks, including four one-month-old cubs of female cheetah KGP-12 being predated upon -- not every litter survived. Statement 2 is correct: by 2026, the population genuinely includes both founder-stock (South African/Namibian) cheetahs and cheetahs born in India across multiple generations.",
+      "concept_group_id": "ca-env2-cheetah-setbacks-statements",
+      "source_citation": "Cross-verified: Mongabay India, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-010",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 3 August 2026, Glaw Lake was designated India's 101st Ramsar site -- also the first Ramsar site in which state?",
+      "options": [
+        {
+          "body": "Nagaland",
+          "isCorrect": false
+        },
+        {
+          "body": "Arunachal Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Sikkim",
+          "isCorrect": false
+        },
+        {
+          "body": "Manipur",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Glaw Lake became Arunachal Pradesh's first-ever Ramsar site, and India's 101st overall, announced by Union Minister Bhupender Yadav.",
+      "concept_group_id": "ca-env2-glaw-lake-arunachal-first",
+      "source_citation": "Cross-verified: PIB via Superkalam / Arunachal Times, 3-4 Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-011",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Glaw Lake, India's 101st Ramsar site, lies within which protected area?",
+      "options": [
+        {
+          "body": "Namdapha Tiger Reserve",
+          "isCorrect": false
+        },
+        {
+          "body": "Pakke Tiger Reserve",
+          "isCorrect": false
+        },
+        {
+          "body": "Kamlang Tiger Reserve and Wildlife Sanctuary",
+          "isCorrect": true
+        },
+        {
+          "body": "Mouling National Park",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Glaw Lake lies within the Kamlang Tiger Reserve and Wildlife Sanctuary, a freshwater lake in the Eastern Himalayas supporting over 150 tree species and 49 orchid species.",
+      "concept_group_id": "ca-env2-glaw-lake-kamlang-reserve",
+      "source_citation": "Cross-verified: Deccan Herald / Organiser, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-012",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Kamlang landscape around Glaw Lake supports four species of big cats -- tiger, leopard, snow leopard, and:",
+      "options": [
+        {
+          "body": "Asiatic lion",
+          "isCorrect": false
+        },
+        {
+          "body": "caracal",
+          "isCorrect": false
+        },
+        {
+          "body": "fishing cat",
+          "isCorrect": false
+        },
+        {
+          "body": "clouded leopard",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The four big cats supported by the Kamlang landscape are tiger, leopard, clouded leopard and snow leopard -- an unusually broad range for a single protected landscape, spanning both lowland and high-altitude habitats.",
+      "concept_group_id": "ca-env2-kamlang-four-big-cats",
+      "source_citation": "Cross-verified: Deccan Herald, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-013",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's total Ramsar site count has grown from 26 in 2014 to 101 as of August 2026. This represents roughly what multiple of the 2014 figure?",
+      "options": [
+        {
+          "body": "nearly 4x",
+          "isCorrect": true
+        },
+        {
+          "body": "nearly 2x",
+          "isCorrect": false
+        },
+        {
+          "body": "nearly 6x",
+          "isCorrect": false
+        },
+        {
+          "body": "nearly 10x",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "101 is roughly 3.9 times 26 -- 'nearly 4x' growth over the 2014-2026 period, reflecting a sustained wetland-conservation push.",
+      "concept_group_id": "ca-env2-ramsar-growth-4x-since-2014",
+      "source_citation": "Cross-verified: Deccan Herald, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-014",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Glaw Lake is regarded as a sacred cultural asset by which local community?",
+      "options": [
+        {
+          "body": "the Apatani community",
+          "isCorrect": false
+        },
+        {
+          "body": "the Mishmi community",
+          "isCorrect": true
+        },
+        {
+          "body": "the Nyishi community",
+          "isCorrect": false
+        },
+        {
+          "body": "the Adi community",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Mishmi community regards Glaw Lake as sacred, alongside its recognised ecological and hydrological significance.",
+      "concept_group_id": "ca-env2-glaw-lake-mishmi-community",
+      "source_citation": "Cross-verified: Deccan Herald, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-015",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Glaw Lake provides critical wintering habitat for a water-dependent bird species classified as 'critically endangered' -- the:",
+      "options": [
+        {
+          "body": "great Indian bustard",
+          "isCorrect": false
+        },
+        {
+          "body": "Siberian crane",
+          "isCorrect": false
+        },
+        {
+          "body": "white-bellied heron",
+          "isCorrect": true
+        },
+        {
+          "body": "Bengal florican",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The white-bellied heron -- among the world's rarest herons -- winters at Glaw Lake. (The Great Indian Bustard and Bengal Florican are also genuine critically-endangered Indian birds, but associated with different habitats, used as near-miss distractors.)",
+      "concept_group_id": "ca-env2-glaw-lake-white-bellied-heron",
+      "source_citation": "Cross-verified: India Wildlife News, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-env2-016",
+      "subject": "Current Affairs",
+      "topic": "Environment CA",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's 2026 Tiger Census initial estimates suggest the tiger population is likely to jump by approximately:",
+      "options": [
+        {
+          "body": "25-30%",
+          "isCorrect": false
+        },
+        {
+          "body": "2-5%",
+          "isCorrect": false
+        },
+        {
+          "body": "40-50%",
+          "isCorrect": false
+        },
+        {
+          "body": "10-15%",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Initial estimates from the ongoing survey suggest a 10-15% jump in tiger population, even as the report notes India is 'running out of space' for further expansion within existing protected areas.",
+      "concept_group_id": "ca-env2-tiger-census-10-15pct-jump",
+      "source_citation": "Cross-verified: The Print, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

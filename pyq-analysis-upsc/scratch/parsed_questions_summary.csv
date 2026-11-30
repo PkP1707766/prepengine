@@ -1,0 +1,901 @@
+year,question_number,title,subject,subtopic,difficulty,answer,verdict,dropped
+2015,1,PMJDY,Schemes,Finance,EASY,C,,False
+2015,2,14th Finance Commission,Economy,Federalism,EASY,C,,False
+2015,3,Fortaleza Declaration,IR,BRICS,EASY,B,,False
+2015,4,Tax/GDP Ratio,Economy,Fiscal,MED,A,,False
+2015,5,No Cyclone Zones,Geo,Climate,MED,D,,False
+2015,6,Easternmost + Westernmost State,Geo,India,EASY,D,,False
+2015,7,DPSP,Polity,Constitution,EASY,C,,False
+2015,8,Index of 8 Core Industries,Economy,Industry,MED,B,,False
+2015,9,Floating NP,Env,NP,EASY,B,,False
+2015,10,NIF,Schemes,Innovation,MED,A,,False
+2015,11,N-Fertilizer Impact,Agri,Fertilizers,MED,C,,False
+2015,12,IUCN + CITES,Env,Conservation,MED,B,,False
+2015,13,FRP Sugarcane,Agri,Pricing,MED,A,,False
+2015,14,Equatorial Counter-Current,Geo,Ocean,MED,D,,False
+2015,15,Pilgrimage-Hills,Geo,Hills,HARD,A,,False
+2015,16,Rowlatt Satyagraha,Modern,Freedom,MED,B,,False
+2015,17,Ebola,CA,Health,EASY,B,,False
+2015,18,Fly Ash,Env,Pollution,EASY,A,,False
+2015,19,Dugong,Env,Marine,MED,C,,False
+2015,20,Economic Critics of Colonialism,Modern,Critics,MED,D,,False
+2015,21,Global Economic Prospects,IR,Reports,EASY,D,,False
+2015,22,SLR Cut,Economy,RBI,MED,C,,False
+2015,23,Nanotech Health,Tech,Nano,EASY,C,,False
+2015,24,Agri Market Regulation,Agri,Markets,MED,B,,False
+2015,25,National Aquatic Animal,Env,National Symbols,EASY,C,,False
+2015,26,Congress Socialist Party,Modern,Freedom,HARD,D,,False
+2015,27,RS Money Bill,Polity,Parliament,EASY,B,,False
+2015,28,GoI Act 1919,Modern,Acts,EASY,B,,False
+2015,29,CPI-IW,Economy,Inflation,MED,C,,False
+2015,30,IceCube,Tech,Physics,MED,C,,False
+2015,31,WTO Terms,IR,WTO,EASY,C,,False
+2015,32,NFC Technology,Tech,Communications,MED,C,,False
+2015,33,Golan Heights,IR,Geopolitics,EASY,B,,False
+2015,34,Rupee Convertibility,Economy,FX,EASY,C,,False
+2015,35,Janapadas,Ancient,Geo-History,HARD,B,,False
+2015,36,Godavari Tributaries,Geo,Rivers,MED,D,,False
+2015,37,Joint Sitting,Polity,Parliament,EASY,A,,False
+2015,38,Forest Combo,Env,Forests,MED,D,,False
+2015,39,Buddha Kingdoms,Ancient,Buddhism,MED,D,,False
+2015,40,Ozone Protocol,Env,Conventions,EASY,B,,False
+2015,41,Babur Contributions,Medieval,Mughal,MED,D,,False
+2015,42,NITI Aayog,Polity,Institutions,EASY,D,,False
+2015,43,Rio+20,Env,SD,EASY,A,,False
+2015,44,Executive Power,Polity,Executive,MED,D,,False
+2015,45,Goldilocks Zone,Tech,Space,EASY,C,,False
+2015,46,Tanjore Salt March,Modern,Freedom,MED,B,,False
+2015,47,Vijayanagara Founder,Medieval,South India,MED,C,,False
+2015,48,INC Presidents,Modern,INC,MED,B,,False
+2015,49,Green Climate Fund,IR,Climate Finance,MED,A,,False
+2015,50,Indira Gandhi Prize 2014,CA,Awards,EASY,C,,False
+2015,51,Cabinet Mission,Modern,Missions,MED,A,,False
+2015,52,Khangchendzonga NP,Env,NP,MED,A,,False
+2015,53,Amnesty International,IR,Human Rights,EASY,B,,False
+2015,54,Earliest Art Made,Ancient,Art,HARD,D,,False
+2015,55,Feudal System,Medieval,Theory,MED,B,,False
+2015,56,BioCarbon Fund,Env,Climate,MED,D,,False
+2015,57,India Memberships,IR,Groupings,MED,B,,False
+2015,58,Steel Imports,Economy,Industry,EASY,C,,False
+2015,59,5+6 Schedule,Polity,Tribal,EASY,A,,False
+2015,60,Union Govt Statements,Polity,Budget,MED,C,,False
+2015,61,Constitution Custodian,Polity,Judiciary,MED,D,,False
+2015,62,AIBP + CADP,Agri,Irrigation,MED,B,,False
+2015,63,GEAC,Env,GM Crops,MED,C,,False
+2015,64,Mekong-Ganga Cooperation,IR,SE Asia,MED,C,,False
+2015,65,Basel III,Economy,Banking,EASY,B,,False
+2015,66,Westerlies,Geo,Wind,MED,B,,False
+2015,67,IORA,IR,Indian Ocean,MED,D,,False
+2015,68,INC Split Movement,Modern,INC,EASY,A,,False
+2015,69,Living Root Bridges,Geo,Culture,EASY,A,,False
+2015,70,Tides Causes,Geo,Ocean,EASY,D,,False
+2015,71,IRS Satellites,Tech,Space,MED,A,,False
+2015,72,Tropical Wet Evergreen,Env,Forests,MED,C,,False
+2015,73,IndARC,Tech,Polar,MED,D,,False
+2015,74,FCPF,Env,Climate,MED,C,,False
+2015,75,Classical Language,Culture,Language,EASY,A,,False
+2015,76,BirdLife International,Env,Birds,MED,C,,False
+2015,77,SW Asia Mediterranean,Geo,SW Asia,EASY,B,,False
+2015,78,Teak Forest,Env,Forests,EASY,A,,False
+2015,79,Beijing Declaration,IR,Women,EASY,C,,False
+2015,80,Equatorial Climate,Geo,Climate,EASY,B,,False
+2015,81,GDP Growth,Economy,GDP,MED,B,,False
+2015,82,Legislative Council,Polity,State Leg,MED,D,,False
+2015,83,Unity+Integrity,Polity,FD,EASY,D,,False
+2015,84,Ecosystem,Env,Ecology,EASY,C,,False
+2015,85,Panchayati Raj,Polity,PRI,MED,A,,False
+2015,86,Monetary Policy Tools,Economy,RBI,EASY,C,,False
+2015,87,Inflation Control,Economy,Inflation,EASY,C,,False
+2015,88,NPT Nuclear Weapon States,IR,Nuclear,MED,A,,False
+2015,89,Welfare State,Polity,DPSP,EASY,B,,False
+2015,90,Capital-Augmenting Tech,Economy,Theory,HARD,B,,False
+2015,91,Parliamentary System Reason,Polity,Theory,EASY,D,,False
+2015,92,H1N1,Bio,Disease,EASY,D,,False
+2015,93,Bio-toilets,Tech,Sanitation,MED,D,,False
+2015,94,International Liquidity,Economy,FX,EASY,C,,False
+2015,95,Fuel Cells,Tech,Energy,MED,A,,False
+2015,96,Kalamkari,Culture,Art,EASY,A,,False
+2015,97,Seed Village,Agri,Seeds,MED,B,,False
+2015,98,Reduce Deficit,Economy,Fiscal,EASY,A,,False
+2015,99,GI Status,Economy,GI,MED,C,,False
+2015,100,IREDA,Economy,Renewables,MED,C,,False
+2016,1,Bill Lapse Rules,Polity,Parliament,MED,B,,False
+2016,2,Global Hunger Index,CA,Hunger,MED,D,,False
+2016,3,Fiscal Deficit Reduction,Economy,Fiscal,EASY,C,,False
+2016,4,Payment Banks,Economy,Banking,MED,B,,False
+2016,5,LiFi,Tech,Communications,EASY,C,,False
+2016,6,INDCs,Env,Climate,EASY,B,,False
+2016,7,UDAY,Schemes,Power,EASY,D,,False
+2016,8,IFC Masala Bonds,Economy,Bonds,MED,A,,False
+2016,9,Krishnadeva Taxation,Medieval,Vijayanagara,MED,C,,False
+2016,10,Sunga Founder Son Love Story,Ancient,Literature,MED,B,,False
+2016,11,"Amber, Blue, Green Box",IR,WTO,EASY,A,,False
+2016,12,Capital Budget,Economy,Budget,EASY,D,,False
+2016,13,UNCCD,Env,Climate,MED,C,,False
+2016,14,IMF SDR Basket,IR,IMF,EASY,D,,False
+2016,15,IMFC,IR,IMF,MED,C,,False
+2016,16,Rashtriya Garima Abhiyan,Schemes,Social,EASY,C,,False
+2016,17,Siddhas + Lingayats,Medieval,Bhakti,MED,C,,False
+2016,18,Import Cover,Economy,FX,EASY,D,,False
+2016,19,Ethnic Groups,IR,Ethnic,MED,C,,False
+2016,20,OPCW,IR,Weapons,MED,B,,False
+2016,21,PMFBY,Schemes,Insurance,MED,B,,False
+2016,22,Great Indian Hornbill,Env,Wildlife,EASY,D,,False
+2016,23,NGRBA,Env,Rivers,MED,A,,False
+2016,24,Neem-coated Urea,Agri,Fertilizers,MED,B,,False
+2016,25,Chief Secretary,Polity,Admin,MED,A,,False
+2016,26,Stand Up India,Schemes,Finance,EASY,C,,False
+2016,27,GIAHS FAO,IR,Agri Heritage,HARD,B,,False
+2016,28,Brahmaputra Tributaries,Geo,Rivers,EASY,D,,False
+2016,29,Core Banking Solutions,Economy,Banking,EASY,A,,False
+2016,30,Kyoto Protocol Terms,Env,Climate,MED,C,,False
+2016,31,Transcriptome,Bio,Genetics,MED,B,,False
+2016,32,Mission Indradhanush,Schemes,Health,EASY,A,,False
+2016,33,Green India Mission,Env,Climate,MED,C,,False
+2016,34,FSSAI Labelling,Schemes,Food Safety,MED,C,,False
+2016,35,Project Loon,Tech,Internet,EASY,B,,False
+2016,36,Net Metering,Energy,Solar,EASY,A,,False
+2016,37,Ease of Doing Business,Economy,Index,EASY,C,,False
+2016,38,Banjaras,Medieval,Society,EASY,D,,False
+2016,39,Ashoka Edicts Decipher,Ancient,Epigraphy,EASY,B,,False
+2016,40,Gram Nyayalaya Act,Polity,Judiciary,MED,B,,False
+2016,41,Trans-Pacific Partnership,IR,Trade,MED,D,,False
+2016,42,India-Africa Summit,IR,Africa,EASY,A,,False
+2016,43,MCLR,Economy,Banking,EASY,C,,False
+2016,44,Kharai Camel,Env,Wildlife,EASY,A,,False
+2016,45,New Banana Species,Bio,Discovery,EASY,A,,False
+2016,46,INS Astradharini,Defence,Navy,MED,C,,False
+2016,47,Greased Lightning-10,Tech,Aviation,EASY,A,,False
+2016,48,INSIMP Millets,Schemes,Agri,MED,C,,False
+2016,49,Swadeshi + Boycott First Time,Modern,Freedom,EASY,A,,False
+2016,50,Bodhisattva,Ancient,Buddhism,MED,B,,False
+2016,51,Doctors Without Borders,IR,Humanitarian,EASY,B,,False
+2016,52,TEEB,Env,Biodiversity,MED,C,,False
+2016,53,Red Sanders,Env,Trees,MED,A,,False
+2016,54,UN-REDD+,Env,Climate,MED,D,,False
+2016,55,GHG Protocol,Env,Climate,MED,A,,False
+2016,56,FSDC,Economy,Regulation,MED,C,,False
+2016,57,Agenda 21,Env,SD,EASY,A,,False
+2016,58,Satya Shodhak Samaj,Modern,Reform,EASY,C,,False
+2016,59,Viruses Infection,Bio,Viruses,EASY,D,,False
+2016,60,BEPS,Economy,Tax,MED,B,,False
+2016,61,1st NIMZ,Economy,Mfg,MED,A,,False
+2016,62,District Mineral Foundation,Economy,Mining,MED,B,,False
+2016,63,SWAYAM,Schemes,Education,EASY,D,,False
+2016,64,Montague-Chelmsford,Modern,Acts,EASY,D,,False
+2016,65,Ajanta + Mahabalipuram,Ancient,Heritage,MED,B,,False
+2016,66,Bitcoins,Tech,Crypto,MED,B,,False
+2016,67,New Development Bank,IR,Finance,EASY,B,,False
+2016,68,Gadgil-Kasturirangan,Env,Western Ghats,EASY,D,,False
+2016,69,Keshab Chandra Sen,Modern,Reform,HARD,B,,False
+2016,70,GCC NOT Member,IR,Groupings,EASY,A,,False
+2016,71,SGB + GMS,Economy,Gold,MED,C,,False
+2016,72,Belt and Road Initiative,IR,China,EASY,D,,False
+2016,73,MUDRA Yojana,Schemes,Finance,EASY,A,,False
+2016,74,Shale Gas Regions,Geo,Energy,EASY,D,,False
+2016,75,Global Financial Stability Report,IR,IMF,EASY,B,,False
+2016,76,Atal Pension Yojana,Schemes,Pension,MED,D,,False
+2016,77,RCEP,IR,Trade,EASY,B,,False
+2016,78,BEE Star Label,Energy,Efficiency,EASY,D,,False
+2016,79,ITER,Tech,Nuclear,MED,D,,False
+2016,80,Eripatti/Taniyurs/Ghatikas,Medieval,South India,HARD,D,,False
+2016,81,International Solar Alliance,IR,Climate,MED,A,,False
+2016,82,European Stability Mechanism,IR,EU,EASY,B,,False
+2016,83,Drip Irrigation,Agri,Irrigation,MED,C,,False
+2016,84,DigiLocker,Tech,Digital India,EASY,C,,False
+2016,85,River Linking,Geo,Rivers,EASY,B,,False
+2016,86,AQI Gases,Env,Pollution,MED,B,,False
+2016,87,ASTROSAT,Tech,Space,HARD,D,,False
+2016,88,Araghatta,Medieval,Tech,EASY,C,,False
+2016,89,Maagadha,Ancient,Society,MED,D,,False
+2016,90,State Butterfly,Env,Wildlife,EASY,D,,False
+2016,91,Mangalyaan,Tech,Space,MED,C,,False
+2016,92,Surat Split 1907,Modern,Freedom,EASY,B,,False
+2016,93,Cripps Mission,Modern,Missions,EASY,D,,False
+2016,94,Famous Places Match,Geo,Places,HARD,C,,False
+2016,95,Art 249,Polity,Parliament,MED,D,,False
+2016,96,Inland Port,Geo,Infra,HARD,B,,False
+2016,97,Paris Agreement 2015,Env,Climate,MED,B,,False
+2016,98,SDGs,IR,SDGs,MED,B,,False
+2016,99,The Man Who Knew Infinity,CA,Personalities,EASY,A,,False
+2016,100,Panchayat Member Age,Polity,PRI,MED,B,,False
+2017,1,Private Member's Bill,Polity,Parliament,EASY,A,,False
+2017,2,Vedic vs Indus,Ancient,Indus/Vedic,MED,A,,False
+2017,3,RPL,Schemes,Skills,EASY,D,,False
+2017,4,Sathyamangalam TR,Env,Tiger,EASY,A,,False
+2017,5,Equality,Polity,Theory,EASY,B,,False
+2017,6,TRAFFIC,Env,Wildlife,MED,B,,False
+2017,7,42nd CA DPSP,Polity,DPSP,MED,B,,False
+2017,8,Rights Definition,Polity,Theory,EASY,C,,False
+2017,9,GGGI,IR,Index,EASY,A,,False
+2017,10,Smart India Hackathon,Schemes,Innovation,MED,B,,False
+2017,11,MPC,Economy,RBI,MED,A,,False
+2017,12,Manipuri Sankirtana,Culture,Music,MED,B,,False
+2017,13,Ryotwari,Modern,Settlement,MED,C,,False
+2017,14,Bioremediation,Env,Tech,MED,C,,False
+2017,15,Trade Disputes Act 1929,Modern,Labour,MED,D,,False
+2017,16,Local Self-Govt,Polity,Theory,EASY,B,,False
+2017,17,DPSP Limits,Polity,DPSP,MED,C,,False
+2017,18,Digital Single Market,IR,EU,EASY,C,,False
+2017,19,Chandipur,Geo,Coast,EASY,C,,False
+2017,20,PBPT Act 1988,Economy,Law,MED,B,,False
+2017,21,Butterflies Decline,Env,Insects,MED,D,,False
+2017,22,Algae Biofuels,Env,Energy,MED,B,,False
+2017,23,National Nutrition Mission,Schemes,Nutrition,MED,A,,False
+2017,24,Factories Act 1881,Modern,Labour,MED,B,,False
+2017,25,CO2 Sequestration Sites,Env,CCS,MED,D,,False
+2017,26,Butler Committee 1927,Modern,Princely,MED,D,,False
+2017,27,Domestic Content Requirement,Economy,Solar,MED,A,,False
+2017,28,Nuclear Security Summits,IR,Nuclear,MED,D,,False
+2017,29,NPS Members,Schemes,Pension,MED,D,,False
+2017,30,Teesta River,Geo,Rivers,MED,B,,False
+2017,31,Zika Virus,Bio,Disease,EASY,C,,False
+2017,32,BIS vs AGMARK,Schemes,Quality,MED,A,,False
+2017,33,e-NAM,Agri,Market,EASY,C,,False
+2017,34,National IPR Policy,Schemes,IPR,EASY,C,,False
+2017,35,WPA Sch I Species,Env,Wildlife,MED,D,,False
+2017,36,Fundamental Duties,Polity,FD,MED,D,,False
+2017,37,INC Founders,Modern,Freedom,HARD,B,,False
+2017,38,Preamble NOT Objective,Polity,Preamble,EASY,B,,False
+2017,39,QCI,Schemes,Quality,MED,A,,False
+2017,40,Small Finance Banks,Economy,Banking,EASY,D,,False
+2017,41,APMCHUD,IR,Urban,MED,A,,False
+2017,42,Democracy Virtue,Polity,Theory,EASY,A,,False
+2017,43,UPI Consequence,Tech,Payments,EASY,A,,False
+2017,44,Universe Physics,Tech,Physics,EASY,A,,False
+2017,45,Genome Sequencing Agri,Bio,Genetics,MED,D,,False
+2017,46,Parliamentary Form Advantage,Polity,Theory,EASY,C,,False
+2017,47,Rights+Duties,Polity,Theory,EASY,A,,False
+2017,48,Mind of Constitution Makers,Polity,Preamble,EASY,A,,False
+2017,49,Mumbai-Kottayam States,Geo,India,EASY,C,,False
+2017,50,Parl Control CoM,Polity,Parliament,EASY,D,,False
+2017,51,Kakatiya Seaport,Medieval,Kakatiya,MED,B,,False
+2017,52,GCCA,IR,Climate,MED,A,,False
+2017,53,Buddhism Sects,Ancient,Buddhism,HARD,B,,False
+2017,54,Mediterranean Sea,Geo,SW Asia,EASY,C,,False
+2017,55,NIIF,Economy,Infra,MED,D,,False
+2017,56,Global Infrastructure Facility,IR,WB,MED,B,,False
+2017,57,LS Nomination,Polity,Elections,MED,C,,False
+2017,58,Himalayas/W Ghats/Pulicat,Geo,India,MED,B,,False
+2017,59,BOD,Env,Pollution,EASY,C,,False
+2017,60,UN-Habitat,IR,UN,MED,D,,False
+2017,61,NSQF,Schemes,Skills,MED,B,,False
+2017,62,Dyarchy,Modern,Acts,EASY,D,,False
+2017,63,National Career Service,Schemes,Employment,MED,D,,False
+2017,64,S4A,Economy,NPA,MED,B,,False
+2017,65,CCAC,Env,Climate,MED,B,,False
+2017,66,Indian Ocean Dipole,Geo,Climate,MED,B,,False
+2017,67,Gharials Habitat,Env,Wildlife,EASY,B,,False
+2017,68,IONS,IR,Indian Ocean,MED,B,,False
+2017,69,Padmapani,Culture,Art,EASY,A,,False
+2017,70,Festivals-Communities,Culture,Festivals,HARD,A,,False
+2017,71,Water Conservation Agri,Agri,Water,MED,C,,False
+2017,72,Soil Health Card,Schemes,Soil,MED,B,,False
+2017,73,Materials-Chemicals,Tech,Chemicals,EASY,D,,False
+2017,74,OLED vs LCD,Tech,Display,MED,C,,False
+2017,75,Sun Temples,Culture,Temples,MED,A,,False
+2017,76,LS Election Speaker,Polity,Parliament,MED,D,,False
+2017,77,Post-1991 Liberalisation,Economy,Reforms,MED,B,,False
+2017,78,SCNT,Bio,Cloning,MED,C,,False
+2017,79,NPCI,Economy,Payments,EASY,C,,False
+2017,80,M-STrIPES,Env,Tigers,MED,B,,False
+2017,81,GST Advantages,Economy,Tax,MED,A,,False
+2017,82,BTIA,IR,Trade,EASY,A,,False
+2017,83,TFA,IR,WTO,MED,A,,False
+2017,84,Chabahar,IR,Iran,EASY,C,,False
+2017,85,Cyber Security Reporting,Tech,Cyber,MED,D,,False
+2017,86,Right to Vote,Polity,Elections,EASY,C,,False
+2017,87,eLISA,Tech,Space,EASY,B,,False
+2017,88,Vidyanjali,Schemes,Education,MED,D,,False
+2017,89,Unnat Bharat Abhiyan,Schemes,Rural,MED,B,,False
+2017,90,ECI,Polity,Elections,MED,C,,False
+2017,91,WPA Sch I Tortoise,Env,WPA,EASY,A,,False
+2017,92,Judicial Review,Polity,Judiciary,EASY,A,,False
+2017,93,Freedom Struggle Chronology,Modern,Chronology,EASY,C,,False
+2017,94,Tax/Deficit Trends,Economy,Fiscal,MED,D,,False
+2017,95,Lion Translocation,Env,Wildlife,EASY,B,,False
+2017,96,President's Rule Consequences,Polity,Emergency,MED,B,,False
+2017,97,Right Against Exploitation,Polity,FR,EASY,C,,False
+2017,98,Great Nicobar Nearest,Geo,Islands,EASY,A,,False
+2017,99,Cabinet Form Principle,Polity,Theory,EASY,C,,False
+2017,100,Indian Federation NOT feature,Polity,Federalism,MED,D,,False
+2020,1,Aadhaar,Polity,Aadhaar,HARD,C,,False
+2020,2,RS Equal Powers,Polity,Parliament,MED,A,,False
+2020,3,MPLADS,Polity,Schemes,HARD,C,,False
+2020,4,Untouchability Right,Polity,FR,EASY,D,,False
+2020,5,Judiciary-Executive Separation,Polity,DPSP,EASY,B,,False
+2020,6,Macro Economic Framework,Polity,Budget,MED,D,,False
+2020,7,Constitutional Government,Polity,Theory,EASY,D,,False
+2020,8,UDHR Influence,Polity,Constitution,MED,A,,False
+2020,9,Legal Services Authorities,Polity,Legal Aid,MED,C,,False
+2020,10,International Agreements,IR,Conventions,HARD,C,,False
+2020,11,Parliamentary System,Polity,Theory,EASY,B,,False
+2020,12,Welfare State Ideal,Polity,DPSP,EASY,A,,False
+2020,13,Basic Structure,Polity,Constitution,MED,B,,False
+2020,14,Gandhi-Marx Agreement,Polity,Theory,MED,A,,False
+2020,15,Bureaucracy in India,Polity,Admin,EASY,D,,False
+2020,16,Preamble Legal Effect,Polity,Constitution,MED,D,,False
+2020,17,Gold Tranche,Economy,IMF,MED,D,,False
+2020,18,DPSP Part IV,Polity,DPSP,EASY,D,,False
+2020,19,Minister Without Membership,Polity,Executive,MED,A,,False
+2020,20,Parliament Sessions,Polity,Parliament,HARD,D,,False
+2020,21,Aurang/Banian/Mirasidar,Modern,Terms,HARD,B,,False
+2020,22,Sthaviravadins-Mahasanghika,Ancient,Buddhism,HARD,B,,False
+2020,23,Industrial Revolution Impact,Modern,Colonial,EASY,A,,False
+2020,24,Chronology,Medieval,Dynasties,HARD,C,,False
+2020,25,Hundi,Medieval,Trade,EASY,C,,False
+2020,26,Deshar Katha,Modern,Freedom,HARD,A,,False
+2020,27,Gandhi-Irwin Pact,Modern,Freedom,MED,B,,False
+2020,28,Vital-Vidhvansak,Modern,Reform,HARD,A,,False
+2020,29,"Kulyavapa, Dronavapa",Ancient,Land,HARD,A,,False
+2020,30,Ashoka Edict on Sectarianism,Ancient,Mauryan,MED,A,,False
+2020,31,Paramitas,Ancient,Buddhism,MED,C,,False
+2020,32,Rakhmabai Case,Modern,Reform,MED,D,,False
+2020,33,Indigo Decline,Modern,Colonial,MED,B,,False
+2020,34,Fort William College,Modern,Education,MED,D,,False
+2020,35,Ulgulan,Modern,Tribal,MED,D,,False
+2020,36,Ancient Scholars,Ancient,Scholars,HARD,B,,False
+2020,37,Pronuclear Transfer,Bio,Genetics,HARD,D,,False
+2020,38,AI Capabilities,Tech,AI,MED,B,,False
+2020,39,VLC Tech,Tech,Communications,HARD,C,,False
+2020,40,Blockchain,Tech,Blockchain,MED,D,,False
+2020,41,Carbon Nanotubes,Tech,Nano,HARD,D,,False
+2020,42,Drones Apps,Tech,Drones,EASY,D,,False
+2020,43,LISA Experiment,Tech,Space,HARD,D,,False
+2020,44,Genetic Modifications,Bio,Genetics,HARD,D,,False
+2020,45,Pneumococcal Conjugate Vaccine,Bio,Vaccines,MED,B,,False
+2020,46,PKI,Tech,Security,EASY,A,,False
+2020,47,Plant vs Animal Cells,Bio,Cells,EASY,C,,False
+2020,48,Benzene Pollution,Env,Pollution,HARD,D,,False
+2020,49,Financial Crisis Immunity,Economy,Global,HARD,A,,False
+2020,50,Cash Withdrawal Effect,Economy,Money,HARD,D,,False
+2020,51,FDI Major Characteristic,Economy,FDI,EASY,B,,False
+2020,52,India International Trade,Economy,Trade,MED,D,,False
+2020,53,WTI,Economy,Commodities,EASY,A,,False
+2020,54,Non-Financial Debt,Economy,Debt,HARD,B,,False
+2020,55,IAEA Safeguards,IR,Nuclear,MED,B,,False
+2020,56,TRIMS,Economy,WTO,HARD,A,,False
+2020,57,Expansionist Policy,Economy,RBI,MED,B,,False
+2020,58,Post-1991 Economy,Economy,Reforms,HARD,C,,False
+2020,59,DCCBs,Economy,Coops,MED,B,,False
+2020,60,Cyber Insurance,Economy,Insurance,HARD,B,,False
+2020,61,Public Investment in Agri,Economy,Agri,MED,C,,False
+2020,62,Interest Coverage Ratio,Economy,Banking,MED,A,,False
+2020,63,Rice Price Factors,Agri,Price,EASY,D,,False
+2020,64,Indo-SL Trade,IR,Trade,HARD,B,,False
+2020,65,G20 Members,IR,Groupings,EASY,A,,False
+2020,66,KCC Short-Term Credit,Agri,Credit,MED,B,,False
+2020,67,CPI vs WPI,Economy,Inflation,EASY,A,,False
+2020,68,River Mouths,Geo,World Rivers,MED,C,,False
+2020,69,MSP Procurement,Agri,MSP,EASY,D,,False
+2020,70,Money Market Instruments,Economy,Financial Mkt,MED,C,,False
+2020,71,"Parivrajaka, Shramana, Upasaka",Ancient,Buddhism,MED,B,,False
+2020,72,Indian Elephants,Env,Wildlife,MED,A,,False
+2020,73,Cauvery Basin PAs,Env,Protected Areas,HARD,C,,False
+2020,74,"Coppersmith, Frogmouth",Env,Birds,MED,A,,False
+2020,75,Hard-ground Barasingha,Env,Conservation,MED,A,,False
+2020,76,Steel Slag,Env,Circular Eco,MED,D,,False
+2020,77,Musk Deer Habitat,Env,Wildlife,HARD,A,,False
+2020,78,Rural Roads Eco-Friendly,Env,Infra,HARD,A,,False
+2020,79,Coal Ash + Coal Power Plants,Env,Coal,EASY,D,,False
+2020,80,Biochar in Farming,Agri,Sustainable,HARD,C,,False
+2020,81,WPA Schedule VI,Env,WPA,MED,A,,False
+2020,82,Gupta Era Ports,Ancient,Gupta,HARD,A,,False
+2020,83,Zero Tillage Benefits,Agri,Sustainable,EASY,D,,False
+2020,84,Biofuel Raw Materials,Agri,Energy,HARD,A,,False
+2020,85,Social Cost of Carbon,Env,Climate,MED,A,,False
+2020,86,Pulses Production,Agri,Pulses,HARD,A,,False
+2020,87,Crop Description,Agri,Crops,MED,A,,False
+2020,88,Solar Water Pumps,Tech,Energy,EASY,D,,False
+2020,89,Sugarcane Cultivation,Agri,Sugarcane,HARD,C,,False
+2020,90,Eco-Friendly Agri,Agri,Sustainable,MED,A,,False
+2020,91,Fertigation,Agri,Irrigation,MED,C,,False
+2020,92,Major Minerals,Geo,Minerals,HARD,D,,False
+2020,93,OMT (Ocean Mean Temperature),Geo,Ocean,HARD,B,,False
+2020,94,Chemical Fertilizers,Agri,Fertilizers,MED,B,,False
+2020,95,Desert National Park,Env,NP,MED,C,,False
+2020,96,Siachen Location,Geo,Himalayas,EASY,D,,False
+2020,97,Historical Places,Ancient,Geo-History,HARD,A,,False
+2020,98,Groundwater,Env,Water,MED,B,,False
+2020,99,Jet Streams + Cyclones,Geo,Climatology,MED,C,,False
+2020,100,Largest Critical Tiger Habitat,Env,Tigers,MED,C,,False
+2021,1,RBI Governor,Polity-Eco,RBI,MED,C,,False
+2021,2,Casual Workers,Polity,Labour,MED,B,,False
+2021,3,Economic Recession Response,Economy,Fiscal Policy,EASY,B,,False
+2021,4,Market Demand,Economy,Micro,MED,A,,False
+2021,5,Urban Cooperative Banks,Economy,Banks,HARD,B,,False
+2021,6,Bond Yields,Economy,Bonds,EASY,D,,False
+2021,7,FDI Inclusions,Economy,FDI,HARD,B,,False
+2021,8,Devaluation,Economy,FX,MED,A,,False
+2021,9,Black Money Worry,Economy,Black Economy,EASY,D,,False
+2021,10,Most Inflationary,Economy,Inflation,MED,D,,False
+2021,11,Money Multiplier,Economy,Macro,MED,C,,False
+2021,12,Demand-Pull Inflation,Economy,Inflation,MED,A,,False
+2021,13,Demat/Bonds,Economy,Markets,HARD,A,,False
+2021,14,WaterCredit,IR-Eco,Water,MED,C,,False
+2021,15,Lender of Last Resort,Economy,RBI,EASY,B,,False
+2021,16,R2 Code,Env,E-Waste,HARD,A,,False
+2021,17,Copper Smelting,Env,Pollution,MED,B,,False
+2021,18,Furnace Oil,Env,Energy,EASY,D,,False
+2021,19,Blue Carbon,Env,Climate,EASY,A,,False
+2021,20,Soil-less Surface Survivors,Bio,Botany,MED,C,,False
+2021,21,Lemongrass Mosquito,Bio,Plants,EASY,C,,False
+2021,22,Ocean Primary Producers,Bio,Food Chain,MED,B,,False
+2021,23,Rolling Animals,Bio,Animals,EASY,D,,False
+2021,24,NY Forests Declaration,Env,Climate,HARD,A,,False
+2021,25,Magnetite Sources,Env,Pollution,HARD,B,,False
+2021,26,Filter Feeder,Bio,Feeding,EASY,C,,False
+2021,27,Biogeochemical Rock Weathering,Bio,Cycles,MED,C,,False
+2021,28,Detritivores,Bio,Ecology,HARD,C,,False
+2021,29,Common Carbon Metric,Env,Climate,HARD,A,,False
+2021,30,Symbiotic Relationships,Bio,Ecology,EASY,D,,False
+2021,31,Chausath Yogini Temple,Ancient,Temples,HARD,C,,False
+2021,32,Dholavira,Ancient,IVC,MED,A,,False
+2021,33,Early EEIC Factories,Medieval,EIC,HARD,A,,False
+2021,34,Post-Gupta Powers,Ancient,Dynasties,HARD,B,,False
+2021,35,Vijayanagara Women Skills,Medieval,Vijayanagara,HARD,D,,False
+2021,36,Madanapalle,Modern,Nationalism,MED,C,,False
+2021,37,Burzahom Match,Ancient,Sites,HARD,D,,False
+2021,38,Foreign Invasions Timing,Medieval,Sultanate,HARD,A,,False
+2021,39,St Francis Xavier,Medieval,Religion,MED,D,,False
+2021,40,Mitakshara vs Dayabhaga,Ancient,Civil Law,HARD,B,,False
+2021,41,Bhavabhuti,Ancient,Literature,MED,B,,False
+2021,42,1919 Women Voting,Modern,Acts,MED,B,,False
+2021,43,8 Aug 1942,Modern,Freedom,EASY,A,,False
+2021,44,Songs from Prison,Modern,Leaders,EASY,C,,False
+2021,45,Medieval Admin Units,Medieval,Admin,EASY,A,,False
+2021,46,Bethune School,Modern,Reform,MED,C,,False
+2021,47,INA Officers,Modern,INA,EASY,D,,False
+2021,48,Nizamat of Arcot,Modern,Successor,HARD,A,,False
+2021,49,Ajanta River,Ancient,Caves,EASY,A,,False
+2021,50,Mother Language Day,CA,UN Days,MED,B,,False
+2021,51,Permaculture,Agri,Sustainable,HARD,B,,False
+2021,52,Palm Oil,Agri,Crops,EASY,D,,False
+2021,53,Indus Direct Tributary,Geo,Rivers,HARD,A,,False
+2021,54,Saline Lakes,Geo,Lakes,MED,D,,False
+2021,55,Eastern Ghats Rivers,Geo,Rivers,HARD,B,,False
+2021,56,Ocean Mining,IR,Seabed,MED,B,,False
+2021,57,Least Water-Efficient,Agri,Water,EASY,A,,False
+2021,58,Trade Winds + Westerlies,Geo,Climatology,MED,C,,False
+2021,59,Climate-Smart Village,Agri,Climate,MED,D,,False
+2021,60,Tropical Rainforest,Geo,Biome,EASY,D,,False
+2021,61,Savannah Factors,Geo,Biome,MED,C,,False
+2021,62,Water Distribution,Geo,Hydrology,EASY,B,,False
+2021,63,Moringa + Tamarind,Agri,Trees,HARD,B,,False
+2021,64,Black Cotton Soil,Geo,Soils,EASY,B,,False
+2021,65,Recombinant Vector Vaccines,Bio,Vaccines,MED,C,,False
+2021,66,Mitochondrial Disease,Bio,Genetics,HARD,C,,False
+2021,67,Bollgard Tech,Bio,GMO,EASY,B,,False
+2021,68,Pressure Cooker,Sci-Tech,Physics,MED,C,,False
+2021,69,Synthetic Media Cultivation,Bio,Micro,EASY,A,,False
+2021,70,Adenovirus vs Retrovirus,Bio,Viruses,MED,B,,False
+2021,71,Water Solvent,Sci-Tech,Chemistry,EASY,A,,False
+2021,72,Sodium vs LED,Sci-Tech,Lighting,MED,C,,False
+2021,73,ACE2,Bio,COVID,MED,D,,False
+2021,74,BPA Plastic,Sci-Tech,Plastics,MED,B,,False
+2021,75,Triclosan,Bio,Chemicals,MED,D,,False
+2021,76,Light-Years,Sci-Tech,Astronomy,EASY,D,,False
+2021,77,UK vs India Parliament,Polity,Constitution,MED,C,,False
+2021,78,Gopalaswamy Iyengar + ARC,Polity,Admin Reform,HARD,C,,False
+2021,79,Right to Privacy Article,Polity,FR,EASY,C,,False
+2021,80,LS Multi-Constituency,Polity,Elections,HARD,A,,False
+2021,81,Right to City,Polity,Urban,HARD,B,,False
+2021,82,Judicial Custody,Polity,Criminal Law,MED,B,,False
+2021,83,Parole,Polity,Criminal Law,MED,B,,False
+2021,84,FRA Nodal Ministry,Polity,Tribal,EASY,D,,False
+2021,85,Unguided Discretion,Polity,FR,MED,A,,False
+2021,86,Federal Feature,Polity,Federalism,EASY,B,,False
+2021,87,State Definition,Polity,Theory,EASY,A,,False
+2021,88,Retired Judge Recall,Polity,Judiciary,MED,A,,False
+2021,89,Citizenship,Polity,Citizenship,MED,A,,False
+2021,90,Liberty Safeguard,Polity,Theory,EASY,D,,False
+2021,91,Wealth Concentration,Polity,DPSP,MED,B,,False
+2021,92,Right to Property,Polity,FR,MED,B,,False
+2021,93,26 Jan 1950 Status,Polity,Constitution,EASY,B,,False
+2021,94,Constitutional Govt,Polity,Theory,EASY,D,,False
+2021,95,"Halbi, Ho, Kui",Culture,Languages,EASY,D,,False
+2021,96,Bharat Ratna & Padma,CA,Awards,HARD,C,,False
+2021,97,Hyderabad Tree City,CA,Urban,EASY,B,,False
+2021,98,Laureus World Sports Award,CA,Sports,HARD,C,,False
+2021,99,Tokyo Olympics 2020,CA,Olympics,MED,B,,False
+2021,100,ICC World Test Championship,CA,Cricket,MED,D,,False
+2022,1,IMF Lending Instruments,Economy,IMF,EASY,B,,False
+2022,2,NEER/REER,Economy,Exchange Rate,HARD,D,,False
+2022,3,RBI Inflation Response,Economy,RBI,MED,B,,False
+2022,4,G20 Common Framework,Economy,G20,MED,C,,False
+2022,5,Inflation-Indexed Bonds,Economy,Bonds,HARD,A,,False
+2022,6,E-Commerce Platforms,Economy,Digital,MED,C,,False
+2022,7,Real Sector,Economy,Macro,MED,A,,False
+2022,8,Indirect Transfers,Economy,Tax,HARD,D,,False
+2022,9,Capital Expenditure,Economy,Accounting,MED,A,,False
+2022,10,Household Savings + G-Secs,Economy,Public Debt,MED,C,,False
+2022,11,Contempt of Court,Polity,Judiciary,HARD,B,,False
+2022,12,Bar Council,Polity,Legal,MED,B,,False
+2022,13,CA Bill,Polity,CA,MED,B,,False
+2022,14,Ministers Rank,Polity,CoM,MED,B,,False
+2022,15,LS Exclusive Powers,Polity,Parliament,MED,B,,False
+2022,16,Anti-Defection,Polity,10th Schedule,MED,B,,False
+2022,17,AG & SG,Polity,Law Officers,HARD,D,,False
+2022,18,Writs,Polity,FR,HARD,C,,False
+2022,19,Ayushman Bharat Digital Mission,Schemes,Health,EASY,B,,False
+2022,20,Deputy Speaker LS,Polity,Parliament,HARD,A,,False
+2022,21,GHG from Crops,Env,GHG,EASY,B,,False
+2022,22,SRI Rice Intensification,Agri,Farming,MED,D,,False
+2022,23,Lake Faguibine,Geo,Africa,HARD,B,,False
+2022,24,Gandikota Canyon,Geo,India Rivers,MED,C,,False
+2022,25,Peak-Mountain Match,Geo,India Hills,HARD,B,,False
+2022,26,Levant,Geo,Region,MED,A,,False
+2022,27,Afghanistan Borders,Geo,World Map,MED,D,,False
+2022,28,Monazite,Geo,Minerals,HARD,A,,False
+2022,29,Longest Day,Geo,Astronomy,EASY,B,,False
+2022,30,Wetland-State Match,Geo,Wetlands,HARD,C,,False
+2022,31,Open-Source Apps,Tech,Digital India,EASY,D,,False
+2022,32,Web 3.0,Tech,Frontier,MED,D,,False
+2022,33,SaaS,Tech,Cloud,MED,B,,False
+2022,34,FOBS,Defence,Strategic,HARD,C,,False
+2022,35,Qubit,Tech,Quantum,EASY,B,,False
+2022,36,Short-Range Tech,Tech,Comm,MED,D,,False
+2022,37,Biofilms,Bio,Microbiology,MED,D,,False
+2022,38,Probiotics,Bio,Health,MED,C,,False
+2022,39,COVID Vaccines,Bio,Vaccines,HARD,B,,False
+2022,40,Solar Storm Effects,Sci-Tech,Space,MED,C,,False
+2022,41,Climate Action Tracker,Env,Climate Bodies,MED,A,,False
+2022,42,EP100/Climate Group,Env,Initiatives,HARD,B,,False
+2022,43,Wetlands as Kidneys,Env,Ecology,EASY,D,,False
+2022,44,WHO Air Quality,Env,Pollution,HARD,A,,False
+2022,45,Gucchi,Bio,Fungi,MED,C,,False
+2022,46,PET Plastic,Sci-Tech,Materials,MED,A,,False
+2022,47,Not a Bird,Bio,Fauna,EASY,A,,False
+2022,48,Nitrogen-Fixing Plants,Bio,Botany,MED,A,,False
+2022,49,Biorock,Env,Marine,EASY,A,,False
+2022,50,Miyawaki,Env,Urban Ecology,EASY,C,,False
+2022,51,GoI 1919 Reserved,Modern,Acts,HARD,D,,False
+2022,52,Fanam,Medieval,Coinage,EASY,B,,False
+2022,53,Ghadar Party,Modern,Freedom,MED,C,,False
+2022,54,Cripps Mission,Modern,Pre-Independence,MED,C,,False
+2022,55,Jaina Texts,Ancient,Religion,HARD,B,,False
+2022,56,Scholar Match,Ancient,Scholars,HARD,C,,False
+2022,57,Mongol Invasions,Medieval,Delhi Sultanate,HARD,B,,False
+2022,58,Kulah-Daran,Medieval,Sayyids,HARD,D,,False
+2022,59,European Trade,Medieval,Europeans,HARD,B,,False
+2022,60,Arthashastra Slavery,Ancient,Mauryan,HARD,D,,False
+2022,61,Fed Tightening,Economy,Global,HARD,A,,False
+2022,62,Tea-Producing States,Agri,India Crops,MED,C,,False
+2022,63,Credit Rating Agencies,Economy,CRA,MED,B,,False
+2022,64,Banks Board Bureau,Economy,PSB,MED,B,,False
+2022,65,Convertible Bonds,Economy,Bonds,MED,C,,False
+2022,66,AIIB-MTCR-SCO,IR,Groupings,EASY,D,,False
+2022,67,Vietnam Economy,IR,SE Asia,MED,C,,False
+2022,68,Price Stability,Economy,RBI,EASY,D,,False
+2022,69,NFTs,Tech,Blockchain,EASY,A,,False
+2022,70,Reservoir-State Match,Geo,Dams,HARD,C,,False
+2022,71,Labour Bureau,Polity,Bodies,MED,C,,False
+2022,72,Coal Controller Organisation,Polity,Govt Bodies,HARD,A,,False
+2022,73,5th Schedule Consequence,Polity,Tribal,MED,A,,False
+2022,74,India Sanitation Coalition + NIUA,Polity,Bodies,HARD,B,,False
+2022,75,EPA 1986 Body,Polity,Env Bodies,MED,C,,False
+2022,76,UN Credentials Committee,IR,UN,HARD,A,,False
+2022,77,Polar Code,IR,Polar,EASY,A,,False
+2022,78,UNGA Observer,IR,UN,MED,C,,False
+2022,79,Tea Board,Economy,Statutory,HARD,A,,False
+2022,80,Greenwashing,Env,Sustainability,EASY,A,,False
+2022,81,Clouds,Geo,Climatology,HARD,D,,False
+2022,82,Bidibidi Refugees,IR,Refugees,HARD,B,,False
+2022,83,Organization of Turkic States,IR,Groupings,HARD,C,,False
+2022,84,Solar Projects India,Sci-Tech,Renewables,MED,B,,False
+2022,85,UNCLOS,IR,Maritime Law,MED,D,,False
+2022,86,Senkaku Islands,IR,Geopolitics,EASY,B,,False
+2022,87,Crisis Match,IR,CA,HARD,C,,False
+2022,88,Region-Country,Geo,Regions,HARD,B,,False
+2022,89,Wildlife Laws,Env,WPA,HARD,D,,False
+2022,90,Fungi Cultivators,Bio,Ecology,EASY,A,,False
+2022,91,Ashoka Rock Edicts,Ancient,Mauryan,HARD,B,,False
+2022,92,King-Dynasty,Medieval,Dynasties,HARD,B,,False
+2022,93,Sangam Literature,Ancient,Sangam,MED,B,,False
+2022,94,Yogavasistha,Medieval,Mughal,HARD,A,,False
+2022,95,Ramanuja,Religion,Bhakti,MED,A,,False
+2022,96,Somnath Temple,Religion,Temple,MED,A,,False
+2022,97,B & T Cells,Bio,Immunity,EASY,D,,False
+2022,98,Plastic Nanoparticles,Env,Plastics,HARD,D,,False
+2022,99,DNA Barcoding,Bio,Genomics,MED,D,,False
+2022,100,Acid Rain,Env,Pollution,EASY,B,,False
+2023,1,Lakes-Rivers,Geography,India Lakes,MED,B,,False
+2023,2,Ports Match,Geography,India Ports,MED,B,,False
+2023,3,Deciduous Trees,Botany,Forest Types,MED,B,,False
+2023,4,India vs China Agriculture,Geography-Eco,Comparative,HARD,A,,False
+2023,5,Marshland from Sea Falls,Geography,India Landforms,EASY,D,,False
+2023,6,Ilmenite & Rutile,Geography,Minerals,EASY,D,,False
+2023,7,Cobalt Producer,Geography,World Resources,EASY,C,,False
+2023,8,Congo Basin,World Geo,Africa,MED,A,,False
+2023,9,Indian Hills,Geography,India Physical,HARD,D,,False
+2023,10,Connectivity Projects,Geography,Infrastructure,HARD,D,,False
+2023,11,Uranium,Sci-Tech,Nuclear,MED,C,,False
+2023,12,Marsupials,Biology,Zoology,EASY,C,,False
+2023,13,ISSG / IUCN,Environment,Int'l Bodies,MED,A,,False
+2023,14,Nocturnal Fauna,Biology,India Wildlife,MED,B,,False
+2023,15,Waggle Dance,Biology,Animal Behavior,EASY,C,,False
+2023,16,Mushrooms,Biology,Fungi,EASY,D,,False
+2023,17,Indian Squirrels,Biology,Wildlife,MED,B,,False
+2023,18,Extremophiles,Biology,Microbiology,EASY,C,,False
+2023,19,Tool Use Animal,Biology,Behavior,EASY,B,,False
+2023,20,HFC Uses,Environment,GHGs,MED,D,,False
+2023,21,InvITs,Economy,Investment Trusts,HARD,B,,False
+2023,22,Central Bank Rate Hikes,Economy,Monetary Policy,EASY,A,,False
+2023,23,Carbon Markets,Eco-Env,Climate Finance,MED,C,,False
+2023,24,Sterilization RBI,Economy,RBI Ops,MED,A,,False
+2023,25,Capital Markets,Economy,Markets,MED,B,,False
+2023,26,Small Farmer Large Field,Agri,FPO,EASY,B,,False
+2023,27,Niger Seeds,Agri,Crops,MED,C,,False
+2023,28,Intangible Assets,Economy,Assets,EASY,C,,False
+2023,29,15th FC Criteria,Polity-Eco,Finance Commission,MED,B,,False
+2023,30,UNOPS S3i,IR-Eco,UN Bodies,HARD,C,,False
+2023,31,Due Process of Law,Polity,FR Concepts,HARD,C,,False
+2023,32,Prisons,Polity,Federalism,MED,A,,False
+2023,33,Constitution Purpose,Polity,Constitutionalism,EASY,C,,False
+2023,34,1st Amendment,Polity,CA,MED,A,,False
+2023,35,Constitutional Bodies,Polity,Bodies,HARD,A,,False
+2023,36,President Election,Polity,President,HARD,D,,False
+2023,37,Finance vs Money Bill,Polity,Bills,MED,B,,False
+2023,38,Community Reserve,Environment,PA,MED,C,,False
+2023,39,Scheduled Areas,Polity,5th Schedule,HARD,B,,False
+2023,40,Art 16(4) & 335,Polity,Reservation,HARD,C,,False
+2023,41,Dhanyakataka,Ancient,Buddhism,MED,A,,False
+2023,42,Stupa,Ancient,Buddhist Architecture,EASY,C,,False
+2023,43,Sangam Ports,Ancient,Sangam Age,MED,B,,False
+2023,44,Vattakirutal,Ancient,Sangam,HARD,D,,False
+2023,45,Dynasties 8th CE,Medieval,Dynasties,HARD,D,,False
+2023,46,Literary Works,Ancient,Literature,HARD,B,,False
+2023,47,Souls in Rocks,Ancient,Religion,EASY,B,,False
+2023,48,Tungabhadra Dam Vijayanagara,Medieval,Vijayanagara,MED,A,,False
+2023,49,Diu Surrender,Medieval,Gujarat,EASY,C,,False
+2023,50,GG India Designation,Modern,Acts,EASY,D,,False
+2023,51,JSY,Schemes,Health,EASY,C,,False
+2023,52,Anaemia Mukt Bharat,Schemes,Health,MED,C,,False
+2023,53,Carbon Fibres,Sci-Tech,Materials,MED,A,,False
+2023,54,Accelerometer,Sci-Tech,Sensors,EASY,C,,False
+2023,55,Biofilters RAS,Sci-Tech,Aquaculture,HARD,A,,False
+2023,56,Cepheids-Nebulae-Pulsars,Sci-Tech,Astronomy,HARD,A,,False
+2023,57,Satellite Navigation,Sci-Tech,Space,MED,D,,False
+2023,58,Ballistic vs Cruise,Defense,Missiles,HARD,D,,False
+2023,59,Mercury Pollution,Environment,Pollutants,EASY,C,,False
+2023,60,Green Hydrogen Uses,Sci-Tech,Energy,EASY,C,,False
+2023,61,Ukraine Borders,World Geo,Europe,HARD,A,,False
+2023,62,Atmosphere Insolation,Geography,Atmosphere,MED,C,,False
+2023,63,Rainforest Soil,Geography,Soils,MED,D,,False
+2023,64,Continent-Ocean Temp,Geography,Climatology,MED,A,,False
+2023,65,P & S Waves,Geography,Seismology,EASY,C,,False
+2023,66,Coal Thermal Plants,Eco-Env,Power,EASY,D,,False
+2023,67,Wolbachia Method,Sci-Tech,Biotech,MED,A,,False
+2023,68,Carbon Sequestration,Environment,Climate Tech,MED,C,,False
+2023,69,Aerial Metagenomics,Sci-Tech,Biotech,EASY,A,,False
+2023,70,Microsatellite DNA,Sci-Tech,Genetics,MED,A,,False
+2023,71,MSMED Act,Economy,MSME,MED,B,,False
+2023,72,CBDC,Economy,Digital Currency,EASY,C,,False
+2023,73,Beta,Economy,Finance,MED,D,,False
+2023,74,SHGs,Economy,Microfinance,MED,B,,False
+2023,75,India Healthcare,Polity-Health,Federalism,MED,B,,False
+2023,76,Groundwater,Environment,Water,MED,C,,False
+2023,77,Internal Security Law,Polity,IS,HARD,B,,False
+2023,78,Somalia,IR-Geo,Horn of Africa,EASY,D,,False
+2023,79,BMC Nagoya,Environment,Biodiversity,MED,C,,False
+2023,80,President Election Math,Polity,President,HARD,A,,False
+2023,81,Archaeologists,Modern History,Archaeology,MED,A,,False
+2023,82,Cave Shrines,Ancient,Caves,HARD,B,,False
+2023,83,Handloom Day,CA,Days,EASY,A,,False
+2023,84,Flag Code,CA,National Flag,MED,A,,False
+2023,85,Constitution Day,CA-Polity,Constitution,MED,C,,False
+2023,86,Switzerland Gold,IR-Eco,Gold Trade,MED,C,,False
+2023,87,US-EU TTC,IR,US-EU,MED,C,,False
+2023,88,India PLI Export,Economy,PLI,MED,D,,False
+2023,89,EU Stability Pact,IR-Eco,EU,MED,A,,False
+2023,90,GCM Migration,IR,UN,HARD,D,,False
+2023,91,Home Guards,Polity,IS,MED,B,,False
+2023,92,Act Match,Polity,Laws,HARD,B,,False
+2023,93,Conflict Regions,IR,Conflict Geo,MED,D,,False
+2023,94,Israel-Arab,IR,West Asia,MED,C,,False
+2023,95,Sports Awards,CA,Sports,MED,B,,False
+2023,96,Chess Olympiad 44th,CA,Chess,HARD,B,,False
+2023,97,Donbas-Kachin-Tigray,IR,Conflict,MED,D,,False
+2023,98,Chad-Guinea-Mali-Sudan,IR,Africa Coups,EASY,D,,False
+2023,99,Green Hydrogen Industries,Sci-Tech,Green H₂,EASY,C,,False
+2023,100,G-20,IR,G20,EASY,C,,False
+2024,1,Atmosphere Heating,Geography,Climatology,MED,D,,False
+2024,2,Troposphere Thickness,Geography,Atmosphere,MED,A,,False
+2024,3,Volcanic Eruption Products,Geography,Volcanism,EASY,D,,False
+2024,4,January Isotherms,Geography,Climatology,HARD,A,,False
+2024,5,Cocoa Producers,Geography,World Agri,EASY,C,,False
+2024,6,Himalayan Rivers Sequence,Geography,India Rivers,MED,B,,False
+2024,7,Rainfall Weathering,Geography,Weathering,MED,A,,False
+2024,8,North Sea Countries,Geography,World Geo,MED,B,,False
+2024,9,Waterfall-Region-River Match,Geography,India Physical,HARD,A,,False
+2024,10,Mountain Range Types,Geography,Tectonics,MED,B,,False
+2024,11,Greenfield Airports,Schemes,Infrastructure,EASY,A,,False
+2024,12,Water Vapour,Geography,Atmosphere,MED,A,,False
+2024,13,Climate Type Identification,Geography,Climate Types,MED,D,,False
+2024,14,Coriolis Force,Geography,Earth Rotation,MED,C,,False
+2024,15,June 21 Sunlight,Geography,Solstices,MED,D,,False
+2024,16,Largest Tropical Peatland,Environment,Peatlands,HARD,B,,False
+2024,17,PFAS,Environment,Pollutants,MED,D,,False
+2024,18,Parasitoid Species,Environment,Bio Control,MED,B,,False
+2024,19,Pea Family,Botany,Plant Family,EASY,C,,False
+2024,20,Indian Flying Fox,Environment,Wildlife,MED,D,,False
+2024,21,Cicada/Froghopper/Pond Skater,Environment,Insects,EASY,B,,False
+2024,22,Chewing Gum Pollution,Environment,Pollution,MED,C,,False
+2024,23,Country-Animal Pairs,Environment,Biogeography,HARD,D,,False
+2024,24,World Toilet Organization,IR-CA,Int'l Org,MED,B,,False
+2024,25,Big Cats,Environment,Wildlife,HARD,C,,False
+2024,26,100 Million Farmers,CA-Agri,WEF,HARD,C,,False
+2024,27,Distributed Energy Resources,Sci-Eco,Energy,EASY,D,,False
+2024,28,Fig-Wasp,Botany,Pollination,MED,A,,False
+2024,29,Poisonous Species,Biology,Toxicology,MED,C,,False
+2024,30,Native Trees,Botany,India Flora,HARD,C,,False
+2024,31,RTGs,Sci-Tech,Space Tech,HARD,B,,False
+2024,32,Giant Stars,Sci-Tech,Astronomy,MED,D,,False
+2024,33,Blood Vessel Dilator,Biology,Physiology,MED,A,,False
+2024,34,Radar Uses,Sci-Tech,Radar,EASY,C,,False
+2024,35,Fifth Gen Fighters,Sci-Tech,Defence,HARD,D,,False
+2024,36,Hydrogels,Sci-Tech,Materials,MED,D,,False
+2024,37,Fuel Cell EV Exhaust,Sci-Tech,FCEV,EASY,A,,False
+2024,38,Pumped Storage Hydro,Sci-Tech,Energy Storage,EASY,B,,False
+2024,39,Membrane Bioreactor,Sci-Tech,Wastewater,MED,B,,False
+2024,40,CBLO,Economy,Money Market,HARD,A,,False
+2024,41,Total Fertility Rate,Eco-Demog,Demographics,EASY,B,,False
+2024,42,NBFC/FII/SE,Economy,Financial System,MED,C,,False
+2024,43,Bond Trading Participants,Economy,Bond Market,MED,C,,False
+2024,44,Financial Instruments,Economy,Instruments,MED,C,,False
+2024,45,Economic Sectors,Economy,Sectors,MED,C,,False
+2024,46,SAF Feedstock,Eco-Sci,Biofuels,MED,B,,False
+2024,47,Physical Capital,Economy,Factors of Production,MED,A,,False
+2024,48,Metaverse,Sci-Tech,Emerging Tech,EASY,D,,False
+2024,49,RBI Foreign Banks Rules,Economy,Banking Reg,MED,A,,False
+2024,50,CSR Rules,Economy,CSR,MED,C,,False
+2024,51,US Debt Default,Economy-IR,Sovereign Debt,HARD,A,,False
+2024,52,Syndicated Lending,Economy,Banking,MED,B,,False
+2024,53,Digital Rupee (CBDC),Economy,CBDC,MED,C,,False
+2024,54,Buddha Epithets,Ancient History,Buddhism,MED,C,,False
+2024,55,Archaeological Sites,Ancient History,Archaeology,HARD,B,,False
+2024,56,Bhatkal Fort,Medieval History,Vijayanagara,HARD,A,,False
+2024,57,Cornwallis Revenue,Modern History,Revenue Systems,MED,B,,False
+2024,58,Upanishads,Ancient History,Vedic Texts,MED,C,,False
+2024,59,Int'l Grains Council,IR-Agri,Grains Trade,MED,A,,False
+2024,60,UNESCO ICH Latest,Culture-CA,UNESCO,EASY,C,,False
+2024,61,CA Provisional President,Modern History,CA,MED,A,,False
+2024,62,Government of India Act 1935,Modern History,Constitutional History,MED,A,,False
+2024,63,Bhasa Work,Ancient History,Sanskrit Literature,HARD,C,,False
+2024,64,Sanghabhuti,Ancient History,Buddhism,HARD,C,,False
+2024,65,UNESCO WH 2023,Culture-CA,UNESCO,EASY,B,,False
+2024,66,Article 368,Polity,Amendment,MED,C,,False
+2024,67,Low Birth Rate Countries,Demography,TFR,MED,B,,False
+2024,68,Money Bill,Polity,Money Bill,HARD,B,,False
+2024,69,Military Ranks,Defense,Ranks,MED,C,,False
+2024,70,NEC Composition,Polity,NE Bodies,MED,A,,False
+2024,71,Delimitation Commissions,Polity,Elections,EASY,C,,False
+2024,72,71st CA Languages,Polity,8th Schedule,MED,A,,False
+2024,73,Party-Leader Match,Modern History,Parties,HARD,B,,False
+2024,74,Constitution Parts,Polity,Structure,MED,C,,False
+2024,75,Lists 7th Schedule,Polity,7th Schedule,HARD,C,,False
+2024,76,Right to Privacy,Polity,FRs,EASY,D,,False
+2024,77,CDS Duties,Defense,CDS,MED,B,,False
+2024,78,Op Sadbhavana,Defense,Operations,MED,C,,False
+2024,79,Longest Border,Geography,Borders,EASY,A,,False
+2024,80,Ethics Committee,Polity,Parliamentary,MED,C,,False
+2024,81,Nari Shakti Vandan,Polity,Women Reservation,MED,B,,False
+2024,82,Ex Mitra Shakti,Defense,Joint Exercises,MED,B,,False
+2024,83,Writ of Prohibition,Polity,Writs,MED,C,,False
+2024,84,ST Recognition,Polity,ST,MED,C,,False
+2024,85,Union Budget,Polity,Budget,MED,C,,False
+2024,86,India Way / Why Bharat Matters,CA-IR,Books,EASY,D,,False
+2024,87,Country News,IR-CA,World News,MED,B,,False
+2024,88,Sumed Pipeline,IR-Eco,Pipelines,HARD,A,,False
+2024,89,Red Sea,Geography,Seas,MED,A,,False
+2024,90,SO₂ Emissions,Environment,Air Pollution,EASY,D,,False
+2024,91,Sahel Region,IR-Geo,Africa,HARD,A,,False
+2024,92,Apples Import,Eco-IR,Trade,MED,A,,False
+2024,93,Speaker Removal,Polity,Speaker,MED,B,,False
+2024,94,Bills Lapse,Polity,Bills,MED,B,,False
+2024,95,Prorogation,Polity,Parliament,MED,C,,False
+2024,96,Net-Zero Industry Act,IR-Env,EU,MED,A,,False
+2024,97,Venezuela,IR,Latin America,MED,C,,False
+2024,98,Digital India Land Records,Schemes,Land Records,MED,B,,False
+2024,99,PM Surakshit Matritva,Schemes,Health,EASY,A,,False
+2024,100,PM-SYM Yojana,Schemes,Pension,MED,B,,False
+2026,1,Carnatic Raga ≈ Bilawal,Culture,Music,HARD,D,OFFICIAL,False
+2026,2,Hilton-Young Commission 1926,Modern,Economy-Hist,MED,A,OFFICIAL,False
+2026,3,Pali Texts & Coins,Ancient,Economy-Hist,MED,C,OFFICIAL,False
+2026,4,Nagara Shikhara Temples,Culture,Architecture,HARD,B,OFFICIAL,False
+2026,5,Jainism — Four Gatis,Ancient,Jainism,MED,B,OFFICIAL,False
+2026,6,Hallisalasya · Bagh Caves,Culture,Painting,MED,A,OFFICIAL,False
+2026,7,Place-Value System,Ancient,Sci-Hist,HARD,D,OFFICIAL,False
+2026,8,Harappan Inference,Ancient,Harappa,HARD,A,OFFICIAL,False
+2026,9,Eka Movement & Bardoli,Modern,Peasant,MED,C,OFFICIAL,False
+2026,10,Rigvedic Wells/Irrigation,Ancient,Vedic,HARD,C,OFFICIAL,False
+2026,11,Pleistocene Drainage Assertion,Ancient/Geo,Assertion,HARD,D,OFFICIAL,False
+2026,12,Empty Seat Iconography,Culture,Buddhism,MED,A,OFFICIAL,False
+2026,13,Ancient River Names,Ancient,Rivers,HARD,C,OFFICIAL,False
+2026,14,Amaravati Stupa,Ancient,Art,MED,B,OFFICIAL,False
+2026,15,Tamilakam Kings NOT Matched,Ancient,Sangam,HARD,B,OFFICIAL,False
+2026,16,Forward Bloc 1939,Modern,Freedom,HARD,B,,False
+2026,17,Awadh after 1856,Modern,1857,HARD,A,OFFICIAL,False
+2026,18,Mont-Chelmsford / Electorates ⚠️,Modern,Assertion,HARD,D,,False
+2026,19,Mallikarjun Mansur,Culture,Music,MED,D,OFFICIAL,False
+2026,20,kshetra-patni Origin,Ancient,Texts,HARD,B,OFFICIAL,False
+2026,21,India Climate / LT-LEDS ⚡NEW FORMAT,Env,RELATIONSHIP-META,HARD,B,,False
+2026,22,Western Hoolock Gibbons,Env,Species,MED,B,OFFICIAL,False
+2026,23,Mangrove Climate Resilience ⚡META,Env,RELATIONSHIP-META,HARD,D,OFFICIAL,False
+2026,24,Vizhinjam Seaport,Geo/Eco,Ports,MED,D,OFFICIAL,False
+2026,25,Identify the River,Geo,Rivers,HARD,C,OFFICIAL,False
+2026,26,State Boundaries NOT Correct,Geo,India Map,HARD,C,OFFICIAL,False
+2026,27,Amur Falcons,Env,Migration,MED,A,OFFICIAL,False
+2026,28,RAD under NMSA,Agri,Schemes,MED,D,OFFICIAL,False
+2026,29,Oeko-Tex · Eri Silk,Eco,Textiles,MED,C,OFFICIAL,False
+2026,30,Strait of Hormuz,Geo,Choke Points,MED,B,OFFICIAL,False
+2026,31,Tungurahua Geopark 2025,Geo,CA,EASY,A,OFFICIAL,False
+2026,32,Madhav National Park,Env,CA,MED,B,OFFICIAL,False
+2026,33,Andaman & Nicobar Climate,Geo,Climate,MED,B,OFFICIAL,False
+2026,34,Peninsular Block,Geo,Geomorph,HARD,B,OFFICIAL,False
+2026,35,Sagarmala ⚡META,Eco/Geo,RELATIONSHIP-META,HARD,B,OFFICIAL,False
+2026,36,Foxtail Orchid,Env,Species,MED,B,OFFICIAL,False
+2026,37,Moidams,Culture,UNESCO,MED,C,OFFICIAL,False
+2026,38,UNOC FAO Four Betters,IR/Env,CA,MED,B,OFFICIAL,False
+2026,39,Lake Turkana,Geo,World,MED,B,OFFICIAL,False
+2026,40,First Plan Vivo REDD+ India,Env,Climate,HARD,C,OFFICIAL,False
+2026,41,Genetic Medicine,Sci-Tech,Biotech,MED,C,OFFICIAL,False
+2026,42,Large Language Models,Sci-Tech,AI,MED,B,OFFICIAL,False
+2026,43,Stealth Technology,Sci-Tech,Defence,HARD,C,OFFICIAL,False
+2026,44,Black Boxes,Sci-Tech,Aviation,MED,B,OFFICIAL,False
+2026,45,Green Hydrogen,Sci-Tech,Energy,HARD,B,OFFICIAL,False
+2026,46,Private Space Entities,Sci-Tech,Space,MED,C,OFFICIAL,False
+2026,47,Drone Swarms,Sci-Tech,Defence,HARD,B,OFFICIAL,False
+2026,48,GenomeIndia Project,Sci-Tech,Biotech,MED,B,OFFICIAL,False
+2026,49,National Quantum Mission,Sci-Tech,Quantum,MED,C,OFFICIAL,False
+2026,50,Deep Ocean Mission,Sci-Tech,Ocean,MED,B,OFFICIAL,False
+2026,51,Ethics — Vaccination Scenario,Ethics,NEW,MED,C,OFFICIAL,False
+2026,52,Ethics — Waste Conflict,Ethics,NEW,MED,A,OFFICIAL,False
+2026,53,Ethics — Confidential Info,Ethics,NEW,MED,B,OFFICIAL,False
+2026,54,"Article 13 — Meaning of ""Law""",Polity,FR,MED,D,OFFICIAL,False
+2026,55,Constitution Articles,Polity,Constitution,HARD,B,OFFICIAL,False
+2026,56,Persons with Disabilities,Polity,Governance,MED,B,OFFICIAL,False
+2026,57,SC/ST Provisions,Polity,SC/ST,HARD,A,OFFICIAL,False
+2026,58,Parliament Questions,Polity,Parliament,MED,C,OFFICIAL,False
+2026,59,Welfare of SC/ST Committee,Polity,Committees,HARD,D,OFFICIAL,False
+2026,60,Mission Sudarshan Chakra,Defence,CA,MED,A,OFFICIAL,False
+2026,61,River Bridges to Neighbours,Geo,Infra,HARD,D,OFFICIAL,False
+2026,62,Zero FIR (BNSS 2023),Polity,BNSS,HARD,D,OFFICIAL,False
+2026,63,CEIB / SFIO / CBI Match,Polity,Institutions,HARD,A,OFFICIAL,False
+2026,64,Conventions NOT Ratified 🔴DROPPED,IR,Conventions,DROPPED,,DROPPED,True
+2026,65,AI Impact Summit 2026,IR/Tech,CA,HARD,D,OFFICIAL,False
+2026,66,India-ASEAN Connectivity,IR,ASEAN,MED,A,OFFICIAL,False
+2026,67,India-Supported Projects Match,IR,Diplomacy,MED,B,OFFICIAL,False
+2026,68,Made-in-India Defence,Defence,Indigenisation,MED,A,OFFICIAL,False
+2026,69,Multilateral Cooperation Platforms,IR,Migration,HARD,C,OFFICIAL,False
+2026,70,UN Agencies — Nobel Twice,IR,UN,HARD,A,OFFICIAL,False
+2026,71,UN Peacekeeping Match,IR,Peacekeeping,HARD,B,OFFICIAL,False
+2026,72,BIMSTEC Centres Match,IR,BIMSTEC,MED,C,OFFICIAL,False
+2026,73,Army Corps HQ NOT Matched,Defence,Army,HARD,D,OFFICIAL,False
+2026,74,Revamped RGSA,Polity,PRI,MED,B,OFFICIAL,False
+2026,75,European Union Members,IR,EU,EASY,C,OFFICIAL,False
+2026,76,INTERPOL Notices Match,IR,INTERPOL,MED,C,OFFICIAL,False
+2026,77,NIRANTAR Platform,Env,Institutions,HARD,B,OFFICIAL,False
+2026,78,German Chancellor Visit Jan 2026,IR,CA,MED,B,OFFICIAL,False
+2026,79,DHRUV64 Microprocessor,Sci-Tech,CA,MED,C,OFFICIAL,False
+2026,80,BIS Bomb-Disposal Standard,Sci-Tech,CA,MED,C,OFFICIAL,False
+2026,81,Nobel 2025 UK-born,S&T,Current,MED,C,OFFICIAL,False
+2026,82,Grand Slam Tennis,Sports,GK,MED,A,OFFICIAL,False
+2026,83,Semiconductor Plants NOT Matched,S&T/Econ,Current,HARD,C,OFFICIAL,False
+2026,84,Bharat Forecast System,S&T,Current,MED,A,OFFICIAL,False
+2026,85,Film 'Boong',Culture,Current,MED,A,OFFICIAL,False
+2026,86,Blockchain Features,S&T/Econ,Tech,HARD,C,OFFICIAL,False
+2026,87,E-commerce Model,Econ,Business,EASY,A,OFFICIAL,False
+2026,88,RBI FI-Index Sub-indices,Econ,RBI,MED,C,OFFICIAL,False
+2026,89,ONDC Objective,Econ,Digital,MED,C,OFFICIAL,False
+2026,90,UPI vs CBDC NOT Correct,Econ,RBI,HARD,D,OFFICIAL,False
+2026,91,RWA Tokenization,Econ,Fintech,MED,A,OFFICIAL,False
+2026,92,Sustainability Bond,Econ,Green-Fin,EASY,C,OFFICIAL,False
+2026,93,M1xchange MSME,Econ,MSME,MED,B,OFFICIAL,False
+2026,94,Crowding Out Effect,Econ,Fiscal,MED,B,OFFICIAL,False
+2026,95,REE & Critical Minerals,Econ/S&T,Current,HARD,A,OFFICIAL,False
+2026,96,Aviation Insurance,Econ,Insurance,MED,C,OFFICIAL,False
+2026,97,Crowdfunding,Econ,Finance,EASY,C,OFFICIAL,False
+2026,98,Committees Matching,Econ,Committees,HARD,D,OFFICIAL,False
+2026,99,NBFCs,Econ,RBI,HARD,A,OFFICIAL,False
+2026,100,Multidimensional Poverty Index,Econ,Poverty,HARD,A,OFFICIAL,False

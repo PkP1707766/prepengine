@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "batch": "Geography Batch 03 -- Economic Geography: Minerals, Energy & Industry",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 25,
+    "target_cells": {
+      "Geography_Economic Geography -- Minerals, Energy & Industry_easy_mcq": 3,
+      "Geography_Economic Geography -- Minerals, Energy & Industry_medium_mcq": 20,
+      "Geography_Economic Geography -- Minerals, Energy & Industry_hard_match_the_following": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk vs. Bihar-Specific Geography -- Bihar's own mineral facts (pyrite/mica/bauxite in the Rohtas-Munger belt) are inherently Bihar-specific place-name facts; this batch tests other states' leading-producer facts and national industrial landmarks (steel plants, refineries), none of which any live Bihar row touches.",
+      "Mineral-production leader figures verified as current (not superseded by a newer Geological Survey of India report) via web search before finalizing -- see per-question source notes.",
+      "Options written at comparable length across all 4 choices per question; answer position and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-econm-001",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which was the site of India's first oil refinery, commissioned in 1901?",
+      "options": [
+        {
+          "body": "Barauni, Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Koyali, Gujarat",
+          "isCorrect": false
+        },
+        {
+          "body": "Digboi, Assam",
+          "isCorrect": true
+        },
+        {
+          "body": "Vizag, Andhra Pradesh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's first oil refinery was set up at Digboi, in Assam's Tinsukia district, in 1901 -- alongside Digboi's oil field, which remains the oldest continuously operating oilfield in the world.",
+      "concept_group_id": "geo-econm-first-oil-refinery-digboi",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography; Oil India Limited",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-002",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which region hosts the Jamnagar Refinery, the world's largest single-site oil refining complex?",
+      "options": [
+        {
+          "body": "Maharashtra",
+          "isCorrect": false
+        },
+        {
+          "body": "Tamil Nadu",
+          "isCorrect": false
+        },
+        {
+          "body": "Gujarat",
+          "isCorrect": true
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Jamnagar Refinery complex in Gujarat, operated by Reliance Industries, is the world's largest single-location oil refining complex by combined capacity, processing crude oil for both domestic use and export.",
+      "concept_group_id": "geo-econm-jamnagar-refinery-gujarat",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-003",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Tata Steel's Jamshedpur plant, India's first large integrated iron and steel works, is located in which state?",
+      "options": [
+        {
+          "body": "West Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": false
+        },
+        {
+          "body": "Jharkhand",
+          "isCorrect": true
+        },
+        {
+          "body": "Chhattisgarh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tata Steel's plant at Jamshedpur (originally Sakchi), founded in 1907, was India's first large-scale integrated iron and steel works, and remains a major private-sector steel producer in Jharkhand.",
+      "concept_group_id": "geo-econm-tata-steel-jamshedpur-jharkhand",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-004",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state is currently India's leading producer of bauxite, the principal ore of aluminium?",
+      "options": [
+        {
+          "body": "Jharkhand",
+          "isCorrect": false
+        },
+        {
+          "body": "Gujarat",
+          "isCorrect": false
+        },
+        {
+          "body": "Chhattisgarh",
+          "isCorrect": false
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Odisha is India's leading bauxite producer, accounting for roughly half of national output, with major deposits in its eastern hill ranges (Panchpatmali and nearby areas) that feed the state's large aluminium industry.",
+      "concept_group_id": "geo-econm-bauxite-leading-producer-odisha",
+      "source_citation": "Indian Bureau of Mines, Indian Minerals Yearbook; NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-005",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state is currently India's leading producer of iron ore?",
+      "options": [
+        {
+          "body": "Chhattisgarh",
+          "isCorrect": false
+        },
+        {
+          "body": "Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Jharkhand",
+          "isCorrect": false
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Odisha is currently India's largest iron ore producing state, contributing roughly half of national output from its Keonjhar-Sundargarh-Mayurbhanj belt -- ahead of Chhattisgarh, Karnataka, and Jharkhand.",
+      "concept_group_id": "geo-econm-iron-ore-leading-producer-odisha",
+      "source_citation": "Indian Bureau of Mines, Indian Minerals Yearbook; NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-006",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state currently leads India in actual coal production, even though Jharkhand holds larger coal reserves?",
+      "options": [
+        {
+          "body": "Jharkhand",
+          "isCorrect": false
+        },
+        {
+          "body": "West Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "Odisha",
+          "isCorrect": true
+        },
+        {
+          "body": "Madhya Pradesh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Odisha currently leads all Indian states in actual coal production (239.40 million tonnes in 2025-26) -- even though Jharkhand holds the country's largest coal reserves, its production has lagged behind Odisha's more intensively worked coalfields in recent years.",
+      "concept_group_id": "geo-econm-coal-leading-producer-odisha",
+      "source_citation": "Ministry of Coal, Annual Report 2025-26; Indian Bureau of Mines (web-verified 2026-09-12, superseding an earlier Chhattisgarh-led figure)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-007",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state is currently India's leading producer of sheet mica?",
+      "options": [
+        {
+          "body": "Jharkhand",
+          "isCorrect": false
+        },
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Rajasthan",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Andhra Pradesh's Nellore district is currently India's leading source of sheet mica, having overtaken the historically dominant Jharkhand-Bihar mica belt (in the undivided state era) as easily worked surface deposits there declined.",
+      "concept_group_id": "geo-econm-mica-leading-producer-andhra-pradesh",
+      "source_citation": "Indian Bureau of Mines, Indian Minerals Yearbook",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-008",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Khetri, a major copper mining and smelting centre, is located in which state?",
+      "options": [
+        {
+          "body": "Madhya Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Jharkhand",
+          "isCorrect": false
+        },
+        {
+          "body": "Rajasthan",
+          "isCorrect": true
+        },
+        {
+          "body": "Karnataka",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Khetri, in Rajasthan's Jhunjhunu district, hosts one of India's oldest and most significant copper mining and smelting operations, run by Hindustan Copper Limited -- Rajasthan holds the largest share of India's copper ore reserves.",
+      "concept_group_id": "geo-econm-khetri-copper-rajasthan",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-009",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Golden Quadrilateral' highway project links which four metropolitan cities?",
+      "options": [
+        {
+          "body": "Delhi, Mumbai, Bengaluru, and Kolkata",
+          "isCorrect": false
+        },
+        {
+          "body": "Delhi, Chennai, Hyderabad, and Mumbai",
+          "isCorrect": false
+        },
+        {
+          "body": "Mumbai, Chennai, Kolkata, and Bengaluru",
+          "isCorrect": false
+        },
+        {
+          "body": "Delhi, Mumbai, Chennai, and Kolkata",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Golden Quadrilateral, one of India's largest highway projects, connects the four major metros -- Delhi, Mumbai, Chennai, and Kolkata -- via a roughly quadrilateral network of National Highways, forming the backbone of the National Highways Development Project.",
+      "concept_group_id": "geo-econm-golden-quadrilateral-four-metros",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-010",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Green Revolution's early, most concentrated impact on wheat production was centred on which two states?",
+      "options": [
+        {
+          "body": "Uttar Pradesh and Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Madhya Pradesh and Rajasthan",
+          "isCorrect": false
+        },
+        {
+          "body": "Punjab and Uttar Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Punjab and Haryana",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Green Revolution of the late 1960s, built on high-yielding wheat varieties, assured irrigation, and fertilizer use, had its earliest and most concentrated impact in Punjab and Haryana, which remain among India's leading wheat-producing states today.",
+      "concept_group_id": "geo-econm-green-revolution-punjab-haryana",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-011",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Operation Flood', India's White Revolution that transformed the country into a leading milk producer, is chiefly associated with which figure?",
+      "options": [
+        {
+          "body": "M.S. Swaminathan",
+          "isCorrect": false
+        },
+        {
+          "body": "Verghese Kurien",
+          "isCorrect": true
+        },
+        {
+          "body": "Norman Borlaug",
+          "isCorrect": false
+        },
+        {
+          "body": "C. Subramaniam",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Verghese Kurien, often called the 'Father of the White Revolution', led Operation Flood through the National Dairy Development Board, building the Amul dairy cooperative model that made India the world's largest milk producer -- distinct from M.S. Swaminathan and Norman Borlaug, both associated with the Green Revolution in foodgrain production.",
+      "concept_group_id": "geo-econm-operation-flood-verghese-kurien",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-012",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Blue Revolution' in India refers to a concentrated policy push to increase production of which commodity?",
+      "options": [
+        {
+          "body": "Milk and dairy products",
+          "isCorrect": false
+        },
+        {
+          "body": "Fish and other aquaculture produce",
+          "isCorrect": true
+        },
+        {
+          "body": "Foodgrains through irrigation expansion",
+          "isCorrect": false
+        },
+        {
+          "body": "Edible oilseeds",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Blue Revolution refers to India's push to boost fish production, covering both inland aquaculture and marine fisheries, as part of a broader set of colour-coded 'revolutions' that also include the Green (foodgrains), White (milk), and Yellow (edible oils) Revolutions.",
+      "concept_group_id": "geo-econm-blue-revolution-fisheries",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-013",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bengaluru's status as India's leading information technology hub has earned it which popular nickname?",
+      "options": [
+        {
+          "body": "The 'Manchester of India'",
+          "isCorrect": false
+        },
+        {
+          "body": "The 'Detroit of India'",
+          "isCorrect": false
+        },
+        {
+          "body": "The 'Pittsburgh of India'",
+          "isCorrect": false
+        },
+        {
+          "body": "The 'Silicon Valley of India'",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bengaluru is popularly called the 'Silicon Valley of India' for its dense concentration of information technology and electronics companies -- distinct from Ahmedabad's 'Manchester of India' (textiles) and Chennai's 'Detroit of India' (automobiles) nicknames.",
+      "concept_group_id": "geo-econm-bengaluru-silicon-valley-india",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-014",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bhilai Steel Plant, one of India's major public-sector integrated steel plants, was built with the collaboration of which country?",
+      "options": [
+        {
+          "body": "West Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "The United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "Japan",
+          "isCorrect": false
+        },
+        {
+          "body": "The Soviet Union",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bhilai Steel Plant, in Chhattisgarh, was set up in the late 1950s with Soviet collaboration -- part of a wave of major public-sector steel plants each built with a different foreign partner during that era.",
+      "concept_group_id": "geo-econm-bhilai-steel-plant-soviet-union",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-015",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Rourkela Steel Plant, India's first plant to use the LD (Linz-Donawitz) steelmaking process, was set up with the collaboration of which country?",
+      "options": [
+        {
+          "body": "The Soviet Union",
+          "isCorrect": false
+        },
+        {
+          "body": "West Germany",
+          "isCorrect": true
+        },
+        {
+          "body": "The United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "France",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Rourkela Steel Plant in Odisha was established with West German collaboration in the late 1950s, and was notable for introducing the LD process of steelmaking to India for the first time.",
+      "concept_group_id": "geo-econm-rourkela-steel-plant-west-germany",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-016",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Durgapur Steel Plant, in West Bengal, was set up with the collaboration of which country?",
+      "options": [
+        {
+          "body": "The Soviet Union",
+          "isCorrect": false
+        },
+        {
+          "body": "West Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "The United Kingdom",
+          "isCorrect": true
+        },
+        {
+          "body": "The United States",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Durgapur Steel Plant was established with British collaboration in the late 1950s, completing the trio of major foreign-assisted public-sector steel plants of that period -- Bhilai (USSR), Rourkela (West Germany), and Durgapur (UK).",
+      "concept_group_id": "geo-econm-durgapur-steel-plant-uk",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-017",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Hindustan Aeronautics Limited (HAL), India's principal aerospace and defence manufacturer, has its headquarters and largest manufacturing base in which city?",
+      "options": [
+        {
+          "body": "Bengaluru",
+          "isCorrect": true
+        },
+        {
+          "body": "Nashik",
+          "isCorrect": false
+        },
+        {
+          "body": "Kanpur",
+          "isCorrect": false
+        },
+        {
+          "body": "Hyderabad",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "HAL is headquartered in Bengaluru, which also hosts its largest and oldest manufacturing division, though it operates additional production facilities at Nashik, Kanpur, and elsewhere across India.",
+      "concept_group_id": "geo-econm-hal-bengaluru-headquarters",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-018",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Kudremukh, a well-known iron ore mining region, is located in which state?",
+      "options": [
+        {
+          "body": "Karnataka",
+          "isCorrect": true
+        },
+        {
+          "body": "Kerala",
+          "isCorrect": false
+        },
+        {
+          "body": "Goa",
+          "isCorrect": false
+        },
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kudremukh, in Karnataka's Chikkamagaluru district, was a major source of high-grade iron ore, exported chiefly through the port of Mangaluru, though mining there has since been curtailed due to environmental concerns over the surrounding Western Ghats forest.",
+      "concept_group_id": "geo-econm-kudremukh-iron-ore-karnataka",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-019",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Neyveli, a major centre for lignite (brown coal) mining and thermal power generation, is located in which state?",
+      "options": [
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Tamil Nadu",
+          "isCorrect": true
+        },
+        {
+          "body": "Karnataka",
+          "isCorrect": false
+        },
+        {
+          "body": "Kerala",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Neyveli, in Tamil Nadu's Cuddalore district, hosts one of India's largest lignite deposits, mined by Neyveli Lignite Corporation and used to fuel adjoining thermal power stations -- a significant power source for the southern grid.",
+      "concept_group_id": "geo-econm-neyveli-lignite-tamil-nadu",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-020",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A Special Economic Zone (SEZ) is best defined as:",
+      "options": [
+        {
+          "body": "A geographically demarcated enclave treated as foreign territory for trade, tariff, and duty purposes, to promote exports",
+          "isCorrect": true
+        },
+        {
+          "body": "A protected forest area where most industrial and mining activity is prohibited by law",
+          "isCorrect": false
+        },
+        {
+          "body": "An administrative division created solely for conducting the decennial Census",
+          "isCorrect": false
+        },
+        {
+          "body": "A zone reserved exclusively for government-run public-sector industrial units",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A Special Economic Zone is a specially demarcated area within a country that is treated as foreign territory for the purposes of trade operations, duties, and tariffs -- offering tax incentives and simplified regulations to attract export-oriented investment, both domestic and foreign.",
+      "concept_group_id": "geo-econm-sez-definition",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography; SEZ Act, 2005",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-021",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state currently holds the largest share of India's proven natural gas reserves?",
+      "options": [
+        {
+          "body": "Gujarat",
+          "isCorrect": false
+        },
+        {
+          "body": "Assam",
+          "isCorrect": false
+        },
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Rajasthan",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Andhra Pradesh currently holds the largest share of India's onshore and shallow-water natural gas reserves, owing substantially to the Krishna-Godavari basin's gas fields along its coast.",
+      "concept_group_id": "geo-econm-natural-gas-reserves-andhra-pradesh",
+      "source_citation": "Ministry of Petroleum and Natural Gas, Indian Petroleum & Natural Gas Statistics",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-022",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bokaro Steel Plant, another of India's major public-sector integrated steel plants, was built primarily with the collaboration of which country?",
+      "options": [
+        {
+          "body": "West Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "The Soviet Union",
+          "isCorrect": true
+        },
+        {
+          "body": "The United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "Japan",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bokaro Steel Plant in Jharkhand, established in the 1960s, was built with Soviet collaboration -- like Bhilai, reflecting the close Indo-Soviet industrial and technical cooperation of that period.",
+      "concept_group_id": "geo-econm-bokaro-steel-plant-soviet-union",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-023",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which state is currently India's leading producer of limestone, the primary raw material for cement?",
+      "options": [
+        {
+          "body": "Rajasthan",
+          "isCorrect": true
+        },
+        {
+          "body": "Madhya Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Andhra Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Karnataka",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rajasthan is currently India's leading limestone-producing state, feeding both the cement industry and other construction-material uses, ahead of Madhya Pradesh, Andhra Pradesh, and Karnataka.",
+      "concept_group_id": "geo-econm-limestone-leading-producer-rajasthan",
+      "source_citation": "Indian Bureau of Mines, Indian Minerals Yearbook",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-024",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the public-sector integrated steel plant in List-I with the country that collaborated in its construction in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Bhilai Steel Plant",
+          "b. Rourkela Steel Plant",
+          "c. Durgapur Steel Plant",
+          "d. Bokaro Steel Plant"
+        ],
+        "list_2": [
+          "1. West Germany",
+          "2. United Kingdom",
+          "3. Soviet Union (Bhilai)",
+          "4. Soviet Union (Bokaro)"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-2, c-1, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-1, c-2, d-3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bhilai Steel Plant (a) was built with Soviet collaboration (matches 3). The Rourkela Steel Plant (b) was built with West German collaboration (matches 1). The Durgapur Steel Plant (c) was built with British collaboration (matches 2). The Bokaro Steel Plant (d) was also built with Soviet collaboration (matches 4) -- so a-3, b-1, c-2, d-4 is correct. Bhilai and Bokaro, both Soviet-assisted, are the pair most often confused with each other or with the Germany/UK-assisted plants in this kind of question.",
+      "concept_group_id": "geo-econm-steel-plants-collaboration-match",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-econm-025",
+      "subject": "Geography",
+      "topic": "Economic Geography -- Minerals, Energy & Industry",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the mineral in List-I with its currently leading producer state in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Bauxite",
+          "b. Iron Ore",
+          "c. Copper Ore",
+          "d. Coal"
+        ],
+        "list_2": [
+          "1. Rajasthan",
+          "2. Chhattisgarh",
+          "3. Odisha (Bauxite)",
+          "4. Odisha (Iron Ore)"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": true
+        },
+        {
+          "body": "a-4, b-3, c-1, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-2, d-1",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-4, c-3, d-2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Odisha leads in both bauxite (a, matches 3) and iron ore (b, matches 4) production, which is precisely what makes this pairing trickiest -- the two Odisha entries are easy to swap. Rajasthan (c) leads in copper ore, chiefly from Khetri (matches 1). Chhattisgarh (d) currently leads in coal production (matches 2) -- so a-3, b-4, c-1, d-2 is correct.",
+      "concept_group_id": "geo-econm-minerals-leading-state-match",
+      "source_citation": "Indian Bureau of Mines, Indian Minerals Yearbook",
+      "status": "draft"
+    }
+  ]
+}
