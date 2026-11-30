@@ -26,7 +26,11 @@ import { openPyqSubject, takePyqSubject } from "../lib/pyqNav.js";
    ============================================================ */
 
 export const PYQ_PLAN = "pyq-practice";
-const SEC_PER_Q = 72; // UPSC GS I: 120 minutes for 100 questions
+/* Timed-test marking follows the real paper: GS I is 100 questions in 120 minutes at +2 / −⅔;
+   CSAT (Paper II) is 80 questions in 120 minutes at +2.5 / −0.83 (a third of 2.5). */
+const SCHEME = (subject) => (String(subject || "").startsWith("csat")
+  ? { sec: 90, plus: 2.5, minus: 2.5 / 3, label: "+2.5 / −0.83" }
+  : { sec: 72, plus: 2, minus: 2 / 3, label: "+2 / −⅔" });
 
 /* ---------------------------------------------------------------- copy -- */
 const S = {
@@ -53,8 +57,13 @@ const S = {
   upsc_n:       { en: "{n} from UPSC CSE", hi: "{n} UPSC CSE से" },
   practise:     { en: "Practise", hi: "अभ्यास करें" },
   soon:         { en: "Coming next", hi: "जल्द आ रहे हैं" },
-  soon_list:    { en: ["Polity", "Modern History", "Geography", "Economy", "Environment", "Science & Tech"],
-                  hi: ["राजव्यवस्था", "आधुनिक इतिहास", "भूगोल", "अर्थव्यवस्था", "पर्यावरण", "विज्ञान एवं तकनीक"] },
+  /* Subjects still to come, by the code they will have; one drops off the
+     list by itself as soon as the catalog carries it. */
+  soon_list:    [["polity", "Polity", "राजव्यवस्था"], ["modern", "Modern History", "आधुनिक इतिहास"],
+                 ["geography", "Geography", "भूगोल"], ["economy", "Economy", "अर्थव्यवस्था"],
+                 ["environment", "Environment", "पर्यावरण"], ["science", "Science & Tech", "विज्ञान एवं तकनीक"],
+                 ["csat-reasoning", "CSAT: Logical Reasoning", "सीसैट: तार्किक क्षमता"],
+                 ["csat-rc", "CSAT: Reading Comprehension", "सीसैट: बोधगम्यता"]],
   your:         { en: "Your practice", hi: "आपका अभ्यास" },
   solved:       { en: "solved", hi: "हल किए" },
   accuracy:     { en: "accuracy", hi: "सटीकता" },
@@ -94,11 +103,13 @@ const S = {
   m_practice:   { en: "Practice", hi: "अभ्यास" },
   m_practice_s: { en: "Check each answer as you go.", hi: "हर उत्तर तुरंत जाँचें।" },
   m_test:       { en: "Timed test", hi: "टाइम्ड टेस्ट" },
-  m_test_s:     { en: "72 s a question, +2 / −⅔, answers at the end.", hi: "प्रति प्रश्न 72 सेकंड, +2 / −⅔, उत्तर अंत में।" },
+  m_test_s:     { en: "{s} s a question, {m}, answers at the end.", hi: "प्रति प्रश्न {s} सेकंड, {m}, उत्तर अंत में।" },
   match_n:      { en: "{n} questions match", hi: "{n} प्रश्न मेल खाते हैं" },
   match_free:   { en: "{f} of them are free. Unlock the other {l} for ₹{p}.", hi: "इनमें {f} मुफ़्त हैं। बाकी {l} ₹{p} में खोलें।" },
   match_none:   { en: "Nothing matches. Loosen a filter.", hi: "कुछ मेल नहीं खाता। कोई फ़िल्टर ढीला करें।" },
   start:        { en: "Start {n} questions", hi: "{n} प्रश्न शुरू करें" },
+  passage:      { en: "Passage", hi: "गद्यांश" },
+  figure:       { en: "Figure for this question", hi: "इस प्रश्न का चित्र" },
   ty_mcq:       { en: "Direct", hi: "सीधे" },
   ty_statement_based: { en: "Statements", hi: "कथन" },
   ty_pairs:     { en: "Pairs", hi: "युग्म" },
@@ -174,7 +185,7 @@ const stamp = () => Date.now();
 const rupees = (p) => (Number(p) % 1 === 0 ? String(Number(p)) : Number(p).toFixed(2));
 
 /* ---------------------------------------------------------- emblems -- */
-/* Line art for the three subjects, drawn on a 48-unit grid in currentColor. */
+/* Line art for each subject, drawn on a 48-unit grid in currentColor. */
 export function SubjectEmblem({ code, size = 44 }) {
   const p = { width: size, height: size, viewBox: "0 0 48 48", fill: "none", stroke: "currentColor",
               strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true };
@@ -190,6 +201,82 @@ export function SubjectEmblem({ code, size = 44 }) {
       <path d="M5 41h38M13 41V24h22v17M13 24c0-6.5 5-11 11-11s11 4.5 11 11M24 13V8M22 9.5h4" />
       <path d="M20 41v-8a4 4 0 0 1 8 0v8" />
       <path d="M8 41V19M6.5 19h3l-1.5-4-1.5 4M40 41V19M38.5 19h3L40 15l-1.5 4" />
+    </svg>
+  );
+  if (code === "modern") return ( // a charkha: wheel, spokes, spindle and base
+    <svg {...p}>
+      <circle cx="18" cy="24" r="11" />
+      <path d="M18 13v22M7 24h22M10.2 16.2l15.6 15.6M25.8 16.2 10.2 31.8" opacity=".55" />
+      <circle cx="18" cy="24" r="1.6" />
+      <path d="M5 41h38M12 35l-3 6M24 35l3 6M36 41V27M32 27h8M33.5 24h5" />
+      <path d="M18 13c6-1.5 12 3 18 11" opacity=".55" />
+    </svg>
+  );
+  if (code === "polity") return ( // a colonnaded house of assembly under a low dome
+    <svg {...p}>
+      <path d="M5 41h38M7 38h34M10 38V24M16 38V24M22 38V24M26 38V24M32 38V24M38 38V24" />
+      <path d="M8 24h32M8 21h32M12 21c1.5-5.5 6.4-9 12-9s10.5 3.5 12 9" />
+      <path d="M24 12V7M24 7h5l-1.5 1.5L29 10h-5" opacity=".55" />
+    </svg>
+  );
+  if (code === "economy") return ( // rising bars on a ledger line with a growth arrow and a coin
+    <svg {...p}>
+      <path d="M5 41h38M10 41V31h6v10M21 41V24h6v17M32 41V17h6v24" />
+      <path d="M9 22l9-6 7 3.5L38 8M33 8h5.5v5.5" />
+      <circle cx="12" cy="9" r="3.6" opacity=".55" />
+      <path d="M12 7.4v3.2" opacity=".55" />
+    </svg>
+  );
+  if (code === "geography") return ( // a globe with its latitude and longitude lines, tilted on an axis
+    <svg {...p}>
+      <circle cx="24" cy="24" r="15" />
+      <path d="M9 24h30M11.5 15.5c8 3 17 3 25 0M11.5 32.5c8-3 17-3 25 0" />
+      <path d="M24 9c-7 4.5-7 25.5 0 30M24 9c7 4.5 7 25.5 0 30" />
+      <path d="M33 4.5L15 43.5" opacity=".55" />
+      <path d="M14 43.5h20" />
+    </svg>
+  );
+  if (code === "science") return ( // an atom: nucleus and three tilted orbits with electrons
+    <svg {...p}>
+      <ellipse cx="24" cy="24" rx="18" ry="7" />
+      <ellipse cx="24" cy="24" rx="18" ry="7" transform="rotate(60 24 24)" />
+      <ellipse cx="24" cy="24" rx="18" ry="7" transform="rotate(120 24 24)" />
+      <circle cx="24" cy="24" r="2.6" />
+      <circle cx="42" cy="24" r="1.7" opacity=".55" />
+      <circle cx="15" cy="8.4" r="1.7" opacity=".55" />
+      <circle cx="15" cy="39.6" r="1.7" opacity=".55" />
+    </svg>
+  );
+  if (code === "environment") return ( // a tree in leaf on a green rise, with a sun above
+    <svg {...p}>
+      <path d="M5 41h38M24 41V28" />
+      <path d="M24 28c-7.5 0-12-4.6-12-10 0-4.4 3.4-7.6 7.6-7.6 1.6 0 3 .5 4.4 1.7 1.4-1.2 2.8-1.7 4.4-1.7 4.2 0 7.6 3.2 7.6 7.6 0 5.4-4.5 10-12 10Z" />
+      <path d="M24 34l-5-4M24 31.5l5-4" />
+      <circle cx="39" cy="9" r="3" opacity=".55" />
+      <path d="M39 3.5v1.2M39 13.3v1.2M33.5 9h1.2M43.3 9h1.2" opacity=".55" />
+    </svg>
+  );
+  if (code === "csat-quant") return ( // a set square and a pair of dividers over a ruler, with + and ×
+    <svg {...p}>
+      <path d="M5 41h38M10 41v-3M16 41v-2M22 41v-3M28 41v-2M34 41v-3M40 41v-2" opacity=".55" />
+      <path d="M8 34V12l20 22Z" />
+      <path d="M12.5 29.5V22l7.5 7.5Z" opacity=".55" />
+      <path d="M36 8v4M33 15l-5 15M39 15l5 15M34.5 13.5a2 2 0 1 0 3 0" />
+      <path d="M33 6.5h6M30 22h3M41.5 21.5l2.5 2.5M44 21.5l-2.5 2.5" opacity=".55" />
+    </svg>
+  );
+  if (code === "csat-reasoning") return ( // linked nodes: a small logic graph
+    <svg {...p}>
+      <circle cx="11" cy="12" r="4" /><circle cx="37" cy="12" r="4" /><circle cx="24" cy="26" r="4" />
+      <circle cx="11" cy="38" r="4" /><circle cx="37" cy="38" r="4" />
+      <path d="M14 15l7 8M34 15l-7 8M21 29l-7 6M27 29l7 6M15 12h18" opacity=".55" />
+    </svg>
+  );
+  if (code === "csat-rc") return ( // an open book with lines of text
+    <svg {...p}>
+      <path d="M24 13c-4-3-10-4-17-3v26c7-1 13 0 17 3 4-3 10-4 17-3V10c-7-1-13 0-17 3Z" />
+      <path d="M24 13v26" />
+      <path d="M11 17c3.5-.4 6.5 0 9 1.2M11 22c3.5-.4 6.5 0 9 1.2M11 27c3.5-.4 6.5 0 9 1.2M28 18.2c2.5-1.2 5.5-1.6 9-1.2M28 23.2c2.5-1.2 5.5-1.6 9-1.2M28 28.2c2.5-1.2 5.5-1.6 9-1.2" opacity=".55" />
     </svg>
   );
   return ( // a lotus
@@ -209,6 +296,23 @@ const splitNum = (s) => {
   return m ? [m[1], m[2]] : [null, s];
 };
 
+/** A plain data table (CSAT data interpretation): first row is the header, cells are text. */
+function DataTable({ table }) {
+  const head = Array.isArray(table?.head) ? table.head : [];
+  const rows = Array.isArray(table?.rows) ? table.rows : [];
+  if (!rows.length) return null;
+  return (
+    <div className="pq-table-wrap">
+      <table className="pq-table pq-data">
+        {head.length > 0 && <thead><tr>{head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>}
+        <tbody>
+          {rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j}>{c}</td>))}</tr>)}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 /** Everything above the options: the question, its statements, pairs, lists or A/R, and the closing line. */
 export function PyqStem({ q }) {
   const t = useT();
@@ -219,9 +323,25 @@ export function PyqStem({ q }) {
   const l2 = Array.isArray(d.list_2) ? d.list_2 : [];
   const isAR = q.type === "assertion_reason" && (d.assertion || d.reason);
   const stmtLabels = d.ar_labels === "statement";
+  const figures = Array.isArray(d.figures) ? d.figures.filter((f) => f && f.src) : [];
   return (
     <div className="pq-stem">
+      {d.passage && (
+        <div className="pq-passage">
+          <span className="pq-passage-tag">{t("passage")}</span>
+          {String(d.passage).split(/\n{2,}/).map((p, i) => <p key={i}>{p}</p>)}
+        </div>
+      )}
+      {d.passage_table && <DataTable table={d.passage_table} />}
+      {figures.map((f, i) => (
+        <div key={i} className="pq-figure">
+          <img src={f.src} alt={t("figure")} loading="lazy" width={f.w || undefined} height={f.h || undefined} />
+        </div>
+      ))}
+
       <p className="pq-body">{q.body}</p>
+
+      {d.table && <DataTable table={d.table} />}
 
       {statements.length > 0 && (
         <ol className="pq-stmts">
@@ -571,10 +691,15 @@ function Hub({ cat, progress, signedIn, name, onLogin, onUnlock, onHome, onOpen 
           })}
         </div>
 
-        <div className="pq-soon">
-          <span className="pq-label">{t("soon")}</span>
-          {S.soon_list[lang === "hi" ? "hi" : "en"].map((x) => <span key={x} className="pq-soon-chip">{x}</span>)}
-        </div>
+        {(() => {
+          const pending = S.soon_list.filter(([code]) => !(cat.subjects || []).some((s) => s.code === code));
+          return pending.length ? (
+            <div className="pq-soon">
+              <span className="pq-label">{t("soon")}</span>
+              {pending.map(([code, en, hi]) => <span key={code} className="pq-soon-chip">{lang === "hi" ? hi : en}</span>)}
+            </div>
+          ) : null;
+        })()}
       </div>
     </>
   );
@@ -859,7 +984,7 @@ function Builder({ subj, cat, signedIn, name, progress, onBack, onStart, onUnloc
                   <Target size={18} /><b>{t("m_practice")}</b><span>{t("m_practice_s")}</span>
                 </button>
                 <button className={"pq-mode" + (mode === "test" ? " on" : "")} onClick={() => setMode("test")}>
-                  <Timer size={18} /><b>{t("m_test")}</b><span>{t("m_test_s")}</span>
+                  <Timer size={18} /><b>{t("m_test")}</b><span>{t("m_test_s", { s: SCHEME(subj.code).sec, m: SCHEME(subj.code).label })}</span>
                 </button>
               </div>
             </div>
@@ -926,7 +1051,8 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
     return () => window.removeEventListener("resize", read);
   }, []);
   const isTest = run.mode === "test";
-  const limit = isTest ? run.ids.length * SEC_PER_Q : 0;
+  const scheme = useMemo(() => SCHEME(run.filters?.subject), [run]);
+  const limit = isTest ? run.ids.length * scheme.sec : 0;
 
   useEffect(() => {
     let alive = true;
@@ -955,7 +1081,7 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
     const right = qs.filter((q) => ans[q.id] === q.answer).length;
     const wrong = qs.filter((q) => ans[q.id] && ans[q.id] !== q.answer).length;
     const local = { total: qs.length, correct: right, wrong, skipped: qs.length - right - wrong,
-                    score: Math.round((right * 2 - (wrong * 2) / 3) * 100) / 100, max: qs.length * 2 };
+                    score: Math.round((right * scheme.plus - wrong * scheme.minus) * 100) / 100, max: qs.length * scheme.plus };
     let saved = false;
     if (signedIn) {
       try {
@@ -969,7 +1095,7 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
       saveLocal(g);
     }
     onDone({ ...local, saved, auto, qs, ans, seconds: Math.floor((Date.now() - t0) / 1000) });
-  }, [qs, ans, signedIn, run, onDone, t0]);
+  }, [qs, ans, signedIn, run, onDone, t0, scheme]);
 
   useEffect(() => { if (isTest && qs && left === 0) finish(true); }, [isTest, qs, left, finish]);
 
@@ -1468,7 +1594,15 @@ const CSS = `
 .pq-card-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:16px}
 .pq-spacer{flex:1}
 .pq-stem{display:flex;flex-direction:column;gap:12px;margin-bottom:18px}
-.pq-body{margin:0;font-size:17.5px;line-height:1.6;font-weight:500;color:var(--ink-900)}
+.pq-body{margin:0;font-size:17.5px;line-height:1.6;font-weight:500;color:var(--ink-900);white-space:pre-line}
+.pq-passage{padding:14px 16px;border-radius:14px;background:var(--cream-100);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.pq-passage p{margin:0;font-size:15.5px;line-height:1.7;color:var(--ink-900)}
+.pq-passage-tag{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-600)}
+.pq-figure{align-self:flex-start;max-width:100%;padding:10px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.pq-figure img{display:block;max-width:100%;height:auto}
+.pq-data th[scope=row]{background:none;text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink-900);font-weight:600;border-top:1px solid var(--line)}
+.pq-data thead th{white-space:normal;vertical-align:bottom;word-break:keep-all;overflow-wrap:normal;hyphens:none}
+.pq-data tbody td{white-space:nowrap}
 .pq-stmts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .pq-stmts li{display:flex;gap:10px;font-size:15.5px;line-height:1.6;padding:10px 14px;border-radius:12px;background:var(--cream-100);border:1px solid var(--line)}
 .pq-num{font-weight:700;color:var(--brand-600);flex:none;min-width:22px}
@@ -1600,6 +1734,76 @@ const T2 = {
   more:    { en: "Open PYQ Practice", hi: "PYQ अभ्यास खोलें" },
   right:   { en: "Correct. That was a real {l} question.", hi: "सही। यह {l} का असली प्रश्न था।" },
   wrong:   { en: "The answer is ({a}). That was {l}.", hi: "उत्तर ({a}) है। यह {l} का प्रश्न था।" },
+  mix:     { en: "Where the questions come from", hi: "प्रश्न कहाँ से आते हैं" },
+  others:  { en: "{n} more exams", hi: "{n} अन्य परीक्षाएँ" },
+  tab_gs:  { en: "GS Paper I", hi: "सामान्य अध्ययन I" },
+  tab_csat: { en: "CSAT", hi: "सीसैट" },
+  pick_paper: { en: "Choose a paper", hi: "पेपर चुनें" },
+  free_n:  { en: "{n} free", hi: "{n} मुफ़्त" },
+  soon:    { en: "Coming soon", hi: "जल्द आ रहा है" },
+  from:    { en: "Question from", hi: "प्रश्न किस विषय से" },
+  any:     { en: "Surprise me", hi: "कोई भी" },
+  tally:   { en: "{r} of {n} right", hi: "{n} में {r} सही" },
+  more_of: { en: "Practise more {s}", hi: "और {s} का अभ्यास करें" },
+  river:   { en: "Most-asked topics", hi: "सबसे ज़्यादा पूछे गए टॉपिक" },
+  glance:  { en: "The question bank at a glance", hi: "प्रश्न बैंक एक नज़र में" },
+  live:    { en: "Live", hi: "लाइव" },
+  streak:  { en: "{n} in a row", hi: "लगातार {n}" },
+  pace:    { en: "Answered in {s} s · the exam allows about {p} s a question", hi: "{s} सेकंड में उत्तर · परीक्षा में लगभग {p} सेकंड प्रति प्रश्न" },
+  pace_t:  { en: "Exam pace: about {p} s a question", hi: "परीक्षा की गति: लगभग {p} सेकंड प्रति प्रश्न" },
+};
+
+/* Count from 0 to n once `on` turns true; instant when the visitor prefers less motion. */
+function useCountUp(n, on, ms = 1100) {
+  const [v, setV] = useState(0);
+  const still = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  useEffect(() => {
+    if (!on || !n || still) return undefined;
+    let raf, t0;
+    const step = (now) => {
+      if (t0 === undefined) t0 = now;
+      const p = Math.min(1, (now - t0) / ms);
+      setV(Math.round(n * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [n, on, ms, still]);
+  if (!on) return 0;
+  return still || !n ? n || 0 : v;
+}
+
+function CountStat({ n, l, on, accent = false }) {
+  const v = useCountUp(Number(n) || 0, on);
+  return (
+    <div className={"pqt-stat" + (accent ? " pqt-stat-accent" : "")}>
+      <b>{n === null || n === undefined ? "–" : nf(v)}</b><span>{l}</span>
+    </div>
+  );
+}
+
+/* Short subject names for the tiles and the picker chips. */
+const SHORT = {
+  ancient: ["Ancient History", "प्राचीन इतिहास"], medieval: ["Medieval History", "मध्यकालीन इतिहास"],
+  modern: ["Modern History", "आधुनिक इतिहास"], "art-culture": ["Art & Culture", "कला-संस्कृति"],
+  polity: ["Polity", "राजव्यवस्था"], economy: ["Economy", "अर्थव्यवस्था"], geography: ["Geography", "भूगोल"],
+  science: ["Science & Tech", "विज्ञान-तकनीक"], environment: ["Environment", "पर्यावरण"],
+  "csat-quant": ["CSAT Maths", "सीसैट गणित"], "csat-reasoning": ["CSAT Reasoning", "सीसैट तर्कशक्ति"],
+  "csat-rc": ["CSAT Reading", "सीसैट बोधगम्यता"],
+};
+const isCsat = (code) => String(code).startsWith("csat");
+
+/* Faint marks that drift up behind the section: option letters, years, ticks. */
+const GLYPHS = ["A", "B", "C", "D", "?", "1995", "2013", "2024", "✓", "Q", "(c)", "2007", "B", "?", "1989", "D"];
+/* Seeded so the field looks the same on every render. */
+const glyphStyle = (i) => {
+  const r = (n) => ((Math.sin(i * 91.7 + n * 12.9) + 1) / 2);
+  return {
+    left: `${4 + r(1) * 92}%`,
+    fontSize: `${14 + Math.round(r(2) * 26)}px`,
+    animationDuration: `${22 + Math.round(r(3) * 20)}s`,
+    animationDelay: `${-Math.round(r(4) * 40)}s`,
+  };
 };
 
 export function PyqTeaser({ onOpen }) {
@@ -1612,11 +1816,20 @@ export function PyqTeaser({ onOpen }) {
     return s;
   };
   const [cat, setCat] = useState(null);
+  const [seen, setSeen] = useState(false);       // near the screen: start fetching
+  const [shown, setShown] = useState(false);     // actually on screen: reveal + count
+  const [tab, setTab] = useState("gs");
+  const [from, setFrom] = useState("any");       // subject the try-one question comes from
   const [pool, setPool] = useState(null);
   const [k, setK] = useState(0);
   const [pick, setPick] = useState(null);
+  const [took, setTook] = useState(null);        // seconds taken on the answered question
+  const [late, setLate] = useState(false);       // the exam-pace ring ran out
+  const [tally, setTally] = useState([]);        // this visit: true / false per answered question
+  const [hoverExam, setHoverExam] = useState(null);
   const root = useRef(null);
-  const wanted = useRef(false);
+  const deck = useRef(null);
+  const started = useRef(0);
 
   useEffect(() => {
     let alive = true;
@@ -1624,96 +1837,283 @@ export function PyqTeaser({ onOpen }) {
     return () => { alive = false; };
   }, []);
 
-  /* One free question set, loaded when the section is about to be seen. */
+  /* Nothing heavy until the section is about to be seen; reveal once it is. */
   useEffect(() => {
-    if (!cat?.subjects?.length) return undefined;
     const el = root.current;
+    if (!el || typeof IntersectionObserver === "undefined") { setSeen(true); setShown(true); return undefined; }
+    const near = new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting)) { near.disconnect(); setSeen(true); } },
+      { rootMargin: "300px" });
+    const on = new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting)) { on.disconnect(); setShown(true); } },
+      { threshold: 0.12 });
+    near.observe(el); on.observe(el);
+    return () => { near.disconnect(); on.disconnect(); };
+  }, []);
+
+  /* A handful of free questions from the chosen subject (or a random one). */
+  useEffect(() => {
+    if (!seen || !cat?.subjects?.length) return undefined;
     let alive = true;
-    const load = async () => {
-      if (wanted.current) return;
-      wanted.current = true;
+    (async () => {
       try {
-        const subj = cat.subjects[Math.floor(Math.random() * cat.subjects.length)];
+        const list = cat.subjects;
+        const subj = from === "any" ? list[Math.floor(Math.random() * list.length)] : list.find((s) => s.code === from) || list[0];
         const meta = await DB.pyqMeta(subj.code);
         const free = meta.filter((m) => m.f);
         const easy = free.filter((m) => m.ty === "mcq");
         const ids = orderSet(easy.length >= 3 ? easy : free, "shuffle", Date.now() % 99991).slice(0, 6).map((m) => m.id);
         const qs = (await DB.pyqFetch(ids)).filter((q) => !q.locked);
         if (alive) setPool(qs);
-      } catch (e) { console.warn("pyq teaser", e); }
-    };
-    if (!el || typeof IntersectionObserver === "undefined") { load(); return () => { alive = false; }; }
-    const io = new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "300px" });
-    io.observe(el);
-    return () => { alive = false; io.disconnect(); };
-  }, [cat]);
+      } catch (e) { console.warn("pyq teaser", e); if (alive) setPool([]); }
+    })();
+    return () => { alive = false; };
+  }, [seen, cat, from]);
+
+  const qId = pool?.length ? pool[k % pool.length]?.id : null;
+  useEffect(() => { started.current = performance.now(); }, [qId, shown]);
 
   if (cat && !cat.total) return null;
+  const subjects = cat?.subjects || [];
   const q = pool?.length ? pool[k % pool.length] : null;
-  const free = (cat?.subjects || []).reduce((n, s) => n + (s.free || 0), 0);
-  const span = cat?.years?.[0] ? cat.years[1] - cat.years[0] + 1 : 0;
+  const free = subjects.reduce((n, s) => n + (s.free || 0), 0);
+  const span = cat?.years?.[0] ? cat.years[1] - cat.years[0] + 1 : null;
   const name = (o) => (lang === "hi" && o?.nameHi ? o.nameHi : o?.name || "");
+  const short = (code, fallback) => (SHORT[code] ? SHORT[code][lang === "hi" ? 1 : 0] : fallback);
+  const qSubj = q ? subjects.find((s) => s.code === q.subject) : null;
+  const qTopic = q && qSubj ? (qSubj.topics || []).find((x) => x.code === q.topic) : null;
+  const pace = SCHEME(q?.subject).sec;
+
+  const gs = subjects.filter((s) => !isCsat(s.code));
+  const csat = subjects.filter((s) => isCsat(s.code));
+  const soon = S.soon_list.filter(([code]) => isCsat(code) && !subjects.some((s) => s.code === code));
+  const shownList = tab === "csat" ? csat : gs;
+  const maxTotal = Math.max(1, ...shownList.map((s) => s.total || 0));
+
+  /* Exam mix: the four biggest exams, the rest folded into one slice. */
+  const exams = [...(cat?.exams || [])].sort((a, b) => b.count - a.count);
+  const top = exams.slice(0, 4);
+  const restN = exams.slice(4).reduce((n, e) => n + e.count, 0);
+  const mix = restN ? [...top, { code: "rest", label: t("others", { n: exams.length - 4 }), count: restN }] : top;
+  const mixTotal = mix.reduce((n, e) => n + e.count, 0) || 1;
+
+  /* The river: the most-asked topics across every subject, in two drifting rows. */
+  const river = subjects
+    .flatMap((s, si) => (s.topics || []).filter((x) => x.total > 0).map((x) => ({ ...x, subject: s.code, si })))
+    .sort((a, b) => b.total - a.total)
+    .slice(0, 32);
+  const rows = [river.filter((_, i) => i % 2 === 0), river.filter((_, i) => i % 2 === 1)];
+
+  const reset = () => { setPick(null); setTook(null); setLate(false); };
+  const answer = (letter) => {
+    if (pick || !q) return;
+    setPick(letter);
+    setTook(Math.max(1, Math.round((performance.now() - started.current) / 1000)));
+    setTally((x) => [...x, letter === q.answer].slice(-8));
+  };
+  const right = tally.filter(Boolean).length;
+  let streak = 0;
+  for (let i = tally.length - 1; i >= 0 && tally[i]; i--) streak++;
+  const dim = (code) => (hoverExam && hoverExam !== code ? " dim" : "");
+  const openSubject = (code) => { openPyqSubject(code); onOpen(); };
+
+  /* A light tilt that follows the mouse (not touch), written straight to CSS vars. */
+  const tilt = (e) => {
+    if (e.pointerType !== "mouse" || !deck.current) return;
+    const r = deck.current.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    deck.current.style.setProperty("--ry", `${(x * 4).toFixed(2)}deg`);
+    deck.current.style.setProperty("--rx", `${(-y * 3).toFixed(2)}deg`);
+  };
+  const untilt = () => {
+    if (!deck.current) return;
+    deck.current.style.setProperty("--ry", "0deg");
+    deck.current.style.setProperty("--rx", "0deg");
+  };
+  const spot = (e) => {
+    const tile = e.target.closest?.(".pqt-tile");
+    if (!tile) return;
+    const r = tile.getBoundingClientRect();
+    tile.style.setProperty("--mx", `${e.clientX - r.left}px`);
+    tile.style.setProperty("--my", `${e.clientY - r.top}px`);
+  };
 
   return (
-    <section className="pqt" ref={root} id="pyq">
+    <section className={"pqt" + (shown ? " pqt-on" : "")} ref={root} id="pyq">
       <style>{CSS + TEASER_CSS}</style>
+      <div className="pqt-aura" aria-hidden="true"><span /><span /><span /></div>
+      <div className="pqt-glyphs" aria-hidden="true">
+        {GLYPHS.map((g, i) => <span key={i} style={glyphStyle(i)}>{g}</span>)}
+      </div>
+
+      {river.length > 6 && (
+        <div className="pqt-river pqt-rv" style={{ "--d": 0 }}>
+          <div className="pqt-river-h"><Flame size={13} />{t("river")}</div>
+          {rows.map((row, ri) => (
+            <div key={ri} className={"pqt-river-row r" + ri}>
+              <div className="pqt-river-track">
+                {[0, 1].map((copy) => row.map((x) => (
+                  <button key={copy + x.subject + x.code} className="pqt-river-item" tabIndex={copy ? -1 : 0} aria-hidden={copy ? "true" : undefined}
+                          onClick={() => openSubject(x.subject)}>
+                    <i className={"c" + (x.si % 6)} />{name(x)}<b>{nf(x.total)}</b>
+                  </button>
+                )))}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
       <div className="pq-wrap pqt-in">
         <div className="pqt-copy">
-          <div className="pq-eyebrow pq-eyebrow-dark">{t("eyebrow")}</div>
-          <h2 className="pq-h2 pqt-h2">{t("h2a")} <em>{t("h2em")}</em></h2>
-          <p className="pq-sub">{cat ? t("sub", { f: free, p: rupees(cat.plan?.price ?? 9), n: nf(cat.total) }) : " "}</p>
-          <div className="pqt-stats">
-            <Stat dark n={cat ? nf(cat.total) : "–"} l={tt("st_q")} />
-            <Stat dark n={cat ? nf(cat.papers) : "–"} l={tt("st_p")} />
-            <Stat dark n={cat ? (cat.exams || []).length : "–"} l={tt("st_e")} />
-            <Stat dark n={cat ? span : "–"} l={tt("st_y")} />
+          <div className="pqt-rv" style={{ "--d": 1 }}>
+            <div className="pq-eyebrow pq-eyebrow-dark">{t("eyebrow")}</div>
+            <h2 className="pq-h2 pqt-h2">{t("h2a")} <em>{t("h2em")}</em></h2>
+            <p className="pq-sub">{cat ? t("sub", { f: free, p: rupees(cat.plan?.price ?? 9), n: nf(cat.total) }) : " "}</p>
           </div>
-          <div className="pqt-subjects">
-            {(cat?.subjects || []).map((s) => (
-              <button key={s.code} className="pqt-subj" onClick={() => { openPyqSubject(s.code); onOpen(); }}>
-                <span className="pqt-subj-emb"><SubjectEmblem code={s.code} size={30} /></span>
-                <span className="pqt-subj-t"><b>{name(s)}</b><i>{nf(s.total)} {tt("st_q")}</i></span>
-                <ArrowRight size={15} />
-              </button>
-            ))}
+
+          <div className="pqt-glance pqt-rv" style={{ "--d": 2 }}>
+            <div className="pqt-glance-h">{t("glance")}</div>
+            <div className="pqt-stats">
+              <CountStat on={shown} accent n={cat ? cat.total : null} l={tt("st_q")} />
+              <CountStat on={shown} n={cat ? cat.papers : null} l={tt("st_p")} />
+              <CountStat on={shown} n={cat ? (cat.exams || []).length : null} l={tt("st_e")} />
+              <CountStat on={shown} n={span} l={tt("st_y")} />
+            </div>
+            {mix.length > 0 && (
+              <div className="pqt-mix">
+                <div className="pqt-mix-h">{t("mix")}</div>
+                <div className="pqt-mix-bar" role="img" aria-label={mix.map((e) => `${e.label} ${e.count}`).join(", ")}>
+                  {mix.map((e, i) => (
+                    <span key={e.code} className={"pqt-mix-seg s" + i + dim(e.code)} data-on={shown ? "1" : "0"}
+                          style={{ flexGrow: e.count, transitionDelay: shown ? `${300 + i * 110}ms` : "0ms" }}
+                          onMouseEnter={() => setHoverExam(e.code)} onMouseLeave={() => setHoverExam(null)} />
+                  ))}
+                </div>
+                <div className="pqt-mix-legend">
+                  {mix.map((e, i) => (
+                    <span key={e.code} className={"pqt-mix-key" + dim(e.code)}
+                          onMouseEnter={() => setHoverExam(e.code)} onMouseLeave={() => setHoverExam(null)}>
+                      <i className={"s" + i} />{e.label} <b>{nf(e.count)}</b><em>{Math.round((e.count / mixTotal) * 100)}%</em>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
-          <div className="pqt-ctas">
-            <button className="pq-btn pq-btn-maroon" onClick={() => onOpen()}><Play size={16} />{t("cta")}</button>
+
+          <div className="pqt-explore pqt-rv" style={{ "--d": 3 }}>
+            <div className="pqt-tabs" role="tablist" aria-label={t("pick_paper")}>
+              {[["gs", t("tab_gs"), gs], ["csat", t("tab_csat"), csat]].map(([id, label, list]) => (
+                <button key={id} role="tab" aria-selected={tab === id} className={"pqt-tab" + (tab === id ? " on" : "")}
+                        onClick={() => setTab(id)}>
+                  {label}<span>{nf(list.reduce((n, s) => n + (s.total || 0), 0))}</span>
+                </button>
+              ))}
+            </div>
+            <div className="pqt-grid" role="tabpanel" key={tab} onPointerMove={spot}>
+              {shownList.map((s, i) => (
+                <button key={s.code} className="pqt-tile" style={{ animationDelay: `${i * 45}ms` }} onClick={() => openSubject(s.code)}>
+                  <span className="pqt-tile-emb"><SubjectEmblem code={s.code} size={26} /></span>
+                  <span className="pqt-tile-t">
+                    <b>{short(s.code, name(s))}</b>
+                    <i>{nf(s.total)} {tt("st_q")}</i>
+                    <span className="pqt-tile-bar"><span style={{ width: `${Math.max(6, (s.total / maxTotal) * 100)}%` }} /></span>
+                  </span>
+                  {s.free > 0 && <span className="pqt-free">{t("free_n", { n: s.free })}</span>}
+                </button>
+              ))}
+              {tab === "csat" && soon.map(([code, en, hi], i) => (
+                <div key={code} className="pqt-tile pqt-tile-soon" aria-disabled="true" style={{ animationDelay: `${(shownList.length + i) * 45}ms` }}>
+                  <span className="pqt-tile-emb"><SubjectEmblem code={code} size={26} /></span>
+                  <span className="pqt-tile-t"><b>{short(code, lang === "hi" ? hi : en)}</b><i>{t("soon")}</i></span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="pqt-ctas pqt-rv" style={{ "--d": 4 }}>
+            <button className="pq-btn pq-btn-maroon pqt-cta" onClick={() => onOpen()}><Play size={16} />{t("cta")}</button>
             {cat?.plan && !cat.access && (
               <span className="pqt-price"><Lock size={14} />₹{rupees(cat.plan.price)} · {tt("all_subjects").toLowerCase()}</span>
             )}
           </div>
         </div>
 
-        <div className="pqt-try">
-          <div className="pqt-try-head"><Sparkles size={15} />{t("try")}</div>
-          {!q ? (
-            <div className="pq-card">
-              <div className="pq-sk" style={{ height: 22, width: "40%" }} />
-              <div className="pq-sk" style={{ height: 56, marginTop: 16 }} />
-              {[0, 1, 2, 3].map((i) => <div key={i} className="pq-sk" style={{ height: 46, marginTop: 10 }} />)}
-            </div>
-          ) : (
-            <div className="pq-card" key={q.id}>
-              <div className="pq-card-meta">
-                <span className="pq-exam-tag" data-e={q.exam}>{q.label}</span>
+        <div className="pqt-stage pqt-rv" style={{ "--d": 2 }}>
+          <div className="pqt-dust" aria-hidden="true">{Array.from({ length: 12 }, (_, i) => <span key={i} style={glyphStyle(i + 40)} />)}</div>
+          <div className="pqt-try-top">
+            <div className="pqt-try-head"><span className="pqt-live"><i />{t("live")}</span>{t("try")}</div>
+            {tally.length > 0 && (
+              <div className="pqt-tally" aria-label={t("tally", { r: right, n: tally.length })}>
+                {streak >= 2 && <span className="pqt-streak"><Flame size={13} />{t("streak", { n: streak })}</span>}
+                {tally.map((ok, i) => <i key={i} className={ok ? "ok" : "bad"} />)}
+                <span>{t("tally", { r: right, n: tally.length })}</span>
               </div>
-              <PyqStem q={q} />
-              <PyqOptions q={q} chosen={pick} state={pick ? "checked" : "open"} onPick={setPick} />
-              {pick && (
-                <div className={"pq-verdict " + (pick === q.answer ? "ok" : "bad")} role="status">
-                  {pick === q.answer ? <CheckCircle2 size={18} /> : <XCircle size={18} />}
-                  <b>{pick === q.answer ? t("right", { l: q.label }) : t("wrong", { a: q.answer, l: q.label })}</b>
+            )}
+          </div>
+          <div className="pqt-from" role="radiogroup" aria-label={t("from")}>
+            {[["any", t("any")], ...subjects.map((s) => [s.code, short(s.code, name(s))])].map(([code, label]) => (
+              <button key={code} role="radio" aria-checked={from === code} className={"pqt-chip" + (from === code ? " on" : "")}
+                      onClick={(e) => {
+                        e.currentTarget.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
+                        if (code === from) return;
+                        setPool(null); reset(); setK(0); setFrom(code);
+                      }}>
+                {code === "any" && <Shuffle size={12} />}{label}
+              </button>
+            ))}
+          </div>
+
+          <div className="pqt-deck" ref={deck} onPointerMove={tilt} onPointerLeave={untilt}>
+            <div className="pqt-deck-back b1" aria-hidden="true" />
+            <div className="pqt-deck-back b2" aria-hidden="true" />
+            {!q ? (
+              <div className="pq-card pqt-card">
+                <div className="pq-sk" style={{ height: 22, width: "40%" }} />
+                <div className="pq-sk" style={{ height: 56, marginTop: 16 }} />
+                {[0, 1, 2, 3].map((i) => <div key={i} className="pq-sk" style={{ height: 46, marginTop: 10 }} />)}
+              </div>
+            ) : (
+              <div className={"pq-card pqt-card" + (pick ? (pick === q.answer ? " is-ok" : " is-bad") : "")} key={q.id}>
+                <div className="pq-card-meta pqt-meta">
+                  <span className="pq-exam-tag" data-e={q.exam}>{q.label}</span>
+                  {qTopic && <span className="pqt-topic">{name(qTopic)}</span>}
+                  <span className={"pqt-clock" + (late && !pick ? " late" : "")} title={t("pace_t", { p: pace })}>
+                    <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true">
+                      <circle cx="18" cy="18" r="15" className="trk" />
+                      <circle cx="18" cy="18" r="15" className="run" style={{ animationDuration: `${pace}s`, animationPlayState: shown && !pick ? "running" : "paused" }}
+                              onAnimationEnd={() => { if (!pick) setLate(true); }} />
+                    </svg>
+                    <b>{pick && took ? took : <Timer size={13} />}</b>
+                  </span>
                 </div>
-              )}
-              <div className="pqt-try-acts">
-                <button className="pq-btn pq-btn-ghost pq-btn-sm" onClick={() => { setPick(null); setK((x) => x + 1); }}>
-                  <Shuffle size={14} />{t("another")}
-                </button>
-                <button className="pq-link" onClick={() => onOpen()}>{t("more")}<ArrowRight size={14} /></button>
+                <PyqStem q={q} />
+                <PyqOptions q={q} chosen={pick} state={pick ? "checked" : "open"} onPick={answer} />
+                {pick && (
+                  <div className={"pq-verdict pqt-verdict " + (pick === q.answer ? "ok" : "bad")} role="status">
+                    {pick === q.answer && (
+                      <span className="pqt-burst" aria-hidden="true">{Array.from({ length: 12 }, (_, i) => <i key={i} style={{ "--a": `${i * 30}deg` }} />)}</span>
+                    )}
+                    {pick === q.answer ? <CheckCircle2 size={18} /> : <XCircle size={18} />}
+                    <b>{pick === q.answer ? t("right", { l: q.label }) : t("wrong", { a: q.answer, l: q.label })}</b>
+                    {took && <p className="pqt-took"><Clock size={13} />{t("pace", { s: took, p: pace })}</p>}
+                  </div>
+                )}
+                <div className="pqt-try-acts">
+                  <button className="pq-btn pq-btn-ghost pq-btn-sm" onClick={() => { reset(); setK((x) => x + 1); }}>
+                    <Shuffle size={14} />{t("another")}
+                  </button>
+                  {pick && qSubj ? (
+                    <button className="pq-link" onClick={() => openSubject(qSubj.code)}>
+                      {t("more_of", { s: short(qSubj.code, name(qSubj)) })}<ArrowRight size={14} />
+                    </button>
+                  ) : (
+                    <button className="pq-link" onClick={() => onOpen()}>{t("more")}<ArrowRight size={14} /></button>
+                  )}
+                </div>
               </div>
-            </div>
-          )}
+            )}
+          </div>
         </div>
       </div>
     </section>
@@ -1721,31 +2121,219 @@ export function PyqTeaser({ onOpen }) {
 }
 
 const TEASER_CSS = `
-.pqt{position:relative;background:linear-gradient(180deg,var(--cream-100),var(--cream-50));border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.pqt::before{content:"";position:absolute;right:-120px;top:-140px;width:460px;height:460px;border-radius:50%;
-  background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%);pointer-events:none}
-.pqt-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;padding-top:72px;padding-bottom:76px}
+@property --pqt-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.pqt{position:relative;isolation:isolate;background:linear-gradient(180deg,var(--cream-100),var(--cream-50));border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;overflow:clip}
+
+/* living backdrop */
+.pqt-aura{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.pqt-aura span{position:absolute;border-radius:50%;filter:blur(20px);opacity:.9}
+.pqt-aura span:nth-child(1){width:520px;height:520px;right:-140px;top:-160px;background:radial-gradient(circle,rgba(201,162,39,.20),transparent 65%);animation:pqt-drift1 26s ease-in-out infinite alternate}
+.pqt-aura span:nth-child(2){width:480px;height:480px;left:-180px;bottom:-200px;background:radial-gradient(circle,rgba(122,28,46,.10),transparent 65%);animation:pqt-drift2 30s ease-in-out infinite alternate}
+.pqt-aura span:nth-child(3){width:380px;height:380px;left:38%;top:30%;background:radial-gradient(circle,rgba(201,162,39,.10),transparent 65%);animation:pqt-drift3 34s ease-in-out infinite alternate}
+@keyframes pqt-drift1{to{transform:translate(-120px,90px) scale(1.15)}}
+@keyframes pqt-drift2{to{transform:translate(140px,-80px) scale(1.1)}}
+@keyframes pqt-drift3{to{transform:translate(-90px,-70px) scale(.9)}}
+.pqt-glyphs{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.pqt-glyphs span{position:absolute;bottom:-60px;font-family:var(--font-display);font-weight:700;color:var(--brand-700);opacity:0;
+  animation:pqt-rise linear infinite;white-space:nowrap}
+@keyframes pqt-rise{0%{transform:translateY(0) rotate(-6deg);opacity:0}12%{opacity:.07}85%{opacity:.07}100%{transform:translateY(-130vh) rotate(8deg);opacity:0}}
+
+/* reveal on scroll */
+.pqt-rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0) * 110ms)}
+.pqt-on .pqt-rv{opacity:1;transform:none}
+
+/* topic river */
+.pqt-river{position:relative;padding:26px 0 4px}
+.pqt-river-h{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-600);margin-bottom:12px}
+.pqt-river-row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.pqt-river-row + .pqt-river-row{margin-top:8px}
+.pqt-river-track{display:flex;gap:8px;width:max-content;animation:pqt-flow 90s linear infinite}
+.pqt-river-row.r1 .pqt-river-track{animation-duration:110s;animation-direction:reverse}
+.pqt-river:hover .pqt-river-track{animation-play-state:paused}
+@keyframes pqt-flow{to{transform:translateX(-50%)}}
+.pqt-river-item{flex:none;display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:13px;font-weight:600;color:var(--ink-600);
+  background:var(--cream-50);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;
+  transition:border-color .15s ease,color .15s ease,transform .15s ease}
+.pqt-river-item:hover{border-color:var(--gold-500);color:var(--ink-900);transform:translateY(-1px)}
+.pqt-river-item:focus-visible{outline:2px solid var(--gold-500);outline-offset:1px}
+.pqt-river-item b{font-size:11.5px;color:var(--brand-600);font-variant-numeric:tabular-nums}
+.pqt-river-item i{width:7px;height:7px;border-radius:50%}
+.pqt-river-item i.c0{background:var(--brand-700)}.pqt-river-item i.c1{background:var(--gold-500)}.pqt-river-item i.c2{background:var(--brand-500)}
+.pqt-river-item i.c3{background:var(--ok-600)}.pqt-river-item i.c4{background:var(--gold-300)}.pqt-river-item i.c5{background:var(--ink-400)}
+
+.pqt-in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:start;padding-top:40px;padding-bottom:80px}
 .pqt-h2{margin-top:10px;font-size:clamp(28px,3.4vw,42px)}
 .pqt-h2 em{font-family:var(--font-quote);font-style:italic;font-weight:600;color:var(--brand-600)}
 :lang(hi) .pqt-h2 em{font-family:var(--font-deva-display);font-style:normal}
-.pqt-stats{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
-.pqt-subjects{display:flex;flex-direction:column;gap:8px;max-width:460px}
-.pqt-subj{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--cream-50);
-  font:inherit;color:var(--ink-900);cursor:pointer;text-align:left;transition:border-color .15s ease,transform .15s ease}
-.pqt-subj:hover{border-color:var(--gold-500);transform:translateX(3px)}
-.pqt-subj > svg{color:var(--brand-600)}
-.pqt-subj-emb{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:var(--brand-600);background:var(--gold-100);flex:none}
-.pqt-subj-t{flex:1;display:flex;flex-direction:column}
-.pqt-subj-t b{font-size:15px}
-.pqt-subj-t i{font-style:normal;font-size:12.5px;color:var(--ink-400)}
+
+/* at a glance */
+.pqt-glance{position:relative;max-width:560px;margin:22px 0 22px;padding:16px 18px 18px;border-radius:20px;overflow:hidden;
+  background:var(--cream-50);border:1px solid var(--line);box-shadow:0 18px 40px -30px rgba(61,13,22,.45)}
+.pqt-glance::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-110%)}
+.pqt-on .pqt-glance::after{animation:pqt-sheen 1.6s .5s ease forwards}
+[data-theme="dark"] .pqt-glance::after{background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.08) 50%,transparent 65%)}
+@keyframes pqt-sheen{to{transform:translateX(110%)}}
+.pqt-glance-h{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-600);margin-bottom:10px}
+.pqt-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.pqt-stat{display:flex;flex-direction:column;padding:11px 13px;border-radius:14px;background:var(--cream-50);border:1px solid var(--line)}
+.pqt-stat b{font-family:var(--font-display);font-size:26px;line-height:1.1;color:var(--brand-600);font-variant-numeric:tabular-nums}
+.pqt-stat span{font-size:11px;letter-spacing:.08em;color:var(--ink-400);text-transform:uppercase;margin-top:2px}
+.pqt-stat-accent{background:linear-gradient(140deg,var(--brand-600),var(--brand-800));border-color:var(--brand-700);box-shadow:0 12px 24px -16px rgba(122,28,46,.8)}
+.pqt-stat-accent b{color:var(--gold-300)}
+.pqt-stat-accent span{color:rgba(255,255,255,.78)}
+
+.pqt-mix{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.pqt-mix-h{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-400);margin-bottom:8px}
+.pqt-mix-bar{position:relative;display:flex;gap:3px;height:12px;border-radius:999px;overflow:hidden;background:var(--cream-200)}
+.pqt-mix-bar::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);
+  width:30%;transform:translateX(-120%);animation:pqt-glint 5s 2.2s ease-in-out infinite;pointer-events:none}
+@keyframes pqt-glint{0%{transform:translateX(-120%)}40%,100%{transform:translateX(420%)}}
+.pqt-mix-seg{flex-basis:0;min-width:6px;transform-origin:left;transform:scaleX(0);transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .2s}
+.pqt-mix-seg[data-on="1"]{transform:scaleX(1)}
+.pqt-mix-seg.dim,.pqt-mix-key.dim{opacity:.35}
+.pqt-mix .s0{background:var(--brand-700)}.pqt-mix .s1{background:var(--gold-500)}.pqt-mix .s2{background:var(--brand-500)}
+.pqt-mix .s3{background:var(--gold-300)}.pqt-mix .s4{background:var(--ink-400)}
+.pqt-mix-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}
+.pqt-mix-key{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-600);cursor:default;transition:opacity .2s}
+.pqt-mix-key i{width:9px;height:9px;border-radius:3px}
+.pqt-mix-key b{color:var(--ink-900);font-variant-numeric:tabular-nums}
+.pqt-mix-key em{font-style:normal;color:var(--ink-400)}
+
+/* subject explorer */
+.pqt-explore{max-width:560px}
+.pqt-tabs{display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--cream-200);margin-bottom:12px}
+.pqt-tab{border:0;background:none;font:inherit;font-size:13.5px;font-weight:600;color:var(--ink-600);padding:7px 14px;border-radius:9px;
+  cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s ease,color .2s ease}
+.pqt-tab span{font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:999px;background:rgba(0,0,0,.06);font-variant-numeric:tabular-nums}
+.pqt-tab.on{background:var(--cream-50);color:var(--brand-700);box-shadow:0 2px 8px -4px rgba(60,20,20,.35)}
+.pqt-tab.on span{background:var(--gold-100);color:var(--brand-700)}
+.pqt-tab:focus-visible{outline:2px solid var(--gold-500);outline-offset:1px}
+.pqt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pqt-tile{position:relative;overflow:hidden;display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--cream-50);
+  font:inherit;color:var(--ink-900);text-align:left;cursor:pointer;animation:pqt-pop .4s ease both;
+  transition:border-color .15s ease,transform .2s ease,box-shadow .2s ease}
+.pqt-tile::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .2s ease;
+  background:radial-gradient(160px circle at var(--mx,50%) var(--my,50%),rgba(201,162,39,.22),transparent 70%)}
+.pqt-tile:hover::before{opacity:1}
+.pqt-tile:hover{border-color:var(--gold-500);transform:translateY(-2px);box-shadow:0 12px 24px -16px rgba(60,20,20,.55)}
+.pqt-tile:hover .pqt-tile-emb{transform:rotate(-6deg) scale(1.06)}
+.pqt-tile:focus-visible{outline:2px solid var(--gold-500);outline-offset:2px}
+@keyframes pqt-pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.pqt-tile-emb{position:relative;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:var(--brand-600);background:var(--gold-100);flex:none;transition:transform .25s ease}
+.pqt-tile-t{position:relative;flex:1;min-width:0;display:flex;flex-direction:column}
+.pqt-tile-t b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:46px}
+.pqt-tile-t i{font-style:normal;font-size:12px;color:var(--ink-400);font-variant-numeric:tabular-nums}
+.pqt-tile-bar{display:block;height:3px;border-radius:999px;background:var(--cream-200);margin-top:6px;overflow:hidden}
+.pqt-tile-bar span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold-500),var(--brand-600));
+  transform-origin:left;animation:pqt-grow .9s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pqt-grow{from{transform:scaleX(0)}}
+.pqt-free{position:absolute;top:8px;right:9px;font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--ok-600);
+  background:rgba(31,122,76,.1);padding:1px 6px;border-radius:999px}
+.pqt-tile-soon{cursor:default;border-style:dashed;background:transparent;opacity:.75}
+.pqt-tile-soon:hover{transform:none;box-shadow:none;border-color:var(--line)}
+.pqt-tile-soon:hover::before{opacity:0}
+.pqt-tile-soon:hover .pqt-tile-emb{transform:none}
+.pqt-tile-soon .pqt-tile-emb{background:var(--cream-200);color:var(--ink-400)}
+.pqt-tile-soon .pqt-tile-t b{padding-right:0}
 .pqt-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
+.pqt-cta{position:relative;overflow:hidden}
+.pqt-cta::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:0;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-150%);animation:pqt-cta 4.5s 1.5s ease-in-out infinite}
+@keyframes pqt-cta{0%{transform:translateX(-150%)}35%,100%{transform:translateX(350%)}}
 .pqt-price{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--ink-600)}
-.pqt-try{position:relative}
-.pqt-try::before{content:"";position:absolute;inset:18px -10px -14px 18px;border-radius:var(--radius-lg);background:var(--gold-100);transform:rotate(2.2deg);z-index:0}
-.pqt-try .pq-card{position:relative;z-index:1;box-shadow:var(--shadow-lift)}
-.pqt-try-head{position:relative;z-index:1;display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--gold-600);margin-bottom:10px}
-.pqt-try-acts{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}
-@media (max-width:980px){.pqt-in{grid-template-columns:1fr;gap:34px;padding-top:54px;padding-bottom:56px}}
-@media (max-width:640px){.pqt-try::before{display:none}.pqt-in{padding-top:44px;padding-bottom:46px}}
+
+/* the stage: an exam hall under a spotlight */
+.pqt-stage{position:relative;isolation:isolate;border-radius:30px;padding:20px 20px 26px;overflow:hidden;
+  background:radial-gradient(120% 70% at 70% -10%,#8a2236 0%,#5a1424 45%,#2c0a12 100%);
+  box-shadow:0 40px 80px -40px rgba(61,13,22,.75),inset 0 1px 0 rgba(255,255,255,.08)}
+[data-theme="dark"] .pqt-stage{background:radial-gradient(120% 70% at 70% -10%,#4a1422 0%,#2a0c14 50%,#16070b 100%);box-shadow:0 40px 80px -40px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.06)}
+.pqt-stage::before{content:"";position:absolute;left:50%;top:-30%;width:120%;height:90%;transform:translateX(-50%);z-index:-1;pointer-events:none;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(255,206,110,.22),transparent 70%);animation:pqt-breathe 7s ease-in-out infinite}
+.pqt-stage::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:28px 28px;-webkit-mask-image:radial-gradient(80% 60% at 50% 30%,#000,transparent);mask-image:radial-gradient(80% 60% at 50% 30%,#000,transparent)}
+@keyframes pqt-breathe{0%,100%{opacity:.75}50%{opacity:1}}
+.pqt-dust{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.pqt-dust span{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:#f3d27a;box-shadow:0 0 6px #f3d27a;opacity:0;
+  animation:pqt-mote linear infinite}
+@keyframes pqt-mote{0%{transform:translateY(0);opacity:0}15%{opacity:.7}80%{opacity:.5}100%{transform:translateY(-700px) translateX(30px);opacity:0}}
+
+.pqt-try-top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;min-height:24px;flex-wrap:wrap}
+.pqt-try-head{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f3d27a}
+.pqt-live{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;letter-spacing:.12em;color:#fff;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.18);padding:3px 8px 3px 7px;border-radius:999px}
+.pqt-live i{position:relative;width:7px;height:7px;border-radius:50%;background:#4ade80}
+.pqt-live i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#4ade80;animation:pqt-ping 1.8s ease-out infinite}
+@keyframes pqt-ping{to{transform:scale(2.8);opacity:0}}
+.pqt-tally{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:rgba(255,255,255,.82)}
+.pqt-tally i{width:8px;height:8px;border-radius:50%;animation:pqt-pop .25s ease both}
+.pqt-tally i.ok{background:#4ade80}.pqt-tally i.bad{background:#f87171}
+.pqt-tally span{margin-left:6px}
+.pqt-streak{display:inline-flex;align-items:center;gap:4px;margin-right:8px;color:#fbbf24;font-weight:700;animation:pqt-pop .3s ease both}
+.pqt-from{position:relative;display:flex;gap:6px;overflow-x:auto;padding:2px 24px 4px 2px;margin-bottom:16px;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.pqt-from::-webkit-scrollbar{display:none}
+.pqt-chip{flex:none;display:inline-flex;align-items:center;gap:5px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:rgba(255,255,255,.82);
+  font:inherit;font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:999px;cursor:pointer;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.pqt-chip:hover{border-color:rgba(243,210,122,.6);color:#fff;background:rgba(255,255,255,.12)}
+.pqt-chip.on{background:linear-gradient(135deg,#f3d27a,#c9a227);border-color:#f3d27a;color:#3a0c16}
+.pqt-chip:focus-visible{outline:2px solid #f3d27a;outline-offset:1px}
+
+/* the deck */
+.pqt-deck{position:relative;perspective:1400px;--rx:0deg;--ry:0deg}
+.pqt-deck-back{position:absolute;left:14px;right:14px;top:14px;bottom:-12px;border-radius:var(--radius-lg);background:var(--cream-100);
+  border:1px solid var(--line);opacity:.55;transform:rotate(-2.4deg);transition:transform .4s ease}
+.pqt-deck-back.b2{left:26px;right:6px;top:24px;bottom:-22px;opacity:.3;transform:rotate(3deg)}
+.pqt-deck:hover .pqt-deck-back.b1{transform:rotate(-3.6deg) translateX(-6px)}
+.pqt-deck:hover .pqt-deck-back.b2{transform:rotate(4.4deg) translateX(6px)}
+.pqt-deck::before{content:"";position:absolute;inset:-2px;border-radius:calc(var(--radius-lg) + 2px);z-index:0;pointer-events:none;
+  background:conic-gradient(from var(--pqt-a),transparent 0deg,#f3d27a 50deg,transparent 110deg,transparent 200deg,rgba(243,210,122,.6) 250deg,transparent 310deg);
+  animation:pqt-orbit 6s linear infinite;filter:blur(1px)}
+@keyframes pqt-orbit{to{--pqt-a:360deg}}
+.pqt-stage .pq-card{position:relative;z-index:1;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.pqt-card{transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;transition:transform .3s ease,box-shadow .3s ease;
+  animation:pqt-deal .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pqt-deal{from{opacity:0;transform:translateX(46px) translateY(10px) rotate(4deg)}to{opacity:1;transform:none}}
+.pqt-card.is-ok{box-shadow:0 0 0 2px rgba(31,122,76,.55),0 30px 60px -30px rgba(31,122,76,.7)}
+.pqt-card.is-bad{animation:pqt-shake .45s ease}
+@keyframes pqt-shake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+.pqt-meta{align-items:center}
+.pqt-topic{font-size:12px;font-weight:600;color:var(--ink-600);padding:3px 9px;border-radius:999px;background:var(--cream-100);border:1px solid var(--line)}
+.pqt-clock{position:relative;margin-left:auto;width:34px;height:34px;display:grid;place-items:center;flex:none}
+.pqt-clock > svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.pqt-clock circle{fill:none;stroke-width:3}
+.pqt-clock .trk{stroke:var(--cream-200)}
+.pqt-clock .run{stroke:var(--gold-500);stroke-linecap:round;stroke-dasharray:94.25;stroke-dashoffset:0;animation:pqt-drain linear forwards}
+.pqt-clock.late .run{stroke:var(--bad-600)}
+.pqt-clock.late{animation:pqt-pulse 1.2s ease-in-out infinite}
+.pqt-clock b{position:relative;font-size:11.5px;font-weight:700;color:var(--gold-600);display:grid;place-items:center;font-variant-numeric:tabular-nums}
+@keyframes pqt-drain{to{stroke-dashoffset:94.25}}
+@keyframes pqt-pulse{50%{transform:scale(1.08)}}
+.pqt-verdict{position:relative}
+.pqt-took{display:flex;align-items:center;gap:6px;font-size:13px !important;color:var(--ink-600) !important}
+.pqt-burst{position:absolute;left:24px;top:24px;width:0;height:0;pointer-events:none}
+.pqt-burst i{position:absolute;width:6px;height:6px;border-radius:2px;background:var(--gold-500);
+  transform:rotate(var(--a)) translateX(0);animation:pqt-pop-out .8s cubic-bezier(.1,.7,.3,1) forwards}
+.pqt-burst i:nth-child(3n){background:var(--ok-600)}.pqt-burst i:nth-child(3n+1){background:var(--brand-500)}
+@keyframes pqt-pop-out{0%{opacity:1;transform:rotate(var(--a)) translateX(0) scale(1)}100%{opacity:0;transform:rotate(var(--a)) translateX(46px) scale(.4)}}
+.pqt-try-acts{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+
+@media (max-width:980px){.pqt-in{grid-template-columns:minmax(0,1fr);gap:34px;padding-top:30px;padding-bottom:56px}
+  .pqt-glance,.pqt-explore{max-width:none}}
+@media (max-width:640px){.pqt-in{padding-top:22px;padding-bottom:46px}
+  .pqt-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pqt-glance{padding:14px}
+  .pqt-stage{border-radius:24px;padding:16px 12px 22px;margin:0 -4px}
+  .pqt-deck-back{left:10px;right:10px}.pqt-deck-back.b2{left:18px;right:4px}
+  .pqt-river-item{font-size:12.5px;padding:5px 10px}
+  .pqt-tile{padding:9px 10px;gap:9px}.pqt-tile-emb{width:32px;height:32px}
+  .pqt-free{display:none}.pqt-tile-t b{padding-right:0;white-space:normal;font-size:13.5px;line-height:1.2}}
+@media (prefers-reduced-motion:reduce){
+  .pqt-aura span{animation:none}
+  .pqt-glyphs,.pqt-dust,.pqt-stage::before,.pqt-deck::before,.pqt-mix-bar::after,.pqt-cta::after,.pqt-live i::after{animation:none;display:none}
+  .pqt-river-track{animation:none}.pqt-river-row{overflow-x:auto}
+  .pqt-rv{opacity:1;transform:none;transition:none}
+  .pqt-tile,.pqt-card,.pqt-card.is-bad,.pqt-tally i,.pqt-tile-bar span,.pqt-burst{animation:none}
+  .pqt-clock .run{animation:none}.pqt-mix-seg{transition:none}.pqt-card{transform:none}}
 `;
