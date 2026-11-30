@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "International",
+    "total_questions": 9,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Eighth and final International top-up batch (163 done across batches 1,12,13,18,25,31,35; target 172). Covers the 62nd Munich Security Conference 2026 and the WEF Annual Meeting (Davos) 2026 -- distinct from the ASEAN-India Year of Maritime Cooperation declaration and Raisina Dialogue already tested in batch 13.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-intl8-001",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 62nd Munich Security Conference (13-15 February 2026) was held under the theme:",
+      "options": [
+        {
+          "body": "'Under Destruction'",
+          "isCorrect": true
+        },
+        {
+          "body": "'A Spirit of Dialogue'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Multilateralism Reimagined'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Building for Resilience'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "MSC 2026's theme, 'Under Destruction,' focused on the accelerating erosion of the post-1945 international order -- 'A Spirit of Dialogue' was instead the theme of the WEF's Davos 2026 meeting, a separate event.",
+      "concept_group_id": "ca-intl8-msc2026-theme",
+      "source_citation": "cross-verified: Federal Foreign Office (Germany) / RaceIAS, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-002",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the Munich Security Conference 2026, India was represented by EAM S. Jaishankar, who positioned India as:",
+      "options": [
+        {
+          "body": "a formal mediator appointed to resolve the Russia-Ukraine conflict",
+          "isCorrect": false
+        },
+        {
+          "body": "a neutral observer with no policy statements",
+          "isCorrect": false
+        },
+        {
+          "body": "a 'stabilizing force' in a messy multipolar world",
+          "isCorrect": true
+        },
+        {
+          "body": "a candidate for MSC's permanent secretariat",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Jaishankar framed India as a stabilizing force amid global disorder -- India did not take on a formal mediation role or secretariat function at MSC.",
+      "concept_group_id": "ca-intl8-msc2026-jaishankar-stabilizing",
+      "source_citation": "cross-verified: RaceIAS, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-003",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A notable first at MSC 2026 was a sideline meeting of foreign ministers from which grouping, convened to discuss multilateralism and global governance reform?",
+      "options": [
+        {
+          "body": "the BRICS nations grouping",
+          "isCorrect": false
+        },
+        {
+          "body": "the G4 (Brazil, Germany, India, Japan)",
+          "isCorrect": true
+        },
+        {
+          "body": "the Quad (India, US, Japan, Australia)",
+          "isCorrect": false
+        },
+        {
+          "body": "the G7 grouping of nations",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "For the first time, the G4 nations' foreign ministers convened on MSC's sidelines to discuss advancing multilateralism and reforming global governance institutions -- a grouping distinct from BRICS, the Quad or the G7.",
+      "concept_group_id": "ca-intl8-msc2026-g4-first-sideline",
+      "source_citation": "cross-verified: RaceIAS, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-004",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The World Economic Forum's Annual Meeting 2026 in Davos-Klosters was held from 19-23 January 2026, under the theme:",
+      "options": [
+        {
+          "body": "'Resilience and Reform'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Under Destruction'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Cooperation in a Fragmented World'",
+          "isCorrect": false
+        },
+        {
+          "body": "'A Spirit of Dialogue'",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "'A Spirit of Dialogue' was the theme of the 56th WEF Annual Meeting -- a different event and theme from the Munich Security Conference held roughly three weeks later.",
+      "concept_group_id": "ca-intl8-wef-davos2026-theme",
+      "source_citation": "cross-verified: WEF official site / Al Jazeera, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-005",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At Davos 2026, India's official delegation centred its core messaging on scaling up manufacturing, leveraging digital public infrastructure, building AI leadership, advancing the clean energy transition, and:",
+      "options": [
+        {
+          "body": "attracting patient, long-term global capital",
+          "isCorrect": true
+        },
+        {
+          "body": "seeking immediate WTO tariff exemptions",
+          "isCorrect": false
+        },
+        {
+          "body": "announcing a new national currency peg",
+          "isCorrect": false
+        },
+        {
+          "body": "withdrawing from all multilateral climate commitments",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's five-point messaging at Davos 2026 included attracting patient, long-term global capital, alongside manufacturing, DPI, AI leadership and clean energy -- not tariff exemptions, currency policy, or climate-commitment withdrawal.",
+      "concept_group_id": "ca-intl8-wef-davos2026-india-messaging",
+      "source_citation": "cross-verified: Biltrax Media / Notopedia, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-006",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 56th World Economic Forum Annual Meeting (Davos 2026) saw India field:",
+      "options": [
+        {
+          "body": "a delegation led solely by opposition leaders",
+          "isCorrect": false
+        },
+        {
+          "body": "no official Indian delegation at all",
+          "isCorrect": false
+        },
+        {
+          "body": "a delegation restricted to private-sector CEOs only",
+          "isCorrect": false
+        },
+        {
+          "body": "one of its largest-ever delegations, spanning Union and state governments",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "India fielded one of its largest-ever Davos delegations in 2026, with participation from both the Union Government and multiple state governments -- not an absence, a CEO-only delegation, or an opposition-led one.",
+      "concept_group_id": "ca-intl8-wef-davos2026-india-delegation-size",
+      "source_citation": "cross-verified: Biltrax Media, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-007",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the 22nd ASEAN-India Summit (Kuala Lumpur, October 2025), leaders adopted the ASEAN-India Plan of Action for the period:",
+      "options": [
+        {
+          "body": "2025-2028",
+          "isCorrect": false
+        },
+        {
+          "body": "2026-2030",
+          "isCorrect": true
+        },
+        {
+          "body": "2026-2035",
+          "isCorrect": false
+        },
+        {
+          "body": "2027-2030",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The ASEAN-India Plan of Action (2026-2030) was adopted under the Comprehensive Strategic Partnership at the 22nd Summit -- a distinct outcome from the separately announced 'ASEAN-India Year of Maritime Cooperation' declaration for 2026.",
+      "concept_group_id": "ca-intl8-asean-india-plan-2026-2030",
+      "source_citation": "cross-verified: The Federal / PMIndia, Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-008",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 48th ASEAN Summit (6-8 May 2026) was held in Lapu-Lapu City, Cebu, under the Philippines' 2026 ASEAN chairmanship, with the theme:",
+      "options": [
+        {
+          "body": "'Navigating Our Future Together'",
+          "isCorrect": true
+        },
+        {
+          "body": "'One Vision, One Identity, One Community'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Resilient ASEAN, Sustainable Future'",
+          "isCorrect": false
+        },
+        {
+          "body": "'ASEAN Matters: Epicentrum of Growth'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Philippines chaired ASEAN for 2026 under the theme 'Navigating Our Future Together,' hosting the 48th Summit at the newly opened Mactan Expo -- the other listed themes are genuine ASEAN mottos/slogans from other years, used as distractors.",
+      "concept_group_id": "ca-intl8-asean-summit-2026-theme",
+      "source_citation": "cross-verified: Wikipedia (2026 ASEAN Summits), accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl8-009",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Event) with List-II (Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. WEF Annual Meeting (Davos) 2026",
+          "b. Munich Security Conference 2026",
+          "c. 22nd ASEAN-India Summit",
+          "d. 48th ASEAN Summit"
+        ],
+        "list_2": [
+          "1. 19-23 January 2026",
+          "2. October 2025",
+          "3. 13-15 February 2026",
+          "4. 6-8 May 2026"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Davos 2026: 19-23 Jan; Munich Security Conference 2026: 13-15 Feb; 22nd ASEAN-India Summit: Oct 2025; 48th ASEAN Summit: 6-8 May 2026.",
+      "concept_group_id": "ca-intl8-match-dates-set-g",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

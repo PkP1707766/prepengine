@@ -1,0 +1,1406 @@
+{
+  "meta": {
+    "subject": "Environment & Ecology",
+    "topic": "Biodiversity",
+    "total_questions": 42,
+    "target_cells": {
+      "Environment & Ecology_Biodiversity_easy_mcq": 12,
+      "Environment & Ecology_Biodiversity_medium_mcq": 18,
+      "Environment & Ecology_Biodiversity_medium_statement_based": 6,
+      "Environment & Ecology_Biodiversity_hard_mcq": 6
+    },
+    "flagged_for_extra_review": [
+      "env-bio-011: tests Desert National Park as the Great Indian Bustard's last major refuge rather than any IUCN status label, since the species' Red List category is currently Critically Endangered but conservation status labels can move -- verified via web search (see report) that this specific refuge fact is stable and durable regardless of status-label changes.",
+      "env-bio-017: tests Project Cheetah's fixed 2022 reintroduction event (date, origin country, release site) rather than any current cheetah population count at Kuno, which keeps changing as cubs are born -- verified via web search."
+    ],
+    "skipped_topics_worth_considering_for_future_batches": []
+  },
+  "questions": [
+    {
+      "batch_ref": "env-bio-001",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In a grassland food chain grass -> grasshopper -> frog -> snake -> eagle, the direction in which energy flows is best described as:",
+      "options": [
+        {
+          "body": "From the grass towards the eagle, moving one-way through each level",
+          "isCorrect": true
+        },
+        {
+          "body": "From the eagle back down to the grass, completing a closed loop",
+          "isCorrect": false
+        },
+        {
+          "body": "Equally in both directions between each adjacent pair of organisms",
+          "isCorrect": false
+        },
+        {
+          "body": "Just between the grasshopper and the frog, and no further along the chain",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Energy in a food chain flows unidirectionally: from producers (grass, which fix solar energy) to successive trophic levels of consumers (grasshopper, frog, snake, eagle). Unlike nutrients in biogeochemical cycles, energy is not recycled back to the producer level -- it is progressively lost as heat at each transfer, which is why food chains rarely extend beyond four or five trophic levels.",
+      "concept_group_id": "env-bio-food-chain-energy-flow-direction",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-002",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A mushroom growing on a fallen, decaying log obtains its nutrition by breaking down the dead organic matter of the log. Its ecological role in the ecosystem is that of a:",
+      "options": [
+        {
+          "body": "Producer, which manufactures its own food using sunlight",
+          "isCorrect": false
+        },
+        {
+          "body": "Decomposer, which breaks down dead organic matter into simpler substances",
+          "isCorrect": true
+        },
+        {
+          "body": "Primary consumer, which feeds directly on living plant matter",
+          "isCorrect": false
+        },
+        {
+          "body": "Secondary consumer, which feeds on other consumers in the food chain",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Decomposers (fungi and bacteria) break down dead organic matter -- fallen logs, leaf litter, animal remains -- into simpler inorganic substances, returning nutrients to the soil for producers to reuse. This decomposition step is what allows biogeochemical cycles (carbon, nitrogen, phosphorus) to continue rather than nutrients staying locked in dead tissue permanently.",
+      "concept_group_id": "env-bio-decomposer-role-mushroom-application",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-003",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A village located on the boundary of a protected area wants to know whether its cattle can continue grazing inside it. The answer depends critically on whether the protected area is legally notified as a National Park or a Wildlife Sanctuary, because:",
+      "options": [
+        {
+          "body": "Grazing is freely permitted in both categories without any restriction at all",
+          "isCorrect": false
+        },
+        {
+          "body": "A national park allows grazing but a sanctuary always prohibits every human activity",
+          "isCorrect": false
+        },
+        {
+          "body": "Grazing and other regulated human activity may be permitted in a sanctuary, but a national park generally prohibits it",
+          "isCorrect": true
+        },
+        {
+          "body": "The distinction is purely administrative and carries no difference in permitted activity",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Under the Wildlife (Protection) Act, 1972, a National Park has stricter protection than a Wildlife Sanctuary: no human activity (grazing, private tenurial rights, forestry) is normally allowed inside a national park except with the Chief Wildlife Warden's specific permission for park management, whereas a sanctuary permits certain regulated human activities such as grazing and collection of forest produce to continue. This legal distinction, not just naming convention, is why the same ecosystem is sometimes upgraded from sanctuary to park status.",
+      "concept_group_id": "env-bio-national-park-vs-sanctuary-grazing-rights",
+      "source_citation": "Wildlife (Protection) Act, 1972; NCERT Class 8 Science, Chapter 5 (Conservation of Plants and Animals)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-004",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Within a UNESCO Biosphere Reserve, limited human activities such as research stations, tourism, and traditional resource use are permitted, while the innermost area remains completely undisturbed and legally protected. This innermost, strictly protected area is called the:",
+      "options": [
+        {
+          "body": "Transition zone, which permits the widest range of human settlement",
+          "isCorrect": false
+        },
+        {
+          "body": "Buffer zone, which allows regulated activities around the core",
+          "isCorrect": false
+        },
+        {
+          "body": "Manipulation zone, a term not used in the biosphere reserve framework",
+          "isCorrect": false
+        },
+        {
+          "body": "Core zone, which is kept free of any human interference",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "A Biosphere Reserve follows a three-zone structure: the core zone (a legally protected area, usually a national park or sanctuary, kept entirely free of human interference), the buffer zone (surrounding the core, where limited human activities like research and controlled tourism are permitted), and the outermost transition zone (where settlements, agriculture, and other human uses coexist with conservation goals). Confusing the core and buffer zone's permitted-activity levels is the standard trap.",
+      "concept_group_id": "env-bio-biosphere-reserve-core-zone",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-005",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Western Ghats host an unusually high number of plant and amphibian species that are found nowhere else on Earth. Such species, restricted to a single geographic region and not naturally occurring anywhere else, are called:",
+      "options": [
+        {
+          "body": "Endemic species, restricted to that specific geographic region alone",
+          "isCorrect": true
+        },
+        {
+          "body": "Invasive species, which spread aggressively outside their native range",
+          "isCorrect": false
+        },
+        {
+          "body": "Migratory species, which move seasonally between different regions",
+          "isCorrect": false
+        },
+        {
+          "body": "Keystone species, whose removal would collapse the entire local food web",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Endemic species are those confined naturally to a particular geographic area and not found in the wild anywhere else -- a pattern common in isolated or ecologically distinct regions like the Western Ghats, the Andaman & Nicobar Islands, and the northeastern Himalaya, where geographic isolation allowed distinct evolutionary lineages to develop. Endemism (not migration, invasiveness, or keystone status) is the specific reason these regions are prioritised for conservation.",
+      "concept_group_id": "env-bio-endemic-species-western-ghats",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-006",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Sea otters keep sea urchin populations in check; when otters are removed from a coastal ecosystem, unchecked urchin grazing destroys entire kelp forests that many other species depend on. Sea otters are, therefore, a textbook example of a:",
+      "options": [
+        {
+          "body": "Invasive species, introduced from outside and displacing native organisms",
+          "isCorrect": false
+        },
+        {
+          "body": "Keystone species, whose impact on the ecosystem is disproportionate to its abundance",
+          "isCorrect": true
+        },
+        {
+          "body": "Pioneer species, the first organism to colonise a barren, lifeless habitat",
+          "isCorrect": false
+        },
+        {
+          "body": "Domesticated species, selectively bred by humans over many generations",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "A keystone species exerts an ecological effect far larger than its numbers would suggest -- removing it triggers a cascade of change throughout the ecosystem. Sea otters are a classic example: by controlling sea urchin numbers, they indirectly sustain entire kelp-forest ecosystems. This is distinct from an invasive species (harmful newcomer), a pioneer species (first coloniser of bare ground in ecological succession), or a domesticated species (bred by humans).",
+      "concept_group_id": "env-bio-keystone-species-sea-otter-example",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-007",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A wildlife biologist studying a bird species notes that its population is in continuous decline and it faces a very high risk of extinction in the near future, though a small number of individuals still survive in the wild. The IUCN Red List term for such a species is:",
+      "options": [
+        {
+          "body": "Extinct, meaning no individual of the species survives anywhere",
+          "isCorrect": false
+        },
+        {
+          "body": "Least Concern, meaning the species faces no significant threat currently",
+          "isCorrect": false
+        },
+        {
+          "body": "Endangered, facing a very high risk of extinction in the near future",
+          "isCorrect": true
+        },
+        {
+          "body": "Data Deficient, meaning too little information exists to assess its risk",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The IUCN Red List places species into risk categories along a spectrum; 'Endangered' specifically denotes a species facing a very high risk of extinction in the wild in the near future, while individuals still survive (distinguishing it from 'Extinct', where none remain). 'Least Concern' and 'Data Deficient' are the opposite ends of the assessment spectrum -- one indicating low risk, the other indicating insufficient data to judge risk at all.",
+      "concept_group_id": "env-bio-iucn-endangered-definition",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-008",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A wetland is proposed for designation as a Ramsar Site under the 1971 Ramsar Convention. The defining criterion for this designation is that the site must be:",
+      "options": [
+        {
+          "body": "Located within a country's marine exclusive economic zone",
+          "isCorrect": false
+        },
+        {
+          "body": "A freshwater lake exceeding a fixed minimum surface area in every case",
+          "isCorrect": false
+        },
+        {
+          "body": "Owned and directly managed by the United Nations Environment Programme",
+          "isCorrect": false
+        },
+        {
+          "body": "A wetland recognised as being of international importance, especially for waterfowl habitat",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Ramsar Convention on Wetlands (signed 1971 in Ramsar, Iran) designates 'Wetlands of International Importance' based on ecological, botanical, zoological, limnological or hydrological significance -- particularly as waterfowl habitat -- not on ownership by any international body or a fixed area threshold alone. India became a party to the Convention on 1 February 1982.",
+      "concept_group_id": "env-bio-ramsar-site-designation-criterion",
+      "source_citation": "Ramsar Convention on Wetlands, official text (1971)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-009",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In a forest, a hawk does not rely on just one prey species -- it may eat squirrels, snakes, or smaller birds, and each of those prey species in turn eats several different organisms. This interconnected, branching network of feeding relationships (as opposed to one single straight-line sequence) is best described as a:",
+      "options": [
+        {
+          "body": "Food web, an interconnected network of multiple overlapping food chains",
+          "isCorrect": true
+        },
+        {
+          "body": "Food chain, a single fixed linear sequence of who-eats-whom",
+          "isCorrect": false
+        },
+        {
+          "body": "Ecological pyramid, a diagram of biomass or numbers at each trophic level",
+          "isCorrect": false
+        },
+        {
+          "body": "Biogeochemical cycle, the circulation of nutrients between organisms and environment",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "A food chain is a single, linear sequence of feeding relationships (e.g. grass -> grasshopper -> frog), whereas a food web is the realistic, interconnected network formed when multiple food chains overlap because most organisms eat, and are eaten by, more than one species. A food web makes an ecosystem more stable than a single isolated chain, since the loss of one prey species does not eliminate a predator's entire food supply.",
+      "concept_group_id": "env-bio-food-web-vs-food-chain",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-010",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A tiger conserved by breeding it in a well-managed zoo enclosure is an example of ex-situ conservation, while a tiger conserved inside Kanha National Park in its natural forest habitat is an example of in-situ conservation. The fundamental distinction between the two approaches is:",
+      "options": [
+        {
+          "body": "Ex-situ conservation happens within the species' natural habitat; in-situ happens outside it",
+          "isCorrect": false
+        },
+        {
+          "body": "In-situ conservation happens within the species' natural habitat; ex-situ happens outside it, in a controlled setting",
+          "isCorrect": true
+        },
+        {
+          "body": "Both terms refer to the same conservation method, differing in the country practising it",
+          "isCorrect": false
+        },
+        {
+          "body": "Ex-situ conservation applies to plants alone, and in-situ applies to animals alone",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "In-situ conservation protects species within their natural habitat -- national parks, wildlife sanctuaries, and biosphere reserves are all in-situ conservation tools. Ex-situ conservation moves species (or their genetic material) outside their natural habitat into a controlled setting -- zoos, botanical gardens, seed banks, and captive-breeding programmes are ex-situ tools. Both approaches are complementary, not interchangeable.",
+      "concept_group_id": "env-bio-in-situ-vs-ex-situ-conservation",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-011",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Every winter, large numbers of Siberian and Central Asian migratory birds have historically flown thousands of kilometres to winter at wetlands such as Keoladeo (Bharatpur) in Rajasthan, before returning north in summer. This regular, seasonal long-distance movement along a broadly fixed route is called:",
+      "options": [
+        {
+          "body": "Hibernation, a dormant state some animals enter during cold winters",
+          "isCorrect": false
+        },
+        {
+          "body": "Estivation, a dormant state some animals enter during extreme heat",
+          "isCorrect": false
+        },
+        {
+          "body": "Migration, a seasonal movement along a broadly fixed flyway route",
+          "isCorrect": true
+        },
+        {
+          "body": "Diapause, a temporary pause in development seen mainly in insects",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Bird migration is the regular, seasonal movement of species along established routes called flyways -- India's wetlands, including Keoladeo National Park, lie along the Central Asian Flyway used by birds breeding in Siberia and Central Asia to escape harsh northern winters. This is distinct from hibernation (winter dormancy), estivation (dormancy during heat/drought, seen in some amphibians and snails), and diapause (a developmental pause, mainly in insects).",
+      "concept_group_id": "env-bio-bird-migration-central-asian-flyway",
+      "source_citation": "NCERT Class 8 Science, Chapter 5 (Conservation of Plants and Animals)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-012",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In many parts of India, small forest patches around a village temple or shrine have been left completely undisturbed for generations under local religious and cultural belief, with felling or hunting inside them traditionally forbidden. Such community-protected forest patches are known as:",
+      "options": [
+        {
+          "body": "Biosphere reserves, which require formal UNESCO international designation",
+          "isCorrect": false
+        },
+        {
+          "body": "Reserved forests, which are declared and managed directly by the state government",
+          "isCorrect": false
+        },
+        {
+          "body": "Social forestry plantations, raised deliberately to meet local fuelwood demand",
+          "isCorrect": false
+        },
+        {
+          "body": "Sacred groves, traditionally protected by local religious and cultural belief",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Sacred groves are patches of forest or vegetation traditionally protected by local communities for religious and cultural reasons, without any formal legal or governmental designation -- examples include the 'Devarakadu' of Karnataka and the 'Law Kyntang' of Meghalaya. They function as indigenous, community-driven in-situ conservation, distinct from formally notified reserved forests or internationally designated biosphere reserves.",
+      "concept_group_id": "env-bio-sacred-groves-community-conservation",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-013",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A national park located on the southern bank of the Brahmaputra river in Assam is home to more than two-thirds of the world's population of the Indian one-horned rhinoceros. This national park is:",
+      "options": [
+        {
+          "body": "Kaziranga National Park, on the Brahmaputra floodplains of Assam",
+          "isCorrect": true
+        },
+        {
+          "body": "Manas National Park, further west along the Assam-Bhutan border",
+          "isCorrect": false
+        },
+        {
+          "body": "Dudhwa National Park, located instead in Uttar Pradesh, not Assam",
+          "isCorrect": false
+        },
+        {
+          "body": "Kanha National Park, located instead in Madhya Pradesh, not Assam",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Kaziranga National Park, on the Brahmaputra floodplains in Assam, holds the world's largest population of the Indian one-horned rhinoceros. It is also a UNESCO World Heritage Site and a Tiger Reserve. Manas National Park lies further west along the Assam-Bhutan border and is known instead for its tiger and elephant population; Dudhwa (Uttar Pradesh) and Kanha (Madhya Pradesh) are unrelated tiger reserves in different states.",
+      "concept_group_id": "env-bio-kaziranga-rhino-brahmaputra",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, National Park directory",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-014",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Asiatic lion survives in the wild at only a single location in the world today -- a forest in the Saurashtra region of Gujarat, and nowhere else in its natural range. This last wild refuge is:",
+      "options": [
+        {
+          "body": "Ranthambore National Park, located instead in Rajasthan, not Gujarat",
+          "isCorrect": false
+        },
+        {
+          "body": "Gir National Park and Wildlife Sanctuary, in Gujarat's Saurashtra region",
+          "isCorrect": true
+        },
+        {
+          "body": "Bandipur National Park, located instead in Karnataka, not Gujarat",
+          "isCorrect": false
+        },
+        {
+          "body": "Sariska Tiger Reserve, located instead in Rajasthan, not Gujarat",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Gir National Park and Wildlife Sanctuary in Gujarat's Saurashtra region is the only place in the world where the Asiatic lion survives in the wild, historically having ranged across much of West Asia and the Indian subcontinent before habitat loss and hunting confined it to this single forest. Ranthambore, Bandipur and Sariska are well-known Indian protected areas, but they are tiger habitats in Rajasthan and Karnataka, unrelated to the lion's last refuge.",
+      "concept_group_id": "env-bio-gir-asiatic-lion-last-refuge",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, National Park directory",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-015",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A single protected area in the Ganga-Brahmaputra-Meghna delta of West Bengal simultaneously holds four distinct designations: it is a Tiger Reserve, a Biosphere Reserve, a UNESCO World Heritage Site, and the world's largest contiguous mangrove forest. This protected area is the:",
+      "options": [
+        {
+          "body": "Bhitarkanika, a smaller mangrove-and-crocodile sanctuary in coastal Odisha",
+          "isCorrect": false
+        },
+        {
+          "body": "Pichavaram, a smaller mangrove forest on the Tamil Nadu coast",
+          "isCorrect": false
+        },
+        {
+          "body": "Sundarbans, spanning the Ganga-Brahmaputra-Meghna delta of West Bengal",
+          "isCorrect": true
+        },
+        {
+          "body": "Coringa, a smaller mangrove wildlife sanctuary on the Andhra Pradesh coast",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Sundarbans, spanning the delta where the Ganga, Brahmaputra and Meghna rivers meet the Bay of Bengal in West Bengal, is the world's largest contiguous mangrove forest and carries all four designations together: Tiger Reserve, Biosphere Reserve, UNESCO World Heritage Site, and (with the Bangladesh portion) a Ramsar site. Bhitarkanika, Pichavaram and Coringa are genuine but considerably smaller Indian mangrove ecosystems, none carrying this full combination of designations.",
+      "concept_group_id": "env-bio-sundarbans-multi-designation",
+      "source_citation": "Ministry of Environment, Forest and Climate Change; UNESCO World Heritage List",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-016",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's very first Biosphere Reserve, constituted by UNESCO in September 1986 and spanning parts of Tamil Nadu, Kerala and Karnataka, is the:",
+      "options": [
+        {
+          "body": "Nanda Devi Biosphere Reserve, located instead in Uttarakhand",
+          "isCorrect": false
+        },
+        {
+          "body": "Sundarbans Biosphere Reserve, located instead in West Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "Gulf of Mannar Biosphere Reserve, located instead in Tamil Nadu",
+          "isCorrect": false
+        },
+        {
+          "body": "Nilgiri Biosphere Reserve, spanning Tamil Nadu, Kerala and Karnataka",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Nilgiri Biosphere Reserve, constituted by UNESCO in September 1986 across parts of Tamil Nadu, Kerala and Karnataka in the Western Ghats, was India's first biosphere reserve. Nanda Devi (Uttarakhand) and the Sundarbans (West Bengal) were designated later as separate biosphere reserves, and the Gulf of Mannar Biosphere Reserve in Tamil Nadu, though also an early designation, followed the Nilgiri reserve.",
+      "concept_group_id": "env-bio-nilgiri-first-biosphere-reserve",
+      "source_citation": "UNESCO Man and the Biosphere Programme; NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-017",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "On 17 September 2022, cheetahs were released into an Indian national park as part of the world's first intercontinental translocation of a large wild carnivore -- eight individuals brought from Namibia, after the species had been absent from India for around seven decades. The receiving national park was:",
+      "options": [
+        {
+          "body": "Kuno National Park, Madhya Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Ranthambore National Park, Rajasthan, a well-known tiger habitat instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Panna National Park, Madhya Pradesh, a different tiger reserve in the same state",
+          "isCorrect": false
+        },
+        {
+          "body": "Gir National Park, Gujarat, home instead to the Asiatic lion",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Under Project Cheetah, eight cheetahs translocated from Namibia were released into Kuno National Park, Madhya Pradesh, on 17 September 2022 -- the world's first intercontinental translocation of a large wild carnivore species, following the cheetah's extinction in India around seven decades earlier. A further batch of 12 cheetahs arrived from South Africa in February 2023. Ranthambore and Panna are established Madhya Pradesh/Rajasthan tiger reserves unrelated to this reintroduction; Gir in Gujarat is the Asiatic lion's habitat.",
+      "concept_group_id": "env-bio-project-cheetah-kuno-2022",
+      "source_citation": "Press Information Bureau, Government of India, September 2022",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-018",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A single national park on the Assam-Bhutan border carries the unusual combination of being a Tiger Reserve, an Elephant Reserve, a Biosphere Reserve, and a UNESCO World Heritage Site all at once. This national park is:",
+      "options": [
+        {
+          "body": "Kaziranga National Park, further east within Assam, not on the Bhutan border",
+          "isCorrect": false
+        },
+        {
+          "body": "Manas National Park, on the Assam-Bhutan border",
+          "isCorrect": true
+        },
+        {
+          "body": "Namdapha National Park, located instead in Arunachal Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Dibru-Saikhowa National Park, a separate biosphere reserve elsewhere in Assam",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Manas National Park, straddling the Assam-Bhutan border, is simultaneously a Project Tiger reserve, an Elephant Reserve, a UNESCO World Heritage Site, and a Biosphere Reserve -- a combination of designations rarely held by a single protected area. Kaziranga (rhino-famous, also a tiger reserve and World Heritage Site but not on the Bhutan border), Namdapha (Arunachal Pradesh), and Dibru-Saikhowa (a separate biosphere reserve within Assam) are each genuine but distinct protected areas.",
+      "concept_group_id": "env-bio-manas-multi-designation-bhutan-border",
+      "source_citation": "UNESCO World Heritage List; Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-019",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Periyar Tiger Reserve in Kerala is distinctive among India's tiger reserves because much of its landscape is centred on a large lake that did not form naturally, but was created by an engineering structure built across the Periyar river in the nineteenth century. This lake is best described as:",
+      "options": [
+        {
+          "body": "A natural glacial lake, formed independently of any human construction",
+          "isCorrect": false
+        },
+        {
+          "body": "A crater lake, formed within the depression of an extinct volcano",
+          "isCorrect": false
+        },
+        {
+          "body": "An artificial reservoir, formed by the Mullaperiyar dam built across the Periyar river",
+          "isCorrect": true
+        },
+        {
+          "body": "An oxbow lake, formed when a meandering river loop was cut off",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Periyar Lake, around which Periyar Tiger Reserve in Kerala is centred, is an artificial reservoir created by the Mullaperiyar Dam, built across the Periyar river in 1895. This distinguishes it from naturally formed lakes such as glacial lakes (formed by glacier movement), crater lakes (formed in volcanic depressions), or oxbow lakes (formed when a river meander is cut off) -- Periyar's water body owes its existence entirely to nineteenth-century dam engineering, not a natural geomorphological process.",
+      "concept_group_id": "env-bio-periyar-artificial-lake-mullaperiyar-dam",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, National Park directory",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-020",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The waters off the Tamil Nadu coast, protected as India's first Marine Biosphere Reserve, are described as one of the richest marine biodiversity regions in the world primarily because the area combines coral reefs, seagrass beds, and mangrove ecosystems within one 21-island chain. This region is the:",
+      "options": [
+        {
+          "body": "Lakshadweep archipelago, a coral-atoll region without an accompanying mangrove ecosystem",
+          "isCorrect": false
+        },
+        {
+          "body": "Andaman and Nicobar Islands, a volcanic-origin island chain, not this 21-island group",
+          "isCorrect": false
+        },
+        {
+          "body": "Rann of Kutch, a seasonal salt marsh region without coral reefs",
+          "isCorrect": false
+        },
+        {
+          "body": "Gulf of Mannar, off the Tamil Nadu coast, combining coral reefs, seagrass and mangroves",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Gulf of Mannar, off the Tamil Nadu coast, is recognised as one of the world's richest marine biodiversity regions because its 21-island chain uniquely combines three ecosystems -- coral reefs, seagrass beds, and mangroves -- in close proximity, supporting a very high diversity of marine species including the dugong. It was designated India's first Marine Biosphere Reserve. Lakshadweep (coral atolls without comparable mangrove cover), the Andaman & Nicobar Islands (a different, volcanic-origin island chain), and the Rann of Kutch (a seasonal salt marsh, not a coral/mangrove system) are each distinct ecosystems.",
+      "concept_group_id": "env-bio-gulf-of-mannar-marine-biodiversity",
+      "source_citation": "Ministry of Environment, Forest and Climate Change; UNESCO Man and the Biosphere Programme",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-021",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A conservation scientist wants to preserve the genetic diversity of an endangered crop variety for several decades without needing to continuously grow living plants, so that the option to revive the variety remains open for future breeding programmes. The ex-situ technique best suited to this specific requirement is:",
+      "options": [
+        {
+          "body": "A seed bank, which stores seeds in a dormant state for long-term genetic preservation",
+          "isCorrect": true
+        },
+        {
+          "body": "A botanical garden, which keeps living specimens under continuous active cultivation",
+          "isCorrect": false
+        },
+        {
+          "body": "A wildlife safari park, designed primarily for tourism rather than genetic storage",
+          "isCorrect": false
+        },
+        {
+          "body": "A zoological park, designed to house animal rather than plant genetic diversity",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Seed banks store seeds under controlled, low-moisture, low-temperature conditions that keep them viable in a dormant state for decades without requiring continuous cultivation -- ideal for preserving crop genetic diversity as a long-term insurance policy for future breeding. A botanical garden requires ongoing cultivation of living plants; safari parks and zoological parks are designed around animal species and tourism, not long-term dormant plant-genetic storage.",
+      "concept_group_id": "env-bio-seed-bank-ex-situ-application",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-022",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Ecologists sometimes describe a wetland as functioning like the 'kidneys' of a landscape. This description refers to the wetland's ability to:",
+      "options": [
+        {
+          "body": "Produce oxygen at a rate far higher than any other terrestrial ecosystem type",
+          "isCorrect": false
+        },
+        {
+          "body": "Filter and trap sediments and pollutants as water passes slowly through vegetation",
+          "isCorrect": true
+        },
+        {
+          "body": "Regulate the Earth's overall climate single-handedly through carbon absorption alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Convert atmospheric nitrogen directly into a form usable by human beings",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Wetlands act as natural filters: as water moves slowly through dense wetland vegetation and sediment, pollutants, excess nutrients and suspended particles are trapped or broken down, improving water quality downstream -- much as kidneys filter blood. This water-purification service is in addition to, not the same as, a wetland's role as bird habitat, and is distinct from claims about oxygen production rates or unilateral climate regulation, which overstate a wetland's specific functional role.",
+      "concept_group_id": "env-bio-wetland-kidney-filtration-function",
+      "source_citation": "Ramsar Convention on Wetlands, official ecosystem-services documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-023",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Asia's largest brackish-water lagoon, located along the Odisha coast and home to a resident population of Irrawaddy dolphins, was designated a Ramsar site in 1981 and is known as:",
+      "options": [
+        {
+          "body": "Pulicat Lake, located instead on the Andhra Pradesh-Tamil Nadu border",
+          "isCorrect": false
+        },
+        {
+          "body": "Vembanad Lake, located instead on the Kerala coast",
+          "isCorrect": false
+        },
+        {
+          "body": "Chilika Lake, on the Odisha coast",
+          "isCorrect": true
+        },
+        {
+          "body": "Sambhar Lake, an inland saline lake in Rajasthan, not a coastal lagoon",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Chilika Lake, on the Odisha coast, is Asia's largest brackish-water lagoon and is home to a resident population of the rare Irrawaddy dolphin, alongside large numbers of migratory birds. It was one of the sites designated under the Ramsar Convention in 1981. Pulicat Lake (Andhra Pradesh-Tamil Nadu border) and Vembanad Lake (Kerala) are other significant coastal wetlands, while Sambhar Lake is an inland saline lake in Rajasthan, not a brackish coastal lagoon.",
+      "concept_group_id": "env-bio-chilika-lake-irrawaddy-dolphin",
+      "source_citation": "Ramsar Convention on Wetlands, List of Wetlands of International Importance",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-024",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The National Aquatic Animal of India, found in the Ganga-Brahmaputra-Meghna river system, is functionally blind and navigates and hunts almost entirely using echolocation. This species is the:",
+      "options": [
+        {
+          "body": "Irrawaddy Dolphin, a related but distinct species found in Chilika Lake",
+          "isCorrect": false
+        },
+        {
+          "body": "Indian Sea Cow (Dugong), a marine mammal unrelated to river dolphins",
+          "isCorrect": false
+        },
+        {
+          "body": "Gharial, a fish-eating crocodilian, not a mammal",
+          "isCorrect": false
+        },
+        {
+          "body": "Gangetic Dolphin (Platanista gangetica), India's National Aquatic Animal",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Gangetic Dolphin (Platanista gangetica) was declared India's National Aquatic Animal in 2010. Uniquely among river dolphins, it is functionally blind -- lacking a crystalline eye lens -- and relies almost entirely on echolocation to navigate the silty waters of the Ganga-Brahmaputra-Meghna system and locate prey. The Irrawaddy Dolphin (found in Chilika Lake and coastal waters) and the Dugong (a marine mammal) are related but biologically and geographically distinct species; the Gharial is a crocodilian, not a mammal.",
+      "concept_group_id": "env-bio-gangetic-dolphin-national-aquatic-animal",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, National Aquatic Animal notification, 2010",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-025",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In an aquatic ecosystem, the total energy captured by phytoplankton (the producers) over a year is far greater than the total energy present in the fish (consumers) at any later trophic level, even though at a single instant the standing crop of zooplankton can sometimes outweigh the phytoplankton they feed on. This scenario illustrates why:",
+      "options": [
+        {
+          "body": "The pyramid of energy is always upright, while the pyramid of biomass can sometimes be inverted",
+          "isCorrect": true
+        },
+        {
+          "body": "The pyramid of numbers is always upright in every type of ecosystem without exception",
+          "isCorrect": false
+        },
+        {
+          "body": "The pyramid of biomass is always upright, while the pyramid of energy can sometimes be inverted",
+          "isCorrect": false
+        },
+        {
+          "body": "All three ecological pyramids -- numbers, biomass, and energy -- are always inverted in aquatic systems",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The pyramid of energy is always upright, because energy transfer between trophic levels is one-directional and only about 10% passes on at each step, so total energy captured must decrease up the chain over time. The pyramid of biomass, however, is a snapshot of standing crop at one instant -- in aquatic ecosystems, fast-reproducing phytoplankton can have low standing biomass at any moment even while supporting a much larger biomass of slower-turnover zooplankton, producing a temporarily inverted biomass pyramid. This energy-vs-biomass distinction is a classic ecology trap.",
+      "concept_group_id": "env-bio-pyramid-energy-vs-biomass-inversion",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-026",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A patch of bare rock, left completely lifeless after a volcanic eruption, gradually develops lichens, then mosses, then grasses, shrubs, and eventually a forest over many decades. This entire step-by-step process, starting from a site with no pre-existing soil or organisms, is called:",
+      "options": [
+        {
+          "body": "Secondary succession, which always begins on a site with pre-existing soil",
+          "isCorrect": false
+        },
+        {
+          "body": "Primary succession, beginning on a bare substrate with no pre-existing soil or life",
+          "isCorrect": true
+        },
+        {
+          "body": "Biomagnification, the increasing concentration of a substance up a food chain",
+          "isCorrect": false
+        },
+        {
+          "body": "Eutrophication, the nutrient-driven overgrowth of algae in a water body",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Primary succession begins on a substrate that has never previously supported life and has no soil -- bare rock after a volcanic eruption, or a newly exposed glacial moraine -- and therefore starts with pioneer species like lichens that can survive with no soil, gradually building it up over a very long timescale. Secondary succession, by contrast, begins on a site that already has soil and previously supported life but was disturbed (an abandoned farmland or a burned forest), so it proceeds much faster. Biomagnification and eutrophication are unrelated pollution-linked ecological processes.",
+      "concept_group_id": "env-bio-primary-succession-bare-rock",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-027",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Nitrogen makes up nearly 78% of the atmosphere, yet most plants cannot absorb and use it directly in this gaseous form. Certain bacteria, such as Rhizobium living in the root nodules of leguminous plants, make this atmospheric nitrogen usable by converting it into ammonia through a process called:",
+      "options": [
+        {
+          "body": "Denitrification, which instead converts nitrates back into atmospheric nitrogen gas",
+          "isCorrect": false
+        },
+        {
+          "body": "Ammonification, which instead converts organic nitrogen in dead matter into ammonia",
+          "isCorrect": false
+        },
+        {
+          "body": "Nitrogen fixation, converting atmospheric nitrogen gas into a usable, plant-absorbable form",
+          "isCorrect": true
+        },
+        {
+          "body": "Nitrification, which instead converts ammonia into nitrites and then nitrates",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Nitrogen fixation converts inert atmospheric nitrogen gas (N2) into ammonia, a form plants can absorb and use to build proteins -- carried out by symbiotic bacteria like Rhizobium in legume root nodules, as well as some free-living soil bacteria and cyanobacteria. This is the opposite process to denitrification (which returns nitrates to atmospheric nitrogen), and distinct from ammonification (decomposers converting organic nitrogen to ammonia) and nitrification (oxidising ammonia to nitrites and nitrates) -- the four processes together form the nitrogen cycle.",
+      "concept_group_id": "env-bio-nitrogen-fixation-rhizobium",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-028",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding energy flow in an ecosystem: 1. According to the ten per cent law, only about ten per cent of the energy available at one trophic level is transferred to the next trophic level. 2. Because of this progressive energy loss, food chains in nature rarely extend beyond four or five trophic levels. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. Lindeman's ten per cent law states that, on average, only about ten per cent of the energy at one trophic level is transferred to the next -- most is lost as heat through respiration or remains unconsumed. This progressive loss is exactly why food chains are typically limited to four or five trophic levels: beyond that point, too little energy remains to support a viable population at the next level.",
+      "concept_group_id": "env-bio-ten-percent-law-food-chain-length-statements",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-029",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Ramsar Convention: 1. The Ramsar Convention was adopted in 1971 in the city of Ramsar, Iran. 2. India became a party to the Convention before it designated any of its own wetlands as Ramsar sites. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Statement 1 is correct: the Ramsar Convention on Wetlands was adopted in 1971 in the city of Ramsar, Iran. Statement 2 is incorrect: India actually designated its first two Ramsar sites -- Chilika Lake (Odisha) and Keoladeo National Park (Rajasthan) -- on 1 October 1981, before formally becoming a party to the Convention on 1 February 1982. This sequencing (designating sites slightly ahead of formal accession) is a specific, easily-reversed trap.",
+      "concept_group_id": "env-bio-ramsar-adoption-india-accession-sequence-statements",
+      "source_citation": "Ramsar Convention on Wetlands, official text and List of Wetlands of International Importance",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-030",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding Biosphere Reserves in India: 1. The Nilgiri Biosphere Reserve, constituted in 1986, was India's first biosphere reserve. 2. Every biosphere reserve follows a three-zone structure consisting of a core zone, a buffer zone, and a transition zone. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. The Nilgiri Biosphere Reserve, constituted by UNESCO in September 1986 across Tamil Nadu, Kerala and Karnataka, was India's first biosphere reserve. Every biosphere reserve, by UNESCO's Man and the Biosphere Programme design, follows the same three-zone structure: a strictly protected core zone, a buffer zone permitting limited regulated activity, and an outer transition zone where settlement and sustainable use coexist with conservation goals.",
+      "concept_group_id": "env-bio-biosphere-reserve-three-zone-nilgiri-statements",
+      "source_citation": "UNESCO Man and the Biosphere Programme; NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-031",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding National Parks and Wildlife Sanctuaries under the Wildlife (Protection) Act, 1972: 1. Regulated grazing and collection of forest produce may be permitted inside a wildlife sanctuary. 2. Altering the boundary of a national park requires a recommendation from the National Board for Wild Life, unlike a sanctuary's boundary. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. A wildlife sanctuary permits certain regulated human activities, such as grazing and collection of forest produce, to continue under the Act, unlike a national park's much stricter regime. A national park's boundary can be altered only on the recommendation of the National Board for Wild Life, whereas a sanctuary's boundary may be altered by a state legislature resolution alone -- a further reflection of the national park's stronger legal protection.",
+      "concept_group_id": "env-bio-np-sanctuary-boundary-alteration-statements",
+      "source_citation": "Wildlife (Protection) Act, 1972",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-032",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding biodiversity hotspots: 1. A region is recognised as a biodiversity hotspot mainly on the basis of high species endemism combined with significant habitat loss. 2. India's territory falls within four recognised global biodiversity hotspots -- the Himalaya, Indo-Burma, the Western Ghats-Sri Lanka, and Sundaland. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. Conservation International's hotspot criteria require a region to hold at least 1,500 endemic vascular plant species while having already lost 70% or more of its original habitat -- combining high endemism with high threat. India's territory intersects four of the world's 36 recognised hotspots: the Himalaya, Indo-Burma (covering India's northeast), the Western Ghats-Sri Lanka, and Sundaland (via the Nicobar Islands).",
+      "concept_group_id": "env-bio-hotspot-criteria-india-four-hotspots-statements",
+      "source_citation": "Conservation International hotspot classification; NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-033",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding migratory birds and Indian wetlands: 1. India's wetlands lie along the Central Asian Flyway, used by birds migrating between their Arctic/Siberian breeding grounds and their wintering grounds. 2. The Siberian Crane historically wintered at Keoladeo National Park before its wintering visits there ceased in the 1990s-2000s. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Both statements are correct. India's wetlands lie along the Central Asian Flyway, one of the world's major migratory bird routes connecting Arctic and Siberian breeding grounds to wintering grounds across South Asia. The Siberian Crane historically wintered in significant numbers at Keoladeo (Bharatpur) National Park, but these visits ceased by the early 2000s due to threats along the migratory route, making this now a settled historical/conservation fact rather than an ongoing occurrence.",
+      "concept_group_id": "env-bio-central-asian-flyway-siberian-crane-statements",
+      "source_citation": "Ministry of Environment, Forest and Climate Change; NCERT Class 8 Science, Chapter 5 (Conservation of Plants and Animals)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-034",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Four related conservation terms are often confused with one another: a species whose protection also shelters many co-occurring species sharing its habitat requirement is called an 'umbrella species'; a species used to monitor the overall health of an ecosystem because it is sensitive to environmental change is an 'indicator species'; a charismatic species used to rally public support for a conservation campaign is a 'flagship species'; and a species whose ecological impact is disproportionately large relative to its abundance is a 'keystone species'. The tiger, as used in India's Project Tiger, is most precisely an example of which combination?",
+      "options": [
+        {
+          "body": "Purely a keystone species, and none of the other three categories at all",
+          "isCorrect": false
+        },
+        {
+          "body": "Both an umbrella species (protecting its large forest habitat) and a flagship species (rallying public and political support)",
+          "isCorrect": true
+        },
+        {
+          "body": "Purely an indicator species, used to measure ambient air pollution levels",
+          "isCorrect": false
+        },
+        {
+          "body": "None of the four categories, since the tiger is legally protected under a separate distinct framework",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The tiger functions as both an umbrella species (protecting a tiger reserve's vast forest area also protects the many other species sharing that habitat) and a flagship species (its charisma made it the centrepiece of Project Tiger's public and political mobilisation from 1973 onward). It is not typically classified as an indicator species (that role is usually filled by more pollution-sensitive organisms like lichens or certain aquatic invertebrates) or purely as a keystone species (its ecological function, while significant as an apex predator, is not defined mainly by disproportionate impact relative to abundance in the way sea otters or beavers are classic keystone examples). Distinguishing these four overlapping-sounding conservation terms is a genuine hard-tier ecology trap.",
+      "concept_group_id": "env-bio-umbrella-flagship-indicator-keystone-tiger",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-035",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bacteria such as Pseudomonas, active in waterlogged or oxygen-poor soil, convert soil nitrates back into gaseous nitrogen, releasing it into the atmosphere and completing the nitrogen cycle. This specific process is called:",
+      "options": [
+        {
+          "body": "Nitrification, which instead oxidises ammonia into nitrites and then nitrates",
+          "isCorrect": false
+        },
+        {
+          "body": "Ammonification, which instead converts the nitrogen in dead organic matter into ammonia",
+          "isCorrect": false
+        },
+        {
+          "body": "Denitrification, converting soil nitrates back into atmospheric nitrogen gas",
+          "isCorrect": true
+        },
+        {
+          "body": "Nitrogen fixation, which instead converts atmospheric nitrogen into a plant-usable form",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Denitrification is carried out by denitrifying bacteria such as Pseudomonas and Thiobacillus denitrificans, typically active in oxygen-poor, waterlogged soils, converting soil nitrates (NO3-) back into gaseous nitrogen (N2 or N2O) that returns to the atmosphere -- completing the nitrogen cycle and counterbalancing nitrogen fixation. This is the reverse of nitrogen fixation, and distinct from ammonification (decomposers releasing ammonia from dead matter) and nitrification (the oxidation of ammonia to nitrites and then nitrates by nitrifying bacteria).",
+      "concept_group_id": "env-bio-denitrification-pseudomonas",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-036",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A forest that has reached a stable, self-perpetuating community in equilibrium with the local climate, after passing through successive stages of ecological succession, and which no longer undergoes major further species replacement under stable conditions, is described as having reached its:",
+      "options": [
+        {
+          "body": "Pioneer stage, the very first stage in which lichens and mosses first appear",
+          "isCorrect": false
+        },
+        {
+          "body": "Seral stage, referring to any of the intermediate, still-changing stages of succession",
+          "isCorrect": false
+        },
+        {
+          "body": "Ecotone, referring instead to a transition zone between two adjacent ecosystems",
+          "isCorrect": false
+        },
+        {
+          "body": "Climax community, a stable end-stage in equilibrium with the prevailing climate",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "A climax community is the final, relatively stable stage of ecological succession, in equilibrium with the local climate and no longer undergoing major species turnover under stable conditions. This is distinct from the pioneer stage (the very first colonisers of a bare or disturbed site), a seral stage (any of the intermediate, still-changing communities along the successional pathway before climax is reached), and an ecotone (a transition zone between two different ecosystems, such as where forest meets grassland, which is a spatial rather than temporal-successional concept).",
+      "concept_group_id": "env-bio-climax-community-succession-endpoint",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-037",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A persistent pesticide such as DDT, present only in trace, non-toxic concentrations in pond water, becomes concentrated to toxic levels in fish-eating birds at the top of the food chain, even though those birds never directly contact the contaminated water. This phenomenon, in which a substance's concentration increases at each successive trophic level, is called:",
+      "options": [
+        {
+          "body": "Biomagnification, the increasing concentration of a substance up the food chain",
+          "isCorrect": true
+        },
+        {
+          "body": "Eutrophication, the nutrient-driven overgrowth of algae in a water body",
+          "isCorrect": false
+        },
+        {
+          "body": "Bioremediation, the use of organisms to break down and neutralise pollutants",
+          "isCorrect": false
+        },
+        {
+          "body": "Acclimatisation, an organism's physiological adjustment to a new environment",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Biomagnification occurs when a persistent, non-biodegradable substance like DDT becomes progressively more concentrated as it passes up successive trophic levels, because each predator accumulates the toxin from all the prey it consumes over its lifetime, while excreting little of it. This is why apex predators such as fish-eating birds of prey suffer disproportionately from pesticide contamination, even without direct exposure to the original source. Eutrophication (algal overgrowth from nutrient runoff), bioremediation (pollutant breakdown by organisms), and acclimatisation (physiological adjustment) are unrelated ecological processes.",
+      "concept_group_id": "env-bio-biomagnification-ddt-food-chain",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-038",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Ecologists studying island biogeography observe that, all else being equal, a larger habitat patch tends to support a greater number of species than a smaller one, and that when a large forest is fragmented into several smaller patches of the same total area, the overall number of species the fragments can sustain typically falls. This species-area relationship is most directly relevant to conservation planning because it explains why:",
+      "options": [
+        {
+          "body": "Species richness is completely unrelated to the physical area of a habitat patch",
+          "isCorrect": false
+        },
+        {
+          "body": "Habitat fragmentation can reduce biodiversity even without any reduction in total habitat area",
+          "isCorrect": true
+        },
+        {
+          "body": "Smaller, more numerous protected areas always conserve more species than one large one",
+          "isCorrect": false
+        },
+        {
+          "body": "Total habitat area is treated as the sole variable affecting a region's species richness",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The species-area relationship (formalised through work associated with island biogeography, including MacArthur and Wilson) shows species richness rising with habitat area, but at a decreasing rate. A key practical consequence is that breaking one large habitat into several smaller fragments of the same combined area typically supports fewer total species than the single large patch would, because fragmentation increases edge effects, isolates populations, and raises local extinction risk -- an argument frequently invoked in debates over reserve design ('single large' versus 'several small' protected areas).",
+      "concept_group_id": "env-bio-species-area-relationship-fragmentation",
+      "source_citation": "NCERT Class 12 Biology, Chapter 13 (Biodiversity and Conservation)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-039",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Great Indian Bustard, one of the world's heaviest flying birds, has been reduced to a small surviving population confined almost entirely to grassland and scrub habitat in a single major protected area on the India-Pakistan border in western Rajasthan. This last major refuge is the:",
+      "options": [
+        {
+          "body": "Keoladeo National Park, a wetland bird sanctuary in eastern Rajasthan instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Ranthambore National Park, a tiger reserve in eastern Rajasthan instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Desert National Park, in western Rajasthan",
+          "isCorrect": true
+        },
+        {
+          "body": "Sariska Tiger Reserve, a different tiger habitat in Rajasthan instead",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Desert National Park in western Rajasthan, along the India-Pakistan border, holds the largest surviving population of the Great Indian Bustard and is the species' last major stronghold, threatened chiefly by habitat loss and collisions with power transmission lines. Keoladeo (a wetland bird sanctuary in eastern Rajasthan) hosts entirely different bird species; Ranthambore and Sariska are tiger reserves unrelated to bustard conservation. Framing this by refuge, rather than by the bustard's current Red List category, keeps the underlying fact durable regardless of any future change in its formal conservation-status label.",
+      "concept_group_id": "env-bio-great-indian-bustard-desert-national-park",
+      "source_citation": "Ministry of Environment, Forest and Climate Change; Project Great Indian Bustard documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-040",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Great Himalayan National Park, a UNESCO World Heritage Site in Himachal Pradesh, is ecologically significant primarily because it protects a largely undisturbed watershed of Himalayan alpine and coniferous forest that feeds the headwaters of a major river tributary system. This national park lies in the catchment of the:",
+      "options": [
+        {
+          "body": "Brahmaputra river's tributary system, which lies instead in the eastern Himalaya",
+          "isCorrect": false
+        },
+        {
+          "body": "Narmada river's tributary system, which lies instead in central India",
+          "isCorrect": false
+        },
+        {
+          "body": "Godavari river's tributary system, which lies instead in peninsular India",
+          "isCorrect": false
+        },
+        {
+          "body": "Beas river's tributary system",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Great Himalayan National Park in Himachal Pradesh, a UNESCO World Heritage Site, protects the headwater catchment of tributaries feeding the Beas river, conserving a largely undisturbed high-altitude Himalayan ecosystem of alpine meadows and coniferous forest along with species like the snow leopard and western tragopan. The Brahmaputra's catchment lies in the eastern Himalaya and Northeast India; the Narmada and Godavari are unrelated peninsular/central Indian river systems with no connection to this Himachal Pradesh park.",
+      "concept_group_id": "env-bio-great-himalayan-np-beas-catchment",
+      "source_citation": "UNESCO World Heritage List; Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-041",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Nanda Devi National Park in Uttarakhand, together with the adjoining Valley of Flowers National Park, forms a single UNESCO World Heritage property. The Valley of Flowers component is specifically renowned for its:",
+      "options": [
+        {
+          "body": "Diverse high-altitude alpine flowering meadows, spectacular during the monsoon months",
+          "isCorrect": true
+        },
+        {
+          "body": "Population of the Indian one-horned rhinoceros, which is not found at this altitude",
+          "isCorrect": false
+        },
+        {
+          "body": "Extensive mangrove forest cover, an ecosystem that cannot exist at Himalayan altitude",
+          "isCorrect": false
+        },
+        {
+          "body": "Coral reef formations, an ecosystem restricted to shallow tropical marine waters",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Valley of Flowers National Park, adjoining Nanda Devi National Park in Uttarakhand and forming a joint UNESCO World Heritage Site, is renowned for its spectacular diversity of high-altitude alpine flowering meadows, particularly vivid during the monsoon season. The one-horned rhinoceros (a Brahmaputra-floodplain species), mangrove forests (a coastal/deltaic ecosystem), and coral reefs (a shallow tropical marine ecosystem) are all ecologically impossible at this Himalayan alpine altitude, making them clear elimination distractors.",
+      "concept_group_id": "env-bio-valley-of-flowers-alpine-meadows",
+      "source_citation": "UNESCO World Heritage List",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-bio-042",
+      "subject": "Environment & Ecology",
+      "topic": "Biodiversity",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ministry of Environment, Forest and Climate Change periodically updates a compiled list of species facing varying degrees of extinction risk, published in a document that also records the historical fact of species already lost entirely. This kind of authoritative compiled inventory of threatened species is generically known as a:",
+      "options": [
+        {
+          "body": "Gazette Notification, a routine administrative government publication",
+          "isCorrect": false
+        },
+        {
+          "body": "Red Data Book, an inventory of threatened and extinct species",
+          "isCorrect": true
+        },
+        {
+          "body": "Environmental Impact Assessment report, prepared for a specific proposed project",
+          "isCorrect": false
+        },
+        {
+          "body": "Census of India report, which instead compiles human demographic data",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "A Red Data Book is a compiled, authoritative inventory documenting the conservation status of species -- including those that are threatened, endangered, or already extinct -- maintained internationally by the IUCN and nationally by bodies such as the Botanical Survey of India and Zoological Survey of India. It is distinct from a routine Gazette Notification (general government publication), an Environmental Impact Assessment (project-specific), or the Census of India (human demographic data), none of which serve this species-inventory function.",
+      "concept_group_id": "env-bio-red-data-book-concept",
+      "source_citation": "NCERT Class 8 Science, Chapter 5 (Conservation of Plants and Animals)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

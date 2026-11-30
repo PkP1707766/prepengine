@@ -1,0 +1,545 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Sports",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "First Sports batch (target 63 total). Per the agreed sourcing mix, Sports is predominantly web-sourced (magazine's dedicated Sports News section, pp.220-240, is missing from the truncated file) -- every fact here was researched directly from the web for the window, with 2+ independent sources each, rather than starting from a magazine seed.",
+    "sourcing": "Web-sourced directly (magazine's Sports section unavailable -- see Step 0 finding). Each fact cross-verified across at least 2 independent sources (ESPNcricinfo, Olympics.com, Wikipedia, newsonair.gov.in, and others as cited per row)."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sp1-001",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India won the 2025 Asia Cup (T20 format), beating Pakistan by 5 wickets in the final at Dubai on 28 September 2025. This was significant as:",
+      "options": [
+        {
+          "body": "the first-ever India vs Pakistan final in Asia Cup history, across 17 editions",
+          "isCorrect": true
+        },
+        {
+          "body": "India's first-ever Asia Cup title",
+          "isCorrect": false
+        },
+        {
+          "body": "the first Asia Cup held entirely in the UAE",
+          "isCorrect": false
+        },
+        {
+          "body": "Pakistan's first appearance in an Asia Cup final",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "This was the first India-Pakistan final in Asia Cup history across 17 editions spanning 41 years. It was India's NINTH Asia Cup title, not its first -- and Pakistan had reached prior finals against other opponents.",
+      "concept_group_id": "ca-sp1-asiacup2025-first-indpak-final",
+      "source_citation": "Cross-verified: ESPNcricinfo / The Week, 28 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-002",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's win in the 2025 Asia Cup final was its:",
+      "options": [
+        {
+          "body": "7th Asia Cup title",
+          "isCorrect": false
+        },
+        {
+          "body": "9th Asia Cup title",
+          "isCorrect": true
+        },
+        {
+          "body": "5th Asia Cup title",
+          "isCorrect": false
+        },
+        {
+          "body": "11th Asia Cup title",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's 5-wicket win over Pakistan secured its 9th Asia Cup title overall (across ODI and T20 formats of the tournament, held since 1984), with Tilak Varma and Shivam Dube steering the chase.",
+      "concept_group_id": "ca-sp1-asiacup2025-9th-title",
+      "source_citation": "Cross-verified: ESPNcricinfo ('Tilak seals thriller to give India ninth Asia Cup title'), 28 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-003",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India won its maiden ICC Women's Cricket World Cup title on 2 November 2025, defeating South Africa by 52 runs in the final at:",
+      "options": [
+        {
+          "body": "Wankhede Stadium, Mumbai",
+          "isCorrect": false
+        },
+        {
+          "body": "Eden Gardens, Kolkata",
+          "isCorrect": false
+        },
+        {
+          "body": "DY Patil Stadium, Navi Mumbai",
+          "isCorrect": true
+        },
+        {
+          "body": "M. Chinnaswamy Stadium, Bengaluru",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The final was played at DY Patil Stadium, Navi Mumbai -- India's first-ever ICC Women's ODI World Cup title, captained by Harmanpreet Kaur.",
+      "concept_group_id": "ca-sp1-womens-wc2025-venue",
+      "source_citation": "Cross-verified: ESPNcricinfo / Olympics.com, 2 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-004",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In India's 2025 Women's Cricket World Cup final win, Shafali Verma was Player of the Match (87 off 78 balls plus 2 wickets), while a bowling landmark was set by:",
+      "options": [
+        {
+          "body": "Renuka Singh -- fastest to 100 ODI wickets",
+          "isCorrect": false
+        },
+        {
+          "body": "Jhulan Goswami -- career-best figures in her farewell match",
+          "isCorrect": false
+        },
+        {
+          "body": "Rajeshwari Gayakwad -- first hat-trick in a World Cup final",
+          "isCorrect": false
+        },
+        {
+          "body": "Deepti Sharma -- first bowler to take a fifer in a Women's World Cup final",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Deepti Sharma took 5/39, becoming the first bowler (male or female) to take a five-wicket haul in a Women's World Cup final, and was also named Player of the Tournament.",
+      "concept_group_id": "ca-sp1-womens-wc2025-deepti-fifer",
+      "source_citation": "Cross-verified: ESPNcricinfo / Outlook India, 2 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-005",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India won the 2026 ICC Men's T20 World Cup, defeating New Zealand by 96 runs in the final at the Narendra Modi Stadium, Ahmedabad on 8 March 2026. This was India's:",
+      "options": [
+        {
+          "body": "third T20 World Cup title",
+          "isCorrect": true
+        },
+        {
+          "body": "first T20 World Cup title",
+          "isCorrect": false
+        },
+        {
+          "body": "second T20 World Cup title",
+          "isCorrect": false
+        },
+        {
+          "body": "fourth T20 World Cup title",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "This was India's third Men's T20 World Cup title, retaining the crown won at the previous edition -- India posted 255/5 and bowled out New Zealand for 159.",
+      "concept_group_id": "ca-sp1-t20wc2026-third-title",
+      "source_citation": "Cross-verified: Gulf News / newsonair.gov.in, 8 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-006",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Player of the Match in the 2026 Men's T20 World Cup final (India vs New Zealand) was awarded for a bowling spell of 4/15, to:",
+      "options": [
+        {
+          "body": "Arshdeep Singh",
+          "isCorrect": false
+        },
+        {
+          "body": "Jasprit Bumrah",
+          "isCorrect": true
+        },
+        {
+          "body": "Kuldeep Yadav",
+          "isCorrect": false
+        },
+        {
+          "body": "Mohammed Siraj",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Jasprit Bumrah was named Player of the Match for figures of 4/15, central to restricting New Zealand to 159 in the chase of 256.",
+      "concept_group_id": "ca-sp1-t20wc2026-bumrah-pom",
+      "source_citation": "Cross-verified: Outlook India / ESPNcricinfo, 8 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-007",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India delivered its best-ever performance at the World Para Athletics Championships 2025 (New Delhi, 27 September-5 October), finishing 10th overall with a total of:",
+      "options": [
+        {
+          "body": "18 medals (5 gold, 7 silver, 6 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "30 medals (10 gold, 12 silver, 8 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "22 medals (6 gold, 9 silver, 7 bronze)",
+          "isCorrect": true
+        },
+        {
+          "body": "15 medals (4 gold, 6 silver, 5 bronze)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India won 22 medals (6 gold, 9 silver, 7 bronze), finishing 10th in the medal table -- its best-ever showing at these championships, with gold medallists including Sumit Antil, Shailesh Kumar and Simran Sharma.",
+      "concept_group_id": "ca-sp1-para-athletics-2025-medal-tally",
+      "source_citation": "Cross-verified: newsonair.gov.in, 5 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-008",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's best-ever performance at the 2025 Asian Youth Games (Manama, Bahrain, concluding around 1 November 2025) yielded a total of how many medals?",
+      "options": [
+        {
+          "body": "35 medals (10 gold, 13 silver, 12 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "60 medals (20 gold, 22 silver, 18 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "40 medals (12 gold, 15 silver, 13 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "48 medals (13 gold, 18 silver, 17 bronze)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "India won 48 medals (13 gold, 18 silver, 17 bronze) at the 2025 Asian Youth Games in Manama, Bahrain -- its best-ever performance at this event.",
+      "concept_group_id": "ca-sp1-asian-youth-games-2025-tally",
+      "source_citation": "Cross-verified: newsonair.gov.in, 1 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-009",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 6th Khelo India Winter Games (KIWG) 2026 were held across two Union Territories -- Leh (ice sports) and Gulmarg (snow sports, 23-26 February 2026) -- located respectively in:",
+      "options": [
+        {
+          "body": "Ladakh and Jammu & Kashmir",
+          "isCorrect": true
+        },
+        {
+          "body": "Jammu & Kashmir and Ladakh",
+          "isCorrect": false
+        },
+        {
+          "body": "Himachal Pradesh and Ladakh",
+          "isCorrect": false
+        },
+        {
+          "body": "Ladakh and Himachal Pradesh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Leh (ice sports) is in Ladakh, while Gulmarg (snow sports) is in Jammu & Kashmir -- the two host Union Territories for KIWG 2026's sixth edition, easily reversed if not read carefully.",
+      "concept_group_id": "ca-sp1-kiwg2026-host-uts",
+      "source_citation": "Cross-verified: Drishti IAS / Outlook India, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-010",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India finished 4th in the medal table at the 2026 Commonwealth Games (Glasgow, 23 July-2 August), with a total medal count of:",
+      "options": [
+        {
+          "body": "61 medals (26 gold, 20 silver, 15 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "39 medals (13 gold, 17 silver, 9 bronze)",
+          "isCorrect": true
+        },
+        {
+          "body": "45 medals (15 gold, 18 silver, 12 bronze)",
+          "isCorrect": false
+        },
+        {
+          "body": "30 medals (10 gold, 12 silver, 8 bronze)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India won 39 medals (13 gold, 17 silver, 9 bronze), finishing 4th -- a notably reduced medal count reflecting the Glasgow 2026 programme's exclusion of medal-rich sports India traditionally dominates, such as wrestling, badminton, table tennis, hockey and shooting.",
+      "concept_group_id": "ca-sp1-cwg2026-medal-tally",
+      "source_citation": "Cross-verified: ESPN / Olympics.com, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-011",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the 2026 Commonwealth Games, India's medal campaign was spearheaded by which sport, which delivered a record 10 medals including an unprecedented 7 golds -- the most won by any nation in that sport at a single Commonwealth Games?",
+      "options": [
+        {
+          "body": "Athletics",
+          "isCorrect": false
+        },
+        {
+          "body": "Weightlifting",
+          "isCorrect": false
+        },
+        {
+          "body": "Boxing",
+          "isCorrect": true
+        },
+        {
+          "body": "Wrestling",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Boxing led India's campaign with a record 10 medals including 7 golds -- the most by any nation in boxing at a single CWG -- especially notable since several of India's other traditional medal sports were excluded from the reduced Glasgow 2026 programme.",
+      "concept_group_id": "ca-sp1-cwg2026-boxing-record",
+      "source_citation": "Cross-verified: World Boxing / ESPN, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-012",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the 2026 Commonwealth Games, Gulveer Singh became the first Indian track and field athlete to achieve what feat at a single Commonwealth Games?",
+      "options": [
+        {
+          "body": "win gold in two different individual events",
+          "isCorrect": false
+        },
+        {
+          "body": "set a Commonwealth Games record in a distance event",
+          "isCorrect": false
+        },
+        {
+          "body": "qualify for finals in three separate events",
+          "isCorrect": false
+        },
+        {
+          "body": "win two individual medals (a silver and a bronze) in athletics",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Gulveer Singh became the first Indian track and field athlete to win two individual medals (silver and bronze) at a single Commonwealth Games, making him India's only multiple-medallist at Glasgow 2026.",
+      "concept_group_id": "ca-sp1-cwg2026-gulveer-singh",
+      "source_citation": "Cross-verified: ESPN, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-013",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's major cricket wins in the Sept 2025-Oct 2026 window:",
+      "question_data": {
+        "statements": [
+          "Statement 1: India won the 2025 Asia Cup, the 2025 Women's ODI World Cup, and the 2026 Men's T20 World Cup, in that chronological order.",
+          "Statement 2: All three finals were played on Indian soil."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Statement 1 is correct: Asia Cup (28 Sep 2025) -> Women's World Cup (2 Nov 2025) -> Men's T20 World Cup (8 Mar 2026), in that order. Statement 2 is incorrect: the Asia Cup 2025 final was played in Dubai, UAE, not India -- only the Women's World Cup final (Navi Mumbai) and the T20 World Cup final (Ahmedabad) were on Indian soil.",
+      "concept_group_id": "ca-sp1-three-titles-chronology-venue",
+      "source_citation": "Cross-verified against each event's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-014",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Tournament) with List-II (Final venue) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. 2025 Asia Cup (T20)",
+          "b. 2025 Women's Cricket World Cup",
+          "c. 2026 Men's T20 World Cup",
+          "d. Khelo India Winter Games 2026 (snow sports leg)"
+        ],
+        "list_2": [
+          "1. Narendra Modi Stadium, Ahmedabad",
+          "2. Dubai",
+          "3. Gulmarg",
+          "4. DY Patil Stadium, Navi Mumbai"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-4, c-1, d-3",
+          "isCorrect": true
+        },
+        {
+          "body": "a-4, b-2, c-1, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-4, c-3, d-1",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Asia Cup 2025 final: Dubai. Women's World Cup 2025 final: DY Patil Stadium, Navi Mumbai. Men's T20 World Cup 2026 final: Narendra Modi Stadium, Ahmedabad. KIWG 2026 snow-sports leg: Gulmarg.",
+      "concept_group_id": "ca-sp1-match-tournament-venue",
+      "source_citation": "Cross-verified against each event's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-015",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2025 Asia Cup final, with India's top order struggling, the chase was steered home by Shivam Dube and:",
+      "options": [
+        {
+          "body": "Abhishek Sharma",
+          "isCorrect": false
+        },
+        {
+          "body": "Sanju Samson",
+          "isCorrect": false
+        },
+        {
+          "body": "Tilak Varma",
+          "isCorrect": true
+        },
+        {
+          "body": "Hardik Pandya",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Tilak Varma and Shivam Dube steered India's chase to victory after the top order faltered -- Tilak Varma's innings was widely credited as match-sealing.",
+      "concept_group_id": "ca-sp1-asiacup2025-tilak-dube-chase",
+      "source_citation": "Cross-verified: ESPNcricinfo, 28 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sp1-016",
+      "subject": "Current Affairs",
+      "topic": "Sports",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's captain in its maiden ICC Women's Cricket World Cup title win (2 November 2025) was:",
+      "options": [
+        {
+          "body": "Smriti Mandhana",
+          "isCorrect": false
+        },
+        {
+          "body": "Mithali Raj",
+          "isCorrect": false
+        },
+        {
+          "body": "Jemimah Rodrigues",
+          "isCorrect": false
+        },
+        {
+          "body": "Harmanpreet Kaur",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Harmanpreet Kaur captained India to its first-ever ICC Women's ODI World Cup title, defeating South Africa by 52 runs on home soil.",
+      "concept_group_id": "ca-sp1-womens-wc2025-captain",
+      "source_citation": "Cross-verified: Olympics.com, 2 Nov 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

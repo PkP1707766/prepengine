@@ -1,0 +1,957 @@
+{
+  "meta": {
+    "batch": "Economy Batch 03 -- Poverty/Employment/Inequality, National Income & Growth",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 29,
+    "target_cells": {
+      "Economy_Poverty, Employment & Inequality_medium_mcq": 5,
+      "Economy_Poverty, Employment & Inequality_hard_mcq": 8,
+      "Economy_Poverty, Employment & Inequality_hard_statement_based": 5,
+      "Economy_National Income & Growth_medium_mcq": 6,
+      "Economy_National Income & Growth_hard_statement_based": 5
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Currency-risk discipline: no specific poverty-line rupee figures, no current MPI/HDI rank or score for India, no current unemployment-rate percentage tested anywhere -- only durable committee methodologies, index structures/dimensions, and definitions. eco-pov-009 deliberately reframes the real PYQ's 'NSSO 68th round poverty estimate statements' into the durable calorie-norm-history + NSSO/NSO-merger facts instead of any specific estimate figure.",
+      "eco-inc-010 (Green GDP) is a deliberate 'statement 2 is false' item -- testing genuine critical reading rather than pattern-matching 'both true' answers, since 4 of this batch's other 10 statement_based items are 'both correct'.",
+      "Web-verified before drafting: MPI's 3 dimensions/12 indicators and Alkire-Foster origin, HDI's 3 dimensions and UNDP publication, NSSO-to-NSO merger (2019), GDP base-year revision (2004-05 to 2011-12, effective Jan 2015) and its market-price/GVA methodology shift, Gini coefficient's 0-1 range and Lorenz curve construction.",
+      "No overlap with Bihar-Specific Economy content (which has no poverty-index or national-income-accounting questions at all -- its Economy topic is entirely Bihar-institution-specific)."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "eco-pov-001",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Infant Mortality Rate (IMR) is defined as the number of:",
+      "options": [
+        {
+          "body": "Deaths of children under five years of age, per 1,000 total population",
+          "isCorrect": false
+        },
+        {
+          "body": "Deaths of infants under one year of age, per 1,000 live births in a given year",
+          "isCorrect": true
+        },
+        {
+          "body": "Deaths of newborns within their first 28 days, per 1,000 total deaths recorded",
+          "isCorrect": false
+        },
+        {
+          "body": "Deaths of pregnant women during childbirth, per 1,000 live births",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "IMR specifically measures infant deaths (before the first birthday) per 1,000 live births in a given period, a standard indicator of a population's health and development status. Deaths of under-5 children is a related but distinct indicator (Under-Five Mortality Rate); deaths of mothers during childbirth is the Maternal Mortality Ratio; and neonatal deaths within 28 days is yet another distinct, narrower measure (Neonatal Mortality Rate) -- these demographic rates are frequently confused with one another.",
+      "concept_group_id": "eco-pov-imr-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-002",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Maternal Mortality Ratio (MMR) measures the number of:",
+      "options": [
+        {
+          "body": "Women who die before reaching child-bearing age, per 100,000 total population",
+          "isCorrect": false
+        },
+        {
+          "body": "Maternal deaths due to pregnancy or childbirth-related causes, per 100,000 live births",
+          "isCorrect": true
+        },
+        {
+          "body": "Infant deaths caused specifically by inadequate maternal nutrition, per 1,000 live births",
+          "isCorrect": false
+        },
+        {
+          "body": "Maternal deaths due to any cause whatsoever, per 1,000 married women",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "MMR is defined as the number of women who die from pregnancy or childbirth-related causes during pregnancy or within a specified period after it, expressed per 100,000 live births -- note the denominator is per 100,000, not per 1,000 as several related indicators use, and the numerator is restricted to pregnancy/childbirth-related deaths specifically, not deaths from any cause.",
+      "concept_group_id": "eco-pov-mmr-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-003",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The key distinction between the 'organized' and 'unorganized' sectors of employment in India is that the organized sector:",
+      "options": [
+        {
+          "body": "Comprises enterprises registered under labour laws, offering formal job security and statutory benefits",
+          "isCorrect": true
+        },
+        {
+          "body": "Consists only of government-owned enterprises, while the unorganized sector is entirely privately owned",
+          "isCorrect": false
+        },
+        {
+          "body": "Employs only urban workers, while the unorganized sector employs only rural workers",
+          "isCorrect": false
+        },
+        {
+          "body": "Pays higher wages than the unorganized sector in every single occupation without exception",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The organized (or formal) sector consists of establishments registered under labour laws (like the Factories Act or Shops and Establishments Act) that generally provide statutory benefits such as provident fund, gratuity, and fixed working hours, while the unorganized sector lacks this formal regulatory coverage. Ownership (public/private), a strict urban/rural split, and a blanket wage-superiority claim are all incorrect characterisations -- both sectors include private enterprises, both exist in urban and rural areas, and organized-sector wages are not universally higher in every occupation.",
+      "concept_group_id": "eco-pov-organized-vs-unorganized-sector",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-004",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Disguised unemployment', a phenomenon commonly associated with Indian agriculture, refers to a situation where:",
+      "options": [
+        {
+          "body": "Workers are employed only during specific agricultural seasons and remain jobless the rest of the year",
+          "isCorrect": false
+        },
+        {
+          "body": "Workers voluntarily choose not to work despite job opportunities being available to them",
+          "isCorrect": false
+        },
+        {
+          "body": "More workers are engaged in an activity than are actually needed, so removing some would not reduce total output",
+          "isCorrect": true
+        },
+        {
+          "body": "Workers are formally registered as unemployed with a government exchange but are not actively seeking work",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Disguised unemployment describes a situation of hidden surplus labour: a family farm might have more workers than needed for the tasks at hand, so their marginal productivity is effectively zero or negligible, and removing some of them would not reduce total output at all -- this is precisely why it is 'disguised' (workers appear employed, but are not genuinely adding to production). Formal registration-without-job-search describes frictional/registered unemployment, voluntary non-participation is a labour-supply choice unrelated to disguised unemployment, and seasonal joblessness describes a different category -- seasonal unemployment.",
+      "concept_group_id": "eco-pov-disguised-unemployment-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-005",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Labour Force Participation Rate (LFPR) is defined as:",
+      "options": [
+        {
+          "body": "The percentage of unemployed persons who are actively enrolled in a government skill-training scheme",
+          "isCorrect": false
+        },
+        {
+          "body": "The percentage of the employed workforce that works in the organized sector",
+          "isCorrect": false
+        },
+        {
+          "body": "The percentage of the total population, of any age, that is currently employed",
+          "isCorrect": false
+        },
+        {
+          "body": "The percentage of the working-age population that is either employed or actively seeking employment",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "LFPR captures the share of the working-age population that participates in the labour market -- whether currently employed or unemployed-but-seeking-work -- and thus excludes those neither working nor looking for work (like students, homemakers by choice, or retirees). It is distinct from the Worker Population Ratio (which counts only those actually employed, out of total population), the organized-sector employment share (an unrelated composition measure), and enrolment in any specific training scheme.",
+      "concept_group_id": "eco-pov-lfpr-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-006",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about poverty-line estimation committees in India: 1. The Tendulkar Committee (2009) shifted away from calorie-based norms towards a uniform all-India poverty line basket. 2. The Rangarajan Committee (2014) reverted to using separate poverty line baskets for rural and urban areas. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Tendulkar Committee moved India's poverty estimation away from the older calorie-intake-based methodology towards a uniform poverty line basket approach anchored in actual consumption patterns (using Mixed Reference Period data); the subsequent Rangarajan Committee, formed after criticism of the Tendulkar approach's low poverty-line thresholds, reverted to separate rural and urban poverty line baskets and estimated a higher number of poor than the Tendulkar method had. Notably, the Rangarajan figures were never formally adopted as India's official poverty line.",
+      "concept_group_id": "eco-pov-tendulkar-vs-rangarajan-methodology",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-007",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's national Multidimensional Poverty Index (MPI), released by NITI Aayog: 1. It measures deprivation across three macro dimensions -- health, education, and standard of living. 2. Its methodology is adapted from the globally-used Alkire-Foster approach developed at the Oxford Poverty and Human Development Initiative. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. India's national MPI, released by NITI Aayog, captures simultaneous, multiple deprivations at the household level across health, education, and standard of living using 12 specific indicators (like nutrition, years of schooling, sanitation, and electricity access), and its underlying counting methodology is adapted from the Alkire-Foster method -- a globally recognised framework for measuring multidimensional poverty, distinct from the purely income/consumption-based poverty line approach used by the Tendulkar and Rangarajan Committees.",
+      "concept_group_id": "eco-pov-mpi-three-dimensions-alkire-foster",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-008",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Human Development Index (HDI): 1. It is published annually by the United Nations Development Programme (UNDP). 2. It is a composite index based on three dimensions -- a long and healthy life, knowledge/education, and a decent standard of living. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. HDI, published by the UNDP as part of its annual Human Development Report, is a composite measure combining a health dimension (life expectancy at birth), an education dimension (mean and expected years of schooling), and an income/living-standard dimension (Gross National Income per capita, PPP-adjusted) -- a deliberately broader conception of development than income (GDP/GNP per capita) alone, reflecting the influence of Amartya Sen and Mahbub ul Haq's 'capability approach' to development thinking.",
+      "concept_group_id": "eco-pov-hdi-three-dimensions-undp",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-009",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's approach to measuring poverty: 1. The original poverty-line methodology (before the Tendulkar Committee) was based primarily on a minimum daily calorie-intake norm. 2. The National Sample Survey Office (NSSO), whose consumption expenditure data underlies India's poverty estimates, was merged into the National Statistical Office (NSO) in 2019. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. India's earliest official poverty line methodology (based on the Alagh Committee, 1979) was anchored in a minimum calorie-intake norm (2,400 kcal/day rural, 2,100 kcal/day urban), a standard that the Tendulkar Committee later moved away from; separately, the NSSO -- long the primary agency conducting India's large-scale household consumption and employment surveys -- was merged with the Central Statistics Office to form the unified National Statistical Office (NSO) in 2019, as part of a broader restructuring of India's statistical machinery.",
+      "concept_group_id": "eco-pov-calorie-norm-and-nsso-nso-merger",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-010",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Capability Approach to poverty and development: 1. It was primarily developed by the economist Amartya Sen. 2. It argues that development should be judged by the range of genuine freedoms and opportunities ('capabilities') people have, not merely by their income level. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Amartya Sen's Capability Approach reframed development as expanding people's real freedoms to lead the lives they value -- their 'capabilities' (like being well-nourished, educated, or able to participate in society) -- rather than judging well-being by income or commodity possession alone; this thinking directly underpins the UNDP's Human Development Index and NITI Aayog's Multidimensional Poverty Index, both of which look well beyond pure income measures.",
+      "concept_group_id": "eco-pov-capability-approach-amartya-sen",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-011",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Gini Coefficient, a widely-used measure of income inequality, ranges between the values:",
+      "options": [
+        {
+          "body": "0 (perfect inequality) and 100 (perfect equality)",
+          "isCorrect": false
+        },
+        {
+          "body": "1 (perfect equality) and 10 (perfect inequality)",
+          "isCorrect": false
+        },
+        {
+          "body": "-1 (perfect equality) and +1 (perfect inequality)",
+          "isCorrect": false
+        },
+        {
+          "body": "0 (perfect equality) and 1 (perfect inequality)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Gini Coefficient ranges from 0, representing perfect equality (everyone has an identical income/share), to 1, representing perfect inequality (a single individual holds all the income) -- it is derived geometrically as the ratio of the area between the Lorenz Curve and the line of perfect equality to the total area beneath that line. It is not a negative-to-positive scale, and higher values (not lower ones) indicate MORE inequality, the reverse of what the third option implies.",
+      "concept_group_id": "eco-pov-gini-coefficient-range",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-012",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Lorenz Curve, used alongside the Gini Coefficient to depict income inequality, plots:",
+      "options": [
+        {
+          "body": "The cumulative percentage of population (X-axis) against the cumulative percentage of income they hold (Y-axis)",
+          "isCorrect": true
+        },
+        {
+          "body": "The exchange rate of a currency against a fixed weighted basket of trading-partner currencies",
+          "isCorrect": false
+        },
+        {
+          "body": "A country's total GDP over successive years to show its long-term growth trend",
+          "isCorrect": false
+        },
+        {
+          "body": "The unemployment rate against the inflation rate to illustrate a short-run policy trade-off",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Lorenz Curve plots the cumulative share of the population (ordered from poorest to richest) against the cumulative share of total income they collectively hold; the further this curve bows away from the diagonal 'line of perfect equality', the greater the inequality it depicts. A GDP-over-time trend line, a currency's effective exchange rate, and the unemployment-inflation trade-off (the Phillips Curve) are all genuine but entirely different economic graphs, each commonly confused with the Lorenz Curve by name alone.",
+      "concept_group_id": "eco-pov-lorenz-curve-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-013",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Worker Population Ratio (WPR) is defined as:",
+      "options": [
+        {
+          "body": "The percentage of the total population that is actually employed, regardless of age group",
+          "isCorrect": true
+        },
+        {
+          "body": "The percentage of employed workers who hold more than one job simultaneously",
+          "isCorrect": false
+        },
+        {
+          "body": "The ratio of the total workforce to the total number of registered employers in a state",
+          "isCorrect": false
+        },
+        {
+          "body": "The percentage of the working-age population that is either employed or seeking employment",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "WPR measures the proportion of the ENTIRE population (not just the working-age segment) that is actually engaged in economic activity, making it a slightly different denominator concept from the Labour Force Participation Rate, which is calculated over the working-age population and includes both the employed and the actively job-seeking unemployed. The other two options describe unrelated, non-standard measures that do not correspond to any recognised employment indicator.",
+      "concept_group_id": "eco-pov-wpr-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-014",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Underemployment' is best distinguished from open unemployment in that an underemployed person is:",
+      "options": [
+        {
+          "body": "Working full-time but earning below the legally mandated minimum wage",
+          "isCorrect": false
+        },
+        {
+          "body": "Not working at all and not actively seeking any work",
+          "isCorrect": false
+        },
+        {
+          "body": "Working, but for fewer hours or at a lower skill level than they are willing and able to work",
+          "isCorrect": true
+        },
+        {
+          "body": "Employed in the informal sector, regardless of the number of hours worked",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Underemployment describes a worker who IS employed but is working fewer hours than desired (time-related underemployment) or below their skill/qualification level (skill-related underemployment) -- unlike open unemployment, where a person has no work at all. It is a distinct concept from a minimum-wage violation (a legal/wage issue) and from informal-sector employment itself (which may or may not involve underemployment, since many informal workers do work full hours at their full capacity).",
+      "concept_group_id": "eco-pov-underemployment-vs-unemployment",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-015",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Seasonal unemployment', as distinct from structural or cyclical unemployment, occurs when:",
+      "options": [
+        {
+          "body": "Workers lose jobs permanently because their skills have become obsolete due to changing technology",
+          "isCorrect": false
+        },
+        {
+          "body": "Workers voluntarily leave one job to search for a better one, remaining jobless in the interim",
+          "isCorrect": false
+        },
+        {
+          "body": "Workers lose jobs because of an economy-wide recession affecting nearly all sectors simultaneously",
+          "isCorrect": false
+        },
+        {
+          "body": "Workers in certain occupations (like agriculture) are jobless during particular times of the year due to the nature of the activity",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Seasonal unemployment arises specifically from the cyclical, time-bound nature of certain activities (agriculture being the classic Indian example, where labour demand falls sharply between harvest seasons). Skill obsolescence describes structural unemployment; an economy-wide recession describes cyclical unemployment; and voluntary job-search between positions describes frictional unemployment -- these four categories (seasonal, structural, cyclical, frictional) are the standard classification and are frequently tested against each other.",
+      "concept_group_id": "eco-pov-seasonal-unemployment-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-016",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Periodic Labour Force Survey (PLFS), which is now India's principal source of employment and unemployment data, was launched by the NSSO in which year?",
+      "options": [
+        {
+          "body": "2017",
+          "isCorrect": true
+        },
+        {
+          "body": "1991",
+          "isCorrect": false
+        },
+        {
+          "body": "2000",
+          "isCorrect": false
+        },
+        {
+          "body": "2008",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PLFS was launched in April 2017, introducing (for the first time) a quarterly urban unemployment estimate alongside the traditional annual estimates for both rural and urban India, replacing the earlier quinquennial (once-in-five-years) Employment-Unemployment Surveys as India's principal employment data source. 1991 is instead the year of India's economic liberalisation reforms; 2008 and 2000 are unrelated years with no PLFS connection.",
+      "concept_group_id": "eco-pov-plfs-launch-2017",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-017",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Human Poverty Index (HPI), an older UNDP measure that has since been discontinued and effectively replaced, was superseded by which index?",
+      "options": [
+        {
+          "body": "The Ease of Doing Business Index",
+          "isCorrect": false
+        },
+        {
+          "body": "The Multidimensional Poverty Index (MPI)",
+          "isCorrect": true
+        },
+        {
+          "body": "The Human Development Index (HDI)",
+          "isCorrect": false
+        },
+        {
+          "body": "The Gender Inequality Index (GII)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The UNDP introduced the Human Poverty Index in 1997 as an early attempt at a non-income-based, multidimensional poverty measure, but replaced it from 2010 onward with the more methodologically robust Multidimensional Poverty Index (jointly developed with the Oxford Poverty and Human Development Initiative). HDI is UNDP's DEVELOPMENT (not poverty-specific) index and long predates and coexists with both HPI and MPI; the Gender Inequality Index and Ease of Doing Business Index are entirely separate UNDP/World-Bank-family indices measuring different things altogether.",
+      "concept_group_id": "eco-pov-hpi-replaced-by-mpi",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-pov-018",
+      "subject": "Economy",
+      "topic": "Poverty, Employment & Inequality",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Which of the following pairs of unemployment concepts is correctly matched with its typical trigger?",
+      "options": [
+        {
+          "body": "Cyclical unemployment -- a broad, economy-wide downturn in aggregate demand during a recession",
+          "isCorrect": true
+        },
+        {
+          "body": "Frictional unemployment -- a person's skills becoming permanently obsolete due to automation",
+          "isCorrect": false
+        },
+        {
+          "body": "Structural unemployment -- a short gap between voluntarily leaving one job and joining the next",
+          "isCorrect": false
+        },
+        {
+          "body": "Disguised unemployment -- an economy-wide recession causing large-scale factory layoffs",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Cyclical unemployment is correctly tied to the business cycle -- rising sharply during a recession as aggregate demand for goods and services (and hence labour) falls across most sectors. The other three pairings are deliberately swapped: automation-driven skill obsolescence actually describes STRUCTURAL unemployment (not frictional); a short job-to-job search gap actually describes FRICTIONAL unemployment (not structural); and disguised unemployment is a hidden-surplus-labour phenomenon (typically in agriculture), unrelated to recession-driven factory layoffs, which is a cyclical-unemployment scenario.",
+      "concept_group_id": "eco-pov-unemployment-types-matching",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-001",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Gross National Product (GNP) differs from Gross Domestic Product (GDP) in that GNP additionally accounts for:",
+      "options": [
+        {
+          "body": "Indirect taxes collected by the government during the year",
+          "isCorrect": false
+        },
+        {
+          "body": "Net income earned by residents abroad, minus income earned locally by foreigners",
+          "isCorrect": true
+        },
+        {
+          "body": "The value of goods and services produced by government enterprises alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Depreciation of the country's capital stock during the year",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "GNP = GDP + Net Factor Income from Abroad (income earned by a country's residents/citizens working or investing abroad, minus income earned by foreign residents/entities within the country) -- capturing production by a country's own residents/nationals wherever located, rather than GDP's focus on production within the country's geographic territory regardless of who owns it. Depreciation adjustment gives Net (not Gross) product measures, and indirect taxes relate to the separate market-price-vs-factor-cost distinction, not the GDP-to-GNP adjustment.",
+      "concept_group_id": "eco-inc-gnp-vs-gdp-net-factor-income",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-002",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Net National Product (NNP) is calculated as:",
+      "options": [
+        {
+          "body": "Gross National Product plus government subsidies on production",
+          "isCorrect": false
+        },
+        {
+          "body": "Gross National Product minus depreciation (consumption of fixed capital)",
+          "isCorrect": true
+        },
+        {
+          "body": "Gross Domestic Product minus indirect taxes only, with no other adjustment",
+          "isCorrect": false
+        },
+        {
+          "body": "Gross Domestic Product minus Net Factor Income from Abroad",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NNP is obtained by subtracting depreciation -- the wearing out of capital assets (machinery, buildings, infrastructure) during production -- from GNP, giving a measure of a nation's income after accounting for capital consumed in generating that year's output. Subtracting Net Factor Income from Abroad from GDP would instead move you the WRONG way, back towards a purely domestic-territory measure; adding subsidies or merely removing indirect taxes are unrelated adjustments used in the separate market-price-to-factor-cost conversion, not in deriving NNP from GNP.",
+      "concept_group_id": "eco-inc-nnp-equals-gnp-minus-depreciation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-003",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'GDP at Factor Cost' differs from 'GDP at Market Price' in that GDP at Factor Cost:",
+      "options": [
+        {
+          "body": "Excludes indirect taxes (e.g. GST) and includes subsidies -- the true cost of production factors",
+          "isCorrect": true
+        },
+        {
+          "body": "Is always numerically larger than GDP at Market Price for any economy",
+          "isCorrect": false
+        },
+        {
+          "body": "Measures output using international (PPP-adjusted) prices instead of domestic prices",
+          "isCorrect": false
+        },
+        {
+          "body": "Includes indirect taxes but excludes all subsidies given by the government",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "GDP at Factor Cost = GDP at Market Price - Indirect Taxes + Subsidies, since market prices are inflated by indirect taxes and deflated by subsidies relative to what producers actually receive for the factors of production employed -- so Factor Cost reflects the true cost/return to land, labour, capital, and enterprise, net of these government interventions. It is generally SMALLER than GDP at Market Price for most economies (since indirect taxes usually exceed subsidies), not larger, and has nothing to do with PPP-based international price comparisons.",
+      "concept_group_id": "eco-inc-gdp-factor-cost-vs-market-price",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-004",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Per Capita Income' of a country is calculated as:",
+      "options": [
+        {
+          "body": "The minimum income guaranteed to every citizen under a Universal Basic Income scheme",
+          "isCorrect": false
+        },
+        {
+          "body": "The country's total national income divided by its total population",
+          "isCorrect": true
+        },
+        {
+          "body": "The median (middle-value) income among all income-earning individuals in the country",
+          "isCorrect": false
+        },
+        {
+          "body": "The average income earned specifically by the working-age population alone",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Per capita income is simply national income divided by the total population (not just the working population), giving an average income figure per person -- it is a MEAN, not a median, and is a purely descriptive statistical measure, unrelated to any specific welfare guarantee like a Universal Basic Income scheme (which is itself only a policy proposal in India, not an implemented national programme).",
+      "concept_group_id": "eco-inc-per-capita-income-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-005",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The key difference between 'Real GDP' and 'Nominal GDP' is that Real GDP:",
+      "options": [
+        {
+          "body": "Is measured only for goods, excluding the value of all services produced",
+          "isCorrect": false
+        },
+        {
+          "body": "Is always higher in value than Nominal GDP for a growing economy",
+          "isCorrect": false
+        },
+        {
+          "body": "Includes only the output of the real estate and construction sectors of the economy",
+          "isCorrect": false
+        },
+        {
+          "body": "Is measured at constant base-year prices, removing the effect of price-level changes over time",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Real GDP values current output using constant prices from a fixed base year, isolating genuine changes in the physical volume of production from the effect of price/inflation changes, whereas Nominal GDP uses current-year prices and therefore reflects both real output changes AND price changes combined. 'Real' here has nothing to do with the real estate sector (a common but incorrect literal reading of the word), does not exclude services, and is not systematically higher than Nominal GDP -- in a period of positive inflation, Nominal GDP is typically the larger figure, the opposite of the last option's claim.",
+      "concept_group_id": "eco-inc-real-vs-nominal-gdp",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-006",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Gross Value Added (GVA), the measure India's CSO/NSO uses alongside GDP, is related to GDP by the identity:",
+      "options": [
+        {
+          "body": "GDP = GVA + Product Taxes - Product Subsidies",
+          "isCorrect": true
+        },
+        {
+          "body": "GVA and GDP are identical calculations requiring no adjustment at all",
+          "isCorrect": false
+        },
+        {
+          "body": "GDP = GVA - Product Taxes + Product Subsidies",
+          "isCorrect": false
+        },
+        {
+          "body": "GVA = GDP + Net Factor Income from Abroad",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "GVA measures the value added at the level of individual producers/sectors (output minus intermediate consumption), and GDP is derived from aggregate GVA by adding product-specific taxes (like GST on the final product) and subtracting product-specific subsidies -- this is the precise identity India adopted alongside its 2015 GDP methodology revision. Reversing the sign of the tax/subsidy adjustment, confusing GVA with the separate GNP-building Net-Factor-Income adjustment, or claiming they are identical with no adjustment at all are all incorrect.",
+      "concept_group_id": "eco-inc-gva-to-gdp-identity",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-007",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the revision of India's GDP calculation methodology in 2015: 1. The base year was changed from 2004-05 to 2011-12. 2. GDP began to be measured at market prices (using GVA plus net product taxes) instead of at factor cost as the headline measure. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Central Statistics Office revised India's national accounts in January 2015, shifting the base year from 2004-05 to 2011-12 to align with the UN's System of National Accounts 2008 recommendations, and simultaneously made GDP at market prices (built up from sector-wise GVA, adjusted for product taxes and subsidies) the new headline growth measure, replacing the earlier factor-cost-based headline figure -- a change that also expanded data sources (like using MCA-21 corporate filings for the manufacturing sector) and proved contentious among some economists who felt it overstated growth.",
+      "concept_group_id": "eco-inc-gdp-methodology-revision-2015",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-008",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about 'Stagflation': 1. It refers to a situation combining economic stagnation (low or negative growth) with high inflation simultaneously. 2. It challenges the traditional Phillips Curve idea of a stable inverse trade-off between unemployment and inflation. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Stagflation -- a portmanteau of 'stagnation' and 'inflation' -- describes the unusual and difficult-to-manage situation where an economy experiences slow growth (or even contraction) and rising unemployment ALONGSIDE persistently high inflation, most famously seen globally in the 1970s oil-shock era. This combination directly contradicts the standard Phillips Curve, which predicts an inverse relationship (lower unemployment should come with higher inflation, and vice versa) -- stagflation shows both worsening together, undermining that simple trade-off.",
+      "concept_group_id": "eco-inc-stagflation-definition-phillips-curve",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-009",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about 'Human Capital Formation': 1. It refers to investment in people -- through education, health, and skill development -- that enhances their productive capacity. 2. Expenditure on education and healthcare is therefore treated in economic theory as a form of investment, not merely consumption. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Human capital formation is the process of adding to the stock of skills, knowledge, and health embodied in a population through deliberate investment (schooling, vocational training, healthcare, nutrition), which raises workers' future productivity and earning capacity -- much as physical capital investment (machinery, infrastructure) raises an economy's productive capacity. This is precisely why mainstream economics classifies education and health spending as a form of INVESTMENT with future returns, not simply as current consumption spending that yields no lasting productive benefit.",
+      "concept_group_id": "eco-inc-human-capital-formation-investment",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-010",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about 'Green GDP': 1. It is an adjustment to standard GDP that accounts for the environmental costs of economic growth, such as resource depletion and pollution. 2. Green GDP has been formally adopted by India's CSO/NSO as the country's official headline growth measure. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Only statement 1 is correct. Green GDP conceptually adjusts conventional GDP downward to reflect environmental degradation, natural resource depletion, and pollution costs incurred in generating that output, giving a more ecologically honest picture of 'sustainable' growth -- but despite periodic official discussion and pilot studies (including past efforts by India's environment ministry and statistical agencies), Green GDP has NOT been adopted as India's official headline growth measure, which remains conventional GDP at market prices. This is a case where the concept is real and important but the specific adoption claim in statement 2 overreaches.",
+      "concept_group_id": "eco-inc-green-gdp-concept-not-official",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-inc-011",
+      "subject": "Economy",
+      "topic": "National Income & Growth",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about Gross Domestic Product (GDP): 1. GDP measures the value of only final goods and services, to avoid double-counting of intermediate goods. 2. GDP counts only the market value of goods and services produced within a country's domestic territory, regardless of who produces them (residents or foreigners). Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. GDP is deliberately restricted to FINAL goods and services (the ones actually purchased by end users) -- counting intermediate goods (like steel bought by a car manufacturer) separately would double-count the same value multiple times as it passes through the production chain. Separately, GDP is a TERRITORIAL concept: it counts all production happening within a country's geographic boundary, whether carried out by domestic residents or by foreign-owned firms/foreign workers operating there -- this territorial (not nationality-based) scope is exactly what distinguishes GDP from GNP.",
+      "concept_group_id": "eco-inc-gdp-final-goods-territorial-concept",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    }
+  ]
+}

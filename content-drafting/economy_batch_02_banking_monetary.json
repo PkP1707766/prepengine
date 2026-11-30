@@ -1,0 +1,893 @@
+{
+  "meta": {
+    "batch": "Economy Batch 02 -- Banking & Financial System, Monetary Policy & RBI",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 27,
+    "target_cells": {
+      "Economy_Banking & Financial System_medium_mcq": 5,
+      "Economy_Banking & Financial System_hard_mcq": 11,
+      "Economy_Banking & Financial System_hard_statement_based": 3,
+      "Economy_Monetary Policy & RBI_easy_mcq": 5,
+      "Economy_Monetary Policy & RBI_hard_mcq": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Currency-risk discipline: avoided testing any currently-revisable numeric threshold as a 'current fact' -- e.g. eco-bank-018 (SFB->Universal Bank criteria) tests the CATEGORIES of eligibility criteria (net worth, listing, NPA track record) rather than the exact net-worth rupee figure, since web research confirmed this figure was revised in the RBI's 2024 framework (superseding the real PYQ's 2024-era 'Rs 500 cr' provisional-key figure) and could be revised again. eco-mon-002/003/004/005 (CRR/SLR/Repo/Reverse Repo) test only the DEFINITIONS, never the current rate values (verified live: repo 5.25%, CRR 3.00%, SLR 18.00% as of 2026 -- none of these appear anywhere in this batch).",
+      "eco-bank-016 (DICGC cover) is framed as a historical Budget 2020-21 event ('raised from X to Y'), which stays true regardless of any future revision, rather than as a claim about the 'current' cover amount.",
+      "Web-verified before drafting: Bhandari Committee's RRB-restructuring mandate, IBC's 66% CoC threshold (amended down from an original 75%), RRB's 1975 Narasimham Working Group origin and 1976 Act, MPC's 2016 Finaance Act origin and 6-member composition, NABARD (1982) and SIDBI (1990) founding years.",
+      "No overlap with Bihar-Specific's Economy content (which covers Bihar-specific institutions like BSFC, BSCB, BRPNNL) -- this batch covers only national-apex institutions (NABARD, SIDBI, PFRDA, DICGC) and national committees/legislation."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "eco-bank-001",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In how many phases, and in which years, did the Government of India nationalise private commercial banks?",
+      "options": [
+        {
+          "body": "Three phases, spread across 1955, 1969, and 1980",
+          "isCorrect": false
+        },
+        {
+          "body": "One single phase: all major private banks in 1969",
+          "isCorrect": false
+        },
+        {
+          "body": "Two phases: 6 banks in 1969, and 14 more banks in 1980",
+          "isCorrect": false
+        },
+        {
+          "body": "Two phases: 14 major banks in 1969, and 6 more banks in 1980",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bank nationalisation happened in two phases: 14 major commercial banks (each with deposits over Rs 50 crore) were nationalised in 1969 under Indira Gandhi's government, and a further 6 banks were nationalised in 1980. 1955 instead marks the nationalisation of the Imperial Bank of India into the State Bank of India, a distinct and earlier event often confused with the 1969/1980 nationalisations.",
+      "concept_group_id": "eco-bank-bank-nationalisation-1969-1980",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-002",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "NABARD (National Bank for Agriculture and Rural Development), the apex institution for agricultural and rural credit in India, was established in which year?",
+      "options": [
+        {
+          "body": "1975",
+          "isCorrect": false
+        },
+        {
+          "body": "1982",
+          "isCorrect": true
+        },
+        {
+          "body": "1969",
+          "isCorrect": false
+        },
+        {
+          "body": "1990",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NABARD was set up in 1982 on the recommendation of the Committee to Review Arrangements for Institutional Credit for Agriculture and Rural Development (CRAFICARD), taking over the agricultural refinancing functions earlier performed by the RBI and a wing of the erstwhile Agricultural Refinance and Development Corporation. 1969 is the year of bank nationalisation; 1990 is when SIDBI (the industrial, not agricultural, apex institution) was set up; 1975 is when Regional Rural Banks were conceptualised, a related but distinct rural-credit institution.",
+      "concept_group_id": "eco-bank-nabard-1982",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-003",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "SIDBI (Small Industries Development Bank of India), the principal financial institution for the promotion and financing of MSMEs, was established in which year?",
+      "options": [
+        {
+          "body": "1990",
+          "isCorrect": true
+        },
+        {
+          "body": "1955",
+          "isCorrect": false
+        },
+        {
+          "body": "2000",
+          "isCorrect": false
+        },
+        {
+          "body": "1982",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "SIDBI was established in 1990 as a wholly-owned subsidiary of IDBI (later made independent), to serve as the apex refinancing and development institution for the micro, small, and medium enterprise sector. 1982 is instead NABARD's founding year (the rural/agricultural counterpart institution); 1955 is when ICICI was established to finance private industry more broadly.",
+      "concept_group_id": "eco-bank-sidbi-1990",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-004",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Priority Sector Lending' (PSL), a mandatory RBI requirement for banks, is best described as:",
+      "options": [
+        {
+          "body": "A rule requiring banks to prioritise loan applications strictly in the order they are received",
+          "isCorrect": false
+        },
+        {
+          "body": "A voluntary scheme under which banks may choose to lend to any sector they consider a priority",
+          "isCorrect": false
+        },
+        {
+          "body": "A requirement that banks direct a minimum proportion of their lending to specified sectors like agriculture, MSMEs, and weaker sections",
+          "isCorrect": true
+        },
+        {
+          "body": "A requirement that banks give the government first priority in accessing any surplus funds they hold",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PSL mandates that banks (both domestic and foreign) lend a specified minimum percentage of their Adjusted Net Bank Credit to designated priority sectors -- agriculture, micro/small/medium enterprises, export credit, housing, education, and weaker sections -- to ensure credit reaches economically and socially important but otherwise underserved segments. It is a binding regulatory requirement, not a voluntary scheme, has nothing to do with government access to bank funds, and is not simply about processing-order priority.",
+      "concept_group_id": "eco-bank-priority-sector-lending-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-005",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'Scheduled Bank' in India is one that is:",
+      "options": [
+        {
+          "body": "Permitted to operate only during officially scheduled banking hours set by the RBI",
+          "isCorrect": false
+        },
+        {
+          "body": "Listed in the RBI Act's Second Schedule, meeting RBI criteria like a minimum paid-up capital",
+          "isCorrect": true
+        },
+        {
+          "body": "Licensed to deal only in government securities and treasury bills",
+          "isCorrect": false
+        },
+        {
+          "body": "Owned entirely by the Central Government, with no private shareholding permitted",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Scheduled status comes from inclusion in the RBI Act's Second Schedule, which requires a bank to meet RBI-specified conditions (like a minimum paid-up capital and reserves, and not conducting business detrimental to depositors) -- being 'scheduled' is a regulatory classification unrelated to ownership structure (many scheduled banks are privately owned), operating hours, or a restriction to trading government securities.",
+      "concept_group_id": "eco-bank-scheduled-bank-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-006",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Narasimham Committee I (1991) on banking sector reforms: 1. It recommended that no further nationalisation of banks should take place. 2. It recommended a progressive reduction in the Statutory Liquidity Ratio (SLR) and Cash Reserve Ratio (CRR). Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Narasimham Committee I (1991), set up in the aftermath of that year's balance-of-payments crisis, recommended halting further bank nationalisation, allowing public sector banks to raise capital from the market, deregulating interest rates, and progressively reducing the high statutory pre-emptions (SLR and CRR) that had been crowding out commercial bank lending -- these reforms together marked the start of India's financial sector liberalisation.",
+      "concept_group_id": "eco-bank-narasimham-committee-1-1991",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-007",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Narasimham Committee II (1998): 1. It was constituted to review the progress of banking reforms recommended by the first Narasimham Committee. 2. It recommended a further strengthening of capital adequacy and asset classification norms, and a fresh round of bank mergers. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Narasimham Committee II (Committee on Banking Sector Reforms), submitting its report in April 1998, was explicitly tasked with reviewing how far the 1991 committee's reforms had progressed and recommending the next phase -- including tighter capital adequacy and income-recognition/asset-classification norms, and consolidation of the banking sector through mergers of strong banks, to create a smaller number of internationally competitive Indian banks.",
+      "concept_group_id": "eco-bank-narasimham-committee-2-1998",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-008",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bhandari Committee (1994-95) is associated with which of the following?",
+      "options": [
+        {
+          "body": "Restructuring and strengthening of Regional Rural Banks (RRBs)",
+          "isCorrect": true
+        },
+        {
+          "body": "Reform of India's direct tax structure",
+          "isCorrect": false
+        },
+        {
+          "body": "Reorganisation of India's agricultural credit cooperative societies",
+          "isCorrect": false
+        },
+        {
+          "body": "Introduction of a uniform Goods and Services Tax",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bhandari Committee (1994-95) was set up specifically to examine the restructuring of loss-making Regional Rural Banks, recommending measures like a stronger capital base, improved governance, and greater devolution of business decision-making power to RRB boards -- it should not be confused with tax-reform committees (like the Chelliah Committee on direct taxes) or GST-related bodies, nor with cooperative-credit-focused bodies which addressed a different tier of the rural credit structure.",
+      "concept_group_id": "eco-bank-bhandari-committee-rrb",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-009",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about Regional Rural Banks (RRBs) in India: 1. RRBs were conceptualised on the recommendation of the Narasimham Working Group of 1975. 2. RRBs are jointly owned by the Central Government, the concerned State Government, and a sponsoring commercial bank. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Narasimham Working Group (1975) proposed a new tier of regionally-focused rural banks combining the local reach of cooperatives with the professional resource base of commercial banks; this led to the Regional Rural Banks Act, 1976, and the first RRB (Prathama Grameen Bank) began operating on 2 October 1975. RRBs have always had this tripartite ownership structure -- typically in a 50:15:35 ratio among the Centre, State, and sponsoring bank respectively.",
+      "concept_group_id": "eco-bank-rrb-origin-narasimham-1975",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-010",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Insolvency and Bankruptcy Code (IBC), 2016, a resolution plan for a defaulting company must be approved by what proportion of the Committee of Creditors (CoC), by voting share?",
+      "options": [
+        {
+          "body": "At least 66% (two-thirds)",
+          "isCorrect": true
+        },
+        {
+          "body": "Unanimous approval (100%)",
+          "isCorrect": false
+        },
+        {
+          "body": "At least 75%",
+          "isCorrect": false
+        },
+        {
+          "body": "A simple majority of over 50%",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The IBC requires a resolution plan to be approved by financial creditors holding at least 66% of the voting share on the Committee of Creditors, a threshold amended upward from an initial 75% requirement to ease the resolution process while still requiring a strong supermajority. A simple majority is too low a bar for a decision this consequential, while a 75% or unanimous requirement would make approval of workable plans excessively difficult -- both are plausible-sounding but incorrect thresholds.",
+      "concept_group_id": "eco-bank-ibc-coc-66-percent-threshold",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-011",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Pension Fund Regulatory and Development Authority (PFRDA) is the statutory regulator for which of the following?",
+      "options": [
+        {
+          "body": "The National Pension System (NPS) and pension funds in India",
+          "isCorrect": true
+        },
+        {
+          "body": "Mutual funds and the securities market",
+          "isCorrect": false
+        },
+        {
+          "body": "Cooperative banks and Regional Rural Banks",
+          "isCorrect": false
+        },
+        {
+          "body": "Insurance companies operating in India",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PFRDA, established as a statutory authority under the PFRDA Act, 2013 (functioning administratively since 2003), regulates and develops the pension sector in India, including the National Pension System. Mutual funds and securities markets are instead regulated by SEBI, insurance by IRDAI, and cooperative banks/RRBs jointly by the RBI and NABARD/Registrar of Cooperative Societies -- each financial sub-sector in India has its own dedicated regulator, and mixing these up is the most common error.",
+      "concept_group_id": "eco-bank-pfrda-regulates-nps",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-012",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 'Basel Norms' (Basel I, II, III), which Indian banks are required to comply with, primarily prescribe international standards for:",
+      "options": [
+        {
+          "body": "The maximum interest rate a bank may charge on any retail loan",
+          "isCorrect": false
+        },
+        {
+          "body": "The exchange rate at which international interbank transactions must be settled",
+          "isCorrect": false
+        },
+        {
+          "body": "The minimum number of bank branches a country must maintain per million population",
+          "isCorrect": false
+        },
+        {
+          "body": "Minimum capital adequacy that banks must maintain relative to their risk-weighted assets",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Basel Accords, framed by the Basel Committee on Banking Supervision, set international capital adequacy standards -- requiring banks to hold a minimum level of capital proportional to their risk-weighted assets, so they can absorb losses and remain solvent during stress. They do not regulate retail interest rate ceilings, branch-density requirements, or interbank settlement exchange rates, each of which falls under different, unrelated regulatory domains.",
+      "concept_group_id": "eco-bank-basel-norms-capital-adequacy",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-013",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The SARFAESI Act, 2002 primarily empowers banks and financial institutions to:",
+      "options": [
+        {
+          "body": "Enforce security interest and recover NPAs by seizing/selling secured collateral, without court intervention",
+          "isCorrect": true
+        },
+        {
+          "body": "Merge unilaterally with any other scheduled bank without the RBI's prior approval",
+          "isCorrect": false
+        },
+        {
+          "body": "Issue new currency notes in denominations above Rs 2,000 on their own authority",
+          "isCorrect": false
+        },
+        {
+          "body": "Set the interest rates payable on all fixed deposits across the banking sector",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "SARFAESI (Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act), 2002 lets secured creditors enforce their security interest and recover dues from defaulting borrowers by taking possession of and selling mortgaged/secured assets, without needing to approach a court first (subject to certain safeguards and exceptions like agricultural land) -- this is a debt-recovery and asset-enforcement tool, unrelated to interest-rate setting, currency issuance (a sole RBI function), or bank-merger approvals (which still require RBI clearance).",
+      "concept_group_id": "eco-bank-sarfaesi-act-2002-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-014",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The key structural difference between a Payments Bank and a Small Finance Bank in India is that a Payments Bank:",
+      "options": [
+        {
+          "body": "Is regulated by SEBI, while a Small Finance Bank is regulated by the RBI",
+          "isCorrect": false
+        },
+        {
+          "body": "Cannot lend or issue credit cards, while a Small Finance Bank can undertake normal lending activities",
+          "isCorrect": true
+        },
+        {
+          "body": "Can only operate in rural areas, while a Small Finance Bank can only operate in urban areas",
+          "isCorrect": false
+        },
+        {
+          "body": "Is not permitted to accept any customer deposits at all, unlike a Small Finance Bank",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Payments Banks were designed for a limited-scope, low-risk model: they can accept deposits (up to a per-customer ceiling), offer payments/remittance services, and issue debit cards, but are barred from lending or issuing credit cards, whereas Small Finance Banks are full-fledged banks permitted to both accept deposits and extend loans, particularly to underserved segments. Both bank types can operate anywhere (no such rural/urban restriction exists), Payments Banks DO accept deposits (just not lend them out), and both are RBI-regulated, not SEBI-regulated.",
+      "concept_group_id": "eco-bank-payments-bank-vs-small-finance-bank",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-015",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Urban and rural Cooperative Banks in India are subject to a distinctive regulatory arrangement in which they are:",
+      "options": [
+        {
+          "body": "Regulated exclusively by NABARD, with no role for either the RBI or any State authority",
+          "isCorrect": false
+        },
+        {
+          "body": "Dually regulated: banking functions by the RBI, registration/administration by the Registrar of Cooperatives",
+          "isCorrect": true
+        },
+        {
+          "body": "Regulated exclusively by the concerned State Government, with no role for the RBI",
+          "isCorrect": false
+        },
+        {
+          "body": "Entirely self-regulated, with no external regulator overseeing their operations",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Cooperative banks are unique in having 'dual control': their banking-related functions (licensing, capital adequacy, banking operations) fall under the RBI's regulatory ambit (under the Banking Regulation Act as applicable to cooperative societies), while their registration, management, and administrative matters remain under the Registrar of Cooperative Societies (State or Central, depending on the bank's area of operation) -- a structure often cited as a source of past supervisory gaps, since NABARD plays only a supervisory/refinancing role for certain rural cooperative credit tiers, not primary regulation, and no cooperative bank is genuinely self-regulated.",
+      "concept_group_id": "eco-bank-cooperative-banks-dual-regulation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-016",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the Union Budget 2020-21, the deposit insurance cover provided by the DICGC (Deposit Insurance and Credit Guarantee Corporation) for each bank depositor was raised from:",
+      "options": [
+        {
+          "body": "Rs 1 lakh to Rs 5 lakh",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 1 lakh to Rs 2 lakh",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 5 lakh to Rs 10 lakh",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 2 lakh to Rs 10 lakh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Following the Budget 2020-21 announcement, the DICGC (a wholly-owned RBI subsidiary) raised its per-depositor insurance cover from Rs 1 lakh -- a level that had stood unchanged since 1993 -- to Rs 5 lakh, with effect from 4 February 2020, meaning each depositor's total deposits at a bank are insured up to this amount even if the bank fails. This was prompted partly by public concern following the PMC Bank crisis, which had exposed how inadequate the old Rs 1 lakh cover was.",
+      "concept_group_id": "eco-bank-dicgc-deposit-insurance-5-lakh-2020",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-017",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A bank loan is classified as a Non-Performing Asset (NPA) when interest or principal repayment remains overdue for a period of:",
+      "options": [
+        {
+          "body": "More than 180 days",
+          "isCorrect": false
+        },
+        {
+          "body": "More than 365 days",
+          "isCorrect": false
+        },
+        {
+          "body": "More than 90 days",
+          "isCorrect": true
+        },
+        {
+          "body": "More than 30 days",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The RBI's asset-classification norms (in line with international income-recognition standards) classify a loan as an NPA once interest or instalment payments remain overdue for more than 90 days -- a threshold tightened over the 1990s from an initially looser 'four quarters' (roughly 180 days) norm as part of the Narasimham Committee-era prudential reforms. 30 days is too short a period to reasonably classify a loan as non-performing, while 180 and 365 days are longer, superseded historical benchmarks.",
+      "concept_group_id": "eco-bank-npa-90-day-classification",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-018",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the RBI's 2024 framework for voluntary conversion of Small Finance Banks (SFBs) into Universal Banks, eligibility is assessed mainly on the basis of:",
+      "options": [
+        {
+          "body": "The SFB's total number of physical bank branches across the country",
+          "isCorrect": false
+        },
+        {
+          "body": "A listed/scheduled status, minimum net worth, and a sustained track record of profitability and low NPAs",
+          "isCorrect": true
+        },
+        {
+          "body": "Whether the SFB's founder holds a postgraduate degree in banking or finance",
+          "isCorrect": false
+        },
+        {
+          "body": "The number of years since the SFB's promoter obtained Indian citizenship",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The RBI's eligibility framework for an SFB seeking to become a Universal Bank centres on financial soundness and track record -- being a listed, scheduled bank with a specified minimum net worth, a sustained multi-year record of profitability, and asset quality within specified (low) gross/net NPA limits -- rather than any branch-count target, the founder's personal educational qualifications, or citizenship tenure, none of which forms part of the RBI's actual criteria.",
+      "concept_group_id": "eco-bank-sfb-universal-bank-criteria-categories",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bank-019",
+      "subject": "Economy",
+      "topic": "Banking & Financial System",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Credit rating agencies in India, such as CRISIL, ICRA, and CARE, primarily perform the function of:",
+      "options": [
+        {
+          "body": "Directly lending money to companies that require short-term working capital",
+          "isCorrect": false
+        },
+        {
+          "body": "Acting as the government's official auditor for public sector bank accounts",
+          "isCorrect": false
+        },
+        {
+          "body": "Setting the statutory minimum capital requirement for all non-banking financial companies",
+          "isCorrect": false
+        },
+        {
+          "body": "Assessing and publishing an opinion on a debt issuer's or instrument's creditworthiness (default risk)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Credit rating agencies evaluate and assign a rating (like AAA, AA, or lower) reflecting the relative likelihood that a borrower will default on a specific debt obligation -- helping investors and lenders gauge risk -- rather than lending money themselves, setting NBFC capital norms (an RBI function), or auditing government accounts (a role for the Comptroller and Auditor General and statutory chartered-accountant auditors).",
+      "concept_group_id": "eco-bank-credit-rating-agencies-function",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-001",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which of the following is NOT a standard function of a country's central bank (like the RBI)?",
+      "options": [
+        {
+          "body": "Directly manufacturing and selling consumer goods to the public",
+          "isCorrect": true
+        },
+        {
+          "body": "Acting as the sole issuer of currency notes",
+          "isCorrect": false
+        },
+        {
+          "body": "Acting as the lender of last resort to commercial banks",
+          "isCorrect": false
+        },
+        {
+          "body": "Acting as banker to the government",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A central bank's core functions are monetary and financial -- issuing currency, banking for the government, regulating banks, managing forex reserves, and acting as 'lender of last resort' to banks facing liquidity stress -- but manufacturing and selling consumer goods is an ordinary commercial/industrial activity entirely outside any central bank's mandate anywhere in the world.",
+      "concept_group_id": "eco-mon-central-bank-functions-not-consumer-goods",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-002",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Cash Reserve Ratio (CRR) refers to:",
+      "options": [
+        {
+          "body": "The maximum percentage of a bank's capital that it may invest in government securities",
+          "isCorrect": false
+        },
+        {
+          "body": "The minimum percentage of a bank's total loans that must be given to the priority sector",
+          "isCorrect": false
+        },
+        {
+          "body": "The minimum percentage of a bank's net demand and time liabilities that it must keep as cash reserves with the RBI",
+          "isCorrect": true
+        },
+        {
+          "body": "The interest rate a bank charges its most creditworthy corporate customers",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "CRR is a monetary policy tool requiring every bank to maintain a specified minimum proportion of its net demand and time liabilities (broadly, its deposits) as reserves with the RBI, in cash, earning no interest -- this both ensures liquidity/safety and lets the RBI directly influence the money supply. It is unrelated to priority-sector lending targets, has no ceiling-on-investment meaning (that describes SLR's logic more loosely), and is not an interest-rate concept (that describes the 'base rate' or MCLR).",
+      "concept_group_id": "eco-mon-crr-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-003",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Statutory Liquidity Ratio (SLR) refers to:",
+      "options": [
+        {
+          "body": "The minimum cash reserve that a bank must physically hold within its own vaults at all times",
+          "isCorrect": false
+        },
+        {
+          "body": "The minimum share of net demand/time liabilities held as liquid assets (cash, gold, or govt securities)",
+          "isCorrect": true
+        },
+        {
+          "body": "The percentage of a bank's yearly profits that must be transferred to a statutory reserve fund",
+          "isCorrect": false
+        },
+        {
+          "body": "The ratio of a bank's total loans outstanding to its total deposits collected",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "SLR requires banks to maintain a specified minimum share of their net demand and time liabilities in the form of liquid assets -- cash, gold, or (mainly) approved government and other securities -- held by the banks themselves (unlike CRR, which is deposited with the RBI). It is distinct from a bank's own vault-cash requirement, its statutory profit-reserve transfer obligation (a separate Banking Regulation Act requirement), and the Credit-Deposit ratio (a different, non-statutory performance indicator).",
+      "concept_group_id": "eco-mon-slr-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-004",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 'Repo Rate' is the rate at which:",
+      "options": [
+        {
+          "body": "Commercial banks lend to each other in the overnight interbank money market",
+          "isCorrect": false
+        },
+        {
+          "body": "The RBI pays interest on the CRR balances that banks maintain with it",
+          "isCorrect": false
+        },
+        {
+          "body": "Commercial banks lend short-term surplus funds to the RBI",
+          "isCorrect": false
+        },
+        {
+          "body": "The RBI lends short-term funds to commercial banks against government securities as collateral",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Repo (repurchase) Rate is the rate at which the RBI provides short-term liquidity to commercial banks, who temporarily sell government securities to the RBI with an agreement to repurchase them later at a set price/rate. The opposite flow -- banks parking surplus funds with the RBI -- is instead the Reverse Repo Rate; interbank overnight lending is a separate market instrument (the call money rate); and CRR balances typically earn no interest at all, unlike what the fourth option implies.",
+      "concept_group_id": "eco-mon-repo-rate-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-005",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 'Reverse Repo Rate' is the rate at which:",
+      "options": [
+        {
+          "body": "The RBI charges commercial banks for maintaining an SLR shortfall",
+          "isCorrect": false
+        },
+        {
+          "body": "The RBI lends long-term development funds to state governments",
+          "isCorrect": false
+        },
+        {
+          "body": "The RBI borrows short-term funds from commercial banks by offering government securities as collateral",
+          "isCorrect": true
+        },
+        {
+          "body": "Commercial banks charge interest on loans given to each other's customers",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Reverse Repo is the mirror image of Repo: here the RBI absorbs (borrows) surplus short-term funds from commercial banks, offering government securities as collateral and paying the reverse repo rate as interest, which is a key tool for mopping up excess liquidity from the banking system. It has nothing to do with long-term state development lending, inter-customer bank lending, or SLR-shortfall penalties, each a distinct and unrelated arrangement.",
+      "concept_group_id": "eco-mon-reverse-repo-rate-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-006",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's Monetary Policy Committee (MPC), which decides the policy repo rate, was constituted under an amendment to the RBI Act via which legislation, and consists of how many members?",
+      "options": [
+        {
+          "body": "The RBI Act, 1934 itself (as originally enacted); nine members, all from the RBI",
+          "isCorrect": false
+        },
+        {
+          "body": "The FRBM Act, 2003; five members, all from the Finance Ministry",
+          "isCorrect": false
+        },
+        {
+          "body": "The Finance Act, 2016; six members (three from the RBI, three government nominees)",
+          "isCorrect": true
+        },
+        {
+          "body": "The Banking Regulation Act, 1949; four members, all government nominees",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The MPC was created by amending the RBI Act through the Finance Act, 2016, and comprises six members -- the RBI Governor (as Chairperson), the Deputy Governor in charge of monetary policy, one RBI Board nominee, and three members appointed by the Central Government -- a structure designed to balance central-bank expertise with external perspectives. It did not exist under the original 1934 Act (monetary policy decisions were earlier taken by the RBI Governor with internal advice, not a statutory committee), and is entirely unconnected to the Banking Regulation Act or the FRBM Act, which govern different subject matter.",
+      "concept_group_id": "eco-mon-mpc-finance-act-2016-six-members",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-007",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under India's flexible inflation targeting framework (in force since 2016), the RBI's Monetary Policy Committee is mandated to keep Consumer Price Index (CPI) inflation at:",
+      "options": [
+        {
+          "body": "2%, with no tolerance band permitted",
+          "isCorrect": false
+        },
+        {
+          "body": "A target that is re-negotiated by the MPC itself at every single meeting",
+          "isCorrect": false
+        },
+        {
+          "body": "6%, within a tolerance band of plus or minus 1 percentage point",
+          "isCorrect": false
+        },
+        {
+          "body": "4%, within a tolerance band of plus or minus 2 percentage points",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The flexible inflation targeting framework, notified by the Government in August 2016, sets the CPI inflation target at 4%, with an upper tolerance of 6% and a lower tolerance of 2% (i.e. a plus-or-minus 2 percentage point band) -- the MPC's job is to use the repo rate to keep actual inflation within this band, not to redefine the target itself at each meeting, which remains a Government-notified figure reviewed only periodically.",
+      "concept_group_id": "eco-mon-inflation-targeting-4-percent-band",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-mon-008",
+      "subject": "Economy",
+      "topic": "Monetary Policy & RBI",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Open Market Operations' (OMOs), a key tool of RBI monetary policy, involve the RBI:",
+      "options": [
+        {
+          "body": "Opening new physical bank branches directly across unbanked rural markets nationwide",
+          "isCorrect": false
+        },
+        {
+          "body": "Buying/selling government securities in the open market to inject or absorb banking-system liquidity",
+          "isCorrect": true
+        },
+        {
+          "body": "Permitting any member of the public to open a savings account directly with the RBI",
+          "isCorrect": false
+        },
+        {
+          "body": "Auctioning foreign currency directly to importing companies at a subsidised rate",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Through OMOs, the RBI buys government securities from the market (injecting liquidity/rupees into the banking system) or sells them (absorbing/withdrawing liquidity), functioning alongside CRR, SLR, and the repo rate as one of RBI's main quantitative monetary policy tools. It has no connection to physically opening bank branches, subsidised forex auctions for importers, or public retail accounts directly at the RBI (ordinary individuals cannot open savings accounts with the RBI itself).",
+      "concept_group_id": "eco-mon-omo-open-market-operations",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    }
+  ]
+}

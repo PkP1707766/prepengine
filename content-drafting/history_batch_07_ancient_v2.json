@@ -1,0 +1,905 @@
+{
+  "meta": {
+    "batch": "history_batch_07_ancient_v2",
+    "purpose": "Fresh Ancient-era History questions for a second full-length History test (Test 2), moderate-to-tough only, targeting sub-topics not covered by the existing 225-question bank.",
+    "difficulty_policy": "zero easy, ~60% medium / 40% hard"
+  },
+  "questions": [
+    {
+      "batch_ref": "hb07-001",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Second Buddhist Council, held roughly a century after the Buddha's death to resolve disputes over monastic discipline (Vinaya), was convened at:",
+      "options": [
+        {
+          "body": "Vaishali",
+          "isCorrect": true
+        },
+        {
+          "body": "Rajgriha",
+          "isCorrect": false
+        },
+        {
+          "body": "Pataliputra",
+          "isCorrect": false
+        },
+        {
+          "body": "Kashmir",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Second Buddhist Council was held at Vaishali about a hundred years after the Buddha's death, called to settle disagreements over certain relaxations of monastic discipline claimed by monks of Vaishali -- a dispute that eventually contributed to the split between the Sthavira and Mahasanghika traditions.",
+      "concept_group_id": "hist-ancient-second-buddhist-council-vaishali",
+      "source_citation": "NCERT Class VI Social Science, 'Old Questions New Times'; standard Ancient Indian History references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-002",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Satavahana king Gautamiputra Satakarni, who defeated the Western Kshatrapa ruler Nahapana, is chiefly known to historians through the:",
+      "options": [
+        {
+          "body": "Allahabad Prashasti, composed by Harisena",
+          "isCorrect": false
+        },
+        {
+          "body": "Nashik Prashasti, issued by his mother Gautami Balashri",
+          "isCorrect": true
+        },
+        {
+          "body": "Junagadh rock inscription of Rudradaman",
+          "isCorrect": false
+        },
+        {
+          "body": "Hathigumpha inscription of Kharavela",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Gautamiputra Satakarni's achievements, including his victory over the Western Kshatrapa ruler Nahapana, are recorded in the Nashik Prashasti (cave inscription), issued in his honour by his mother, the queen-mother Gautami Balashri -- one of the most important sources for Satavahana history.",
+      "concept_group_id": "hist-ancient-gautamiputra-satakarni-nashik-prashasti",
+      "source_citation": "NCERT Class XI Ancient India (Satavahana dynasty); standard reference works on the Deccan",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-003",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Satavahana dynasty, which ruled over large parts of the Deccan, had its capital at:",
+      "options": [
+        {
+          "body": "Kanchipuram, in the far south",
+          "isCorrect": false
+        },
+        {
+          "body": "Vatapi (modern Badami)",
+          "isCorrect": false
+        },
+        {
+          "body": "Pratishthana, on the Godavari river",
+          "isCorrect": true
+        },
+        {
+          "body": "Ujjain, in Malwa",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Satavahana capital was Pratishthana (present-day Paithan in Maharashtra), situated on the bank of the Godavari river; Vatapi was instead the Chalukya capital, and Kanchipuram the Pallava capital.",
+      "concept_group_id": "hist-ancient-satavahana-capital-pratishthana",
+      "source_citation": "NCERT Class XI Ancient India (Satavahana dynasty)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-004",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among the coin types issued by the Gupta emperor Samudragupta, the type that commemorates his performance of the Vedic horse sacrifice is the:",
+      "options": [
+        {
+          "body": "Tiger-slayer type",
+          "isCorrect": false
+        },
+        {
+          "body": "Archer type",
+          "isCorrect": false
+        },
+        {
+          "body": "Veena-player type",
+          "isCorrect": false
+        },
+        {
+          "body": "Ashwamedha type",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Samudragupta issued several distinct gold coin types, including the Archer type, the Veena-player type (depicting him playing the veena, reflecting his interest in music), and the Tiger-slayer type -- but the Ashwamedha type specifically commemorates his performance of the ashwamedha (horse sacrifice), asserting his status as an unrivalled sovereign.",
+      "concept_group_id": "hist-ancient-samudragupta-ashwamedha-coin-type",
+      "source_citation": "NCERT Class XI Ancient India (Gupta numismatics); standard reference works",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-005",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Iron Pillar at Mehrauli in Delhi, notable for having resisted rusting for over 1,600 years, carries an inscription praising a king named Chandra, generally identified with:",
+      "options": [
+        {
+          "body": "Chandragupta II",
+          "isCorrect": true
+        },
+        {
+          "body": "Chandragupta Maurya",
+          "isCorrect": false
+        },
+        {
+          "body": "Skandagupta",
+          "isCorrect": false
+        },
+        {
+          "body": "Kumaragupta I",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Mehrauli Iron Pillar's inscription praises a king named Chandra, whom most historians identify with the Gupta emperor Chandragupta II, and the pillar itself is a celebrated example of the advanced metallurgical skill (rust-resistant iron) achieved in ancient India.",
+      "concept_group_id": "hist-ancient-mehrauli-iron-pillar-chandra",
+      "source_citation": "NCERT Class XI Ancient India; Archaeological Survey of India references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-006",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Aihole inscription, composed by the court poet Ravikirti, describes the victory of the Chalukya king Pulakeshin II over:",
+      "options": [
+        {
+          "body": "Mihirakula",
+          "isCorrect": false
+        },
+        {
+          "body": "Harshavardhana",
+          "isCorrect": true
+        },
+        {
+          "body": "Yashodharman",
+          "isCorrect": false
+        },
+        {
+          "body": "Narasimhavarman I",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Aihole inscription, composed by Ravikirti in praise of the Chalukya king Pulakeshin II, records his successful resistance to the northern emperor Harshavardhana along the Narmada river -- one of the key sources establishing that Harsha's southward expansion was checked.",
+      "concept_group_id": "hist-ancient-aihole-inscription-ravikirti",
+      "source_citation": "NCERT Class XI Ancient India (Chalukya dynasty)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-007",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Alvars and Nayanars, whose Tamil devotional hymns are regarded as an early expression of the Bhakti tradition in South India, were devotees of:",
+      "options": [
+        {
+          "body": "Shiva and Vishnu, respectively",
+          "isCorrect": false
+        },
+        {
+          "body": "Brahma and Vishnu, respectively",
+          "isCorrect": false
+        },
+        {
+          "body": "Vishnu and Shiva, respectively",
+          "isCorrect": true
+        },
+        {
+          "body": "Shakti and Shiva, respectively",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Alvars were Vaishnavite poet-saints devoted to Vishnu, while the Nayanars were Shaivite poet-saints devoted to Shiva; together their Tamil devotional compositions, from roughly the 6th to 9th centuries CE, represent one of the earliest organised expressions of the Bhakti movement in India.",
+      "concept_group_id": "hist-ancient-alvars-nayanars-vishnu-shiva",
+      "source_citation": "NCERT Class XI Ancient India (Bhakti in South India)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-008",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Nagarjunikonda, an important early Buddhist site with numerous stupas and viharas in present-day Andhra Pradesh, flourished chiefly under the patronage of the:",
+      "options": [
+        {
+          "body": "Kadamba dynasty",
+          "isCorrect": false
+        },
+        {
+          "body": "Satavahana dynasty",
+          "isCorrect": false
+        },
+        {
+          "body": "Pallava dynasty",
+          "isCorrect": false
+        },
+        {
+          "body": "Ikshvaku dynasty",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nagarjunikonda, located on the Krishna river in Andhra Pradesh, developed as a major Buddhist centre chiefly under the patronage of the Ikshvaku dynasty, which succeeded the Satavahanas in that region.",
+      "concept_group_id": "hist-ancient-nagarjunikonda-ikshvaku",
+      "source_citation": "NCERT Class XI Ancient India (Buddhist sites); Archaeological Survey of India references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-009",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In Buddhist architecture, the key distinction between a chaitya and a vihara is that a chaitya is primarily a:",
+      "options": [
+        {
+          "body": "prayer hall or shrine, while a vihara is a residence/monastery for monks",
+          "isCorrect": true
+        },
+        {
+          "body": "monastery for monks, while a vihara is a prayer hall",
+          "isCorrect": false
+        },
+        {
+          "body": "burial mound, while a vihara is a prayer hall",
+          "isCorrect": false
+        },
+        {
+          "body": "royal palace, while a vihara is a burial mound",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A chaitya is a prayer hall or shrine, typically containing a stupa at one end for worship, while a vihara is a monastery -- a residential complex where Buddhist monks lived and studied; both are commonly found together at major rock-cut sites such as Ajanta and Karle.",
+      "concept_group_id": "hist-ancient-chaitya-vihara-distinction",
+      "source_citation": "NCERT Class XI Ancient India (Buddhist architecture)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-010",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ajivika sect, a philosophical tradition contemporary with early Buddhism and Jainism that emphasised strict determinism (Niyati), was founded by:",
+      "options": [
+        {
+          "body": "Purana Kassapa",
+          "isCorrect": false
+        },
+        {
+          "body": "Makkhali Gosala",
+          "isCorrect": true
+        },
+        {
+          "body": "Ajita Kesakambali",
+          "isCorrect": false
+        },
+        {
+          "body": "Sanjaya Belatthaputta",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ajivika sect was founded by Makkhali Gosala, a contemporary of the Buddha and Mahavira, and is distinguished chiefly by its doctrine of strict determinism (Niyati) -- the belief that all events are predetermined and cannot be altered by human effort.",
+      "concept_group_id": "hist-ancient-ajivika-makkhali-gosala",
+      "source_citation": "NCERT Class XI Ancient India (heterodox sects)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-011",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bindusara, who ruled the Mauryan empire between Chandragupta Maurya and Ashoka, is referred to in Greek sources by a title meaning 'slayer of foes':",
+      "options": [
+        {
+          "body": "Priyadarshi",
+          "isCorrect": false
+        },
+        {
+          "body": "Devanampiya",
+          "isCorrect": false
+        },
+        {
+          "body": "Amitraghata",
+          "isCorrect": true
+        },
+        {
+          "body": "Chakravartin",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Greek sources refer to Bindusara by the title Amitraghata (or its Greek rendering 'Amitrochates'), meaning 'slayer of foes'; Devanampiya ('beloved of the gods') and Priyadarshi were instead titles associated with his son Ashoka.",
+      "concept_group_id": "hist-ancient-bindusara-amitraghata-title",
+      "source_citation": "NCERT Class XI Ancient India (Mauryan dynasty)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-012",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Saka era, which continues to be used as the basis of the Indian national calendar, is traditionally held to have been founded in 78 CE by:",
+      "options": [
+        {
+          "body": "Menander",
+          "isCorrect": false
+        },
+        {
+          "body": "Kadphises I",
+          "isCorrect": false
+        },
+        {
+          "body": "Rudradaman",
+          "isCorrect": false
+        },
+        {
+          "body": "Kanishka",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Saka era, beginning in 78 CE, is traditionally attributed to the Kushana emperor Kanishka, and this era remains the basis of the Indian national calendar adopted by the Government of India in 1957.",
+      "concept_group_id": "hist-ancient-saka-era-kanishka-78ce",
+      "source_citation": "NCERT Class XI Ancient India (Kushana dynasty); Government of India calendar reform references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-013",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Takshashila, one of the earliest known centres of learning in ancient India and mentioned in the works of the grammarian Panini, is generally believed to have counted among its students:",
+      "options": [
+        {
+          "body": "Chanakya",
+          "isCorrect": true
+        },
+        {
+          "body": "Ashoka",
+          "isCorrect": false
+        },
+        {
+          "body": "Kalidasa",
+          "isCorrect": false
+        },
+        {
+          "body": "Aryabhata",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Takshashila (Taxila), located in present-day Pakistan, was one of ancient India's earliest centres of learning, mentioned in Panini's grammatical works, and is traditionally associated with Chanakya (Kautilya), the strategist credited with helping Chandragupta Maurya to power.",
+      "concept_group_id": "hist-ancient-takshashila-learning-centre",
+      "source_citation": "NCERT Class XI Ancient India (centres of learning)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-014",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Manusmriti, an ancient dharmashastra text that codified a varna-based social order and is generally dated to roughly between the 2nd century BCE and 2nd century CE, is classified primarily as a text on:",
+      "options": [
+        {
+          "body": "astronomy and mathematics",
+          "isCorrect": false
+        },
+        {
+          "body": "law and social conduct (dharmashastra)",
+          "isCorrect": true
+        },
+        {
+          "body": "grammar and linguistics",
+          "isCorrect": false
+        },
+        {
+          "body": "medicine and surgery",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Manusmriti belongs to the dharmashastra genre of ancient Indian texts, dealing with law, social conduct and the duties of the varnas, and is one of the most influential (and, in modern times, most debated) texts of its kind.",
+      "concept_group_id": "hist-ancient-manusmriti-dharmashastra-genre",
+      "source_citation": "NCERT Class XI Ancient India (ancient legal literature)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-015",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Later Vedic period saw the increasing use of iron tools and is archaeologically associated chiefly with the:",
+      "options": [
+        {
+          "body": "Ochre Coloured Pottery culture alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Black and Red Ware culture of the far south",
+          "isCorrect": false
+        },
+        {
+          "body": "Painted Grey Ware culture",
+          "isCorrect": true
+        },
+        {
+          "body": "Harappan mature-phase seals",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Later Vedic period, marked by increasing iron use and the shift from tribal to more settled, territorial forms of political organisation, is archaeologically associated with the Painted Grey Ware culture, found across the upper Gangetic plains.",
+      "concept_group_id": "hist-ancient-later-vedic-painted-grey-ware",
+      "source_citation": "NCERT Class XI Ancient India (Vedic archaeology)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-016",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Upanishads, philosophical texts forming the concluding portion of the Vedas and hence also known as 'Vedanta', are chiefly concerned with the relationship between:",
+      "options": [
+        {
+          "body": "grammar and correct pronunciation of Vedic hymns",
+          "isCorrect": false
+        },
+        {
+          "body": "ritual sacrifice and agricultural prosperity",
+          "isCorrect": false
+        },
+        {
+          "body": "kingship and taxation policy",
+          "isCorrect": false
+        },
+        {
+          "body": "the individual self (Atman) and the universal reality (Brahman)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Upanishads, called 'Vedanta' because they form the concluding, philosophical portion of the Vedic corpus, are chiefly concerned with metaphysical questions -- most centrally, the relationship between the individual self (Atman) and the ultimate universal reality (Brahman) -- marking a shift away from the ritual focus of earlier Vedic texts.",
+      "concept_group_id": "hist-ancient-upanishads-atman-brahman",
+      "source_citation": "NCERT Class XI Ancient India (Vedic literature)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-017",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among the three major Sangam-age Tamil dynasties, the one whose capital was at Vanji and which was known for its pepper trade with the Roman world was the:",
+      "options": [
+        {
+          "body": "Cheras",
+          "isCorrect": true
+        },
+        {
+          "body": "Cholas",
+          "isCorrect": false
+        },
+        {
+          "body": "Pandyas",
+          "isCorrect": false
+        },
+        {
+          "body": "Pallavas",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Cheras, one of the three major Sangam-age Tamil dynasties (alongside the Cholas and Pandyas), ruled from their capital at Vanji and were especially known for their pepper trade with the Roman world -- a trade attested by Roman coin hoards found in Kerala.",
+      "concept_group_id": "hist-ancient-cheras-vanji-pepper-trade",
+      "source_citation": "NCERT Class XI Ancient India (Sangam age)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-018",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Kharavela, the Kalinga ruler whose achievements are recorded in the Hathigumpha inscription, belonged to which dynasty?",
+      "options": [
+        {
+          "body": "the Nanda dynasty",
+          "isCorrect": false
+        },
+        {
+          "body": "the Chedi (Mahameghavahana) dynasty",
+          "isCorrect": true
+        },
+        {
+          "body": "the Satavahana dynasty",
+          "isCorrect": false
+        },
+        {
+          "body": "the Kanva dynasty",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kharavela belonged to the Chedi dynasty (also called the Mahameghavahana dynasty) of Kalinga; the Hathigumpha inscription, composed in Prakrit, records his military campaigns and his patronage of Jainism.",
+      "concept_group_id": "hist-ancient-kharavela-chedi-dynasty",
+      "source_citation": "NCERT Class XI Ancient India (Kalinga)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-019",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The tradition of the 'Navaratnas' (nine gems) -- a group of scholars said to have adorned the royal court, including the poet Kalidasa -- is most closely associated with the court of:",
+      "options": [
+        {
+          "body": "Harshavardhana",
+          "isCorrect": false
+        },
+        {
+          "body": "Samudragupta",
+          "isCorrect": false
+        },
+        {
+          "body": "Chandragupta II",
+          "isCorrect": true
+        },
+        {
+          "body": "Ashoka",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Later tradition associates a group of nine eminent scholars, the 'Navaratnas' (including the poet Kalidasa), with the court of Chandragupta II -- though modern historians treat this tradition with some caution, since not all nine are firmly datable to the same reign.",
+      "concept_group_id": "hist-ancient-navaratnas-chandragupta-ii-court",
+      "source_citation": "NCERT Class XI Ancient India (Gupta court culture); standard reference works",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-020",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Uttaramerur inscription, an important source for understanding local self-government under the Cholas, describes the election of village assembly (Sabha) members through a lottery-based procedure known as:",
+      "options": [
+        {
+          "body": "the Ryotwari system",
+          "isCorrect": false
+        },
+        {
+          "body": "the Iqta system",
+          "isCorrect": false
+        },
+        {
+          "body": "the Mansabdari system",
+          "isCorrect": false
+        },
+        {
+          "body": "the Kudavolai system",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Uttaramerur inscription describes the Kudavolai system, a lottery-based method for selecting members of the village assembly (Sabha) under the Cholas, widely cited as evidence of a sophisticated local self-governance tradition; the Iqta and Mansabdari systems belong instead to the very different context of the Delhi Sultanate and Mughal administration.",
+      "concept_group_id": "hist-ancient-uttaramerur-kudavolai-system",
+      "source_citation": "NCERT Class XI Ancient India (Chola local administration)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-021",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Brihadeeswarar Temple at Thanjavur, one of the grandest examples of Dravidian temple architecture, was built under the patronage of:",
+      "options": [
+        {
+          "body": "Rajaraja Chola I",
+          "isCorrect": true
+        },
+        {
+          "body": "Rajendra Chola I",
+          "isCorrect": false
+        },
+        {
+          "body": "Narasimhavarman I",
+          "isCorrect": false
+        },
+        {
+          "body": "Krishnadeva Raya",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Brihadeeswarar Temple at Thanjavur was built by Rajaraja Chola I in the early 11th century, and remains one of the finest examples of Dravidian temple architecture; his son Rajendra Chola I is instead chiefly remembered for his overseas naval campaign against Srivijaya.",
+      "concept_group_id": "hist-ancient-brihadeeswarar-temple-rajaraja-chola",
+      "source_citation": "NCERT Class XI Ancient India (Chola architecture)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-022",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Buddhist scriptures, collectively known as the Tripitaka ('three baskets'), consist of the Vinaya Pitaka, the Sutta Pitaka, and the:",
+      "options": [
+        {
+          "body": "Jataka Pitaka",
+          "isCorrect": false
+        },
+        {
+          "body": "Abhidhamma Pitaka",
+          "isCorrect": true
+        },
+        {
+          "body": "Dhamma Pitaka",
+          "isCorrect": false
+        },
+        {
+          "body": "Samgha Pitaka",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Tripitaka ('three baskets') comprises the Vinaya Pitaka (monastic discipline), the Sutta Pitaka (the Buddha's discourses), and the Abhidhamma Pitaka (philosophical and psychological analysis) -- the three canonical divisions of the Pali Buddhist scriptures.",
+      "concept_group_id": "hist-ancient-tripitaka-three-baskets",
+      "source_citation": "NCERT Class XI Ancient India (Buddhist literature)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-023",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Chinese Buddhist monk who visited Nalanda in the late 7th century CE and left a detailed account of Buddhist religious practice in India, distinct from the earlier travelling monks Fa-Hien and Hsuan Tsang, was:",
+      "options": [
+        {
+          "body": "Marco Polo",
+          "isCorrect": false
+        },
+        {
+          "body": "Megasthenes",
+          "isCorrect": false
+        },
+        {
+          "body": "I-Tsing",
+          "isCorrect": true
+        },
+        {
+          "body": "Al-Biruni",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "I-Tsing was a Chinese Buddhist monk who travelled to India in the late 7th century, studying at Nalanda for several years and leaving a valuable account of contemporary Buddhist religious practice -- distinct from the earlier Chinese travellers Fa-Hien (Chandragupta II's era) and Hsuan Tsang (Harsha's era).",
+      "concept_group_id": "hist-ancient-i-tsing-nalanda-7th-century",
+      "source_citation": "NCERT Class XI Ancient India (foreign accounts)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-024",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In Gupta-period administrative terminology, the official responsible for matters of war and peace (foreign affairs) at the imperial court was known as the:",
+      "options": [
+        {
+          "body": "Sarthavaha",
+          "isCorrect": false
+        },
+        {
+          "body": "Amatya",
+          "isCorrect": false
+        },
+        {
+          "body": "Mahamatra",
+          "isCorrect": false
+        },
+        {
+          "body": "Sandhivigrahika",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sandhivigrahika was the Gupta-era official in charge of war and peace (foreign relations); the Amatya was a more general term for a minister, while Mahamatra referred to a broader class of high officials used in the earlier Mauryan administration.",
+      "concept_group_id": "hist-ancient-sandhivigrahika-gupta-official",
+      "source_citation": "NCERT Class XI Ancient India (Gupta administration)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-025",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Lothal, a major Harappan site in present-day Gujarat, is particularly notable among archaeologists for evidence of a:",
+      "options": [
+        {
+          "body": "dockyard, indicating maritime trade with Mesopotamia",
+          "isCorrect": true
+        },
+        {
+          "body": "Great Bath used for ritual bathing",
+          "isCorrect": false
+        },
+        {
+          "body": "granary larger than any found at other sites",
+          "isCorrect": false
+        },
+        {
+          "body": "citadel with a distinctive fire-altar complex",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Lothal is particularly significant for the remains of what many archaeologists interpret as a dockyard, providing important evidence for Harappan maritime trade links with contemporary Mesopotamian civilisations; the Great Bath, by contrast, is associated with Mohenjodaro.",
+      "concept_group_id": "hist-ancient-lothal-dockyard-maritime-trade",
+      "source_citation": "NCERT Class XI Ancient India (Harappan civilisation); Archaeological Survey of India references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-026",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Black and Red Ware pottery tradition, archaeologically distinct from the Painted Grey Ware of the upper Gangetic plains, is chiefly associated with:",
+      "options": [
+        {
+          "body": "the mature phase of Harappan urban centres",
+          "isCorrect": false
+        },
+        {
+          "body": "megalithic burial sites of peninsular and southern India",
+          "isCorrect": true
+        },
+        {
+          "body": "the Mauryan imperial capital of Pataliputra",
+          "isCorrect": false
+        },
+        {
+          "body": "the Gupta-period trading towns of Bengal",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Black and Red Ware tradition is chiefly associated with megalithic burial sites across peninsular and southern India, distinguishing it from the Painted Grey Ware culture linked to the upper Gangetic plains of the Later Vedic period.",
+      "concept_group_id": "hist-ancient-black-red-ware-megaliths",
+      "source_citation": "NCERT Class XI Ancient India (archaeological cultures)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-027",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bhagavad Gita, presenting a philosophical dialogue between Krishna and Arjuna on the eve of battle, forms part of which section (parva) of the Mahabharata?",
+      "options": [
+        {
+          "body": "Shanti Parva",
+          "isCorrect": false
+        },
+        {
+          "body": "Adi Parva",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhishma Parva",
+          "isCorrect": true
+        },
+        {
+          "body": "Vana Parva",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bhagavad Gita occurs within the Bhishma Parva of the Mahabharata, set just before the start of the Kurukshetra war, as Krishna counsels the hesitant warrior Arjuna; the Adi Parva, by contrast, covers the epic's opening narrative and genealogies.",
+      "concept_group_id": "hist-ancient-bhagavad-gita-bhishma-parva",
+      "source_citation": "NCERT Class XI Ancient India (epic literature)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb07-028",
+      "subject": "History",
+      "topic": "Ancient",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bhitari pillar inscription, an important source for the later Gupta period, records the victory of Skandagupta over which invading group?",
+      "options": [
+        {
+          "body": "the Indo-Greeks",
+          "isCorrect": false
+        },
+        {
+          "body": "the Sakas",
+          "isCorrect": false
+        },
+        {
+          "body": "the Kushanas",
+          "isCorrect": false
+        },
+        {
+          "body": "the Hunas",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bhitari pillar inscription records the Gupta emperor Skandagupta's successful resistance against the invading Huna tribes, a defence that came at great cost to the empire's resources and marked the beginning of Gupta decline.",
+      "concept_group_id": "hist-ancient-bhitari-pillar-skandagupta-hunas",
+      "source_citation": "NCERT Class XI Ancient India (later Gupta period)",
+      "status": "draft"
+    }
+  ]
+}

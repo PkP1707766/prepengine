@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 02b (Recent Developments topic top-up) -- 7 additional questions found via web research, bringing RD to its full confirmed 17-question Paper III target",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted from cross-verified web research",
+    "total_questions": 7,
+    "target_cells": {
+      "Bihar_Recent Developments_medium_mcq": 7
+    },
+    "status_all": "draft",
+    "dedup_note": [
+      "Combined with the 10 questions in bihar_special3_batch_02_recent_dev.json (9 medium + 1 hard), this batch's 7 medium brings RD to 16 medium + 1 hard = 17 total, matching the confirmed Paper III target_cells exactly.",
+      "Checked against all 40 RD facts live in Papers I+II plus this batch's own 10 already-drafted facts (AIIMS Patna, CUSB Gaya, MGCU Motihari, NIPER Hajipur, IIM Bodh Gaya, NIFT Patna, IIT Patna Bihta, Purnia Airport, the 2025 GI trio, the Central-University-vs-INI discriminator) before drafting -- none of the 7 facts below overlap. The Nalanda University item here is deliberately anchored to the NEW 2024 campus building/inauguration, a different, later milestone from the already-live 'modern Nalanda University 2014' founding fact, in the same spirit as this project's other 'two distinct dates for one institution' questions (e.g. NIFT Patna, Lokayukta)."
+    ],
+    "sourcing_note": [
+      "AIIMS Darbhanga, the Kacchi Dargah-Bidupur bridge, the Rajgir greenfield airport approval, and Nalanda's new campus are all cross-verified against PIB/PMO/government sources plus independent reporting. Munger's Safiabad Airport upgrade and the Silao Khaja GI tag are each currently single-sourced (a detailed patnapress.com piece, and a Lexology summary, respectively) -- flagged below rather than silently treated as fully corroborated."
+    ],
+    "flagged_for_extra_review": [
+      "bs3-rd-1102 (Munger's Safiabad Airport upgrade -- runway 758m to 1200m): sourced from a single detailed news report, not yet cross-verified against a second independent source. SME should confirm before publishing.",
+      "bs3-rd-1104 (Silao Khaja GI tag, Nalanda): sourced from a single reference (Lexology summary of Bihar's GI tags). SME should confirm the exact registration date before publishing."
+    ],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy, especially the two flagged single-sourced items above.",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Recent Developments', type='mcq', difficulty='medium', body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft')."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-rd-1101",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "AIIMS Darbhanga, approved by the Union Cabinet with its foundation stone laid by the Prime Minister on 13 November 2024, will be Bihar's:",
+      "options": [
+        {
+          "body": "3rd AIIMS, after Patna and Muzaffarpur",
+          "isCorrect": false
+        },
+        {
+          "body": "1st AIIMS, with Patna's facility being upgraded and renamed to make way for it",
+          "isCorrect": false
+        },
+        {
+          "body": "2nd AIIMS, after Patna",
+          "isCorrect": true
+        },
+        {
+          "body": "2nd AIIMS, after Gaya",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "AIIMS Darbhanga, approved at an estimated cost of Rs. 1,264 crore on 187 acres at the Ekmi-Shobhan bypass, will be Bihar's 2nd AIIMS after AIIMS Patna (2012) -- there is no AIIMS at Gaya or Muzaffarpur, and Patna's AIIMS is not being renamed or replaced.",
+      "concept_group_id": "bs3-rd-aiims-darbhanga-2nd-aiims",
+      "source_citation": "Cross-verified via PIB, PMO's official site, and Wikipedia",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-1102",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Munger's Safiabad Airport is being upgraded as part of Bihar's regional-connectivity push. What does the upgrade chiefly involve?",
+      "options": [
+        {
+          "body": "Converting it into an international cargo hub for silk exports",
+          "isCorrect": false
+        },
+        {
+          "body": "Adding a second runway parallel to the existing one",
+          "isCorrect": false
+        },
+        {
+          "body": "Relocating the airport to a new site outside Munger district altogether",
+          "isCorrect": false
+        },
+        {
+          "body": "Extending its runway (from 758m toward 1,200m) to support night operations under UDAN",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Munger's Safiabad Airport is being upgraded with an extended runway (from 758m toward a proposed 1,200m x 70m) to support night-time aircraft operations, part of a plan to introduce 19-seater regional aircraft services under the UDAN scheme -- an upgrade at the same site, not a relocation, cargo-hub conversion, or second-runway addition.",
+      "concept_group_id": "bs3-rd-munger-safiabad-airport-upgrade",
+      "source_citation": "Single-sourced (Patna Press) -- flagged in meta.flagged_for_extra_review for SME cross-verification",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-1103",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Centre gave in-principle approval in February 2025 for a greenfield airport at Rajgir. What makes this site strategically significant beyond general connectivity?",
+      "options": [
+        {
+          "body": "It has no particular strategic significance beyond improving general regional connectivity",
+          "isCorrect": false
+        },
+        {
+          "body": "It is close to the Nalanda ruins, an international sports complex, and an under-construction international cricket stadium -- a hub for both heritage and sports tourism",
+          "isCorrect": true
+        },
+        {
+          "body": "It is intended primarily as a military-civil dual-use airbase",
+          "isCorrect": false
+        },
+        {
+          "body": "It will replace Gaya Airport as Bihar's main gateway for Buddhist pilgrims",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The proposed Rajgir greenfield airport (roughly 1,200 acres identified near Silao) is significant because of its proximity to the Nalanda ruins, Rajgir's international sports complex, and its international cricket stadium -- positioning it as a gateway for both heritage and sports tourism, not as a military airbase or a replacement for Gaya's Buddhist-pilgrimage role.",
+      "concept_group_id": "bs3-rd-rajgir-greenfield-airport-2025",
+      "source_citation": "Cross-verified via Patna Press and BiharSay reporting on the February 2025 approval",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-1104",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Silao Khaja', among Bihar's GI-tagged products, is:",
+      "options": [
+        {
+          "body": "A hand-woven silk fabric from Bhagalpur",
+          "isCorrect": false
+        },
+        {
+          "body": "A style of stone carving practised in Gaya",
+          "isCorrect": false
+        },
+        {
+          "body": "A variety of aromatic rice grown near Silao village",
+          "isCorrect": false
+        },
+        {
+          "body": "A wheat-flour-based sweet from Nalanda district",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Silao Khaja is a popular sweet from Nalanda district, prepared from wheat flour, sugar, maida, ghee, water, cardamom and aniseeds -- one of Bihar's more recent GI-tagged food products, distinct from the state's better-known silk, rice, or stone-craft GI items.",
+      "concept_group_id": "bs3-rd-silao-khaja-gi-nalanda",
+      "source_citation": "Single-sourced (Lexology) -- flagged in meta.flagged_for_extra_review for SME cross-verification of the exact registration date",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-1105",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which four Bihar cities were selected for development under the central Smart City Mission?",
+      "options": [
+        {
+          "body": "Patna, Bhagalpur, Bihar Sharif and Muzaffarpur",
+          "isCorrect": true
+        },
+        {
+          "body": "Patna, Gaya, Darbhanga and Purnia",
+          "isCorrect": false
+        },
+        {
+          "body": "Patna, Munger, Chapra and Katihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Patna, Bhagalpur, Arrah and Begusarai",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Patna, Bhagalpur, Bihar Sharif and Muzaffarpur are Bihar's four cities under the Smart City Mission, with projects spanning riverfront development, road-over-bridges, multi-level parking, and sewage treatment -- Muzaffarpur's flagship project, for instance, is the redevelopment of Sikandarpur Stadium.",
+      "concept_group_id": "bs3-rd-smart-city-mission-four-cities",
+      "source_citation": "Cross-verified via multiple independent public sources on Bihar's Smart City Mission cities",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-1106",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Nalanda University's new, purpose-built campus at Rajgir -- distinct from the university's earlier 2014 revival -- was inaugurated by the Prime Minister in which year, and at roughly what cost?",
+      "options": [
+        {
+          "body": "2019, at a cost of around Rs. 900 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "2024, at a cost of around Rs. 1,700 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "2021, at a cost of around Rs. 2,500 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "2014, the same year the university itself was revived",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nalanda University's new 450-acre, 'Net Zero' green campus at Rajgir was inaugurated by Prime Minister Narendra Modi on 19 June 2024, at a cost of around Rs. 1,700 crore -- a distinct, later milestone from the university's 2014 revival, when it began operating from an interim campus before this purpose-built one was ready.",
+      "concept_group_id": "bs3-rd-nalanda-new-campus-2024",
+      "source_citation": "Cross-verified via PIB/newsonair and multiple independent news sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-1107",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Kacchi Dargah-Bidupur Bridge, under construction across the Ganga between Patna and Hajipur, is significant chiefly because:",
+      "options": [
+        {
+          "body": "At roughly 9.76 km, it is set to become India's longest river bridge",
+          "isCorrect": true
+        },
+        {
+          "body": "It will be Bihar's first bridge to carry a dedicated metro rail line",
+          "isCorrect": false
+        },
+        {
+          "body": "It is being built using purely private capital, without state or central government funding",
+          "isCorrect": false
+        },
+        {
+          "body": "It replaces the Mahatma Gandhi Setu, which is being demolished",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kacchi Dargah-Bidupur Bridge, at roughly 9.76 km, is set to become India's longest river bridge upon completion -- an additional Ganga crossing between Patna and Hajipur alongside, not a replacement for, the existing Mahatma Gandhi Setu.",
+      "concept_group_id": "bs3-rd-kacchi-dargah-bidupur-bridge",
+      "source_citation": "Cross-verified via the Asian Development Bank's project page and Wikipedia",
+      "status": "draft"
+    }
+  ]
+}

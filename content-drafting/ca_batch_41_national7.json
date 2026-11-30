@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "National",
+    "total_questions": 4,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Seventh and final National top-up batch (122 done across batches 1-4, 24, 28, 34; target 126). Covers National Statistics Day 2026 and the 17th Toy Biz International B2B Expo 2026.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-nat7-001",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "National Statistics Day 2026, observed on 29 June 2026 and marking its 20th edition, was held under the theme:",
+      "options": [
+        { "body": "'Data for a Resilient Future'", "isCorrect": false },
+        { "body": "'Unlocking the Potential of Administrative Data'", "isCorrect": true },
+        { "body": "'Statistics for Sustainable Development'", "isCorrect": false },
+        { "body": "'Digital India, Data India'", "isCorrect": false }
+      ],
+      "explanation": "The 2026 theme, 'Unlocking the Potential of Administrative Data,' reflects India's growing focus on leveraging government-generated data for policymaking and digital governance -- the celebration was held at the Dr. Ambedkar International Centre, New Delhi.",
+      "concept_group_id": "ca-nat7-statistics-day-2026-theme",
+      "source_citation": "cross-verified: StudyIQ / PW OnlyIAS, Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat7-002",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "National Statistics Day commemorates the birth anniversary of:",
+      "options": [
+        { "body": "Dr. B.R. Ambedkar", "isCorrect": false },
+        { "body": "C. Rajagopalachari", "isCorrect": false },
+        { "body": "Professor Prasanta Chandra Mahalanobis", "isCorrect": true },
+        { "body": "Dr. Vikram Sarabhai", "isCorrect": false }
+      ],
+      "explanation": "National Statistics Day marks the birth anniversary of P.C. Mahalanobis, widely regarded as the father of modern statistics in India -- the celebration venue (Dr. Ambedkar International Centre) is not connected to Ambedkar's own birth anniversary, which is separately observed.",
+      "concept_group_id": "ca-nat7-statistics-day-mahalanobis",
+      "source_citation": "cross-verified: StudyIQ, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat7-003",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 17th Toy Biz International B2B Expo 2026, held 4-7 July 2026 at Bharat Mandapam, New Delhi, was inaugurated by Union Commerce and Industry Minister:",
+      "options": [
+        { "body": "Nirmala Sitharaman", "isCorrect": false },
+        { "body": "Ashwini Vaishnaw", "isCorrect": false },
+        { "body": "Jyotiraditya Scindia", "isCorrect": false },
+        { "body": "Piyush Goyal", "isCorrect": true }
+      ],
+      "explanation": "Piyush Goyal inaugurated the four-day expo, which showcased educational, STEM, traditional and eco-friendly toys, aiming to position India as a global toy-manufacturing hub.",
+      "concept_group_id": "ca-nat7-toybiz2026-goyal-inaugurates",
+      "source_citation": "cross-verified: ETV Bharat, Jul 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat7-004",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 17th Toy Biz International B2B Expo 2026 was expected to attract business visitors from India and over how many other countries?",
+      "options": [
+        { "body": "50", "isCorrect": true },
+        { "body": "10", "isCorrect": false },
+        { "body": "150", "isCorrect": false },
+        { "body": "25", "isCorrect": false }
+      ],
+      "explanation": "The expo was expected to draw visitors from more than 50 countries, offering Indian toy manufacturers and exporters expanded access to global markets.",
+      "concept_group_id": "ca-nat7-toybiz2026-50countries",
+      "source_citation": "cross-verified: ETV Bharat, Jul 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

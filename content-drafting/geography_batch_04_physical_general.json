@@ -1,0 +1,795 @@
+{
+  "meta": {
+    "batch": "Geography Batch 04 -- Physical Geography: General Concepts",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 24,
+    "target_cells": {
+      "Geography_Physical Geography -- General Concepts_easy_mcq": 7,
+      "Geography_Physical Geography -- General Concepts_medium_mcq": 15,
+      "Geography_Physical Geography -- General Concepts_hard_mcq": 1,
+      "Geography_Physical Geography -- General Concepts_hard_statement_based": 1
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk vs. Bihar-Specific Geography -- this batch tests universal earth-science theory (plate tectonics, rock cycle, atmosphere, weathering) rather than any location-specific application, so it does not touch Bihar's own geomorphology rows.",
+      "The assertion_reason format originally proposed for one hard-tier slot (Step 1) was reframed as statement_based per this batch's explicit go-ahead, avoiding the overhead of verifying a brand-new question type's UI rendering for a single question.",
+      "Options written at comparable length across all 4 choices per question; answer position and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-phgen-001",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which planet is often called Earth's 'twin' because of its similar size and mass?",
+      "options": [
+        {
+          "body": "Venus",
+          "isCorrect": true
+        },
+        {
+          "body": "Mars",
+          "isCorrect": false
+        },
+        {
+          "body": "Mercury",
+          "isCorrect": false
+        },
+        {
+          "body": "Jupiter",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Venus is nicknamed Earth's 'twin' because its size, mass, and density are remarkably close to Earth's -- though its thick, toxic atmosphere and extreme surface temperature make it utterly inhospitable, unlike Earth.",
+      "concept_group_id": "geo-phgen-venus-earths-twin",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-002",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Arranged from the outermost to the innermost, what are the Earth's three major internal layers?",
+      "options": [
+        {
+          "body": "Crust, Mantle, Core",
+          "isCorrect": true
+        },
+        {
+          "body": "Mantle, Crust, Core",
+          "isCorrect": false
+        },
+        {
+          "body": "Core, Mantle, Crust",
+          "isCorrect": false
+        },
+        {
+          "body": "Crust, Core, Mantle",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Earth's interior is structured, from outside to inside, as the Crust (thin, rigid outer layer), the Mantle (thick, largely solid but slowly flowing layer), and the Core (innermost, divided into a liquid outer core and solid inner core).",
+      "concept_group_id": "geo-phgen-earth-layers-crust-mantle-core",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-003",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the largest planet in our Solar System?",
+      "options": [
+        {
+          "body": "Saturn",
+          "isCorrect": false
+        },
+        {
+          "body": "Neptune",
+          "isCorrect": false
+        },
+        {
+          "body": "Uranus",
+          "isCorrect": false
+        },
+        {
+          "body": "Jupiter",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jupiter is the largest planet in the Solar System by both mass and volume -- more than twice as massive as all the other planets in the Solar System combined.",
+      "concept_group_id": "geo-phgen-jupiter-largest-planet",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-004",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Igneous rocks are formed through which process?",
+      "options": [
+        {
+          "body": "The cooling and solidifying of molten magma or lava",
+          "isCorrect": true
+        },
+        {
+          "body": "The compaction and cementation of layered sediment over time",
+          "isCorrect": false
+        },
+        {
+          "body": "The transformation of existing rock through intense heat and pressure",
+          "isCorrect": false
+        },
+        {
+          "body": "The chemical precipitation of minerals dissolved in seawater",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Igneous rocks (such as granite and basalt) form when molten magma from beneath the Earth's surface, or lava erupted onto the surface, cools and solidifies -- the first and most fundamental type in the rock cycle, from which sedimentary and metamorphic rocks are ultimately derived.",
+      "concept_group_id": "geo-phgen-igneous-rock-formation",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-005",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Rocks formed from the compaction and cementation of layers of sediment over long periods are classified as:",
+      "options": [
+        {
+          "body": "Igneous rocks",
+          "isCorrect": false
+        },
+        {
+          "body": "Metamorphic rocks",
+          "isCorrect": false
+        },
+        {
+          "body": "Volcanic rocks",
+          "isCorrect": false
+        },
+        {
+          "body": "Sedimentary rocks",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sedimentary rocks (such as sandstone and limestone) form when layers of sediment -- eroded rock fragments, organic material, or dissolved minerals -- accumulate and are gradually compacted and cemented together, often preserving fossils in the process.",
+      "concept_group_id": "geo-phgen-sedimentary-rock-formation",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-006",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Earth's rotation on its axis is the primary cause of which phenomenon?",
+      "options": [
+        {
+          "body": "The occurrence of the four seasons",
+          "isCorrect": false
+        },
+        {
+          "body": "The variation in the length of the year",
+          "isCorrect": false
+        },
+        {
+          "body": "The occurrence of solar and lunar eclipses",
+          "isCorrect": false
+        },
+        {
+          "body": "The cycle of day and night",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Earth's rotation on its own axis, completed roughly once every 24 hours, causes the cycle of day and night -- distinct from the Earth's revolution around the Sun, which (combined with its axial tilt) causes the changing seasons over the course of a year.",
+      "concept_group_id": "geo-phgen-rotation-day-night",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-007",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which layer of the atmosphere, closest to the Earth's surface, is where nearly all weather phenomena occur?",
+      "options": [
+        {
+          "body": "The stratosphere",
+          "isCorrect": false
+        },
+        {
+          "body": "The mesosphere",
+          "isCorrect": false
+        },
+        {
+          "body": "The thermosphere",
+          "isCorrect": false
+        },
+        {
+          "body": "The troposphere",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The troposphere is the lowest atmospheric layer, extending up to roughly 13 km on average, and is where virtually all weather -- clouds, rain, wind, and storms -- takes place, since it contains most of the atmosphere's water vapour and is where temperature decreases steadily with height.",
+      "concept_group_id": "geo-phgen-troposphere-weather-layer",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-008",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The theory of Continental Drift, proposing that continents were once joined and have since drifted apart, was put forward by whom?",
+      "options": [
+        {
+          "body": "Harry Hess",
+          "isCorrect": false
+        },
+        {
+          "body": "Arthur Holmes",
+          "isCorrect": false
+        },
+        {
+          "body": "Charles Darwin",
+          "isCorrect": false
+        },
+        {
+          "body": "Alfred Wegener",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Alfred Wegener, a German meteorologist, proposed the theory of Continental Drift in 1912, suggesting that all continents were once joined in a single supercontinent (which he called Pangaea) that later broke apart and drifted to their present positions.",
+      "concept_group_id": "geo-phgen-continental-drift-wegener",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-009",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The theory of 'Seafloor Spreading', which helped explain how new oceanic crust is continually created, was proposed by whom?",
+      "options": [
+        {
+          "body": "Alfred Wegener",
+          "isCorrect": false
+        },
+        {
+          "body": "Harry Hess",
+          "isCorrect": true
+        },
+        {
+          "body": "W.M. Davis",
+          "isCorrect": false
+        },
+        {
+          "body": "Eduard Suess",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Harry Hess, an American geologist, proposed seafloor spreading in the early 1960s -- the idea that new oceanic crust forms continuously at mid-ocean ridges and spreads outward, providing a crucial mechanism that helped later scientists develop the full theory of plate tectonics.",
+      "concept_group_id": "geo-phgen-seafloor-spreading-harry-hess",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-010",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which type of plate boundary occurs where two tectonic plates move directly away from each other?",
+      "options": [
+        {
+          "body": "Convergent boundary",
+          "isCorrect": false
+        },
+        {
+          "body": "Transform boundary",
+          "isCorrect": false
+        },
+        {
+          "body": "Divergent boundary",
+          "isCorrect": true
+        },
+        {
+          "body": "Passive boundary",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A divergent boundary is where two tectonic plates move apart from each other, typically allowing magma to rise and form new crust -- as seen at mid-ocean ridges and continental rift valleys like the East African Rift.",
+      "concept_group_id": "geo-phgen-divergent-plate-boundary",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-011",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rocks that have been transformed from their original form through intense heat and pressure, without fully melting, are classified as:",
+      "options": [
+        {
+          "body": "Igneous rocks",
+          "isCorrect": false
+        },
+        {
+          "body": "Sedimentary rocks",
+          "isCorrect": false
+        },
+        {
+          "body": "Metamorphic rocks",
+          "isCorrect": true
+        },
+        {
+          "body": "Extrusive rocks",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Metamorphic rocks (such as marble from limestone, or slate from shale) form when existing igneous or sedimentary rocks are subjected to intense heat and pressure deep within the Earth, altering their mineral structure without fully melting the rock.",
+      "concept_group_id": "geo-phgen-metamorphic-rock-formation",
+      "source_citation": "NCERT Class VI Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-012",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A broad, gently-sloping volcano built up from repeated flows of highly fluid lava is classified as which type?",
+      "options": [
+        {
+          "body": "Composite (stratovolcano)",
+          "isCorrect": false
+        },
+        {
+          "body": "Shield volcano",
+          "isCorrect": true
+        },
+        {
+          "body": "Cinder cone volcano",
+          "isCorrect": false
+        },
+        {
+          "body": "Caldera",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A shield volcano, such as those forming the Hawaiian Islands, is built up gradually from many flows of highly fluid basaltic lava, producing a broad, gently-sloping profile -- distinct from the steeper composite volcanoes formed by alternating layers of lava and ash.",
+      "concept_group_id": "geo-phgen-shield-volcano",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-013",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In earthquake terminology, what is the specific difference between the 'focus' and the 'epicentre'?",
+      "options": [
+        {
+          "body": "The focus is the point on the Earth's surface directly above the actual point of rupture, called the epicentre",
+          "isCorrect": false
+        },
+        {
+          "body": "The focus is the actual underground point of rupture, while the epicentre is the point on the surface directly above it",
+          "isCorrect": true
+        },
+        {
+          "body": "The focus measures the earthquake's magnitude, while the epicentre measures its intensity",
+          "isCorrect": false
+        },
+        {
+          "body": "The focus and epicentre are simply two different names for the same single point",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The focus (or hypocentre) is the actual point underground where the rupture causing an earthquake originates, while the epicentre is the point on the Earth's surface located directly above the focus -- the location typically reported first in earthquake news coverage.",
+      "concept_group_id": "geo-phgen-focus-vs-epicentre",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-014",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The process by which rocks are broken down in situ, without being transported, through physical, chemical, or biological action, is termed:",
+      "options": [
+        {
+          "body": "Erosion",
+          "isCorrect": false
+        },
+        {
+          "body": "Deposition",
+          "isCorrect": false
+        },
+        {
+          "body": "Weathering",
+          "isCorrect": true
+        },
+        {
+          "body": "Denudation",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Weathering is the in-situ breakdown of rocks by physical (mechanical), chemical, or biological processes, without any transportation of the broken material -- a distinct process from erosion, which specifically involves the transport of weathered material by agents like water, wind, or ice.",
+      "concept_group_id": "geo-phgen-weathering-definition",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-015",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'ozone layer', which absorbs most of the Sun's harmful ultraviolet radiation, is located primarily in which atmospheric layer?",
+      "options": [
+        {
+          "body": "The troposphere",
+          "isCorrect": false
+        },
+        {
+          "body": "The stratosphere",
+          "isCorrect": true
+        },
+        {
+          "body": "The mesosphere",
+          "isCorrect": false
+        },
+        {
+          "body": "The exosphere",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The ozone layer lies within the stratosphere, roughly 15-35 km above the Earth's surface, where it absorbs the bulk of the Sun's harmful ultraviolet radiation before it reaches the surface -- a key reason the stratosphere is also notable for temperature increasing with height, unlike the troposphere below it.",
+      "concept_group_id": "geo-phgen-ozone-layer-stratosphere",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-016",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'greenhouse effect' refers to which atmospheric process?",
+      "options": [
+        {
+          "body": "The trapping of outgoing terrestrial radiation by certain atmospheric gases, warming the Earth's surface",
+          "isCorrect": true
+        },
+        {
+          "body": "The reflection of most incoming solar radiation back into space by clouds",
+          "isCorrect": false
+        },
+        {
+          "body": "The cooling of the stratosphere caused by ozone depletion",
+          "isCorrect": false
+        },
+        {
+          "body": "The formation of acid rain from industrial sulphur dioxide emissions",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The greenhouse effect occurs when certain atmospheric gases (carbon dioxide, methane, water vapour, and others) absorb and re-radiate outgoing longwave terrestrial radiation, trapping heat and warming the Earth's surface -- a naturally occurring process essential to a habitable climate, but intensified by human emissions.",
+      "concept_group_id": "geo-phgen-greenhouse-effect-mechanism",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-017",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Coriolis force', which deflects moving air and ocean currents, arises directly from which factor?",
+      "options": [
+        {
+          "body": "The Earth's revolution around the Sun",
+          "isCorrect": false
+        },
+        {
+          "body": "The Earth's rotation on its own axis",
+          "isCorrect": true
+        },
+        {
+          "body": "The gravitational pull of the Moon",
+          "isCorrect": false
+        },
+        {
+          "body": "Variations in atmospheric pressure alone",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Coriolis force is an apparent deflecting force caused by the Earth's rotation on its axis -- it deflects winds and ocean currents to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, and is central to explaining global wind belt patterns and cyclone rotation.",
+      "concept_group_id": "geo-phgen-coriolis-force-rotation",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-018",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Insolation' refers specifically to which of the following?",
+      "options": [
+        {
+          "body": "The total incoming solar radiation received by the Earth",
+          "isCorrect": true
+        },
+        {
+          "body": "The outgoing terrestrial radiation released by the Earth at night",
+          "isCorrect": false
+        },
+        {
+          "body": "The layer of insulating gases that traps heat near the surface",
+          "isCorrect": false
+        },
+        {
+          "body": "The process by which oceans absorb atmospheric carbon dioxide",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Insolation (incoming solar radiation) is the total amount of solar energy received by the Earth's surface and atmosphere, and varies with latitude, season, and time of day -- forming the fundamental energy input driving the Earth's climate system.",
+      "concept_group_id": "geo-phgen-insolation-definition",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-019",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rainfall caused by moist air being forced to rise over a mountain barrier, cooling and condensing as it ascends, is termed:",
+      "options": [
+        {
+          "body": "Convectional rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Orographic rainfall",
+          "isCorrect": true
+        },
+        {
+          "body": "Cyclonic rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Frontal rainfall",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Orographic rainfall occurs when moisture-laden air is forced upward over a mountain range, cooling as it rises and condensing into rainfall on the windward side -- exactly the mechanism behind the Western Ghats' heavy monsoon rainfall, leaving the leeward side comparatively dry (a rain-shadow effect).",
+      "concept_group_id": "geo-phgen-orographic-rainfall",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-020",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rainfall produced by the rapid, localized rising of warm, moist air on a hot day, common in equatorial and summer-afternoon settings, is termed:",
+      "options": [
+        {
+          "body": "Orographic rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Frontal rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Convectional rainfall",
+          "isCorrect": true
+        },
+        {
+          "body": "Cyclonic rainfall",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Convectional rainfall results when intense surface heating causes warm, moist air to rise rapidly, cool, and condense into towering clouds that typically produce short, heavy showers -- a pattern especially common in equatorial regions and during hot summer afternoons in the tropics.",
+      "concept_group_id": "geo-phgen-convectional-rainfall",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-021",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'transform' plate boundary is characterised by which type of relative plate movement?",
+      "options": [
+        {
+          "body": "Two plates colliding directly into one another",
+          "isCorrect": false
+        },
+        {
+          "body": "Two plates moving directly apart from one another",
+          "isCorrect": false
+        },
+        {
+          "body": "Two plates sliding horizontally past one another",
+          "isCorrect": true
+        },
+        {
+          "body": "One plate sinking beneath another into the mantle",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A transform boundary involves two tectonic plates sliding horizontally past each other, neither converging nor diverging -- California's San Andreas Fault is the classic example, and such boundaries are associated with frequent, often shallow earthquakes rather than volcanic activity.",
+      "concept_group_id": "geo-phgen-transform-plate-boundary",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-022",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The concept of 'isostasy' in geomorphology refers to which principle?",
+      "options": [
+        {
+          "body": "A state of gravitational equilibrium between the Earth's crust and the denser mantle beneath it",
+          "isCorrect": true
+        },
+        {
+          "body": "A single fixed rate at which rock erodes, regardless of composition or climate",
+          "isCorrect": false
+        },
+        {
+          "body": "The fixed boundary line separating oceanic crust from continental crust",
+          "isCorrect": false
+        },
+        {
+          "body": "The theoretical maximum height any mountain range can achieve before collapsing",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Isostasy describes the state of gravitational equilibrium between the Earth's relatively light crust and the denser mantle it effectively 'floats' upon -- meaning that as material is added to or eroded from the crust (such as ice sheets accumulating or melting), the crust adjusts vertically to maintain this balance, a process still visibly ongoing in regions recovering from past glaciation.",
+      "concept_group_id": "geo-phgen-isostasy-concept",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-023",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about earthquake measurement:\n1. The Richter scale measures the magnitude of an earthquake on a logarithmic scale.\n2. The moment magnitude scale is generally considered more accurate than the Richter scale for measuring very large earthquakes.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Richter scale is logarithmic, meaning each whole-number increase represents roughly a tenfold increase in measured amplitude (and a much larger increase in released energy). However, the Richter scale tends to underestimate the size of very large earthquakes, which is why seismologists now generally prefer the moment magnitude scale for major events, as it is derived more directly from the total energy released along the fault rupture.",
+      "concept_group_id": "geo-phgen-richter-vs-moment-magnitude-statements",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-phgen-024",
+      "subject": "Geography",
+      "topic": "Physical Geography -- General Concepts",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rainfall occurring when a mass of warm air is forced to rise over a mass of cooler, denser air along their meeting boundary is termed:",
+      "options": [
+        {
+          "body": "Convectional rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Orographic rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Cyclonic rainfall",
+          "isCorrect": false
+        },
+        {
+          "body": "Frontal rainfall",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Frontal rainfall occurs along a front -- the boundary between a warm air mass and a cooler air mass -- where the lighter warm air is forced to rise over the denser cold air, cooling and condensing into rainfall. This mechanism is common in the mid-latitudes but plays a much smaller role in India's predominantly tropical rainfall pattern.",
+      "concept_group_id": "geo-phgen-frontal-rainfall",
+      "source_citation": "NCERT Class XI Fundamentals of Physical Geography",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "meta": {
+    "batch": "history_batch_09_modern_v2",
+    "purpose": "Fresh Modern-era History questions for a second full-length History test (Test 2), moderate-to-tough only, targeting sub-topics not covered by the existing 225-question bank.",
+    "difficulty_policy": "zero easy, ~60% medium / 40% hard"
+  },
+  "questions": [
+    {
+      "batch_ref": "hb09-001",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Arya Samaj, a socio-religious reform organisation known for its 'Back to the Vedas' slogan, was founded by:",
+      "options": [
+        {
+          "body": "Dayananda Saraswati",
+          "isCorrect": true
+        },
+        {
+          "body": "Raja Ram Mohan Roy",
+          "isCorrect": false
+        },
+        {
+          "body": "Keshab Chandra Sen",
+          "isCorrect": false
+        },
+        {
+          "body": "Swami Vivekananda",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Arya Samaj was founded by Dayananda Saraswati in 1875, promoting a 'Back to the Vedas' ideology that sought to reform Hindu religious practice while rejecting idol worship and caste-based discrimination it viewed as later corruptions.",
+      "concept_group_id": "hist-modern-arya-samaj-dayananda-saraswati",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-002",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Brahmo Samaj, one of the earliest socio-religious reform organisations in colonial India, was founded in 1828 by:",
+      "options": [
+        {
+          "body": "Dayananda Saraswati",
+          "isCorrect": false
+        },
+        {
+          "body": "Raja Ram Mohan Roy",
+          "isCorrect": true
+        },
+        {
+          "body": "Ishwar Chandra Vidyasagar",
+          "isCorrect": false
+        },
+        {
+          "body": "Henry Vivian Derozio",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Brahmo Samaj was founded by Raja Ram Mohan Roy in 1828, promoting monotheistic worship and opposing practices such as sati and idolatry; it was later led by figures including Debendranath Tagore and Keshab Chandra Sen.",
+      "concept_group_id": "hist-modern-brahmo-samaj-1828-ram-mohan-roy",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-003",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Aligarh Movement, aimed at modern educational reform among Indian Muslims and centred on the founding of the Mohammedan Anglo-Oriental College in 1875, was led by:",
+      "options": [
+        {
+          "body": "Badruddin Tyabji",
+          "isCorrect": false
+        },
+        {
+          "body": "Muhammad Iqbal",
+          "isCorrect": false
+        },
+        {
+          "body": "Sir Syed Ahmed Khan",
+          "isCorrect": true
+        },
+        {
+          "body": "Maulana Abul Kalam Azad",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sir Syed Ahmed Khan led the Aligarh Movement, founding the Mohammedan Anglo-Oriental College at Aligarh in 1875 (later Aligarh Muslim University) to promote modern, Western-style education among Indian Muslims alongside religious instruction.",
+      "concept_group_id": "hist-modern-aligarh-movement-syed-ahmed-khan",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-004",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Theosophical Society, whose Indian headquarters were established at Adyar in Madras, is particularly associated in Indian nationalist history with:",
+      "options": [
+        {
+          "body": "Pandita Ramabai",
+          "isCorrect": false
+        },
+        {
+          "body": "Sister Nivedita",
+          "isCorrect": false
+        },
+        {
+          "body": "Madam Bhikaji Cama",
+          "isCorrect": false
+        },
+        {
+          "body": "Annie Besant",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Annie Besant, a leading figure of the Theosophical Society (headquartered at Adyar, Madras), later became prominently involved in Indian nationalist politics, notably launching the Home Rule movement and serving as Indian National Congress president in 1917.",
+      "concept_group_id": "hist-modern-theosophical-society-annie-besant-adyar",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-005",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Kheda Satyagraha of 1918, one of Gandhi's early campaigns in India, was launched in Gujarat on behalf of peasants demanding:",
+      "options": [
+        {
+          "body": "suspension of land revenue during a famine",
+          "isCorrect": true
+        },
+        {
+          "body": "abolition of the salt tax",
+          "isCorrect": false
+        },
+        {
+          "body": "better wages for indigo cultivators",
+          "isCorrect": false
+        },
+        {
+          "body": "release of political prisoners held without trial",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kheda Satyagraha of 1918, one of Gandhi's earliest campaigns in India after his return from South Africa, supported peasants of the Kheda district of Gujarat in their demand for suspension of land revenue collection following crop failure and famine -- distinct from the Champaran Satyagraha, which addressed indigo cultivation.",
+      "concept_group_id": "hist-modern-kheda-satyagraha-1918-revenue-suspension",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-006",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the 1918 Ahmedabad Mill Strike, Gandhi's involvement in the labour dispute between mill owners and workers notably included his:",
+      "options": [
+        {
+          "body": "founding of a rival textile mill run by workers",
+          "isCorrect": false
+        },
+        {
+          "body": "undertaking a fast to press for a fair resolution",
+          "isCorrect": true
+        },
+        {
+          "body": "calling for a nationwide boycott of textile products",
+          "isCorrect": false
+        },
+        {
+          "body": "seeking direct intervention from the Viceroy",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "During the 1918 Ahmedabad Mill Strike, Gandhi supported textile workers demanding higher wages and, to press for a fair settlement between workers and mill owners, undertook a fast -- one of his early uses of fasting as a tool of moral persuasion within India.",
+      "concept_group_id": "hist-modern-ahmedabad-mill-strike-1918-gandhi-fast",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-007",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Gandhi's early pamphlet 'Hind Swaraj', outlining his critique of modern industrial civilisation and his vision of self-rule, was written in 1909:",
+      "options": [
+        {
+          "body": "at his ashram in Sabarmati",
+          "isCorrect": false
+        },
+        {
+          "body": "while imprisoned in a South African jail",
+          "isCorrect": false
+        },
+        {
+          "body": "aboard a ship en route to South Africa",
+          "isCorrect": true
+        },
+        {
+          "body": "during the Champaran Satyagraha in Bihar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Gandhi wrote 'Hind Swaraj' in 1909 aboard the ship Kildonan Castle during his return voyage from London to South Africa, setting out his critique of modern industrial civilisation and his early conception of swaraj (self-rule) -- years before he permanently returned to India in 1915.",
+      "concept_group_id": "hist-modern-hind-swaraj-1909-ship-voyage",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-008",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Moplah (Mappila) Rebellion of 1921 in Malabar, which began as an anti-landlord and anti-British uprising, is historically notable for having occurred in close connection with the:",
+      "options": [
+        {
+          "body": "the 1906 founding of the Muslim League",
+          "isCorrect": false
+        },
+        {
+          "body": "the Quit India movement",
+          "isCorrect": false
+        },
+        {
+          "body": "Non-cooperation's Chauri Chaura withdrawal",
+          "isCorrect": false
+        },
+        {
+          "body": "the Khilafat movement",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Moplah Rebellion of 1921 in the Malabar region began intertwined with the Khilafat movement's agitation, combining religious, anti-landlord and anti-British grievances among the Muslim Mappila peasantry, before evolving into a broader and increasingly violent uprising.",
+      "concept_group_id": "hist-modern-moplah-rebellion-1921-khilafat-link",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'; standard freedom movement references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-009",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Individual Satyagraha launched in 1940, a more limited campaign compared to the later Quit India Movement, is remembered for the fact that its very first satyagrahi selected by Gandhi was:",
+      "options": [
+        {
+          "body": "Vinoba Bhave",
+          "isCorrect": true
+        },
+        {
+          "body": "Jawaharlal Nehru",
+          "isCorrect": false
+        },
+        {
+          "body": "Sardar Vallabhbhai Patel",
+          "isCorrect": false
+        },
+        {
+          "body": "Rajendra Prasad",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vinoba Bhave was selected by Gandhi as the first individual satyagrahi in the limited Individual Satyagraha campaign of 1940, with Jawaharlal Nehru chosen as the second -- a deliberately restrained campaign compared to the mass mobilisation of the later Quit India Movement.",
+      "concept_group_id": "hist-modern-individual-satyagraha-1940-vinoba-bhave",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-010",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Radcliffe Line, which determined the boundary between India and Pakistan at the time of Partition in 1947, was drawn under the chairmanship of:",
+      "options": [
+        {
+          "body": "Lord Mountbatten",
+          "isCorrect": false
+        },
+        {
+          "body": "Cyril Radcliffe",
+          "isCorrect": true
+        },
+        {
+          "body": "V.P. Menon",
+          "isCorrect": false
+        },
+        {
+          "body": "Stafford Cripps",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Radcliffe Line, demarcating the boundary between India and Pakistan, was drawn by the Boundary Commission chaired by the British lawyer Cyril Radcliffe, who had no prior experience of India and completed the task in just a few weeks before the transfer of power in August 1947.",
+      "concept_group_id": "hist-modern-radcliffe-line-boundary-commission",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-011",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Jammu and Kashmir's accession to India in October 1947, formalised through the Instrument of Accession, was signed by:",
+      "options": [
+        {
+          "body": "the Nizam of Hyderabad",
+          "isCorrect": false
+        },
+        {
+          "body": "Sheikh Abdullah",
+          "isCorrect": false
+        },
+        {
+          "body": "Maharaja Hari Singh",
+          "isCorrect": true
+        },
+        {
+          "body": "the Nawab of Junagadh",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Maharaja Hari Singh, the ruler of the princely state of Jammu and Kashmir, signed the Instrument of Accession to India in October 1947 amid a tribal invasion backed by Pakistan -- a distinct integration episode from the separate cases of Junagadh and Hyderabad.",
+      "concept_group_id": "hist-modern-jk-instrument-of-accession-hari-singh",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-012",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Shimla Conference of 1945, convened by Viceroy Lord Wavell to discuss a proposal for an interim government, ultimately failed chiefly over disagreement on:",
+      "options": [
+        {
+          "body": "the status of the Andaman and Nicobar Islands",
+          "isCorrect": false
+        },
+        {
+          "body": "the exact date for British withdrawal from India",
+          "isCorrect": false
+        },
+        {
+          "body": "the boundary of a future partition",
+          "isCorrect": false
+        },
+        {
+          "body": "League's demand for exclusive Muslim nominations",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Shimla Conference of 1945, called under the Wavell Plan to discuss a reconstituted executive council, broke down chiefly because the Muslim League insisted on its exclusive right to nominate all Muslim members, a demand the Congress would not accept since it also represented Muslim members within its own ranks.",
+      "concept_group_id": "hist-modern-shimla-conference-1945-wavell-plan-failure",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-013",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Gandhi's early political experiments with satyagraha as a technique of resistance began in South Africa, where in 1894 he helped found the:",
+      "options": [
+        {
+          "body": "Natal Indian Congress",
+          "isCorrect": true
+        },
+        {
+          "body": "South African National Congress",
+          "isCorrect": false
+        },
+        {
+          "body": "Transvaal Indian Association",
+          "isCorrect": false
+        },
+        {
+          "body": "Indian Opinion Party",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Gandhi helped found the Natal Indian Congress in 1894 to organise resistance against discriminatory laws targeting the Indian community in South Africa -- an early organisational step, years before his development of satyagraha and long before his return to India in 1915.",
+      "concept_group_id": "hist-modern-natal-indian-congress-1894-gandhi",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-014",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bhagat Singh, along with his associates Rajguru and Sukhdev, was executed in the Lahore Conspiracy Case on:",
+      "options": [
+        {
+          "body": "13 April 1930",
+          "isCorrect": false
+        },
+        {
+          "body": "23 March 1931",
+          "isCorrect": true
+        },
+        {
+          "body": "8 April 1929",
+          "isCorrect": false
+        },
+        {
+          "body": "26 January 1932",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bhagat Singh was executed, along with Rajguru and Sukhdev, on 23 March 1931 in the Lahore Conspiracy Case -- distinct from the Assembly Bomb incident of 8 April 1929, in which Bhagat Singh and Batukeshwar Dutt had deliberately courted arrest without seeking to harm anyone.",
+      "concept_group_id": "hist-modern-bhagat-singh-execution-23-march-1931",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-015",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Subhas Chandra Bose, after his resignation as Congress president amid differences with Gandhi and the party leadership, founded a new political outfit in 1939 called the:",
+      "options": [
+        {
+          "body": "Swaraj Party",
+          "isCorrect": false
+        },
+        {
+          "body": "Azad Hind Fauj",
+          "isCorrect": false
+        },
+        {
+          "body": "Forward Bloc",
+          "isCorrect": true
+        },
+        {
+          "body": "Khudai Khidmatgar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "After resigning as Congress president in 1939 amid disagreements with Gandhi and the party's senior leadership, Subhas Chandra Bose founded the Forward Bloc as a more radical political platform, several years before his later leadership of the Azad Hind Fauj (INA).",
+      "concept_group_id": "hist-modern-forward-bloc-1939-subhas-bose",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-016",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Azad Hind Fauj (Indian National Army) was re-established and substantially expanded, under the leadership of Subhas Chandra Bose, in 1943 at:",
+      "options": [
+        {
+          "body": "Berlin",
+          "isCorrect": false
+        },
+        {
+          "body": "Rangoon",
+          "isCorrect": false
+        },
+        {
+          "body": "Tokyo",
+          "isCorrect": false
+        },
+        {
+          "body": "Singapore",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Subhas Chandra Bose reorganised and substantially expanded the Azad Hind Fauj (Indian National Army) in Singapore in 1943, taking over and building upon the earlier INA that had been raised under Captain Mohan Singh with Japanese support.",
+      "concept_group_id": "hist-modern-azad-hind-fauj-1943-singapore-bose",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-017",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indian Councils Act of 1861, passed in the aftermath of the 1857 revolt, was notable chiefly for:",
+      "options": [
+        {
+          "body": "reintroducing councils with a few nominated Indians in law-making",
+          "isCorrect": true
+        },
+        {
+          "body": "introducing separate electorates for Muslims",
+          "isCorrect": false
+        },
+        {
+          "body": "granting full provincial autonomy to Indian legislatures",
+          "isCorrect": false
+        },
+        {
+          "body": "transferring the government of India from the Crown back to the East India Company",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Indian Councils Act of 1861 reintroduced legislative councils (abolished after 1857) and, for the first time, allowed a small number of nominated Indians to sit on them in an advisory capacity -- a modest step later expanded by the Indian Councils Act of 1892 and the Morley-Minto reforms of 1909.",
+      "concept_group_id": "hist-modern-indian-councils-act-1861",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-018",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Indian Universities Act of 1904, passed during Lord Curzon's viceroyalty, was widely criticised by Indian nationalists chiefly because it:",
+      "options": [
+        {
+          "body": "abolished university education for Indians entirely",
+          "isCorrect": false
+        },
+        {
+          "body": "increased official government control over university administration and syllabi",
+          "isCorrect": true
+        },
+        {
+          "body": "made English-medium instruction compulsory for the first time",
+          "isCorrect": false
+        },
+        {
+          "body": "transferred all universities to private missionary control",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Indian Universities Act of 1904, enacted under Lord Curzon, tightened official government control over university administration, senates and syllabi, a move widely seen by Indian nationalists as curbing the growing independence of Indian higher education.",
+      "concept_group_id": "hist-modern-universities-act-1904-curzon",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-019",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Eka Movement of 1921-22, a peasant agitation in the Awadh region of the United Provinces against oppressive rents and forced labour, drew leadership chiefly from:",
+      "options": [
+        {
+          "body": "the Muslim League's provincial unit",
+          "isCorrect": false
+        },
+        {
+          "body": "the Indian National Congress's central leadership alone",
+          "isCorrect": false
+        },
+        {
+          "body": "local peasant leaders, including Madari Pasi",
+          "isCorrect": true
+        },
+        {
+          "body": "British-appointed village headmen",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Eka ('unity') Movement of 1921-22 in the Awadh region mobilised peasants against oppressive rents, illegal levies and forced labour, drawing its leadership chiefly from local figures such as Madari Pasi rather than from the Congress's central leadership, which kept some distance from its more radical methods.",
+      "concept_group_id": "hist-modern-eka-movement-1921-awadh-madari-pasi",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'; standard peasant movement references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb09-020",
+      "subject": "History",
+      "topic": "Modern",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Sree Narayana Dharma Paripalana (SNDP) Movement, a significant social reform movement in Kerala challenging caste-based discrimination, is associated with the guiding philosophy of:",
+      "options": [
+        {
+          "body": "B.R. Ambedkar",
+          "isCorrect": false
+        },
+        {
+          "body": "E.V. Ramasamy (Periyar)",
+          "isCorrect": false
+        },
+        {
+          "body": "Jyotiba Phule",
+          "isCorrect": false
+        },
+        {
+          "body": "Narayana Guru",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The SNDP Movement in Kerala was guided by the philosophy of Narayana Guru, whose teaching -- summarised in the phrase 'one caste, one religion, one god for all humankind' -- challenged caste-based discrimination, particularly within the Ezhava community.",
+      "concept_group_id": "hist-modern-sndp-movement-narayana-guru-kerala",
+      "source_citation": "NCERT Class VIII Social Science, 'Our Pasts III'",
+      "status": "draft"
+    }
+  ]
+}

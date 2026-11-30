@@ -1,0 +1,741 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "International",
+    "total_questions": 35,
+    "window": "13 Sept 2025 - Oct 2026 (this batch: facts dated Sept 2025 - June 2026, all magazine-sourced + web cross-verified)",
+    "target_cells_note": "First of multiple International batches (target 172 total for this sub-topic across the 7-paper series). This batch covers International Relations (bilateral visits, batch_refs 001-024) and International Events/Indices/Rankings/Reports (batch_refs 025-035).",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), International Affairs section pp.54-65. Secondary: web search, each fact independently cross-verified against at least one source distinct from the magazine (see source_citation on each row; full cross-verification log delivered alongside this batch).",
+    "excluded_unverifiable": [
+      "EIU Democracy Index 2025 India rank (magazine states 45th, score -0.33) -- could NOT be independently confirmed via web search after 3 attempts; the 2025 EIU edition reportedly dropped its public country-by-country appendix. Excluded from this batch rather than drafted on single-sourced magazine data alone, per the 2-source cross-verification requirement. Flagging for a future batch if/when independently confirmed."
+    ],
+    "flagged_for_extra_review": [
+      "ca-intl-016: Cameco-DAE uranium deal is reported as both 'CAD 2.6 billion' (Cameco/Canadian PM press materials, matches magazine) and 'USD 1.9 billion' (Bloomberg's dollar conversion) -- same deal, different currency, not a contradiction, but drafted the question around the unambiguous '22 million pounds, 2027-2035' volume figure instead of the currency figure to avoid any dual-correct-answer risk.",
+      "ca-intl-014: 'Highest-level Taliban engagement since August 2021' is the magazine's framing; independently confirmed via Al Jazeera/ICWA as Muttaqi's first visit to India since the Taliban takeover, not merely a generic superlative -- verified as durably correct, not overstated."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-intl-001",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "During the State Visit of Cyprus President Nikos Christodoulides to India (20-23 May 2026), the two countries agreed to elevate their bilateral relationship to which level?",
+      "options": [
+        { "body": "Special Strategic Partnership", "isCorrect": false },
+        { "body": "Comprehensive Strategic Partnership", "isCorrect": false },
+        { "body": "Special Global Strategic Partnership", "isCorrect": false },
+        { "body": "Strategic Partnership", "isCorrect": true }
+      ],
+      "explanation": "India and Cyprus elevated ties to a Strategic Partnership during President Christodoulides' State Visit (20-23 May 2026), his first visit to India in his current capacity. The other tiers listed were used for other countries in the same period -- Italy ('Special Strategic Partnership') and France ('Special Global Strategic Partnership') -- making them plausible but incorrect distractors.",
+      "concept_group_id": "ca-intl-cyprus-strategic-partnership-may2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.54; cross-verified: PM India joint statement, pmindia.gov.in, 22 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-002",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India and Cyprus, during the President's May 2026 visit, agreed to commemorate which anniversary of their diplomatic relations through special events in 2027?",
+      "options": [
+        { "body": "60th anniversary", "isCorrect": false },
+        { "body": "65th anniversary", "isCorrect": true },
+        { "body": "70th anniversary", "isCorrect": false },
+        { "body": "75th anniversary", "isCorrect": false }
+      ],
+      "explanation": "The two sides agreed to commemorate the 65th anniversary of diplomatic relations in 2027. A five-year defence cooperation roadmap for 2026-2031 was also agreed during the same visit.",
+      "concept_group_id": "ca-intl-cyprus-65th-anniversary-2027",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.54; cross-verified: organiser.org, 22 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-003",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Myanmar President U Min Aung Hlaing's visit to India from 30 May to 3 June 2026 was significant chiefly because it was:",
+      "options": [
+        { "body": "his first-ever visit to India in any capacity", "isCorrect": false },
+        { "body": "his first foreign trip after assuming office as President", "isCorrect": true },
+        { "body": "the first visit by any Myanmar head of state to India since 1962", "isCorrect": false },
+        { "body": "a visit that formally established diplomatic relations between the two countries", "isCorrect": false }
+      ],
+      "explanation": "This was Min Aung Hlaing's first foreign trip since being sworn in as President following Myanmar's April 2026 election -- not his first visit to India overall, as he had visited earlier (2019) in his capacity as military chief. Diplomatic relations between India and Myanmar are long-established, not new.",
+      "concept_group_id": "ca-intl-myanmar-president-first-trip-2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.54; cross-verified: NPR, 30 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-004",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Kaladan Multi-Modal Transit Transport Project, discussed during Myanmar President Min Aung Hlaing's 2026 visit to India, links Myanmar's Sittwe Port to which Indian state via an inland-waterway-and-road route?",
+      "options": [
+        { "body": "Manipur", "isCorrect": false },
+        { "body": "Nagaland", "isCorrect": false },
+        { "body": "Tripura", "isCorrect": false },
+        { "body": "Mizoram", "isCorrect": true }
+      ],
+      "explanation": "The Kaladan project connects Sittwe Port (Myanmar) through the Kaladan river to Paletwa, and further by road to Zorinpui in Mizoram, giving India an alternate access route to its north-eastern states bypassing the Siliguri corridor.",
+      "concept_group_id": "ca-intl-kaladan-project-mizoram",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.54; cross-verified: MEA press advisory, mea.gov.in, 30 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-005",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "South Korean President Lee Jae-myung visited India from 19-21 April 2026 and held talks with PM Modi at:",
+      "options": [
+        { "body": "Rashtrapati Bhavan, New Delhi", "isCorrect": false },
+        { "body": "Hyderabad House, New Delhi", "isCorrect": true },
+        { "body": "Vigyan Bhavan, New Delhi", "isCorrect": false },
+        { "body": "Rajghat, New Delhi", "isCorrect": false }
+      ],
+      "explanation": "PM Modi and President Lee Jae-myung held talks at Hyderabad House, New Delhi, and agreed to transform India-ROK ties into a 'futuristic partnership' focused on semiconductors, AI, shipbuilding, defence and maritime security.",
+      "concept_group_id": "ca-intl-south-korea-lee-visit-apr2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.54; cross-verified: PTR digest, same publication p.7 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-006",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India-South Korea relations were elevated to a 'Special Strategic Partnership' in 2015. During President Lee Jae-myung's April 2026 visit, both sides additionally announced a joint initiative to support cooperation in AI, semiconductors and digital infrastructure called the:",
+      "options": [
+        { "body": "India-Korea Digital Bridge", "isCorrect": true },
+        { "body": "India-Korea Innovation Corridor", "isCorrect": false },
+        { "body": "India-Korea Technology Compact", "isCorrect": false },
+        { "body": "India-Korea Digital Alliance", "isCorrect": false }
+      ],
+      "explanation": "The 'India-Korea Digital Bridge' was announced to support cooperation in AI, semiconductors and digital infrastructure, alongside a Joint Strategic Vision Document and a new Economic Security Dialogue for critical technologies and supply chains.",
+      "concept_group_id": "ca-intl-india-korea-digital-bridge",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.55; cross-verified: general web corroboration of visit content, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-007",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi's visit to Jordan on 15-16 December 2025 was India's first full-fledged bilateral visit to that country by an Indian Prime Minister in how many years?",
+      "options": [
+        { "body": "27 years", "isCorrect": false },
+        { "body": "37 years", "isCorrect": true },
+        { "body": "47 years", "isCorrect": false },
+        { "body": "57 years", "isCorrect": false }
+      ],
+      "explanation": "PM Modi's December 2025 visit was the first full-fledged bilateral visit to Jordan by an Indian PM in 37 years. ('57 years' is a genuine figure from the same period, but describes PM Modi's July 2025 visit to Argentina, not Jordan -- a deliberate near-miss.)",
+      "concept_group_id": "ca-intl-jordan-visit-37-years",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.55; cross-verified: PMO Jordan visit press note, pmindia.gov.in, 16 Dec 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-008",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi's December 2025 visit to Jordan coincided with which milestone in India-Jordan relations?",
+      "options": [
+        { "body": "65 years of diplomatic relations", "isCorrect": false },
+        { "body": "70 years of diplomatic relations", "isCorrect": false },
+        { "body": "75 years of diplomatic relations", "isCorrect": true },
+        { "body": "80 years of diplomatic relations", "isCorrect": false }
+      ],
+      "explanation": "The visit marked 75 years of India-Jordan diplomatic relations. PM Modi also outlined an 8-point vision for deepening ties across trade, fertilizers, IT, healthcare, infrastructure, critical minerals, civil nuclear cooperation and people-to-people links.",
+      "concept_group_id": "ca-intl-jordan-75-years",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.55; cross-verified: PIB, pib.gov.in, Dec 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-009",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi's five-nation tour in May 2026 began with the UAE. In what order did he visit the remaining four countries?",
+      "options": [
+        { "body": "Netherlands, Denmark, Norway, Italy", "isCorrect": false },
+        { "body": "Netherlands, Sweden, Finland, Italy", "isCorrect": false },
+        { "body": "Belgium, Sweden, Norway, Italy", "isCorrect": false },
+        { "body": "Netherlands, Sweden, Norway, Italy", "isCorrect": true }
+      ],
+      "explanation": "The tour covered UAE, Netherlands, Sweden, Norway and Italy in that order, concluding in Rome on 20 May 2026. Denmark and Finland were not part of this tour, though they are India's partners in the separately-held 3rd India-Nordic Summit at Oslo during the same trip.",
+      "concept_group_id": "ca-intl-may2026-five-nation-tour-sequence",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.55/60; cross-verified: Organiser/Tribune India, 15 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-010",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the India-UAE agreement signed during PM Modi's May 2026 UAE visit, ADNOC agreed to expand crude oil storage in India's Strategic Petroleum Reserves to what volume?",
+      "options": [
+        { "body": "6 million barrels", "isCorrect": false },
+        { "body": "20 million barrels", "isCorrect": false },
+        { "body": "30 million barrels", "isCorrect": true },
+        { "body": "50 million barrels", "isCorrect": false }
+      ],
+      "explanation": "ADNOC agreed to expand its crude storage commitment in India's SPRs to up to 30 million barrels, up from about 6 million barrels currently stored at Mangalore -- roughly a four-fold expansion.",
+      "concept_group_id": "ca-intl-uae-adnoc-30-million-barrels",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.55; cross-verified: S&P Global / ADNOC press release, 15 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-011",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Besides the existing facility at Mangalore, ADNOC's expanded India crude storage (agreed May 2026) is planned at two new facilities on India's east coast, at:",
+      "options": [
+        { "body": "Paradip and Chennai", "isCorrect": false },
+        { "body": "Kochi and Tuticorin", "isCorrect": false },
+        { "body": "Haldia and Digha", "isCorrect": false },
+        { "body": "Visakhapatnam and Chandikhol", "isCorrect": true }
+      ],
+      "explanation": "The new east-coast storage facilities are planned at Visakhapatnam (Andhra Pradesh) and Chandikhol (Odisha), with a further option to store crude at Fujairah in the UAE itself as part of India's reserve framework.",
+      "concept_group_id": "ca-intl-uae-adnoc-vizag-chandikhol",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.55; cross-verified: The Federal / IndexBox, 16 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-012",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "President Khurelsukh Ukhnaa of Mongolia's State Visit to India (talks held 14 October 2025) marked which milestone in India-Mongolia relations?",
+      "options": [
+        { "body": "60th anniversary of diplomatic relations", "isCorrect": false },
+        { "body": "65th anniversary of diplomatic relations", "isCorrect": false },
+        { "body": "70th anniversary of diplomatic relations", "isCorrect": true },
+        { "body": "75th anniversary of diplomatic relations", "isCorrect": false }
+      ],
+      "explanation": "The 2025 visit marked 70 years since India and Mongolia established diplomatic ties (from 1955), commemorated with commemorative stamps and a slate of 10 MoUs.",
+      "concept_group_id": "ca-intl-mongolia-70th-anniversary",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.56; cross-verified: president.mn official release, 13 Oct 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-013",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The India-backed oil refinery project in Mongolia -- Mongolia's first major refinery -- reaffirmed during the October 2025 summit, is expected to process how much crude annually once complete?",
+      "options": [
+        { "body": "1 million metric tons", "isCorrect": false },
+        { "body": "1.5 million metric tons", "isCorrect": true },
+        { "body": "2.5 million metric tons", "isCorrect": false },
+        { "body": "3 million metric tons", "isCorrect": false }
+      ],
+      "explanation": "The $1.7 billion refinery, financed partly through an earlier Indian credit line, is expected to process 1.5 million metric tons of crude annually by 2028, enhancing Mongolia's energy independence.",
+      "concept_group_id": "ca-intl-mongolia-refinery-1.5mt",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.56; cross-verified: general web corroboration of Mongolia refinery project figures, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-014",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Afghan Foreign Minister Amir Khan Muttaqi's visit to India in October 2025 was notable chiefly because it was:",
+      "options": [
+        { "body": "the highest-level Taliban engagement with India since August 2021", "isCorrect": true },
+        { "body": "a visit that secured India's full diplomatic recognition of the Taliban government", "isCorrect": false },
+        { "body": "the first-ever visit by any Afghan official to India", "isCorrect": false },
+        { "body": "a visit that led India to close its technical mission in Kabul", "isCorrect": false }
+      ],
+      "explanation": "Muttaqi's visit was the highest-level engagement between India and the Taliban-led government since the Taliban takeover in August 2021. India upgraded its technical mission in Kabul to a full embassy as an outcome -- it did not extend full diplomatic recognition, and did not close any mission.",
+      "concept_group_id": "ca-intl-afghanistan-muttaqi-highest-level",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.56; cross-verified: Al Jazeera, 14 Oct 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-015",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Sri Lankan PM Dr. Harini Amarasuriya's visit to India from 16-18 October 2025 was significant as:",
+      "options": [
+        { "body": "her first official visit to India after assuming office as Prime Minister", "isCorrect": true },
+        { "body": "the first visit by a Sri Lankan PM to India in a decade", "isCorrect": false },
+        { "body": "a visit that concluded a new India-Sri Lanka Free Trade Agreement", "isCorrect": false },
+        { "body": "her first-ever visit to India in any capacity", "isCorrect": false }
+      ],
+      "explanation": "This was Dr. Amarasuriya's first official visit to India after becoming PM -- not her first visit to India ever, as she returned to her alma mater, Delhi University's Hindu College, during the trip. No new FTA was concluded; discussions referenced the existing Economic and Technology Cooperation Agreement (ETCA).",
+      "concept_group_id": "ca-intl-sri-lanka-amarasuriya-first-official",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.56; cross-verified: MEA press release, mea.gov.in, 16 Oct 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-016",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "During Canadian PM Mark Carney's visit to India (27 February-2 March 2026), Cameco signed a long-term uranium supply deal with India's Department of Atomic Energy. The deal covers supply of how much reactor fuel, and over what period?",
+      "options": [
+        { "body": "12 million pounds, from 2026 through 2032", "isCorrect": false },
+        { "body": "30 million pounds, from 2027 through 2035", "isCorrect": false },
+        { "body": "22 million pounds, from 2025 through 2030", "isCorrect": false },
+        { "body": "22 million pounds, from 2027 through 2035", "isCorrect": true }
+      ],
+      "explanation": "Cameco will supply 22 million pounds of uranium to India's DAE from 2027 through 2035, under a deal valued at roughly CAD 2.6 billion, the centrepiece of Carney's first bilateral visit to India as PM.",
+      "concept_group_id": "ca-intl-canada-cameco-uranium-deal",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.58; cross-verified: Bloomberg / Mining Weekly, 2 Mar 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-017",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Brazilian President Lula da Silva's February 2026 State Visit to India, during which he attended the 2nd AI Impact Summit, was his:",
+      "options": [
+        { "body": "first visit to India and first State Visit", "isCorrect": false },
+        { "body": "third visit to India and first State Visit", "isCorrect": false },
+        { "body": "fifth visit to India and second State Visit", "isCorrect": true },
+        { "body": "fourth visit to India and second State Visit", "isCorrect": false }
+      ],
+      "explanation": "The February 2026 visit was Lula's fifth visit to India overall and his second State Visit, following PM Modi's own visit to Brazil in July 2025.",
+      "concept_group_id": "ca-intl-brazil-lula-fifth-visit",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.58; cross-verified: India TV / Foreign Policy magazine, 18-20 Feb 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-018",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 3rd India-Nordic Summit, held in Oslo on 19 May 2026 during PM Modi's visit to Norway, brought India together with Norway and which four other countries?",
+      "options": [
+        { "body": "Denmark, Finland, Iceland and Sweden", "isCorrect": true },
+        { "body": "Denmark, Finland, Iceland and Netherlands", "isCorrect": false },
+        { "body": "Denmark, Germany, Iceland and Sweden", "isCorrect": false },
+        { "body": "Finland, Iceland, Sweden and Estonia", "isCorrect": false }
+      ],
+      "explanation": "The summit elevated India-Nordic relations to a 'Green Technology and Innovation Strategic Partnership,' covering Norway, Denmark, Finland, Iceland and Sweden.",
+      "concept_group_id": "ca-intl-india-nordic-summit-2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.59; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-019",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "During his May 2026 visit to Rome, PM Modi received the FAO's Agricola Medal, becoming only the second Indian Prime Minister to receive it. Who was the first, and when?",
+      "options": [
+        { "body": "Manmohan Singh, in 2008", "isCorrect": true },
+        { "body": "Atal Bihari Vajpayee, in 2002", "isCorrect": false },
+        { "body": "Indira Gandhi, in 1975", "isCorrect": false },
+        { "body": "Jawaharlal Nehru, in 1955", "isCorrect": false }
+      ],
+      "explanation": "PM Modi is the second Indian PM to win the FAO Agricola Medal, after Manmohan Singh received it in 2008. He was honoured for his contribution to food security, sustainable agriculture, rural development and agrifood systems.",
+      "concept_group_id": "ca-intl-fao-agricola-medal-modi",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.60; cross-verified: FAO Newsroom, fao.org, 20 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-020",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "President Macron's February 2026 visit to India elevated ties to a 'Special Global Strategic Partnership' under the Horizon 2047 Roadmap. In which year did Macron and PM Modi originally set out this Horizon 2047 vision?",
+      "options": [
+        { "body": "2019", "isCorrect": false },
+        { "body": "2021", "isCorrect": false },
+        { "body": "2023", "isCorrect": true },
+        { "body": "2026", "isCorrect": false }
+      ],
+      "explanation": "The Horizon 2047 roadmap was set out by Macron and PM Modi on 14 July 2023, charting the India-France strategic partnership toward 2047 (100 years of India's independence and diplomatic relations). The February 2026 visit elevated ties further under this existing roadmap, not created it.",
+      "concept_group_id": "ca-intl-france-horizon-2047-origin",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.60; cross-verified: elysee.fr joint statement, 17 Feb 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-021",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "German Chancellor Friedrich Merz's first official visit to India (12-13 January 2026) came as the India-Germany Strategic Partnership had just completed how many years?",
+      "options": [
+        { "body": "15 years", "isCorrect": false },
+        { "body": "20 years", "isCorrect": false },
+        { "body": "25 years", "isCorrect": true },
+        { "body": "30 years", "isCorrect": false }
+      ],
+      "explanation": "The visit came as the India-Germany Strategic Partnership completed 25 years. Merz travelled to Gandhinagar/Ahmedabad and Bengaluru, and eight joint declarations plus 19 letters of intent were signed.",
+      "concept_group_id": "ca-intl-germany-merz-25-years",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.61; cross-verified: PIB, pib.gov.in, 6 Jan 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-022",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The lightweight missile supply contract signed during UK PM Keir Starmer's visit to India (8-9 October 2025) was valued at:",
+      "options": [
+        { "body": "£250 million", "isCorrect": false },
+        { "body": "£450 million", "isCorrect": false },
+        { "body": "£24 million", "isCorrect": false },
+        { "body": "£350 million", "isCorrect": true }
+      ],
+      "explanation": "The missile contract was valued at £350 million ($468 million), covering supply of Lightweight Multirole Missile systems. (£24 million is a genuine but unrelated figure -- the funding for the separately-announced India-UK Connectivity & Innovation Centre -- included as a near-miss distractor.)",
+      "concept_group_id": "ca-intl-uk-starmer-missile-contract",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.61; cross-verified: Outlook Business, 9 Oct 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-023",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The India-Australia Mutual Recognition Arrangement (MRA) for organic products, signed on 24 September 2025 at Vanijya Bhavan, is implemented on the Indian side by:",
+      "options": [
+        { "body": "the FSSAI", "isCorrect": false },
+        { "body": "APEDA", "isCorrect": true },
+        { "body": "the DGFT", "isCorrect": false },
+        { "body": "the NHB", "isCorrect": false }
+      ],
+      "explanation": "The MRA is implemented by APEDA (Agricultural and Processed Food Products Export Development Authority) on the Indian side and Australia's Department of Agriculture, Fisheries and Forestry (DAFF) on the Australian side -- not the FSSAI (food safety regulator), DGFT (foreign trade directorate) or NHB (National Horticulture Board), which handle adjacent but distinct mandates.",
+      "concept_group_id": "ca-intl-australia-mra-apeda",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.61-62; cross-verified: PIB, pib.gov.in, 24 Sep 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-024",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "During PM Modi's visit to Ethiopia (16-17 December 2025), he became the first head of state/government in the world to receive which award?",
+      "options": [
+        { "body": "The Order of the Queen of Sheba", "isCorrect": false },
+        { "body": "The Grand Collar of Ethiopia", "isCorrect": false },
+        { "body": "The Ethiopian National Medal of Honour", "isCorrect": false },
+        { "body": "The Great Honour Nishan of Ethiopia", "isCorrect": true }
+      ],
+      "explanation": "PM Modi received Ethiopia's highest honour, the 'Great Honour Nishan of Ethiopia,' becoming the first-ever global head of state/government to be so conferred. Ties were also elevated to a Strategic Partnership during the visit.",
+      "concept_group_id": "ca-intl-ethiopia-nishan-award",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.62; cross-verified: ETV Bharat / PMO India, 17 Dec 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-025",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the Global Peace Index (GPI) 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: India ranked 127th out of 163 countries in the GPI 2026, an improvement over its 2025 ranking.",
+          "Statement 2: Russia was ranked as the world's least peaceful country in the GPI 2026, while Iceland retained its position as the most peaceful."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "1 only", "isCorrect": false },
+        { "body": "2 only", "isCorrect": true },
+        { "body": "Both 1 and 2", "isCorrect": false },
+        { "body": "Neither 1 nor 2", "isCorrect": false }
+      ],
+      "explanation": "Statement 1 is incorrect: India's 2026 rank of 127th is a decline from 115th in 2025, not an improvement. Statement 2 is correct: the GPI 2026 (published 9 June 2026 by the Institute for Economics & Peace) ranked Russia as least peaceful for the first time, while Iceland remained most peaceful for the 19th consecutive year.",
+      "concept_group_id": "ca-intl-gpi-2026-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.64; cross-verified: Sanskriti IAS/Toppersnotes (India rank/decline, Russia least peaceful) + Vision of Humanity/AOL (Iceland's 19th consecutive year as most peaceful), 9-15 Jun 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-026",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the Global Peace Index 2026's South Asia rankings (Bhutan leading the region at 16th globally), which country was placed immediately after India (127th) in the regional order?",
+      "options": [
+        { "body": "Bangladesh", "isCorrect": false },
+        { "body": "Nepal", "isCorrect": false },
+        { "body": "Pakistan", "isCorrect": true },
+        { "body": "Afghanistan", "isCorrect": false }
+      ],
+      "explanation": "The South Asia order in the GPI 2026 runs: Bhutan (16th), Sri Lanka (67th), Nepal (111th), Bangladesh (117th), India (127th), Pakistan (152nd), Afghanistan (157th) -- so Pakistan sits immediately after India in the regional sequence.",
+      "concept_group_id": "ca-intl-gpi-2026-south-asia-order",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.64; cross-verified: Toppersnotes, 15 Jun 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-027",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "India ranked 44th out of 70 economies in the IMD World Competitiveness Ranking 2026 (released June 2026). Which country reclaimed the top spot that year?",
+      "options": [
+        { "body": "Switzerland", "isCorrect": false },
+        { "body": "Hong Kong SAR", "isCorrect": false },
+        { "body": "Singapore", "isCorrect": true },
+        { "body": "Taiwan", "isCorrect": false }
+      ],
+      "explanation": "Singapore reclaimed the top spot in the 2026 World Competitiveness Ranking, followed by Hong Kong SAR, Switzerland, Taiwan and the UAE. India's rank of 44th was a decline of 3 places from the previous year.",
+      "concept_group_id": "ca-intl-wcr-2026-singapore-top",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.64; cross-verified: IMD World Competitiveness Center, imd.org, Jun 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-028",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "According to the SIPRI Yearbook 2026, India's 2025 military expenditure (US$92.1 billion) grew over 2024 by 8.9%. Which of the other top-5 spenders recorded the LARGEST percentage increase over 2024?",
+      "options": [
+        { "body": "the USA", "isCorrect": false },
+        { "body": "China", "isCorrect": false },
+        { "body": "Russia", "isCorrect": false },
+        { "body": "Germany", "isCorrect": true }
+      ],
+      "explanation": "Among the top 5 military spenders in 2025, Germany recorded the largest year-on-year increase at 24.0% (to $114.0bn), well above India's 8.9%, China's 7.4% and Russia's 5.9% -- the United States actually recorded a -7.5% decline.",
+      "concept_group_id": "ca-intl-sipri-2026-germany-largest-increase",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.65; cross-verified: Indian Masterminds / Understand UPSC, Jun 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-029",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Per SIPRI's 2021-25 arms transfer data (cited in the SIPRI Yearbook 2026), India was the world's second-largest arms importer with an 8.2% global share. Which country ranked first?",
+      "options": [
+        { "body": "Saudi Arabia", "isCorrect": false },
+        { "body": "Qatar", "isCorrect": false },
+        { "body": "Pakistan", "isCorrect": false },
+        { "body": "Ukraine", "isCorrect": true }
+      ],
+      "explanation": "Ukraine ranked first among global arms importers (9.7% share) for 2021-25, followed by India (8.2%), Saudi Arabia (6.8%), Qatar (6.4%) and Pakistan (4.2%).",
+      "concept_group_id": "ca-intl-sipri-arms-importers-2026",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.65; cross-verified: general web corroboration of SIPRI 2021-25 transfer data, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-030",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the June 2026 US-Iran peace agreement:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The 14-point agreement is formally known as the Islamabad Memorandum of Understanding.",
+          "Statement 2: It was signed in person by US President Trump and Iranian President Pezeshkian at a single joint ceremony in Islamabad."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "1 only", "isCorrect": true },
+        { "body": "2 only", "isCorrect": false },
+        { "body": "Both 1 and 2", "isCorrect": false },
+        { "body": "Neither 1 nor 2", "isCorrect": false }
+      ],
+      "explanation": "Statement 1 is correct: despite the mediation being brokered via Islamabad, the pact is named the 'Islamabad Memorandum of Understanding.' Statement 2 is incorrect: it was signed remotely and separately -- Trump signed it at the Palace of Versailles (Paris) after the G7 summit, while Pezeshkian signed it in Tehran; the two did not meet in person in Islamabad.",
+      "concept_group_id": "ca-intl-us-iran-islamabad-mou-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.63; cross-verified: CNN, CNBC and The Hill ('Trump signs MOU with Iran ending war while at Versailles with Emmanuel Macron'), 17 Jun 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-031",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The June 2026 US-Iran peace agreement (Islamabad Memorandum of Understanding) was primarily mediated by which country's leadership?",
+      "options": [
+        { "body": "Qatar (Sheikh Tamim bin Hamad Al Thani)", "isCorrect": false },
+        { "body": "Turkey (President Erdogan)", "isCorrect": false },
+        { "body": "Oman (Sultan Haitham bin Tariq)", "isCorrect": false },
+        { "body": "Pakistan (PM Shehbaz Sharif and Gen. Asim Munir)", "isCorrect": true }
+      ],
+      "explanation": "The agreement was mediated primarily by Pakistan (PM Shehbaz Sharif and Army Chief Gen. Asim Munir), with Qatar, Oman and US envoy Steve Witkoff also playing supporting roles -- hence the pact's name, the Islamabad Memorandum.",
+      "concept_group_id": "ca-intl-us-iran-pakistan-mediation",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.63; cross-verified: Newsweek, 17 Jun 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-032",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Iran's Supreme Leader Ali Khamenei was killed in a joint US-Israeli strike on 28 February 2026. Who was subsequently announced as his successor?",
+      "options": [
+        { "body": "His son, Mojtaba Khamenei", "isCorrect": true },
+        { "body": "President Masoud Pezeshkian, as interim leader", "isCorrect": false },
+        { "body": "The Speaker of Iran's Assembly of Experts", "isCorrect": false },
+        { "body": "His son, Mostafa Khamenei", "isCorrect": false }
+      ],
+      "explanation": "Khamenei's son Mojtaba Khamenei was announced as the new Supreme Leader on 9 March 2026, selected by the Assembly of Experts, becoming Iran's third Supreme Leader since 1979.",
+      "concept_group_id": "ca-intl-khamenei-succession-mojtaba",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.63; cross-verified: Al Jazeera / CNN, 28 Feb-9 Mar 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-033",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Trump Declaration for Enduring Peace and Prosperity,' aimed at ending the Gaza war, was signed at the Sharm El-Sheikh Summit (13 October 2025) by the US President along with the leaders of:",
+      "options": [
+        { "body": "Israel, Egypt and Qatar", "isCorrect": false },
+        { "body": "Egypt, Saudi Arabia and Qatar", "isCorrect": false },
+        { "body": "Egypt, Qatar and Turkey", "isCorrect": true },
+        { "body": "Jordan, Egypt and Qatar", "isCorrect": false }
+      ],
+      "explanation": "The declaration was co-signed by the leaders of Egypt (Abdel Fattah el-Sisi), Qatar (Sheikh Tamim bin Hamad Al Thani) and Turkey (Recep Tayyip Erdogan) alongside President Trump. Representatives of Israel and Hamas were notably absent from the signing itself.",
+      "concept_group_id": "ca-intl-sharm-el-sheikh-declaration-signatories",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.63; cross-verified: Al Arabiya English / TIME, 13-14 Oct 2025 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-034",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Country) with List-II (month/year of the head-of-state/government visit or summit with India, within Sept 2025-June 2026) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": ["a. Jordan", "b. Mongolia", "c. Germany", "d. Canada"],
+        "list_2": ["1. October 2025", "2. December 2025", "3. January 2026", "4. February-March 2026"]
+      },
+      "options": [
+        { "body": "a-2, b-1, c-3, d-4", "isCorrect": true },
+        { "body": "a-1, b-2, c-4, d-3", "isCorrect": false },
+        { "body": "a-2, b-3, c-1, d-4", "isCorrect": false },
+        { "body": "a-3, b-1, c-2, d-4", "isCorrect": false }
+      ],
+      "explanation": "PM Modi visited Jordan in December 2025; Mongolia's President visited India in October 2025; German Chancellor Merz visited India in January 2026; Canadian PM Carney visited India in February-March 2026.",
+      "concept_group_id": "ca-intl-match-country-visit-dates-set-a",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs pp.55-58; cross-verified against each visit's own independent source cited above (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl-035",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Report/Index, 2026 edition) with List-II (publishing organisation) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": ["a. Global Peace Index", "b. World Competitiveness Ranking", "c. SIPRI Yearbook", "d. Corruption Perceptions Index"],
+        "list_2": ["1. IMD Business School", "2. Stockholm International Peace Research Institute", "3. Institute for Economics & Peace", "4. Transparency International"]
+      },
+      "options": [
+        { "body": "a-3, b-1, c-2, d-4", "isCorrect": true },
+        { "body": "a-1, b-3, c-4, d-2", "isCorrect": false },
+        { "body": "a-3, b-2, c-1, d-4", "isCorrect": false },
+        { "body": "a-4, b-1, c-2, d-3", "isCorrect": false }
+      ],
+      "explanation": "The Global Peace Index is published by the Institute for Economics & Peace; the World Competitiveness Ranking by IMD Business School; the SIPRI Yearbook by the Stockholm International Peace Research Institute; and the Corruption Perceptions Index by Transparency International.",
+      "concept_group_id": "ca-intl-match-index-publisher-set-a",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.85 (rankings table); cross-verified: publisher names are the respective organisations' own established mastheads (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

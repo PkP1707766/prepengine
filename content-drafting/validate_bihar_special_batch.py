@@ -43,7 +43,7 @@ def main(path):
     # ---- flagged_for_extra_review cross-check ----
     flags = data.get("meta", {}).get("flagged_for_extra_review", [])
     for entry in flags:
-        m = re.match(r"^(bs\d-\d{3})", entry)
+        m = re.match(r"^(bs\d-(?:[a-z]+-)?\d{3,4})", entry)
         if not m:
             issues.append(f"[FLAG PARSE] no batch_ref at start of: {entry[:80]}")
             continue
@@ -59,7 +59,7 @@ def main(path):
                 issues.append(f"[FLAG DIFFICULTY MISMATCH] {ref}: entry mentions '{label}' but actual difficulty is '{actual_diff}'")
         head_and_body = (q["body"] + " " + q["explanation"]).lower()
         stopwords = set("the a an of in on to for and or by is was are were be been being with this that these those which what if smart sme entry claim actual test rewrite kept per its it as at from but not only into over under about above below given most from".split())
-        entry_tail = re.sub(r"^bs\d-\d{3}[^\w]*", "", entry).lower()
+        entry_tail = re.sub(r"^bs\d-(?:[a-z]+-)?\d{3,4}[^\w]*", "", entry).lower()
         entry_tokens = [t for t in re.findall(r"[a-z]{4,}", entry_tail) if t not in stopwords and t not in TAG_WORDS]
         distinctive = [t for t in entry_tokens if len(t) >= 5]
         if distinctive:
@@ -69,7 +69,7 @@ def main(path):
 
     skipped = data.get("meta", {}).get("skipped_topics_worth_considering_for_future_batches", [])
     for entry in skipped:
-        for ref_cited in re.findall(r"bs\d-\d{3}", entry):
+        for ref_cited in re.findall(r"bs\d-(?:[a-z]+-)?\d{3,4}", entry):
             if ref_cited not in by_ref:
                 issues.append(f"[SKIPPED CITES MISSING REF] '{ref_cited}' cited in skipped-topics entry but not in questions[]: {entry[:80]}")
 

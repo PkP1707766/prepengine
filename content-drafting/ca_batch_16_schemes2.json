@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Schemes & Indices",
+    "total_questions": 10,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Second Schemes & Indices batch (20 done in batch 1; target 67). Covers the GST 2.0 rate rationalisation (rolled out 22 Sept 2025) and RBI monetary policy through 2026.",
+    "sourcing": "Web-sourced directly, each fact independently cross-verified across 2+ sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sch2-001",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "GST 2.0, India's next-generation GST rate rationalisation, was rolled out effective:",
+      "options": [
+        {
+          "body": "22 September 2025",
+          "isCorrect": true
+        },
+        {
+          "body": "1 October 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "3 September 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "1 April 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "GST 2.0 took effect on 22 September 2025 -- notably, this is 3 days into the window, but the GST Council's ANNOUNCEMENT of the reform came earlier, on 3 September 2025 (before the window, hence used as a near-miss distractor here rather than the tested fact).",
+      "concept_group_id": "ca-sch2-gst2-rollout-date",
+      "source_citation": "Cross-verified: Business Standard / TaxGuru, 22 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-002",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under GST 2.0, the old five-tier GST structure (0%, 5%, 12%, 18%, 28%) was simplified into a structure of:",
+      "options": [
+        {
+          "body": "0%, 8%, 16% and 32%",
+          "isCorrect": false
+        },
+        {
+          "body": "0%, 5%, 18% and 40%",
+          "isCorrect": true
+        },
+        {
+          "body": "0%, 5%, 12% and 28%",
+          "isCorrect": false
+        },
+        {
+          "body": "0%, 10%, 20% and 35%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "GST 2.0 uses four effective slabs: 0%, 5%, 18%, and a new 40% slab for luxury/sin goods -- abolishing the earlier 12% and 28% slabs entirely.",
+      "concept_group_id": "ca-sch2-gst2-new-slabs",
+      "source_citation": "Cross-verified: Kotak MF / ClearTax, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-003",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under GST 2.0, what proportion of items previously in the 12% slab moved to the 5% slab?",
+      "options": [
+        {
+          "body": "about 60%",
+          "isCorrect": false
+        },
+        {
+          "body": "about 75%",
+          "isCorrect": false
+        },
+        {
+          "body": "about 99%",
+          "isCorrect": true
+        },
+        {
+          "body": "about 50%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "About 99% of items in the 12% slab (dairy, personal care, packaged snacks, medical devices) moved to 5%, with the small remainder moving to 18% (e.g. textiles above ₹2,500). Separately, about 90% of 28%-slab items (ACs, TVs, small cars) moved to 18% -- a genuine but different figure, used as a near-miss distractor.",
+      "concept_group_id": "ca-sch2-gst2-99pct-shift",
+      "source_citation": "Cross-verified: India Briefing, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-004",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under GST 2.0, which two categories were moved to the 0% (nil-rated) category for the first time, alongside educational stationery?",
+      "options": [
+        {
+          "body": "all two-wheelers and small cars",
+          "isCorrect": false
+        },
+        {
+          "body": "all dairy products and packaged snacks",
+          "isCorrect": false
+        },
+        {
+          "body": "residential real estate and construction cement",
+          "isCorrect": false
+        },
+        {
+          "body": "individual health/life insurance premiums and 33 lifesaving medicines",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Individual health and life insurance premiums (previously taxed at 18%) and 33 lifesaving medicines (previously at 12%) were moved to nil-rated (0%) status -- dairy/snacks moved to 5% (not 0%), and cement moved to 18% (not 0%), both genuine but different GST 2.0 changes used as near-miss distractors.",
+      "concept_group_id": "ca-sch2-gst2-nil-rated-insurance-medicines",
+      "source_citation": "Cross-verified: Business Standard, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-005",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi described GST 2.0 as:",
+      "options": [
+        {
+          "body": "'a new chapter in India's tax history'",
+          "isCorrect": true
+        },
+        {
+          "body": "'the final step in India's tax journey'",
+          "isCorrect": false
+        },
+        {
+          "body": "'a temporary relief measure'",
+          "isCorrect": false
+        },
+        {
+          "body": "'a revenue-neutral technical adjustment'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PM Modi called GST 2.0 'a new chapter in India's tax history,' framing it as simplifying compliance, lowering household costs and stimulating broad-based growth -- not as a temporary or merely technical measure.",
+      "concept_group_id": "ca-sch2-gst2-modi-quote",
+      "source_citation": "Cross-verified: PIB, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-006",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Through 2026, the RBI's Monetary Policy Committee has held the repo rate unchanged at:",
+      "options": [
+        {
+          "body": "6.00%",
+          "isCorrect": false
+        },
+        {
+          "body": "5.25%",
+          "isCorrect": true
+        },
+        {
+          "body": "4.75%",
+          "isCorrect": false
+        },
+        {
+          "body": "5.50%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The repo rate has been held at 5.25% through the MPC's February, June and August 2026 meetings, following a rate cut in December 2025 -- a pause reflecting a neutral policy stance amid inflation risks.",
+      "concept_group_id": "ca-sch2-repo-rate-525-2026",
+      "source_citation": "Cross-verified: HSBC AM / Upstox, Feb-Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-007",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At its June 2026 policy review, the RBI revised its FY27 GDP growth forecast to 6.6% (down from 6.9%). By its August 2026 review, this forecast was:",
+      "options": [
+        {
+          "body": "cut further to 6.2%",
+          "isCorrect": false
+        },
+        {
+          "body": "left unchanged at 6.6%",
+          "isCorrect": false
+        },
+        {
+          "body": "revised upward to 6.7%",
+          "isCorrect": true
+        },
+        {
+          "body": "raised sharply to 7.2%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The RBI raised its FY27 real GDP growth forecast to 6.7% by August 2026, reflecting confidence in economic resilience after the earlier June cut -- a rebound rather than a further reduction, unchanged reading, or sharp jump.",
+      "concept_group_id": "ca-sch2-gdp-forecast-rebound-67pct",
+      "source_citation": "Cross-verified: Q7 Trading Solutions / ICFM India, Jun-Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-008",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At its June 2026 review, the RBI also raised its FY27 CPI inflation forecast, from 4.6% to:",
+      "options": [
+        {
+          "body": "4.9%",
+          "isCorrect": false
+        },
+        {
+          "body": "5.8%",
+          "isCorrect": false
+        },
+        {
+          "body": "6.0%",
+          "isCorrect": false
+        },
+        {
+          "body": "5.1%",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The CPI inflation forecast was raised to 5.1%, with the RBI flagging West Asia conflict, fuel price increases, supply-chain disruptions and monsoon risk as major inflationary pressures.",
+      "concept_group_id": "ca-sch2-cpi-forecast-51pct",
+      "source_citation": "Cross-verified: ICFM India, Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-009",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of 2026, the Governor of the Reserve Bank of India, who has presided over its Monetary Policy Committee meetings through the year, is:",
+      "options": [
+        {
+          "body": "Sanjay Malhotra",
+          "isCorrect": true
+        },
+        {
+          "body": "Shaktikanta Das",
+          "isCorrect": false
+        },
+        {
+          "body": "Urjit Patel",
+          "isCorrect": false
+        },
+        {
+          "body": "Raghuram Rajan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sanjay Malhotra has served as RBI Governor through 2026's MPC meetings. Shaktikanta Das, Urjit Patel and Raghuram Rajan are genuine former RBI Governors, used as near-miss distractors.",
+      "concept_group_id": "ca-sch2-rbi-governor-malhotra",
+      "source_citation": "Cross-verified: Business Standard, 2025-26 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch2-010",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about GST 2.0's compensation cess:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The GST compensation cess was scrapped entirely on all products from 22 September 2025, with no exceptions.",
+          "Statement 2: Certain products, including pan masala, gutkha and cigarettes, continued to attract compensation cess even after 22 September 2025."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": true
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Statement 1 is incorrect: the cess was scrapped EXCEPT for pan masala, gutkha, cigarettes, chewing tobacco (like zarda), unmanufactured tobacco and bidis, which continued to attract it until loan/interest obligations under the compensation cess account were fully discharged. Statement 2 is therefore correct.",
+      "concept_group_id": "ca-sch2-gst2-cess-exceptions-statements",
+      "source_citation": "Cross-verified: TaxGuru, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

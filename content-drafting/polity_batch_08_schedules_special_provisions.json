@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "batch": "Polity Batch 08 -- Schedules & Special Provisions",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 9,
+    "target_cells": {
+      "Polity_Schedules & Special Provisions_easy_mcq": 2,
+      "Polity_Schedules & Special Provisions_medium_mcq": 4,
+      "Polity_Schedules & Special Provisions_medium_statement_based": 2,
+      "Polity_Schedules & Special Provisions_hard_match_the_following": 1
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Overlap-avoidance vs. Bihar-Specific Polity & Governance: deliberately avoided the 11th and 12th Schedules and Articles 169/198/243-ZD/243-ZE, all already tested by bs2-pol-articles-provisions-match and bs3-pol-73rd-74th-caa-parts-schedules-match. Also avoided re-testing the 10th Schedule (anti-defection) beyond what Batch 01 already covers, and deliberately kept the 7th Schedule's Union/State/Concurrent Lists at a light 'which schedule' level here, reserving the Lists' actual content for Batch 09 (Centre-State Relations).",
+      "The Ninth Schedule content here (Article 31B's original blanket immunity, later limited by I.R. Coelho 2007) tests the GENERAL constitutional mechanism -- a different angle from bs3-pol-reservation-dispute-2026-sc-appeal-ninth-schedule, which is about Bihar's own specific 2024 reservation dispute and does not explain the Ninth Schedule's general operation or the Coelho limitation at all.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-sch-001",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Eighth Schedule to the Constitution lists the officially recognized languages of India. How many languages does it currently include?",
+      "options": [
+        {
+          "body": "14",
+          "isCorrect": false
+        },
+        {
+          "body": "18",
+          "isCorrect": false
+        },
+        {
+          "body": "22",
+          "isCorrect": true
+        },
+        {
+          "body": "25",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Eighth Schedule originally listed 14 languages in 1950 and now lists 22, following several rounds of amendment -- Sindhi was added by the 21st Amendment Act, 1967; Konkani, Manipuri, and Nepali by the 71st Amendment Act, 1992; and Bodo, Dogri, Maithili, and Santhali by the 92nd Amendment Act, 2003.",
+      "concept_group_id": "pol-sch-eighth-schedule-22-languages",
+      "source_citation": "Eighth Schedule; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-002",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Ninth Schedule, which shields specified laws from being challenged as violating certain Fundamental Rights, was added to the Constitution by which Amendment?",
+      "options": [
+        {
+          "body": "The 1st Amendment Act, 1951",
+          "isCorrect": true
+        },
+        {
+          "body": "The 42nd Amendment Act, 1976",
+          "isCorrect": false
+        },
+        {
+          "body": "The 44th Amendment Act, 1978",
+          "isCorrect": false
+        },
+        {
+          "body": "The 24th Amendment Act, 1971",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The very first Amendment to the Constitution, the 1st Amendment Act, 1951, inserted both Article 31B and the Ninth Schedule, initially to protect land reform and zamindari-abolition laws (then being challenged as violating property and equality rights) from judicial invalidation. Successive governments later added many more laws to this Schedule, expanding it well beyond its original land-reform focus.",
+      "concept_group_id": "pol-sch-ninth-schedule-1st-amendment-1951",
+      "source_citation": "1st Amendment Act, 1951; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-003",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 31B, read with the Ninth Schedule, was originally designed to achieve what specific legal effect?",
+      "options": [
+        {
+          "body": "To make land reform and similar listed laws completely immune from any legal challenge whatsoever, including on procedural grounds",
+          "isCorrect": false
+        },
+        {
+          "body": "To empower Parliament to add or remove any Fundamental Right from Part III through ordinary legislation alone",
+          "isCorrect": false
+        },
+        {
+          "body": "To grant the Ninth Schedule's listed laws retrospective legal effect dating from 1935 onward",
+          "isCorrect": false
+        },
+        {
+          "body": "To protect listed laws from being void for violating Fundamental Rights, even if otherwise inconsistent with them",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 31B provides that no law included in the Ninth Schedule can be deemed void, nor can it be challenged in court, on the ground that it is inconsistent with, or takes away, any of the Fundamental Rights -- even if the law would otherwise clearly violate one of those rights. It does not, however, grant blanket immunity from every kind of legal challenge (such as a challenge to legislative competence), and this Fundamental-Rights immunity itself was later qualified by the Supreme Court.",
+      "concept_group_id": "pol-sch-article31b-purpose",
+      "source_citation": "Article 31B; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-004",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In I.R. Coelho v. State of Tamil Nadu (2007), the Supreme Court placed an important limitation on the Ninth Schedule's protective effect. What was it?",
+      "options": [
+        {
+          "body": "That the Ninth Schedule itself is wholly unconstitutional and must be struck from the Constitution",
+          "isCorrect": false
+        },
+        {
+          "body": "That solely land-reform laws can validly be added to the Ninth Schedule from that point forward",
+          "isCorrect": false
+        },
+        {
+          "body": "That state legislatures, unlike Parliament, can no longer add any law to the Ninth Schedule",
+          "isCorrect": false
+        },
+        {
+          "body": "That laws added to the Ninth Schedule after 24 April 1973 stay open to basic-structure judicial review",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Supreme Court in I.R. Coelho held that Ninth Schedule immunity is not absolute: laws added to the Schedule after 24 April 1973 (the date the basic structure doctrine was laid down in Kesavananda Bharati) can still be examined by courts to check whether they damage the Constitution's basic structure, even though Article 31B otherwise shields them from ordinary Fundamental Rights challenges. Laws added before that date largely continue to enjoy the fuller original immunity.",
+      "concept_group_id": "pol-sch-ir-coelho-post-1973-review",
+      "source_citation": "I.R. Coelho v. State of Tamil Nadu (2007); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-005",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Fifth Schedule provides for the administration of Scheduled Areas and Scheduled Tribes. To which states does it apply?",
+      "options": [
+        {
+          "body": "Assam, Meghalaya, Tripura, and Mizoram exclusively",
+          "isCorrect": false
+        },
+        {
+          "body": "States other than Assam, Meghalaya, Tripura, and Mizoram that have designated Scheduled Areas",
+          "isCorrect": true
+        },
+        {
+          "body": "Only Union Territories with a legislature",
+          "isCorrect": false
+        },
+        {
+          "body": "The whole of India uniformly, regardless of whether a state has a Scheduled Tribe population",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Fifth Schedule governs Scheduled Areas and Scheduled Tribes in states other than Assam, Meghalaya, Tripura, and Mizoram, whose tribal areas are instead separately governed by the Sixth Schedule's Autonomous District and Regional Councils. Fifth Schedule states with such areas may be required to set up a Tribes Advisory Council to advise on the welfare and advancement of Scheduled Tribes within the state.",
+      "concept_group_id": "pol-sch-fifth-schedule-scope",
+      "source_citation": "Fifth Schedule; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-006",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Sixth Schedule provides for the administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram through a distinctive institutional mechanism. What is it?",
+      "options": [
+        {
+          "body": "Ordinary three-tier Panchayati Raj institutions, identical to those in the rest of the country",
+          "isCorrect": false
+        },
+        {
+          "body": "Autonomous District and Regional Councils, with legislative, judicial, executive, and financial powers of their own",
+          "isCorrect": true
+        },
+        {
+          "body": "Direct administration by the Governor, with no local representative body whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "Municipal Corporations, treating these tribal areas as urban local bodies",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sixth Schedule creates Autonomous District Councils (and, where a district has multiple tribes, Regional Councils) in the four named northeastern states, vesting them with legislative powers over specified subjects, the ability to constitute village and district-level courts, control over land and resource management, and powers to assess and collect certain taxes -- a considerably more extensive form of self-governance than the ordinary Panchayati Raj framework provides elsewhere.",
+      "concept_group_id": "pol-sch-sixth-schedule-autonomous-councils",
+      "source_citation": "Sixth Schedule; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-007",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Eighth Schedule:\n1. It originally listed 14 languages when the Constitution commenced in 1950.\n2. Bodo, Dogri, Maithili, and Santhali were added to it by the 92nd Amendment Act, 2003.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Eighth Schedule began with 14 languages in 1950, and the 92nd Amendment Act, 2003 added Bodo, Dogri, Maithili, and Santhali -- taking the total, together with earlier additions (Sindhi via the 21st Amendment, 1967; Konkani, Manipuri, and Nepali via the 71st Amendment, 1992), to the current count of 22.",
+      "concept_group_id": "pol-sch-eighth-schedule-statements",
+      "source_citation": "Eighth Schedule; 92nd Amendment Act, 2003; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-008",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Ninth Schedule's protective effect after I.R. Coelho (2007):\n1. Laws added to the Ninth Schedule before 24 April 1973 continue to enjoy broad immunity from Fundamental Rights challenges.\n2. Laws added after that date can still be struck down if they are found to violate the Constitution's basic structure.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. I.R. Coelho drew its dividing line at 24 April 1973, the date of the Kesavananda Bharati judgment: Ninth Schedule additions from before that date largely retain the fuller immunity Article 31B was originally meant to provide, while additions made afterward remain open to a basic-structure review even though ordinary Fundamental Rights challenges under Articles 14, 19, and 21 are still barred against them by Article 31B itself.",
+      "concept_group_id": "pol-sch-ir-coelho-date-line-statements",
+      "source_citation": "I.R. Coelho v. State of Tamil Nadu (2007); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-sch-009",
+      "subject": "Polity",
+      "topic": "Schedules & Special Provisions",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the Schedule in List-I with the subject matter it deals with in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. First Schedule",
+          "b. Second Schedule",
+          "c. Third Schedule",
+          "d. Seventh Schedule"
+        ],
+        "list_2": [
+          "1. Forms of oaths and affirmations",
+          "2. The Union, State, and Concurrent Lists of legislative subjects",
+          "3. Names and territorial extent of the states and Union Territories",
+          "4. Emoluments, allowances, and privileges of the President, Governors, Speaker, judges, and the CAG"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": true
+        },
+        {
+          "body": "a-3, b-1, c-4, d-2",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-4, c-1, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-2, d-1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The First Schedule (a) lists the names and territorial extent of the states and Union Territories (matches 3). The Second Schedule (b) specifies emoluments, allowances, and privileges of high constitutional functionaries such as the President, Governors, the Speaker, judges, and the CAG (matches 4). The Third Schedule (c) prescribes the forms of oaths and affirmations to be taken by various officeholders (matches 1). The Seventh Schedule (d) contains the Union, State, and Concurrent Lists dividing legislative subjects between Centre and states (matches 2) -- so a-3, b-4, c-1, d-2 is correct. Swapping any single pair, as the other options do, is a common way this kind of Schedule-identification question is made to look deceptively similar to the right answer.",
+      "concept_group_id": "pol-sch-schedules-match-first-second-third-seventh",
+      "source_citation": "First, Second, Third, and Seventh Schedules; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    }
+  ]
+}

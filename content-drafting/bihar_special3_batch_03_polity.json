@@ -1,0 +1,583 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 03 (Polity & Governance topic) -- expanded from a reconciled 6 to 16, absorbing part of Economy/Recent Developments' shortfall",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted from Bihar Special Orange Book pages 90-97 (the full Polity chapter, re-read in full for Paper III since Papers I+II's 10 combined questions had only drawn from pages 90-91's condensed 'quick facts' box)",
+    "total_questions": 16,
+    "target_cells": {
+      "Bihar_Polity & Governance_medium_mcq": 6,
+      "Bihar_Polity & Governance_hard_mcq": 7,
+      "Bihar_Polity & Governance_hard_match_the_following": 3
+    },
+    "status_all": "draft",
+    "rebalance_note": [
+      "See content-drafting/bihar_special_3paper_plan.json meta.known_gaps.paper_3_final_deviation. Polity's Paper III allocation (16) absorbed +10 of the combined 54-question Economy/RD shortfall, based on content Paper II's own batch notes explicitly flagged as deferred (Gram Sabha quorum, 73rd/74th Amendment schedule detail) plus a full re-read of pages 90-97, which Papers I+II had only lightly mined via the pages 90-91 summary box."
+    ],
+    "dedup_note": [
+      "Cross-checked against all 10 live Polity questions from Papers I+II before drafting. Paper I (bs1-pol-*) used: PRI 50% women reservation (2006, first state), Patna HC's 1916 founding (Letters Patent/King George V/Hardinge), the 2023 caste-survey-to-65%-hike-to-June-2024-strikedown sequence, Vidhan Sabha-vs-Parishad direct-vs-indirect election method, and a local-body-heads match (Mukhiya/Pramukh/Adhyaksha/Mayor). Paper II (bs2-pol-*) used: the 6-state bicameral list (Tamil Nadu trap), Patna Municipal Corporation's 1951 Act/1952 start, Vidhan Sabha's 38 SC+2 ST seat NUMBERS, Bihar's first post-Independence Governor (Daulatram, 1947), and an Article-to-provision match that already covers Articles 169/198/243-ZD(DPC)/243-ZE(MPC) -- so this batch's own 73rd/74th CAA match deliberately avoids DPC/MPC and instead covers the Schedule/Part pairings those two amendments introduced, a different fact from the same general area.",
+      "bs3-pol-907 (the 2 ST-reserved seats) deliberately goes one level more specific than Paper II's already-used 38-SC/2-ST NUMBERS fact, by naming the two actual constituencies (Manihari, Katoria) rather than re-testing the count.",
+      "bs3-pol-901 and bs3-pol-902 (the caste survey's own findings, and the dispute's current 2026 status) are deliberately built around DIFFERENT facts from Paper I's already-used June-2024-strikedown question: one tests the survey's population/percentage findings, the other tests what has happened SINCE the strikedown (the Supreme Court appeal and Ninth Schedule push), neither restates the strikedown itself."
+    ],
+    "flagged_for_extra_review": [],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy, particularly the 2026 'current status' framing in bs3-pol-902, since litigation status can move between drafting and publication.",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Polity & Governance', type, difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft'); match_the_following rows additionally carry question_data.list_1/list_2."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-pol-901",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's 2023 caste-based survey (Jati Adharit Ganana), independent India's first such state-conducted exercise, recorded a total population of 13.07 crore. Which single group did it identify as the largest, and what share did it hold?",
+      "options": [
+        {
+          "body": "OBC/BC, at 27.13%",
+          "isCorrect": false
+        },
+        {
+          "body": "A combined OBC+EBC bloc, treated together, at 63.14%",
+          "isCorrect": false
+        },
+        {
+          "body": "EBC (Extremely Backward Classes), at 36.01%",
+          "isCorrect": true
+        },
+        {
+          "body": "Scheduled Castes, at 19.65%",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 2023 caste survey identified the EBC (Extremely Backward Classes, comprising 112+ sub-castes) as the single largest group at 36.01% of the surveyed population -- ahead of OBC/BC (27.13%) and SC (19.65%). OBC and EBC combined make up 63.14% of the population, but that is a combined bloc figure, not the share of any single recorded category.",
+      "concept_group_id": "bs3-pol-caste-survey-2023-ebc-largest",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-902",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Patna High Court struck down Bihar's 65% reservation hike in June 2024, citing the Indra Sawhney judgment's 50% ceiling. As of the dispute's current stage, how has the Bihar government responded?",
+      "options": [
+        {
+          "body": "It has abandoned the 65% figure and permanently reverted to the pre-2023 quota table",
+          "isCorrect": false
+        },
+        {
+          "body": "It has referred the matter to a specially-convened Constituent Assembly-style body for a fresh ruling",
+          "isCorrect": false
+        },
+        {
+          "body": "It has appealed to the Supreme Court and is separately seeking the law's inclusion in the Ninth Schedule, to shield it from judicial review",
+          "isCorrect": true
+        },
+        {
+          "body": "It has accepted the High Court's ruling as final and closed the matter without further legal action",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rather than accept the Patna High Court's ruling or abandon the 65% figure, the Bihar government has appealed to the Supreme Court while separately pursuing the law's inclusion in the Constitution's Ninth Schedule, which would place it beyond ordinary judicial review -- a live, unresolved dispute rather than a closed one.",
+      "concept_group_id": "bs3-pol-reservation-dispute-2026-sc-appeal-ninth-schedule",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-903",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's Prohibition and Excise Act, 2016, effective from 5 April 2016, imposes a complete ban on alcohol in the state. What does the Act specifically penalise?",
+      "options": [
+        {
+          "body": "The retail sale of alcohol specifically, leaving home manufacture and consumption outside its scope",
+          "isCorrect": false
+        },
+        {
+          "body": "Manufacture, sale, and consumption of alcohol together, each carrying strict penalties",
+          "isCorrect": true
+        },
+        {
+          "body": "Consumption specifically, treating manufacture and sale as matters for separate central excise law",
+          "isCorrect": false
+        },
+        {
+          "body": "Alcohol manufactured within Bihar specifically, exempting alcohol brought in from other states",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar Prohibition and Excise Act, 2016, effective 5 April 2016, penalises the manufacture, sale, and consumption of alcohol together, with strict penalties across all three -- not just one link in the chain, and with no exemption for alcohol sourced from outside the state.",
+      "concept_group_id": "bs3-pol-prohibition-act-2016-manufacture-sale-consumption",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-904",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's Right to Public Services Act (RTPS), 2011 guarantees the time-bound delivery of notified government services such as caste and income certificates. What recourse does the Act provide if a designated official misses the deadline?",
+      "options": [
+        {
+          "body": "Automatic compensation paid directly to the applicant, with no separate appeal process",
+          "isCorrect": false
+        },
+        {
+          "body": "The application is automatically escalated to the District Magistrate for personal review",
+          "isCorrect": false
+        },
+        {
+          "body": "The applicant may approach the Lokayukta directly, bypassing any departmental appeal",
+          "isCorrect": false
+        },
+        {
+          "body": "An Appellate Authority mechanism, with penalties for the responsible public servant",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The RTPS Act, 2011 establishes a system of designated Appellate Authorities to whom an applicant can escalate a missed deadline, with penalty provisions against the responsible public servant for the delay -- distinct from an automatic-compensation model, a District Magistrate escalation, or direct Lokayukta access.",
+      "concept_group_id": "bs3-pol-rtps-act-2011-appellate-authority",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-905",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bhola Paswan Shastri, remembered as Bihar's first Dalit Chief Minister, is distinctive for the manner in which he held that office. Which statement is accurate?",
+      "options": [
+        {
+          "body": "He served three separate, short terms rather than one continuous term",
+          "isCorrect": true
+        },
+        {
+          "body": "He served a single, uninterrupted five-year term",
+          "isCorrect": false
+        },
+        {
+          "body": "He served briefly for a few weeks between two spells of President's Rule, without serving as a full Chief Minister at any point",
+          "isCorrect": false
+        },
+        {
+          "body": "He served two terms separated by a decade-long gap",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bhola Paswan Shastri, Bihar's first Dalit Chief Minister, is notable precisely because he held the office across three separate, short terms rather than a single continuous one -- a reflection of Bihar's politically unstable period of frequent government changes in the late 1960s.",
+      "concept_group_id": "bs3-pol-bhola-paswan-shastri-three-terms",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-906",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Sri Krishna Sinha served as Bihar's first Chief Minister (initially styled 'Premier'), holding office from 1937 to 1961. What interrupted this long tenure?",
+      "options": [
+        {
+          "body": "A gap during the Second World War years",
+          "isCorrect": true
+        },
+        {
+          "body": "A short period of President's Rule imposed in the early 1950s",
+          "isCorrect": false
+        },
+        {
+          "body": "A gap following his defeat in the 1946 provincial election",
+          "isCorrect": false
+        },
+        {
+          "body": "No interruption -- his was a single unbroken term throughout",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sri Krishna Sinha's 1937-1961 tenure as Bihar's first Premier/Chief Minister was interrupted during the Second World War years, when the Congress ministries resigned in protest and did not return until after the war -- not by a defeat, and not by President's Rule.",
+      "concept_group_id": "bs3-pol-sri-krishna-sinha-ww2-gap",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-907",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's Vidhan Sabha reserves 2 of its 243 seats for Scheduled Tribes. Which two constituencies are these?",
+      "options": [
+        {
+          "body": "Manihari and Katoria",
+          "isCorrect": true
+        },
+        {
+          "body": "Kishanganj and Araria",
+          "isCorrect": false
+        },
+        {
+          "body": "Banka and Jamui",
+          "isCorrect": false
+        },
+        {
+          "body": "Sheikhpura and Munger",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Manihari and Katoria are Bihar's two Scheduled Tribe-reserved Vidhan Sabha constituencies, out of the assembly's 243 total seats (alongside 38 seats reserved for Scheduled Castes) -- reflecting the state's comparatively small ST population following Jharkhand's 2000 separation.",
+      "concept_group_id": "bs3-pol-st-reserved-seats-manihari-katoria",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-908",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "For a Gram Sabha meeting in Bihar to have a valid quorum, what proportion of its total registered members must be present?",
+      "options": [
+        {
+          "body": "1/2",
+          "isCorrect": false
+        },
+        {
+          "body": "1/3rd",
+          "isCorrect": false
+        },
+        {
+          "body": "1/20th",
+          "isCorrect": true
+        },
+        {
+          "body": "1/10th",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A Bihar Gram Sabha meeting requires only 1/20th of its total registered members to be present to form a valid quorum -- a deliberately low bar meant to keep this foundational unit of local democracy functional even with modest turnout.",
+      "concept_group_id": "bs3-pol-gram-sabha-quorum-1-20th",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-909",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's Lokayukta institution -- an anti-corruption ombudsman -- is often associated with the Bihar Lokayukta Act, 2011. What does that Act actually represent?",
+      "options": [
+        {
+          "body": "The original creation of the office, which did not exist in any form before 2011",
+          "isCorrect": false
+        },
+        {
+          "body": "A temporary, sunset-clause law that lapsed in 2016 and has not been renewed since",
+          "isCorrect": false
+        },
+        {
+          "body": "A law that merely renamed an existing body called the 'Bihar Vigilance Commission', without changing its powers",
+          "isCorrect": false
+        },
+        {
+          "body": "A revised law governing an office whose original establishment in Bihar in fact dates back to 1973",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's Lokayukta office was originally established in 1973 -- among the earliest in India -- making it well predate the 2011 Act, which instead re-constituted the institution as a three-member body (including a chairperson) empowered to investigate corruption charges against public servants up to and including the Chief Minister and ministers.",
+      "concept_group_id": "bs3-pol-lokayukta-1973-original-2011-revised",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-910",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "How many members does Bihar send to Parliament's two Houses respectively?",
+      "options": [
+        {
+          "body": "54 to the Lok Sabha, and 16 to the Rajya Sabha",
+          "isCorrect": false
+        },
+        {
+          "body": "40 to the Lok Sabha, and 16 to the Rajya Sabha",
+          "isCorrect": true
+        },
+        {
+          "body": "40 to the Lok Sabha, and 25 to the Rajya Sabha",
+          "isCorrect": false
+        },
+        {
+          "body": "40 to the Lok Sabha, and 10 to the Rajya Sabha",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar sends 40 members to the Lok Sabha and 16 to the Rajya Sabha -- figures distinct from, and roughly double, its Vidhan Parishad's own 75-seat strength, which is sometimes confused with the Rajya Sabha count.",
+      "concept_group_id": "bs3-pol-parliament-seats-40-16",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-911",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's Vidhan Parishad (Legislative Council) -- the upper house of its bicameral legislature -- was first established in which year?",
+      "options": [
+        {
+          "body": "1935, alongside the Government of India Act's provincial reforms",
+          "isCorrect": false
+        },
+        {
+          "body": "1950, at the commencement of the Constitution",
+          "isCorrect": false
+        },
+        {
+          "body": "1956, following the States Reorganisation Act",
+          "isCorrect": false
+        },
+        {
+          "body": "1912, the same year Bihar was carved out as a separate province",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's Vidhan Parishad traces its origin to 1912, the same year Bihar became a separate province from the Bengal Presidency -- predating both the 1935 Act's provincial reforms and, by decades, the Constitution's 1950 commencement.",
+      "concept_group_id": "bs3-pol-vidhan-parishad-1912-origin",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-912",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a Bihar Nagar Nigam (Municipal Corporation), the Mayor and the Municipal Commissioner represent two distinct kinds of leadership. How do they differ?",
+      "options": [
+        {
+          "body": "Both posts are appointed by the state government, with no elected component in the corporation's leadership",
+          "isCorrect": false
+        },
+        {
+          "body": "The Mayor is the chief executive head, while the Municipal Commissioner is a ceremonial, elected political post",
+          "isCorrect": false
+        },
+        {
+          "body": "The Mayor is the elected political head, while the Municipal Commissioner, an IAS officer, is the chief executive head",
+          "isCorrect": true
+        },
+        {
+          "body": "Both posts are elected, with a five-year term for one and a one-year term for the other",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In Bihar's Nagar Nigams, the Mayor is the elected political head of the corporation, while day-to-day executive authority sits with the Municipal Commissioner, an IAS officer appointed to run the corporation's administration -- a political-executive split similar in spirit to the Chief Minister-Chief Secretary relationship at the state level.",
+      "concept_group_id": "bs3-pol-ulb-mayor-vs-commissioner",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-913",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the item in List-I with the correct fact about it in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 73rd Amendment (a) added Part IX, for Panchayats (matches 2). The 74th Amendment (b) added Part IX-A, for Urban Local Bodies (matches 1). The Eleventh Schedule (c) lists the 29 functional subjects devolved to Panchayats (matches 3). The Twelfth Schedule (d) lists the 18 functional subjects devolved to Municipalities (matches 4) -- so a-2, b-1, c-3, d-4 is correct. It is easy to swap which amendment added which Part (73rd/Panchayats is often confused with 74th/ULBs since both were passed together in 1992), which is what the other three options each do to varying degrees.",
+      "concept_group_id": "bs3-pol-73rd-74th-caa-parts-schedules-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. 73rd Constitutional Amendment Act",
+          "b. 74th Constitutional Amendment Act",
+          "c. Eleventh Schedule",
+          "d. Twelfth Schedule"
+        ],
+        "list_2": [
+          "1. Added Part IX-A to the Constitution, for Urban Local Bodies",
+          "2. Added Part IX to the Constitution, for Panchayats",
+          "3. Lists 29 functional subjects devolved to Panchayats",
+          "4. Lists 18 functional subjects devolved to Municipalities"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-pol-914",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the Patna High Court fact or personality in List-I with the correct detail in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Patna High Court's first Chief Justice in the British era (a) was Sir Edward Maynard Des Champs Chamier (matches 1). Its first Indian Chief Justice (b) was Sir Pandit Lakshmi Kant Jha (matches 3). Its first Chief Justice appointed after 1950 (c) was Justice Manmohan Singh Gujral (matches 2). Its judges hold office until (d) 62 years of age (matches 4) -- so a-1, b-3, c-2, d-4 is correct. The three 'first Chief Justice' facts are easy to transpose against each other since they all share the same 'first ___ Chief Justice' shape, differing only in which qualifier (British-era/Indian/post-1950) applies.",
+      "concept_group_id": "bs3-pol-patna-hc-chief-justices-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. First Chief Justice (British era)",
+          "b. First Indian Chief Justice",
+          "c. First Chief Justice (post-1950)",
+          "d. Age until which High Court judges hold office"
+        ],
+        "list_2": [
+          "1. Sir Edward Maynard Des Champs Chamier",
+          "2. Justice Manmohan Singh Gujral",
+          "3. Sir Pandit Lakshmi Kant Jha",
+          "4. 62 years"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-pol-915",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the Bihar state Act in List-I with the year it was enacted in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar Panchayati Raj Act (a) was enacted in 2006 (matches 1). The Bihar Municipal Act (b) was enacted in 2007 (matches 2). The Bihar Prohibition and Excise Act (c) was enacted in 2016 (matches 4). The Bihar Right to Public Services Act, RTPS (d) was enacted in 2011 (matches 3) -- so a-1, b-2, c-4, d-3 is correct. RTPS (2011) and the Prohibition Act (2016) are the pair most likely to be transposed, since both are comparatively recent, high-profile Bihar laws.",
+      "concept_group_id": "bs3-pol-state-acts-years-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Bihar Panchayati Raj Act",
+          "b. Bihar Municipal Act",
+          "c. Bihar Prohibition and Excise Act",
+          "d. Bihar Right to Public Services Act (RTPS)"
+        ],
+        "list_2": [
+          "1. 2006",
+          "2. 2007",
+          "3. 2011",
+          "4. 2016"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-pol-916",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "President's Rule has been imposed in Bihar multiple times since independence. When was it FIRST imposed, and how many times has it been invoked in total?",
+      "options": [
+        {
+          "body": "First imposed 29 June 1968; invoked 8 times in total",
+          "isCorrect": true
+        },
+        {
+          "body": "First imposed 29 June 1968; invoked just twice in total",
+          "isCorrect": false
+        },
+        {
+          "body": "First imposed in March 1977, in the aftermath of the Emergency; invoked 8 times in total",
+          "isCorrect": false
+        },
+        {
+          "body": "First imposed 29 June 1968; invoked 5 times in total",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "President's Rule was first imposed in Bihar on 29 June 1968, during Governor Nityanand Kanungo's tenure, and has been invoked a total of 8 times since -- reflecting Bihar's historically frequent spells of unstable coalition government.",
+      "concept_group_id": "bs3-pol-presidents-rule-1968-eight-times",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    }
+  ]
+}

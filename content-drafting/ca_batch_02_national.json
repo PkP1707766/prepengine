@@ -1,0 +1,674 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "National",
+    "total_questions": 32,
+    "window": "13 Sept 2025 - Oct 2026 (this batch: facts dated Mar-June 2026, magazine-sourced + web cross-verified)",
+    "target_cells_note": "First of the National batches (target 126 total for this sub-topic). This batch draws on infrastructure/governance (Noida Airport, SIR Phase III), the 2026 State Assembly elections (WB/TN/Kerala/Assam/Puducherry), NCRB's twin reports (Crime in India 2024, ADSI 2024), the BCCI-RTI ruling, and the Assam UCC Bill.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), National Affairs section pp.17-25 + Points to Remember p.10. Secondary: web search, each fact independently cross-verified against at least one source distinct from the magazine.",
+    "flagged_for_extra_review": [
+      "ca-nat-021: the magazine's excerpt reports the May 2026 CIC ruling ('BCCI is not a public authority') without noting it is a REVERSAL of the CIC's own 2018 order (which had held the opposite). This reversal is independently confirmed (India TV, ETV Bharat, Republic World, Lawyer E News, May 2026) and is now the tested fact in the statement pair -- flagging because it meaningfully changes the question from 'what did CIC hold' to 'what did CIC reverse,' a materially different (and more exam-realistic) framing than the magazine's own presentation.",
+      "ca-nat-028: tests the distinction between two separate Sikkim milestones in the same month (paperless judiciary, 1 May; fully literate state, 27 May) that could plausibly be conflated by a candidate skimming the magazine, since both involve Sikkim, both are May 2026, and both appear in the same magazine section run. Verified as two genuinely distinct events via independent sources, not a single event described twice."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-nat-001",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Commercial flight operations at Noida International Airport (Jewar), starting with an IndiGo flight from Lucknow, officially began on:",
+      "options": [
+        { "body": "28 March 2026", "isCorrect": false },
+        { "body": "1 April 2026", "isCorrect": false },
+        { "body": "15 June 2026", "isCorrect": true },
+        { "body": "1 July 2026", "isCorrect": false }
+      ],
+      "explanation": "Commercial operations at Noida International Airport began on 15 June 2026. PM Modi had inaugurated the airport itself on 28 March 2026 -- a distinct, earlier milestone (a deliberate near-miss distractor).",
+      "concept_group_id": "ca-nat-noida-airport-commercial-ops",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18; cross-verified: general web corroboration of Jewar airport commercial launch, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-002",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Modi inaugurated Noida International Airport (Phase-1) on 28 March 2026. In which district is the airport located?",
+      "options": [
+        { "body": "Ghaziabad district", "isCorrect": false },
+        { "body": "Bulandshahr district", "isCorrect": false },
+        { "body": "Aligarh district", "isCorrect": false },
+        { "body": "Gautam Buddha Nagar district", "isCorrect": true }
+      ],
+      "explanation": "The airport, built at Jewar, lies in Gautam Buddha Nagar district, Uttar Pradesh, at a construction cost of ₹11,200 crore. A cargo terminal was inaugurated alongside it, and the MRO facility's foundation stone was laid the same day.",
+      "concept_group_id": "ca-nat-noida-airport-district",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-003",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Noida International Airport is being developed under a public-private partnership by Yamuna International Airport Private Limited (YIAPL), a 100% subsidiary of:",
+      "options": [
+        { "body": "Changi Airports International", "isCorrect": false },
+        { "body": "GMR Airports Limited", "isCorrect": false },
+        { "body": "Adani Airport Holdings", "isCorrect": false },
+        { "body": "Zurich Airport International AG", "isCorrect": true }
+      ],
+      "explanation": "YIAPL is a wholly-owned subsidiary of Switzerland's Zurich Airport International AG, responsible for the development, construction and operation of the greenfield Noida International Airport project.",
+      "concept_group_id": "ca-nat-noida-airport-yiapl-zurich",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-004",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Sikkim was declared India's fifth fully literate state (under the ULLAS-Nav Bharat Saaksharta Karyakram) on 27 May 2026, achieving a literacy rate of:",
+      "options": [
+        { "body": "95.6%", "isCorrect": false },
+        { "body": "98.2%", "isCorrect": false },
+        { "body": "99.3%", "isCorrect": false },
+        { "body": "99.82%", "isCorrect": true }
+      ],
+      "explanation": "Sikkim achieved 99.82% literacy. (The other figures are genuine but belong to other recently-declared fully-literate states -- Tripura 95.6%, Mizoram 98.2%, Himachal Pradesh 99.3% -- used here as near-miss distractors.) The declaration was made by CM Prem Singh Tamang in the presence of President Droupadi Murmu at Sikkim University's 7th convocation.",
+      "concept_group_id": "ca-nat-sikkim-literacy-rate",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18; cross-verified: Deccan Chronicle / GKToday, 27-28 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-005",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Sikkim was declared India's first fully paperless state judiciary on 1 May 2026 by Chief Justice of India Surya Kant, at an event that coincided with:",
+      "options": [
+        { "body": "Sikkim becoming India's fifth fully literate state", "isCorrect": false },
+        { "body": "the inauguration of the state's new High Court building", "isCorrect": false },
+        { "body": "the 40th anniversary of Sikkim's merger with India", "isCorrect": false },
+        { "body": "Sikkim's 50th Statehood Anniversary", "isCorrect": true }
+      ],
+      "explanation": "The paperless-judiciary declaration, made at the National Conclave on Technology and Judicial Education in Gangtok, coincided with Sikkim's 50th Statehood Anniversary. This is a separate milestone from Sikkim's 27 May 2026 fully-literate-state declaration, even though both occurred in the same month.",
+      "concept_group_id": "ca-nat-sikkim-paperless-judiciary-50th-statehood",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18; cross-verified: Drishti IAS / The Logical Indian, 1 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-006",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Election Commission's Special Intensive Revision (SIR) Phase III, announced on 14 May 2026 and beginning 30 May 2026, covers how many States and Union Territories?",
+      "options": [
+        { "body": "13 States and Union Territories", "isCorrect": false },
+        { "body": "18 States and 2 Union Territories", "isCorrect": false },
+        { "body": "20 States and 4 Union Territories", "isCorrect": false },
+        { "body": "16 States and 3 Union Territories", "isCorrect": true }
+      ],
+      "explanation": "SIR Phase III covers 16 States and 3 Union Territories. ('13 States and Union Territories' was the combined coverage of the first two phases -- a genuine but distinct figure used as a near-miss distractor.) Himachal Pradesh, Jammu & Kashmir and Ladakh are excluded from this phase, with their schedule to be announced separately.",
+      "concept_group_id": "ca-nat-sir-phase3-coverage",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.20; cross-verified: general web corroboration of ECI SIR Phase III announcement, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-007",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the SIR Phase III timeline, Group 1 (Odisha, Mizoram, Sikkim and Manipur) has house-to-house verification from 30 May-28 June 2026. By when is the final electoral roll for this group scheduled for publication?",
+      "options": [
+        { "body": "11 September 2026", "isCorrect": false },
+        { "body": "15 September 2026", "isCorrect": false },
+        { "body": "1 October 2026", "isCorrect": false },
+        { "body": "6 September 2026", "isCorrect": true }
+      ],
+      "explanation": "Group 1's final electoral roll is scheduled for publication on 6 September 2026 -- the earliest of the eight groups. The other dates listed are genuine SIR Phase III milestones, but belong to later groups (Group 2: 11 Sep; Group 3: 15 Sep; Group 5: 1 Oct).",
+      "concept_group_id": "ca-nat-sir-phase3-group1-deadline",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.20 (Coverage and Timeline table); cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-008",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In the 2026 West Bengal Assembly election, who was sworn in as the state's first-ever BJP Chief Minister on 9 May 2026?",
+      "options": [
+        { "body": "Dilip Ghosh", "isCorrect": false },
+        { "body": "Shuvendu Sarkar", "isCorrect": false },
+        { "body": "Sukanta Majumdar", "isCorrect": false },
+        { "body": "Suvendu Adhikari", "isCorrect": true }
+      ],
+      "explanation": "Suvendu Adhikari took oath as West Bengal's first BJP Chief Minister on 9 May 2026 (Pochishe Boishakh, Rabindranath Tagore's 165th birth anniversary), ending the Trinamool Congress's three-term, 15-year rule in the state.",
+      "concept_group_id": "ca-nat-wb-cm-suvendu-adhikari",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.21; cross-verified: Britannica / newsonair.gov.in, 9 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-009",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2026 West Bengal Assembly election (294 seats), how many seats did the BJP win?",
+      "options": [
+        { "body": "196 seats", "isCorrect": false },
+        { "body": "216 seats", "isCorrect": false },
+        { "body": "224 seats", "isCorrect": false },
+        { "body": "208 seats", "isCorrect": true }
+      ],
+      "explanation": "The BJP won 208 of 294 seats, comfortably crossing the halfway mark, against the incumbent AITC's 80 seats -- ending the Trinamool Congress's 15-year rule in the state.",
+      "concept_group_id": "ca-nat-wb-bjp-208-seats",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.21 (Major Party Results table); cross-verified: India TV, 18 May 2026 report citing final result (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-010",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2026 West Bengal Assembly election, Suvendu Adhikari unseated Mamata Banerjee in which constituency?",
+      "options": [
+        { "body": "Nandigram constituency", "isCorrect": false },
+        { "body": "Diamond Harbour constituency", "isCorrect": false },
+        { "body": "Bhabanipur constituency", "isCorrect": true },
+        { "body": "Falta constituency", "isCorrect": false }
+      ],
+      "explanation": "Adhikari defeated Mamata Banerjee in Bhabanipur; he also separately won from Nandigram (his own earlier seat), contesting both constituencies. Falta was the constituency where a re-polling result was announced on 24 May 2026, a distinct but genuine detail from the same election, used as a near-miss distractor.",
+      "concept_group_id": "ca-nat-wb-bhabanipur-adhikari-mamata",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.21; cross-verified: Britannica, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-011",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Actor-turned-politician C. Joseph Vijay, founder of the Tamilaga Vettri Kazhagam (TVK), was sworn in as Tamil Nadu's Chief Minister on:",
+      "options": [
+        { "body": "4 May 2026", "isCorrect": false },
+        { "body": "18 May 2026", "isCorrect": false },
+        { "body": "10 May 2026", "isCorrect": true },
+        { "body": "27 May 2026", "isCorrect": false }
+      ],
+      "explanation": "Vijay was sworn in as Tamil Nadu CM on 10 May 2026 at Nehru Indoor Stadium, becoming the first Tamil Nadu CM since 1967 to belong to neither the DMK nor the AIADMK.",
+      "concept_group_id": "ca-nat-tn-cm-vijay-sworn-in",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.21-22; cross-verified: Britannica, 10 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-012",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2026 Tamil Nadu Assembly election (234 seats), the TVK emerged as the single-largest party by winning how many seats, and formed government with support from Congress and other allies to cross the 118-seat majority mark?",
+      "options": [
+        { "body": "98 seats", "isCorrect": false },
+        { "body": "108 seats", "isCorrect": true },
+        { "body": "118 seats", "isCorrect": false },
+        { "body": "120 seats", "isCorrect": false }
+      ],
+      "explanation": "The TVK won 108 of 234 seats (its first-ever Assembly election) -- short of a majority on its own -- and formed government with the support of Congress, CPI, CPI(M), VCK and IUML to cross the 118-seat majority mark.",
+      "concept_group_id": "ca-nat-tn-tvk-108-seats",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.22 (Major Party Results table); cross-verified: Wikipedia (17th Tamil Nadu Assembly), accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-013",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2026 Kerala Assembly election, V.D. Satheesan (INC) took oath as Chief Minister on 18 May 2026, leading which alliance back to power after a decade of Left Democratic Front rule?",
+      "options": [
+        { "body": "the United Democratic Front (UDF)", "isCorrect": true },
+        { "body": "the National Democratic Alliance (NDA)", "isCorrect": false },
+        { "body": "the Left Democratic Front (LDF), re-elected", "isCorrect": false },
+        { "body": "a newly-formed Kerala People's Front", "isCorrect": false }
+      ],
+      "explanation": "The Congress-led United Democratic Front (UDF) returned to power, leading in 104 of 140 seats, with the Congress itself winning 63 seats -- capitalising on anti-incumbency against the outgoing LDF government.",
+      "concept_group_id": "ca-nat-kerala-udf-satheesan",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.22; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-014",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Himanta Biswa Sarma took oath as Assam Chief Minister on 12 May 2026, for what the magazine's National Affairs section describes as his:",
+      "options": [
+        { "body": "his second term", "isCorrect": false },
+        { "body": "his third consecutive term", "isCorrect": true },
+        { "body": "his fourth term", "isCorrect": false },
+        { "body": "a non-consecutive fresh term", "isCorrect": false }
+      ],
+      "explanation": "Sarma's 2026 swearing-in marked the NDA's third consecutive term in power in Assam, with the NDA crossing the majority mark of 64 seats in the 126-member Assembly (BJP alone won 82 seats).",
+      "concept_group_id": "ca-nat-assam-cm-sarma-third-term",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.22; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-015",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2026 Puducherry Assembly election (30-member Assembly), N. Rangasamy took oath as Chief Minister on 13 May 2026, representing which party within the winning NDA coalition?",
+      "options": [
+        { "body": "Bharatiya Janata Party (BJP)", "isCorrect": false },
+        { "body": "Dravida Munnetra Kazhagam (DMK)", "isCorrect": false },
+        { "body": "All India N.R. Congress (AINRC)", "isCorrect": true },
+        { "body": "Tamilaga Vettri Kazhagam (TVK)", "isCorrect": false }
+      ],
+      "explanation": "N. Rangasamy represents the AINRC, which combined with the BJP and two independents to win 18 of 30 seats, crossing the 16-seat majority mark. Rangasamy himself won the Thattanchavady constituency by a margin of 4,441 votes.",
+      "concept_group_id": "ca-nat-puducherry-cm-rangasamy",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.22; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-016",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The NCRB's 'Crime in India 2024' report, released on 6 May 2026, recorded India's overall crime rate (per lakh population) declining from 448.3 in 2023 to:",
+      "options": [
+        { "body": "398.6 in 2024", "isCorrect": false },
+        { "body": "418.9 in 2024", "isCorrect": true },
+        { "body": "428.5 in 2024", "isCorrect": false },
+        { "body": "438.1 in 2024", "isCorrect": false }
+      ],
+      "explanation": "The crime rate declined from 448.3 (2023) to 418.9 per lakh population (2024), alongside a 6% fall in total registered cases (58.85 lakh, down from 62.41 lakh) -- the first full year of data under the Bharatiya Nyaya Sanhita framework.",
+      "concept_group_id": "ca-nat-crime-india-2024-rate-decline",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.23; cross-verified: Drishti IAS / VisionIAS, 7 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-017",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Per the 'Crime in India 2024' report, cybercrime cases crossed the 1-lakh mark for the first time, rising to 1,01,928 cases (a 17.9% increase over 2023). What was the primary nature of these cybercrime cases?",
+      "options": [
+        { "body": "financial fraud (72.6% of cases)", "isCorrect": true },
+        { "body": "sexual exploitation (72.6% of cases)", "isCorrect": false },
+        { "body": "identity theft (72.6% of cases)", "isCorrect": false },
+        { "body": "cyberbullying (72.6% of cases)", "isCorrect": false }
+      ],
+      "explanation": "Financial fraud accounted for 72.6% of cybercrime cases in 2024 (73,987 of 1,01,928 cases), by far the largest category, followed by sexual exploitation (3.1%) and extortion (2.5%).",
+      "concept_group_id": "ca-nat-cybercrime-2024-financial-fraud",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.23; cross-verified: Insights on India, 8 May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-018",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "According to 'Crime in India 2024', how many murder cases were recorded, and what was the change from 2023?",
+      "options": [
+        { "body": "27,049 cases, a 2.4% decline", "isCorrect": true },
+        { "body": "27,049 cases, a 2.4% rise", "isCorrect": false },
+        { "body": "29,193 cases, a 2.4% decline", "isCorrect": false },
+        { "body": "27,049 cases, no change", "isCorrect": false }
+      ],
+      "explanation": "India recorded 27,049 murder cases in 2024, a marginal decline of 2.4% from 2023. Disputes remained the leading motive (9,607 cases), followed by personal vendetta (3,638) and gain/financial motives (1,460).",
+      "concept_group_id": "ca-nat-crime-india-2024-murder",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.24; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-019",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The NCRB's companion report, 'Accidental Deaths and Suicides in India (ADSI) 2024', published on 7 May 2026, recorded the total number of suicides in India in 2024 as:",
+      "options": [
+        { "body": "1,68,290, up from 1,71,418 in 2023", "isCorrect": false },
+        { "body": "1,70,746, down from 1,71,418 in 2023", "isCorrect": true },
+        { "body": "1,73,920, up from 1,71,418 in 2023", "isCorrect": false },
+        { "body": "1,71,418, unchanged from 2023", "isCorrect": false }
+      ],
+      "explanation": "Suicides decreased from 1,71,418 (2023) to 1,70,746 (2024), with the suicide rate declining from 12.3 to 12.2 per lakh population. Family problems (other than marriage-related) were the leading cause, at 33.5% of total suicides.",
+      "concept_group_id": "ca-nat-adsi-2024-suicides",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.24; cross-verified: general web corroboration of ADSI 2024 release, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-020",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Per the ADSI 2024 report, which type of accident was the single leading cause of accidental deaths in India, accounting for 43.4% of deaths under 'other causes'?",
+      "options": [
+        { "body": "drowning", "isCorrect": false },
+        { "body": "fire accidents", "isCorrect": false },
+        { "body": "traffic accidents", "isCorrect": true },
+        { "body": "accidental falls", "isCorrect": false }
+      ],
+      "explanation": "Traffic accidents accounted for 43.4% of accidental deaths under the 'other causes' category, with 4,67,967 road accidents recorded in 2024 causing 1,75,142 deaths (87.8% of all traffic accident deaths). Drowning accounted for a smaller 8.7% share.",
+      "concept_group_id": "ca-nat-adsi-2024-traffic-leading-cause",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.19; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-021",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the Central Information Commission's (CIC) May 2026 ruling on the BCCI:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The CIC held, on 18 May 2026, that the BCCI is not a 'public authority' under the RTI Act, 2005.",
+          "Statement 2: This 18 May 2026 order was the CIC's first-ever ruling on the BCCI's status under the RTI Act."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "1 only", "isCorrect": true },
+        { "body": "2 only", "isCorrect": false },
+        { "body": "Both 1 and 2", "isCorrect": false },
+        { "body": "Neither 1 nor 2", "isCorrect": false }
+      ],
+      "explanation": "Statement 1 is correct: the CIC's 18 May 2026 order held that the BCCI is not a public authority under Section 2(h) of the RTI Act, as it is not owned, controlled or substantially financed by the government. Statement 2 is incorrect: this was not the CIC's first ruling on the matter -- it REVERSES the CIC's own 2018 order (passed by then-Commissioner M. Sridhar Acharyulu), which had held the opposite, that the BCCI WAS a public authority.",
+      "concept_group_id": "ca-nat-bcci-rti-2026-reversal",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.25; cross-verified: India TV / ETV Bharat / Lawyer E News, 18-19 May 2026 -- confirms this is a reversal of the CIC's 2018 order (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-022",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Following the CIC's 2026 ruling that the BCCI is not a public authority under the RTI Act, what limited transparency mechanism did Parliament separately provide for recognised sports bodies?",
+      "options": [
+        { "body": "the National Sports Governance Act, 2025", "isCorrect": true },
+        { "body": "an amendment directly bringing the BCCI under Section 2(h) of the RTI Act", "isCorrect": false },
+        { "body": "a Supreme Court direction mandating BCCI transparency", "isCorrect": false },
+        { "body": "the Sports Broadcasting Signals Act, 2007", "isCorrect": false }
+      ],
+      "explanation": "Parliament enacted the 'National Sports Governance Act, 2025,' which provides limited RTI coverage for recognised sports bodies -- a separate legislative route, since the BCCI itself remains outside the RTI framework unless Parliament changes the law directly.",
+      "concept_group_id": "ca-nat-national-sports-governance-act-2025",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.25; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-023",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Uniform Civil Code, Assam, Bill, 2026 was passed by the Assam Legislative Assembly by voice vote on 27 May 2026, making Assam the:",
+      "options": [
+        { "body": "first state in India to adopt state-level UCC legislation", "isCorrect": false },
+        { "body": "third state in India, and first in the North East, to adopt such legislation", "isCorrect": true },
+        { "body": "second state in India to adopt such legislation", "isCorrect": false },
+        { "body": "fourth state in India to adopt such legislation", "isCorrect": false }
+      ],
+      "explanation": "Assam became the third state in India (after Uttarakhand and Gujarat) and the first in the North East to adopt state-level UCC legislation, introduced on 25 May 2026 by Parliamentary Affairs Minister Atul Bora on behalf of CM Himanta Biswa Sarma.",
+      "concept_group_id": "ca-nat-assam-ucc-third-state",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.25; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-024",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Uniform Civil Code, Assam, Bill, 2026, bigamy and polygamy are made punishable with imprisonment of up to how many years, and what is the legal marriage age it fixes for grooms and brides respectively?",
+      "options": [
+        { "body": "five years; 21 (grooms) and 18 (brides)", "isCorrect": false },
+        { "body": "seven years; 21 (grooms) and 18 (brides)", "isCorrect": true },
+        { "body": "seven years; 18 (grooms) and 18 (brides)", "isCorrect": false },
+        { "body": "three years; 21 (grooms) and 21 (brides)", "isCorrect": false }
+      ],
+      "explanation": "The Bill mandates monogamy, with bigamy/polygamy punishable by up to seven years' imprisonment, and fixes the legal marriage age at 21 for grooms and 18 for brides. Separately, violation of lawful divorce procedure attracts up to three years' imprisonment (used as a near-miss distractor here).",
+      "concept_group_id": "ca-nat-assam-ucc-marriage-provisions",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.25; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-025",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Union Government recently approved an expansion of the UDAN (Ude Desh ka Aam Naagrik) regional connectivity scheme, involving 100 new airports and 200 new helipads, at an approved outlay of approximately:",
+      "options": [
+        { "body": "₹15,000 crore", "isCorrect": false },
+        { "body": "₹20,000 crore", "isCorrect": false },
+        { "body": "₹28,840 crore", "isCorrect": true },
+        { "body": "₹35,000 crore", "isCorrect": false }
+      ],
+      "explanation": "The Central Government approved approximately ₹28,840 crore (reported in the source as ~₹29,000 crore) to further expand the UDAN Scheme, developing 100 new airports and 200 new helipads in smaller cities.",
+      "concept_group_id": "ca-nat-udan-scheme-expansion",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18 + PTR p.4; cross-verified: internal consistency across two independent sections of the same publication -- both cite ~₹28,840 crore (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-026",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Supreme Court permitted the withdrawal of life-sustaining treatment under India's passive-euthanasia framework for the first time (11 March 2026) in the case of:",
+      "options": [
+        { "body": "Harish Rana (named petitioner)", "isCorrect": true },
+        { "body": "Aruna Shanbaug (2011 case)", "isCorrect": false },
+        { "body": "an unnamed petitioner, by initials only", "isCorrect": false },
+        { "body": "Common Cause vs Union of India", "isCorrect": false }
+      ],
+      "explanation": "The Supreme Court permitted withdrawal of life-sustaining treatment for the first time under the passive-euthanasia framework in the case of Harish Rana (11 March 2026). Aruna Shanbaug's case (2011) was the landmark that first recognised passive euthanasia in India, but is a distinct, much earlier case -- used here as a plausible historical near-miss.",
+      "concept_group_id": "ca-nat-passive-euthanasia-harish-rana",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Points to Remember p.4; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-027",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about Sikkim's two separate national milestones in May 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Sikkim was declared India's first fully paperless state judiciary on 1 May 2026, by the Chief Justice of India.",
+          "Statement 2: Sikkim was declared India's fifth fully literate state on 27 May 2026, at an event attended by the President of India."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        { "body": "1 only", "isCorrect": false },
+        { "body": "2 only", "isCorrect": false },
+        { "body": "Both 1 and 2", "isCorrect": true },
+        { "body": "Neither 1 nor 2", "isCorrect": false }
+      ],
+      "explanation": "Both statements are correct, and describe two genuinely distinct events: the paperless-judiciary declaration (1 May, by CJI Surya Kant at Gangtok, coinciding with Sikkim's 50th Statehood Anniversary) and the fully-literate-state declaration (27 May, by CM Prem Singh Tamang, in the presence of President Droupadi Murmu at Sikkim University's 7th convocation).",
+      "concept_group_id": "ca-nat-sikkim-two-may-2026-milestones",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.18; cross-verified: Drishti IAS (paperless judiciary) + Deccan Chronicle/GKToday (literacy), May 2026 (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-028",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (State) with List-II (leader sworn in as Chief Minister after the 2026 Assembly elections) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": ["a. West Bengal", "b. Tamil Nadu", "c. Kerala", "d. Puducherry"],
+        "list_2": ["1. V.D. Satheesan", "2. Suvendu Adhikari", "3. N. Rangasamy", "4. C. Joseph Vijay"]
+      },
+      "options": [
+        { "body": "a-2, b-4, c-1, d-3", "isCorrect": true },
+        { "body": "a-2, b-1, c-4, d-3", "isCorrect": false },
+        { "body": "a-3, b-4, c-1, d-2", "isCorrect": false },
+        { "body": "a-2, b-4, c-3, d-1", "isCorrect": false }
+      ],
+      "explanation": "Suvendu Adhikari (West Bengal), C. Joseph Vijay (Tamil Nadu), V.D. Satheesan (Kerala) and N. Rangasamy (Puducherry) were sworn in as Chief Ministers across four of the five states that held 2026 Assembly elections (Assam's Himanta Biswa Sarma, continuing in office, is the fifth).",
+      "concept_group_id": "ca-nat-match-2026-cms-set-a",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs pp.21-22; cross-verified against each state's own independent source cited above (accessed 16 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-029",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In the 2026 Kerala Assembly election, the Congress-led United Democratic Front (UDF) led in how many of the Assembly's 140 seats, well above the 71-seat majority mark?",
+      "options": [
+        { "body": "92 seats", "isCorrect": false },
+        { "body": "104 seats", "isCorrect": true },
+        { "body": "112 seats", "isCorrect": false },
+        { "body": "120 seats", "isCorrect": false }
+      ],
+      "explanation": "The UDF was leading in 104 of 140 seats, with the Congress itself (the UDF's principal constituent) winning 63 seats, followed by the CPI(M) at 26 and IUML at 22 within the alliance's own tally.",
+      "concept_group_id": "ca-nat-kerala-udf-104-seats",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.22 (Major Party Results table); cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-030",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Per the 'Crime in India 2024' report, crimes against Scheduled Tribe communities declined by 23.1% in 2024. Under which Act was the highest number of ST-related cases registered?",
+      "options": [
+        { "body": "the POCSO Act, 2012", "isCorrect": false },
+        { "body": "the SC/ST Prevention of Atrocities Act", "isCorrect": true },
+        { "body": "the Unlawful Activities Prevention Act", "isCorrect": false },
+        { "body": "the Forest Rights Act", "isCorrect": false }
+      ],
+      "explanation": "The SC/ST (Prevention of Atrocities) Act accounted for the highest share of ST-related cases (1,375 cases, 13.8%), with Madhya Pradesh recording the highest number of crimes against ST communities (3,165 cases) among states.",
+      "concept_group_id": "ca-nat-crime-2024-st-atrocities-act",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.24; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-031",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Per 'Crime in India 2024', which state recorded the highest charge-sheeting rate, and what was that rate?",
+      "options": [
+        { "body": "Kerala, at 94.5%", "isCorrect": true },
+        { "body": "Puducherry, at 91%", "isCorrect": false },
+        { "body": "West Bengal, at 90.6%", "isCorrect": false },
+        { "body": "Tamil Nadu, at 89.2%", "isCorrect": false }
+      ],
+      "explanation": "Kerala recorded the highest charge-sheeting rate among States, at 94.5%, followed by Puducherry (91%, a Union Territory) and West Bengal (90.6%) -- both genuine figures from the same report, included as near-miss distractors.",
+      "concept_group_id": "ca-nat-crime-2024-kerala-chargesheet-rate",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.24; cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat-032",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the 2026 Assam Assembly election (126-member House), the NDA (led by the BJP) crossed the majority mark of 64 seats, winning a total of:",
+      "options": [
+        { "body": "82 seats", "isCorrect": false },
+        { "body": "92 seats", "isCorrect": false },
+        { "body": "102 seats", "isCorrect": true },
+        { "body": "111 seats", "isCorrect": false }
+      ],
+      "explanation": "The NDA (BJP 82 + Bodoland People's Front 10 + Asom Gana Parishad 10) won 102 of 126 seats overall, with the NDA securing over 50% of the total vote share. The BJP's own individual tally of 82 seats is a genuine but distinct figure, used here as a near-miss distractor.",
+      "concept_group_id": "ca-nat-assam-nda-102-seats",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), National Affairs p.22 (Major Party Results table + Seat Distribution and Trends); cross-verified: general web corroboration, accessed 16 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

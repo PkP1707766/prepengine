@@ -1,0 +1,39 @@
+Built 78 synthetic rows (2 per taxonomy sub-topic, 39 sub-topics across 7 subjects).
+
+History: poolSize=16 (expect 16), selected=16/30
+  sub-topics hit in output: 8/8 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+Polity: poolSize=10 (expect 10), selected=10/30
+  sub-topics hit in output: 5/5 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+Geography: poolSize=8 (expect 8), selected=8/30
+  sub-topics hit in output: 4/4 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+Economy: poolSize=12 (expect 12), selected=12/30
+  sub-topics hit in output: 6/6 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+Environment & Ecology: poolSize=8 (expect 8), selected=8/30
+  sub-topics hit in output: 4/4 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+Science & Technology: poolSize=12 (expect 12), selected=12/30
+  sub-topics hit in output: 6/6 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+Current Affairs: poolSize=12 (expect 12), selected=12/30
+  sub-topics hit in output: 6/6 -- ALL hit
+  gaps reported for an UNKNOWN sub-topic key (would mean a real mismatch): 0
+  RESULT: PASS
+
+============================================================
+OVERALL: PASS — every reconciled key matches the taxonomy, zero unrecognized sub-topic keys anywhere

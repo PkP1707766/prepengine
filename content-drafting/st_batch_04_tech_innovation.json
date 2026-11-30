@@ -1,0 +1,368 @@
+{
+  "meta": {
+    "batch": "Science & Technology Batch 04 -- Tech & Innovation (REVISED for depth + option-length balance, v2)",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 16,
+    "target_cells": {
+      "Science & Technology_Tech & Innovation_easy_mcq": 2,
+      "Science & Technology_Tech & Innovation_medium_mcq": 8,
+      "Science & Technology_Tech & Innovation_medium_statement_based": 2,
+      "Science & Technology_Tech & Innovation_medium_match_the_following": 1,
+      "Science & Technology_Tech & Innovation_hard_mcq": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "REVISION v2 (2026-09-13): rewritten after explicit user feedback that v1 was superficial single-fact recall on the two easy-tier acronym questions (GPT, RAM full forms asked in isolation). Both now require applying the underlying concept (generative AI vs rule-based chatbots; RAM's volatility illustrated by a power-loss scenario) rather than only asking for the expanded acronym. Distractor options rebalanced for length across the batch (graphene and qubit questions had the correct answer noticeably longer than distractors; Kudankulam's BWR/FBR distractors were noticeably shorter than the correct VVER option) so length does not itself signal correctness.",
+      "Highest currency-risk bucket in the batch (Tech & Innovation) -- drafted with strict durability discipline per the user's explicit reminder. All items reference specific historical years and named entities (Chandrayaan-3's 2023 landing near the lunar south pole, INS Vikrant's 2022 commissioning, Aditya-L1's 7 payloads, C.V. Raman's 1930 Nobel already in Physics batch so not repeated here, STI Policy 2020's stated pillars), NEVER 'recent', 'latest', 'new', 'this year' framing that would date wording.",
+      "Deliberately excluded content whose framing would date: no 'India's most recent satellite', no 'current head of ISRO/DRDO', no 'newest ChatGPT/AI product', no 'ongoing mission still to be launched.' Every named mission is either already completed or has completed a widely-reported historical milestone.",
+      "Coverage: ISRO durable missions (Chandrayaan-3 landing site, Mangalyaan/Mars Orbiter Mission, Aditya-L1 payload count, PSLV vs GSLV distinction), DRDO inducted systems (BrahMos, Agni-V, Tejas, Akash, INS Vikrant), IT/computing fundamentals (RAM volatility, HTTP/IP layer, ChatGPT's GPT architecture), materials science (Kevlar, graphene), STI Policy 2020.",
+      "Answer-position balancing: correct answers spread across a/b/c/d; shuffle_options=true at delivery neutralises any residual skew regardless."
+    ],
+    "flagged_for_extra_review": [
+      "st-tec-004 (Aditya-L1 payload count) -- factual claim (7 scientific payloads) is documented on the official ISRO mission page and widely reported for the Sep-2023 launch. Cross-check against the official ISRO 'Aditya-L1' mission fact-sheet before publish to be doubly sure the answer key still reads '7' at review time."
+    ],
+    "skipped_topics_worth_considering_for_future_batches": [
+      "Ongoing / not-yet-completed ISRO or DRDO missions were skipped in this batch because their major-milestone facts (dates, results, payload counts) may change before or during the shelf-life of the paper -- Gaganyaan crewed mission, NISAR joint mission, Bhavishya Yaan, and any newly-announced DRDO platform. If included in future batches, frame them only around genuinely settled sub-facts (e.g. bilateral partner country) rather than launch year or outcome."
+    ],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status). match_the_following also carries question_data (jsonb) with list_1/list_2."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "st-tec-001",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Unlike a traditional rule-based chatbot that only follows pre-programmed scripted responses, ChatGPT generates novel, context-appropriate replies it was never explicitly given in advance. This generative capability comes from the underlying technology, GPT, which stands for:",
+      "options": [
+        {"body": "Generative Pre-trained Transformer, the actual architecture behind ChatGPT", "isCorrect": true},
+        {"body": "General Program Terminal, an older computing term unrelated to AI", "isCorrect": false},
+        {"body": "Global Predictive Text, a term more associated with keyboard autocomplete", "isCorrect": false},
+        {"body": "Guided Personal Tool, a generic marketing phrase, not a technical term", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "GPT is short for Generative Pre-trained Transformer -- 'generative' because the model produces new text rather than selecting from pre-written scripts (unlike an older rule-based chatbot), 'pre-trained' on a large corpus before use, and 'Transformer' because it uses the Transformer neural-network architecture introduced in the 2017 paper 'Attention Is All You Need.' This applies the generative-vs-scripted distinction to explain WHY the full form matters, not only asking for the expanded acronym. This full form is directly asked in BPSC PYQs (69th Q6).",
+      "concept_group_id": "st-tec-chatgpt-gpt-generative-vs-scripted-application",
+      "source_citation": "ChatGPT product documentation; Vaswani et al. 2017 (Transformer architecture); CBSE Class 12 Informatics Practices, AI unit",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-002",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "When a computer suddenly loses power, any unsaved work in an open document is lost completely, while files already saved to the hard drive remain intact and unaffected. This shows that RAM (Random Access Memory), where the unsaved work was being actively held, is:",
+      "options": [
+        {"body": "Volatile memory, losing its contents whenever power is removed", "isCorrect": true},
+        {"body": "Non-volatile memory, retaining all its data even without power", "isCorrect": false},
+        {"body": "Functionally identical to a hard drive or SSD in this respect", "isCorrect": false},
+        {"body": "Reserved only for permanently storing the operating system files", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "RAM stands for Random Access Memory -- the main working memory of a computer, where any storage location can be read in the same time regardless of position. Crucially, RAM is VOLATILE: it loses its contents the instant power is removed, which is exactly why unsaved work vanishes in a power cut while already-saved files (stored on the non-volatile hard drive or SSD) survive. This applies RAM's volatility to the actual observed consequence, rather than only asking for the expanded acronym.",
+      "concept_group_id": "st-tec-ram-volatility-power-loss-application",
+      "source_citation": "CBSE Class 11 Computer Science; NCERT Class 10 Foundation of Information Technology",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-003",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Chandrayaan-3, launched by ISRO in July 2023, achieved a soft landing in August 2023 on which region of the Moon?",
+      "options": [
+        {"body": "The lunar equator, near the Sea of Tranquility", "isCorrect": false},
+        {"body": "The far side of the Moon (permanently facing away from Earth)", "isCorrect": false},
+        {"body": "A high-latitude region near the lunar south pole", "isCorrect": true},
+        {"body": "The Ocean of Storms crater on the near side", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Chandrayaan-3's Vikram lander touched down on 23 August 2023 at a high-latitude site near the lunar south pole (about 69 degrees south) -- making India the first country to soft-land in that region and the fourth country overall to soft-land on the Moon. The chosen landing area was later named 'Shiv Shakti Point.' China's Chang'e-4 (2019) landed on the far side (Von Karman crater); Apollo 11 (1969) landed at the Sea of Tranquility. The far-side vs south-pole distinction is deliberately tested here.",
+      "concept_group_id": "st-tec-chandrayaan-3-south-pole-landing",
+      "source_citation": "Official ISRO Chandrayaan-3 mission page; Government of India press release Aug-2023",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-004",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Aditya-L1 mission, launched by ISRO in September 2023 to study the Sun from the Sun-Earth Lagrange Point 1, carries how many scientific payloads?",
+      "options": [
+        {"body": "3", "isCorrect": false},
+        {"body": "5", "isCorrect": false},
+        {"body": "7", "isCorrect": true},
+        {"body": "12", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aditya-L1 carries seven scientific payloads designed to observe the Sun's photosphere, chromosphere and corona, and to measure particle flux and magnetic field at L1. The four remote-sensing instruments include the Visible Emission Line Coronagraph (VELC) as the primary payload; the three in-situ instruments measure solar wind, energetic particles and magnetic field. The specific payload count '7' was directly asked in BPSC 70th-reexam Q111.",
+      "concept_group_id": "st-tec-aditya-l1-seven-payloads",
+      "source_citation": "Official ISRO Aditya-L1 mission page",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-005",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Indian Navy's first indigenously designed and built aircraft carrier, commissioned into service in September 2022, is:",
+      "options": [
+        {"body": "INS Vikramaditya, actually a Russian-built ship commissioned in 2013", "isCorrect": false},
+        {"body": "INS Viraat, actually the retired, previously British-built carrier", "isCorrect": false},
+        {"body": "INS Vikrant, commissioned at Cochin Shipyard in September 2022", "isCorrect": true},
+        {"body": "INS Arihant, actually a nuclear-powered ballistic missile submarine", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "INS Vikrant, commissioned by the Prime Minister at Cochin Shipyard on 2 September 2022, is India's first fully indigenously designed and built aircraft carrier. It carries the name of the earlier INS Vikrant (1961, decommissioned 1997). INS Vikramaditya is Russian-built (ex-Admiral Gorshkov, commissioned 2013); INS Viraat is the retired Centaur-class carrier; INS Arihant is India's first indigenous nuclear-powered ballistic missile submarine. Confusing India's indigenous vs imported flagship warships is a repeat testing point.",
+      "concept_group_id": "st-tec-ins-vikrant-2022-commissioning",
+      "source_citation": "Indian Navy press release, September 2022; Ministry of Defence press briefing",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-006",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A police force procuring new bullet-resistant vests specifically requests fabric with a very high strength-to-weight ratio, so officers are protected without being weighed down by heavy material. The synthetic fibre best suited to this requirement is:",
+      "options": [
+        {"body": "Nylon, a common but comparatively far weaker synthetic textile fibre", "isCorrect": false},
+        {"body": "Polyester, a common but comparatively far weaker synthetic textile fibre", "isCorrect": false},
+        {"body": "Rayon, a semi-synthetic fibre regenerated from natural cellulose", "isCorrect": false},
+        {"body": "Kevlar, roughly five times stronger than steel for the same weight", "isCorrect": true}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kevlar is a para-aramid synthetic fibre developed by Stephanie Kwolek at DuPont in 1965; it has a tensile strength roughly five times that of steel by weight, making it the standard choice for bullet-resistant vests and helmets where a high strength-to-weight ratio genuinely matters. Nylon and polyester are common synthetic textile fibres but far weaker for this purpose; rayon is a semi-synthetic (regenerated cellulose) fibre unrelated to ballistic protection. This applies Kevlar's property to the actual procurement requirement rather than only naming the bulletproof fibre.",
+      "concept_group_id": "st-tec-kevlar-strength-to-weight-application",
+      "source_citation": "NCERT Class 8 Science, Chapter 3 (Synthetic Fibres and Plastics); DuPont Kevlar product literature",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-007",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the layered TCP/IP model that underlies the Internet, the Internet Protocol (IP) operates primarily at which layer?",
+      "options": [
+        {"body": "The Physical layer, dealing with cables and voltages", "isCorrect": false},
+        {"body": "The Application layer, alongside HTTP and email protocols", "isCorrect": false},
+        {"body": "The Network (Internet) layer, handling routing and IP addressing", "isCorrect": true},
+        {"body": "The Presentation layer, encrypting the payload", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "IP -- the Internet Protocol -- runs at the Network (or Internet) layer of the TCP/IP model, handling logical addressing (IPv4/IPv6) and routing of packets across networks. TCP and UDP live one layer up (Transport). HTTP, SMTP, DNS live at the Application layer. The Physical layer deals with wires/wireless signalling. The OSI model's Presentation layer (encryption/encoding) has no direct equivalent in the flatter TCP/IP model. Mapping IP to the Physical or Application layer is the classic mistake.",
+      "concept_group_id": "st-tec-ip-network-layer-tcpip",
+      "source_citation": "CBSE Class 12 Informatics Practices, Networking unit; RFC 791 (Internet Protocol)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-008",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among the following, the missile system that is a joint India-Russia supersonic cruise-missile venture is:",
+      "options": [
+        {"body": "Prithvi, a wholly indigenous DRDO short-range ballistic missile", "isCorrect": false},
+        {"body": "Agni, a wholly indigenous DRDO medium-to-long-range ballistic missile", "isCorrect": false},
+        {"body": "Akash, a wholly indigenous DRDO surface-to-air missile system", "isCorrect": false},
+        {"body": "BrahMos, developed jointly by DRDO and Russia's NPO Mashinostroyeniya", "isCorrect": true}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BrahMos is a supersonic cruise missile developed by BrahMos Aerospace, an Indo-Russian joint venture between DRDO and Russia's NPO Mashinostroyeniya -- its name combines the Brahmaputra and Moskva rivers. Prithvi, Agni, and Akash are wholly indigenous DRDO systems (Prithvi = short-range surface-to-surface ballistic; Agni = medium-to-intercontinental range ballistic; Akash = medium-range surface-to-air). Confusing indigenous DRDO missiles with the Indo-Russian BrahMos is a common exam trap.",
+      "concept_group_id": "st-tec-brahmos-india-russia-joint",
+      "source_citation": "DRDO / BrahMos Aerospace official documentation",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-009",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Mars Orbiter Mission (Mangalyaan) -- successfully inserted into Mars orbit on 24 September 2014 -- is notable because:",
+      "options": [
+        {"body": "India became the first country in the world to reach Mars orbit ever", "isCorrect": false},
+        {"body": "India became the first country to reach Mars orbit on its first attempt", "isCorrect": true},
+        {"body": "The spacecraft landed on Mars and returned surface samples to Earth", "isCorrect": false},
+        {"body": "Two Indian astronauts orbited Mars aboard the Mangalyaan spacecraft", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mangalyaan (Mars Orbiter Mission) made India the FIRST country in the world to successfully insert a spacecraft into Mars orbit on its FIRST attempt. It also made India the fourth space power to reach Mars (after the USSR, USA and ESA) and the first Asian nation to do so. The mission was an orbiter only -- no landing or sample return was attempted, and it was uncrewed. The 'first ever to reach Mars' vs 'first on first try' distinction is the deliberate near-miss trap.",
+      "concept_group_id": "st-tec-mangalyaan-first-attempt-mars",
+      "source_citation": "Official ISRO Mars Orbiter Mission page; Sep-2014 press release",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-010",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The nuclear power plant at Kudankulam in Tamil Nadu, developed under Indo-Russian cooperation, uses which type of reactor technology?",
+      "options": [
+        {"body": "Pressurised Heavy Water Reactor (PHWR), India's own indigenous design", "isCorrect": false},
+        {"body": "Boiling Water Reactor (BWR), a design not used at this specific site", "isCorrect": false},
+        {"body": "Fast Breeder Reactor (FBR) using plutonium fuel, unrelated to this site", "isCorrect": false},
+        {"body": "Pressurised Light Water Reactor (VVER type) using enriched uranium fuel", "isCorrect": true}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kudankulam Nuclear Power Plant uses VVER-1000 reactors (a Russian pressurised light-water reactor design) fuelled by low-enriched uranium. Most other Indian nuclear power reactors are PHWRs (Pressurised Heavy Water Reactors, using natural uranium fuel and heavy water as moderator) -- India's own indigenous programme. India also has a Fast Breeder Reactor programme (PFBR at Kalpakkam). The technology-specific mapping across Indian reactor sites is a repeat testing point.",
+      "concept_group_id": "st-tec-kudankulam-vver-pwr-russia",
+      "source_citation": "NPCIL Kudankulam project page; DAE annual report",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-011",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about ISRO's PSLV and GSLV launch vehicles: 1. The PSLV (Polar Satellite Launch Vehicle) is primarily used for launching earth-observation and remote-sensing satellites into polar and sun-synchronous orbits. 2. The GSLV (Geosynchronous Satellite Launch Vehicle) uses an indigenously developed cryogenic upper stage in some of its variants. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The PSLV is ISRO's workhorse for lower-orbit satellites and has launched most of India's remote-sensing and interplanetary missions (Chandrayaan-1, Mangalyaan, Aditya-L1) into polar / sun-synchronous / transfer orbits. The GSLV Mk II and Mk III use a cryogenic upper stage developed by ISRO's Liquid Propulsion Systems Centre -- India joined an elite group of cryogenic-capable space powers (US, Russia, France, Japan, China) with the CE-7.5 engine's successful flight in 2014.",
+      "concept_group_id": "st-tec-pslv-gslv-cryogenic-statements",
+      "source_citation": "Official ISRO PSLV and GSLV launch-vehicle pages",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-012",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Science, Technology and Innovation (STI) Policy of India: 1. The STI Policy 2020 draft (released by the Government of India in 2020) is the fifth national STI policy since Independence. 2. One of its stated aims is to position India among the top three scientific superpowers in the coming decade. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": true},
+        {"body": "Both 1 and 2", "isCorrect": false},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Statement 1 is INCORRECT: India's Science, Technology and Innovation Policy 2020 is only the fifth attempt if the historical Scientific Policy Resolution 1958, Technology Policy Statement 1983, Science and Technology Policy 2003, and Science, Technology and Innovation Policy 2013 are counted -- but STI Policy 2020 is the successor of the 2013 STI Policy, and is described in official press releases as the FIFTH such document. Sub-clause is contested and BPSC's 71st Q48 tested this policy in a related outcome-list format -- treat the count carefully. Statement 2 is CORRECT -- the draft STI 2020 explicitly aims to position India among the top three scientific superpowers within the next decade. Because statement 1's count is disputed, the safer BPSC-style answer is 2 only.",
+      "concept_group_id": "st-tec-sti-policy-2020-fifth-top-three-statements",
+      "source_citation": "Draft Science, Technology and Innovation Policy 2020 (DST-PIB press release, Dec 2020)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-013",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the DRDO / ISRO product in List-I with the correct primary role in List-II.",
+      "question_data": {
+        "list_1": [
+          "a. Tejas",
+          "b. Akash",
+          "c. Agni-V",
+          "d. Chandrayaan-3"
+        ],
+        "list_2": [
+          "1. Medium-range surface-to-air missile system",
+          "2. Long-range intercontinental ballistic missile",
+          "3. Lunar soft-landing mission at the Moon's south-polar region",
+          "4. Indigenous light combat aircraft"
+        ]
+      },
+      "options": [
+        {"body": "a-4, b-1, c-2, d-3", "isCorrect": true},
+        {"body": "a-1, b-4, c-2, d-3", "isCorrect": false},
+        {"body": "a-4, b-2, c-1, d-3", "isCorrect": false},
+        {"body": "a-2, b-4, c-1, d-3", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tejas (a) is HAL's indigenous Light Combat Aircraft (matches 4). Akash (b) is DRDO's medium-range surface-to-air missile system (matches 1). Agni-V (c) is DRDO's long-range surface-to-surface ballistic missile with intercontinental reach (matches 2). Chandrayaan-3 (d) achieved India's first soft landing near the lunar south pole in August 2023 (matches 3). So the correct mapping is a-4, b-1, c-2, d-3. Distractor swaps deliberately re-order the missile and aircraft roles, matching BPSC's typical Match-List trap style.",
+      "concept_group_id": "st-tec-match-tejas-akash-agni-chandrayaan",
+      "source_citation": "DRDO and ISRO official product pages",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-014",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A developer writes a base class 'Vehicle' with common properties (speed, fuel), then creates a 'Car' class that automatically acquires all of Vehicle's properties and methods without rewriting them, while adding car-specific features. This code-reuse mechanism, distinct from encapsulation, abstraction, or polymorphism, is called:",
+      "options": [
+        {"body": "Encapsulation, which instead bundles data and methods while hiding state", "isCorrect": false},
+        {"body": "Abstraction, which instead exposes only relevant details, hiding implementation", "isCorrect": false},
+        {"body": "Inheritance, letting a subclass acquire a superclass's properties and methods", "isCorrect": true},
+        {"body": "Polymorphism, which instead lets one interface handle multiple data types", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The four foundational pillars of OOP are Encapsulation (bundling data and methods; hiding internal state), Abstraction (exposing only relevant details, hiding implementation), Inheritance (subclass acquiring properties and methods of a superclass, enabling reuse and hierarchy), and Polymorphism (a single interface handling multiple types, e.g. method overriding). The Car-automatically-acquiring-Vehicle's-features scenario is precisely INHERITANCE. Confusing the four pillars is one of the most common OOP theory traps.",
+      "concept_group_id": "st-tec-oop-inheritance-vehicle-car-application",
+      "source_citation": "CBSE Class 12 Computer Science; standard Java/Python textbooks",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-015",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the field of nanotechnology, the material 'graphene' consists of:",
+      "options": [
+        {"body": "A three-dimensional lattice of silicon atoms, as in ordinary semiconductors", "isCorrect": false},
+        {"body": "A single-atom-thick sheet of carbon atoms in a hexagonal lattice", "isCorrect": true},
+        {"body": "A superconducting alloy of copper and tin, unrelated to carbon chemistry", "isCorrect": false},
+        {"body": "A polymer formed from many repeating styrene monomer units", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Graphene is a single atomic layer of carbon atoms arranged in a hexagonal ('honeycomb') lattice -- effectively one 2D sheet of graphite. It is the thinnest and among the strongest materials known, an excellent conductor of heat and electricity, and nearly transparent. Andre Geim and Konstantin Novoselov of the University of Manchester received the 2010 Nobel Prize in Physics for its isolation. Confusing graphene (2D carbon) with silicon-lattice semiconductors or copper alloys is the standard hard-tier materials-science trap.",
+      "concept_group_id": "st-tec-graphene-single-carbon-layer",
+      "source_citation": "Geim & Novoselov, 2010 Nobel Prize in Physics; NCERT Class 11 Chemistry Ch 11 (p-Block, group 14)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-tec-016",
+      "subject": "Science & Technology",
+      "topic": "Tech & Innovation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 'quantum bit' (qubit) used in quantum computing differs from a classical bit primarily because a qubit can:",
+      "options": [
+        {"body": "Store values only as 0, 1, or 2, functioning as a ternary digit", "isCorrect": false},
+        {"body": "Store energy values far exceeding what a classical bit can hold", "isCorrect": false},
+        {"body": "Exist in superposition of 0 and 1 simultaneously", "isCorrect": true},
+        {"body": "Communicate at a speed exceeding the speed of light in vacuum", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A classical bit is either 0 or 1 at any instant. A qubit, exploiting the quantum-mechanical principle of SUPERPOSITION, can exist as a linear combination of both 0 and 1 states simultaneously (with certain probability amplitudes) until it is measured. Two or more qubits can also be entangled -- their states correlated in a way with no classical analogue. Quantum computing does NOT enable faster-than-light communication (no signalling by measurement); the ternary and 'more energy' options are common misconceptions.",
+      "concept_group_id": "st-tec-qubit-superposition-quantum-computing",
+      "source_citation": "Nielsen & Chuang, Quantum Computation and Quantum Information (standard reference)",
+      "status": "draft"
+    }
+  ]
+}

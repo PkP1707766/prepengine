@@ -1,0 +1,860 @@
+{
+  "meta": {
+    "batch": "Economy Batch 06 -- Five-Year Plans & Planning History, Budget & Taxation",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 26,
+    "target_cells": {
+      "Economy_Five-Year Plans & Planning History_medium_mcq": 10,
+      "Economy_Five-Year Plans & Planning History_medium_statement_based": 3,
+      "Economy_Budget & Taxation_medium_mcq": 5,
+      "Economy_Budget & Taxation_hard_mcq": 8
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Currency-risk discipline: no current GST rate slabs, no current tax slab thresholds/rates, no current-year Budget allocation figures tested anywhere -- only durable constitutional articles, historical Plan-era facts, and structural tax-type definitions (direct/indirect/progressive/regressive/proportional).",
+      "eco-plan-009 (IPR 1948) and content elsewhere avoid repeating eco-ind-010's IPR 1948-vs-1956 statement_based question from Batch 04 -- this batch's IPR 1948 item tests only the Mixed Economy concept as a standalone mcq fact, not the 1948-vs-1956 comparison already covered.",
+      "Web-verified before drafting: First Plan's Harrod-Domar basis and agriculture priority, Second Plan's Mahalanobis/heavy-industry basis, Third Plan's war/drought-driven shortfall, Fifth Plan's Garibi Hatao association, Rolling Plans under the Janata government (1978-80), 12 total Five-Year Plans and NITI Aayog's 2015 succession, GST's 1 July 2017 rollout, Articles 246A/279A/112/110's exact respective roles, GST's exclusion of petroleum/alcohol.",
+      "No overlap with Bihar-Specific's Economy content (which has no Five-Year-Plan-history or national-tax-structure questions at all) -- this batch is exclusively national planning history and Union-level constitutional/tax provisions."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "eco-plan-001",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Planning Commission of India, the body originally responsible for formulating India's Five-Year Plans, was established in which year?",
+      "options": [
+        {
+          "body": "1947",
+          "isCorrect": false
+        },
+        {
+          "body": "1956",
+          "isCorrect": false
+        },
+        {
+          "body": "1950",
+          "isCorrect": true
+        },
+        {
+          "body": "1951",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Planning Commission was set up on 15 March 1950 through a Cabinet resolution (not a constitutional or statutory body), tasked with assessing the country's resources and formulating plans for their most effective use. 1947 is India's independence year, not the Commission's founding; 1956 is instead the year of the Industrial Policy Resolution; 1951 is the year the FIRST Five-Year Plan itself began (a year after the Commission that designed it was created).",
+      "concept_group_id": "eco-plan-planning-commission-1950",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-002",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's First Five-Year Plan (1951-56) was based on which economic growth model, and gave priority to which sector?",
+      "options": [
+        {
+          "body": "The Solow growth model; priority to the services sector",
+          "isCorrect": false
+        },
+        {
+          "body": "The Harrod-Domar model; priority to agriculture and irrigation",
+          "isCorrect": true
+        },
+        {
+          "body": "The Mahalanobis model; priority to heavy industry",
+          "isCorrect": false
+        },
+        {
+          "body": "The Lewis dual-sector model; priority to urban manufacturing",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The First Plan applied the Harrod-Domar growth model (emphasising the role of savings/investment in driving growth) and prioritised agriculture, irrigation, and power projects, given the pressing food shortages and refugee-resettlement challenges India faced at independence. The Mahalanobis model and its heavy-industry priority instead defined the SECOND Plan; the Solow and Lewis models are genuine growth theories but were never the explicit basis of any Indian Five-Year Plan.",
+      "concept_group_id": "eco-plan-first-fyp-harrod-domar-agriculture",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-003",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Second Five-Year Plan (1956-61), based on the P.C. Mahalanobis model, gave central priority to:",
+      "options": [
+        {
+          "body": "Universal primary education and adult literacy",
+          "isCorrect": false
+        },
+        {
+          "body": "Rapid industrialisation, with emphasis on heavy and basic industries",
+          "isCorrect": true
+        },
+        {
+          "body": "Poverty removal, under the slogan 'Garibi Hatao'",
+          "isCorrect": false
+        },
+        {
+          "body": "Family planning and population control measures",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Mahalanobis model underlying the Second Plan emphasised building a strong domestic base of heavy and basic industries (steel, machine-building, capital goods) as the engine of long-run growth, reflecting a strategy of import-substituting industrialisation. 'Garibi Hatao' is instead associated with the Fifth Plan (and Indira Gandhi's 1971 election slogan); universal education and family planning, while long-standing policy goals, were not the SPECIFIC defining priority of the Second Plan's growth strategy.",
+      "concept_group_id": "eco-plan-second-fyp-mahalanobis-heavy-industry",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-004",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Third Five-Year Plan (1961-66) is widely regarded as having failed to achieve its targets primarily because of:",
+      "options": [
+        {
+          "body": "The 1962 India-China war and the 1965 India-Pakistan war, compounded by severe droughts",
+          "isCorrect": true
+        },
+        {
+          "body": "The government's decision to abolish the Planning Commission mid-Plan",
+          "isCorrect": false
+        },
+        {
+          "body": "A global financial crisis that cut off all foreign aid to India",
+          "isCorrect": false
+        },
+        {
+          "body": "A worldwide oil price shock that quadrupled India's import bill",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Third Plan period was severely disrupted by the 1962 war with China and the 1965 war with Pakistan, which diverted resources to defence, combined with severe droughts in 1965-66 that devastated agricultural output -- this combination of shocks led to the Plan's targets being significantly missed and to a subsequent 'Plan holiday' (1966-69) before the Fourth Plan began. The Planning Commission continued to exist for decades afterward (until 2015); no global financial crisis or oil shock of this specific kind occurred during this early-1960s period (the major oil shock came later, in 1973).",
+      "concept_group_id": "eco-plan-third-fyp-failure-wars-drought",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-005",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Fifth Five-Year Plan (1974-78) is particularly associated with the objective/slogan of:",
+      "options": [
+        {
+          "body": "'Digital India', building nationwide digital infrastructure",
+          "isCorrect": false
+        },
+        {
+          "body": "'Make in India', promoting India as a global manufacturing hub",
+          "isCorrect": false
+        },
+        {
+          "body": "'Antyodaya', targeting the poorest of the poor exclusively through cooperative credit",
+          "isCorrect": false
+        },
+        {
+          "body": "'Garibi Hatao' (Remove Poverty), with an emphasis on poverty alleviation and self-reliance",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Fifth Plan explicitly prioritised poverty removal and self-reliance, carrying forward the 'Garibi Hatao' theme that had also featured in Indira Gandhi's political messaging around this period. 'Make in India' and 'Digital India' are 21st-century initiatives launched decades after the Plan era's end (2014-15), and 'Antyodaya' -- while a genuine, older Gandhian-inspired welfare concept -- was not the Fifth Plan's own defining slogan.",
+      "concept_group_id": "eco-plan-fifth-fyp-garibi-hatao",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-006",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In total, how many Five-Year Plans did India formulate and implement, before the Planning Commission-led Plan system was discontinued?",
+      "options": [
+        {
+          "body": "Fifteen",
+          "isCorrect": false
+        },
+        {
+          "body": "Eight",
+          "isCorrect": false
+        },
+        {
+          "body": "Twelve",
+          "isCorrect": true
+        },
+        {
+          "body": "Ten",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India implemented twelve Five-Year Plans in total, spanning from the First Plan (1951-56) to the Twelfth Plan (2012-2017), after which the Planning Commission was replaced by NITI Aayog (from 1 January 2015) and the formal Five-Year Plan system was discontinued in favour of NITI Aayog's longer-horizon vision/strategy documents. Ten, fifteen, and eight are all plausible-sounding but incorrect totals relative to this specific, well-documented count.",
+      "concept_group_id": "eco-plan-twelve-five-year-plans-total",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-007",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Rolling Plans', a distinctive planning approach adopted for a period in India (departing from the usual fixed Five-Year Plan format), were introduced during which government's tenure?",
+      "options": [
+        {
+          "body": "The Janata Party government (1978-80)",
+          "isCorrect": true
+        },
+        {
+          "body": "Indira Gandhi's first government (1966-77)",
+          "isCorrect": false
+        },
+        {
+          "body": "The Congress government under P.V. Narasimha Rao (1991-96)",
+          "isCorrect": false
+        },
+        {
+          "body": "The first Modi government (2014-19)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Janata Party government introduced Rolling Plans (1978-80) as an alternative to the rigid Five-Year framework, under which a new one-year plan and a revised longer-term perspective plan would be formulated every single year -- allowing continuous target revision in response to changing conditions -- but this approach was discontinued once the Congress returned to power in 1980, reverting to conventional Five-Year Plans (starting with the Sixth Plan). It was not associated with the Modi government, Indira Gandhi's earlier tenure, or the Narasimha Rao-era post-1991 reforms.",
+      "concept_group_id": "eco-plan-rolling-plans-janata-1978",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-008",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'National Extension Service', widely regarded as India's first organised community development initiative, was launched to:",
+      "options": [
+        {
+          "body": "Extend basic agricultural, health, and infrastructure services to villages via trained local workers",
+          "isCorrect": true
+        },
+        {
+          "body": "Extend the income tax collection machinery specifically into rural agricultural incomes",
+          "isCorrect": false
+        },
+        {
+          "body": "Extend compulsory military conscription requirements specifically to rural youth populations",
+          "isCorrect": false
+        },
+        {
+          "body": "Extend new passenger railway lines specifically into previously unconnected rural districts",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The National Extension Service (launched in 1953, alongside/following the Community Development Programme) aimed to deliver a package of agricultural extension, basic health, education, and infrastructure services to villages through a hierarchy of trained development functionaries -- an early, foundational rural-development institution-building effort of the First Plan era. It had nothing to do with railway expansion, military conscription, or rural income-tax administration, each an unrelated government function.",
+      "concept_group_id": "eco-plan-national-extension-service-purpose",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-009",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Industrial Policy Resolution of 1948, India's first post-independence industrial policy statement, primarily established that India would follow:",
+      "options": [
+        {
+          "body": "A fully centrally-planned, Soviet-style command economy with no private enterprise",
+          "isCorrect": false
+        },
+        {
+          "body": "An economy based entirely on small-scale cottage and village industries",
+          "isCorrect": false
+        },
+        {
+          "body": "A completely free-market economy with no state role in industry at all",
+          "isCorrect": false
+        },
+        {
+          "body": "A 'Mixed Economy' model, with defined roles for both state and private enterprise",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 1948 IPR established India's foundational Mixed Economy approach -- envisioning the state as both a direct entrepreneur (in specified sectors) and an overall regulator, while leaving substantial room for private enterprise -- a middle path between pure central planning and pure laissez-faire that would later be extended by the 1956 Resolution. Neither a purely command economy, a purely free-market economy, nor an exclusively cottage-industry-based economy is what the 1948 Resolution actually proposed.",
+      "concept_group_id": "eco-plan-ipr-1948-mixed-economy",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-010",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "NITI Aayog, which replaced the Planning Commission, functions primarily as:",
+      "options": [
+        {
+          "body": "A judicial tribunal that adjudicates inter-state river water disputes",
+          "isCorrect": false
+        },
+        {
+          "body": "A body with exactly the same fund-allocating powers the Planning Commission previously held",
+          "isCorrect": false
+        },
+        {
+          "body": "A policy think-tank giving strategic advice, without power to allocate plan funds to states",
+          "isCorrect": true
+        },
+        {
+          "body": "A constitutional body created by a specific constitutional amendment",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NITI Aayog was deliberately designed as a think-tank offering strategic/technical policy advice and fostering cooperative federalism, WITHOUT the Planning Commission's earlier power to allocate Plan funds to states (a function since absorbed into the regular Finance Commission-mediated devolution and Ministry of Finance budgetary process) -- this fund-allocation-power removal is precisely the key structural difference between the two bodies. NITI Aayog is a non-constitutional, non-statutory body (created by a mere Cabinet resolution, like the Planning Commission before it), and has no river-water-dispute adjudication role, which instead falls to dedicated tribunals under the Inter-State River Water Disputes Act.",
+      "concept_group_id": "eco-plan-niti-aayog-no-fund-allocation-power",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-011",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the P.C. Mahalanobis model underlying India's Second Five-Year Plan: 1. It was based on an input-output analytical framework. 2. It prioritised investment in the capital goods (heavy industry) sector on the reasoning that this would build long-run productive capacity for the whole economy. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Mahalanobis, a statistician, developed his growth model (1953-55) using an input-output framework analysing inter-sectoral resource flows, and its central strategic argument was that prioritising investment in capital goods/heavy industry -- even at some near-term cost to consumer goods availability -- would build the productive machinery-making capacity needed to sustain much faster industrial growth in the long run, a rationale that directly shaped the Second Plan's heavy-industry-first strategy.",
+      "concept_group_id": "eco-plan-mahalanobis-model-input-output-capital-goods",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-012",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements comparing the Planning Commission and NITI Aayog: 1. NITI Aayog's Governing Council includes all State Chief Ministers, giving states a direct, institutionalised voice that the Planning Commission's structure lacked. 2. The Prime Minister serves as the ex-officio Chairperson of NITI Aayog, just as with the Planning Commission. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. NITI Aayog's Governing Council brings together the Prime Minister and every State Chief Minister (and Lieutenant Governors/Administrators of Union Territories) on one platform for direct dialogue, reflecting its 'cooperative federalism', bottom-up design -- a sharp contrast with the Planning Commission's more centralised, top-down relationship with states, which lacked any comparably institutionalised body of this kind. Despite this structural difference in how states are involved, one feature carried over unchanged: the Prime Minister remains the ex-officio Chairperson in both bodies.",
+      "concept_group_id": "eco-plan-niti-aayog-governing-council-cms",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-plan-013",
+      "subject": "Economy",
+      "topic": "Five-Year Plans & Planning History",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the First Five-Year Plan (1951-56): 1. It was formulated at a time when India faced serious challenges including refugee resettlement, food shortages, and inflation following Partition. 2. It is generally regarded as a successful plan, with the Indian economy achieving a growth rate higher than its own target. Which of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The First Plan was drawn up against the backdrop of severe post-Partition strains -- large-scale refugee resettlement, food shortages, and inflationary pressure -- yet is generally considered one of India's more successful Five-Year Plans, with the economy achieving a growth rate (around 3.6% per annum) that exceeded the Plan's own modest target (around 2.1%), aided by good monsoons and the completion of major irrigation/power projects like the Bhakra Nangal and Hirakud dams.",
+      "concept_group_id": "eco-plan-first-fyp-context-and-success",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-001",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'Direct Tax' is one where:",
+      "options": [
+        {
+          "body": "The tax rate progressively decreases in stages as the taxpayer's total income increases",
+          "isCorrect": false
+        },
+        {
+          "body": "The tax applies only to goods that are physically imported from another country",
+          "isCorrect": false
+        },
+        {
+          "body": "The tax is collected by an intermediary and its burden is passed on to a different end person",
+          "isCorrect": false
+        },
+        {
+          "body": "Its burden and legal liability fall on the same person, who cannot shift it to another",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A direct tax (like income tax or corporate tax) is one where the person legally liable to pay it also actually BEARS its economic burden, with no ability to shift that burden onto someone else. A tax whose burden IS shifted to a different end person (typically the final consumer) instead describes an INDIRECT tax; a rate that falls as income rises describes a regressive tax structure (a separate rate-design concept); and import-only taxation describes customs duty specifically, just one narrow example of an indirect tax, not the general direct-tax definition.",
+      "concept_group_id": "eco-bud-direct-tax-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-002",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "An 'Indirect Tax' is one where:",
+      "options": [
+        {
+          "body": "Its rate increases progressively as the taxpayer's income rises",
+          "isCorrect": false
+        },
+        {
+          "body": "It is collected by an intermediary (a seller) but its burden passes to the final consumer",
+          "isCorrect": true
+        },
+        {
+          "body": "It can be levied only on the income earned from agricultural land",
+          "isCorrect": false
+        },
+        {
+          "body": "It is paid directly by the taxpayer to the government, with no intermediary collecting it",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Indirect taxes (like GST, excise duty, or customs duty) are collected by an intermediary -- a seller or manufacturer -- who then passes the actual economic burden on to the final consumer through the price charged, meaning the entity legally remitting the tax is not the one ultimately bearing its cost. Direct payment with no intermediary describes direct taxes instead; a progressively rising rate describes progressive taxation (a rate-structure concept, not the direct/indirect distinction); and agricultural-income taxation is an entirely separate, narrow (and in India, largely state-subject) taxation category.",
+      "concept_group_id": "eco-bud-indirect-tax-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-003",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'Progressive Tax' system is one in which:",
+      "options": [
+        {
+          "body": "The rate of tax increases as the taxpayer's income or taxable base increases",
+          "isCorrect": true
+        },
+        {
+          "body": "Every taxpayer pays exactly the same rate of tax, regardless of income",
+          "isCorrect": false
+        },
+        {
+          "body": "The tax is levied only once during a taxpayer's entire lifetime",
+          "isCorrect": false
+        },
+        {
+          "body": "The rate of tax decreases as the taxpayer's income or taxable base increases",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In a progressive system (India's individual income tax being the classic example, with slab-based rates), the tax RATE itself rises as income rises, so higher earners pay a proportionally larger share of their income in tax. A falling rate as income rises describes a regressive tax; an identical flat rate for everyone describes a proportional tax; and a one-time-in-a-lifetime levy describes neither concept and does not correspond to any standard tax-structure category.",
+      "concept_group_id": "eco-bud-progressive-tax-definition",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-004",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Goods and Services Tax (GST) was implemented across India with effect from which date?",
+      "options": [
+        {
+          "body": "1 July 2016",
+          "isCorrect": false
+        },
+        {
+          "body": "1 January 2017",
+          "isCorrect": false
+        },
+        {
+          "body": "1 April 2017",
+          "isCorrect": false
+        },
+        {
+          "body": "1 July 2017",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "GST was rolled out nationwide from 1 July 2017, subsuming most existing central and state indirect taxes (like excise duty, service tax, and VAT) into a single unified tax regime, following the constitutional groundwork laid by the 101st Amendment Act, 2016. The other dates are all plausible-sounding nearby dates but do not mark the actual GST rollout, which was specifically fixed for the start of that particular month.",
+      "concept_group_id": "eco-bud-gst-rollout-1-july-2017",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-005",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The GST Council, the key constitutional body that decides GST rates and rules, was established under which Article of the Constitution?",
+      "options": [
+        {
+          "body": "Article 279A",
+          "isCorrect": true
+        },
+        {
+          "body": "Article 110",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 246A",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 280",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 279A (inserted by the 101st Amendment Act, 2016) established the GST Council, chaired by the Union Finance Minister and comprising state finance ministers, as the joint forum recommending GST rates, exemptions, and administrative rules. Article 280 instead establishes the (separate) Finance Commission; Article 246A grants Parliament and state legislatures the LEGISLATIVE power to make GST laws (a related but distinct provision from the Council's own establishment); and Article 110 defines a Money Bill, an unrelated parliamentary-procedure provision.",
+      "concept_group_id": "eco-bud-gst-council-article-279a",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-006",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under India's GST framework, which specific tax is levied by the Central Government on inter-State supplies of goods and services?",
+      "options": [
+        {
+          "body": "Central GST (CGST)",
+          "isCorrect": false
+        },
+        {
+          "body": "Integrated GST (IGST)",
+          "isCorrect": true
+        },
+        {
+          "body": "State GST (SGST)",
+          "isCorrect": false
+        },
+        {
+          "body": "Union Territory GST (UTGST)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "IGST is levied by the Central Government specifically on INTER-state supplies (and imports), with the collected revenue later apportioned between the Centre and the destination state -- this single-tax mechanism for cross-state trade avoids the cascading complexity of the earlier Central Sales Tax regime. CGST and SGST are instead levied concurrently (by the Centre and the respective state, respectively) only on INTRA-state (within one state) supplies; UTGST is CGST's analogue specifically for Union Territories without their own legislature, applied alongside CGST rather than on inter-state trade.",
+      "concept_group_id": "eco-bud-igst-inter-state-supplies",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-007",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Constitution (One Hundred and First Amendment) Act, 2016, which enabled the introduction of GST, inserted which new Article granting Parliament and State Legislatures concurrent power to legislate on GST?",
+      "options": [
+        {
+          "body": "Article 112",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 246A",
+          "isCorrect": true
+        },
+        {
+          "body": "Article 279A",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 265",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 246A, inserted by the 101st Amendment, is the specific provision granting Parliament AND every State Legislature concurrent power to make GST laws, overriding the ordinary Union/State legislative-field division under Articles 246/254 for this one purpose. Article 279A (also inserted by the same amendment) instead establishes the GST COUNCIL, a different institutional provision; Article 265 is the pre-existing general 'no tax without law' provision; and Article 112 defines the Annual Financial Statement (the Union Budget), an unrelated provision.",
+      "concept_group_id": "eco-bud-article-246a-gst-legislative-power",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-008",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's GST, despite being a single unified tax structure, is often characterised by economists as having a 'proportional' or even 'regressive' effect in practice, chiefly because:",
+      "options": [
+        {
+          "body": "It exempts all essential goods entirely, while taxing luxury goods at a variable, income-linked rate",
+          "isCorrect": false
+        },
+        {
+          "body": "It applies similar rates to every consumer on a given good, regardless of income level",
+          "isCorrect": true
+        },
+        {
+          "body": "It is collected only from taxpayers in the top income tax bracket",
+          "isCorrect": false
+        },
+        {
+          "body": "Its rates are legally required to rise automatically as a consumer's annual income rises",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Because GST is charged on the transaction/good itself rather than on the buyer's income, a poorer and a richer consumer pay the identical rate on the identical good, meaning GST takes a proportionally larger BITE out of a poorer consumer's overall income than a richer one's -- this is precisely why indirect, consumption-based taxes like GST are described as proportional-on-the-transaction but effectively regressive-on-income, unlike income-linked progressive direct taxes. GST rates are not income-linked at all (ruling out the second and fourth options), and it is certainly not restricted to top-bracket taxpayers, who form only a small fraction of India's actual GST-paying consumer base.",
+      "concept_group_id": "eco-bud-gst-regressive-effect-explanation",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-009",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under Article 112 of the Constitution, the Union Budget is formally referred to as the:",
+      "options": [
+        {
+          "body": "Finance Bill",
+          "isCorrect": false
+        },
+        {
+          "body": "Consolidated Fund Statement",
+          "isCorrect": false
+        },
+        {
+          "body": "Appropriation Bill",
+          "isCorrect": false
+        },
+        {
+          "body": "Annual Financial Statement",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 112 requires the President to have laid before Parliament, for each financial year, a statement of the Government of India's estimated receipts and expenditure -- formally titled the 'Annual Financial Statement', which is what is popularly called the 'Union Budget'. The Finance Bill (giving legal effect to the Budget's tax proposals) and the Appropriation Bill (authorising actual withdrawal of funds from the Consolidated Fund) are both separate legislative instruments THAT FOLLOW FROM the Budget, not the Budget's own constitutional name; 'Consolidated Fund Statement' is not a recognised constitutional term at all.",
+      "concept_group_id": "eco-bud-annual-financial-statement-article-112",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-010",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under Article 110 of the Constitution, a Bill is classified as a 'Money Bill' if it deals exclusively with matters such as the imposition, abolition, or alteration of a tax, or the regulation of government borrowing -- and such a Bill can, notably:",
+      "options": [
+        {
+          "body": "Be introduced only in the Lok Sabha; the Rajya Sabha can only recommend, not reject",
+          "isCorrect": true
+        },
+        {
+          "body": "Be passed only with a special two-thirds majority in both Houses of Parliament",
+          "isCorrect": false
+        },
+        {
+          "body": "Become law only after ratification by at least half of the State Legislatures",
+          "isCorrect": false
+        },
+        {
+          "body": "Be introduced in either House of Parliament, exactly like any ordinary Bill",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A Money Bill's defining special procedure is that it can be introduced ONLY in the Lok Sabha (never the Rajya Sabha), and while the Rajya Sabha may recommend amendments, it cannot reject the Bill or insist on its own amendments -- the Lok Sabha's decision on whether to accept or reject the Rajya Sabha's recommendations is final. This is quite different from an ordinary Bill (introducible in either House), a Constitutional Amendment Bill (which may require a two-thirds special majority), or any Bill needing State ratification (a requirement limited to specific categories of constitutional amendments, not Money Bills).",
+      "concept_group_id": "eco-bud-money-bill-lok-sabha-only-article-110",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-011",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The distinction between a 'Finance Bill' and an 'Appropriation Bill', both integral to the Union Budget process, is that the Finance Bill:",
+      "options": [
+        {
+          "body": "Authorises withdrawal from the Consolidated Fund, while the Appropriation Bill imposes new taxes",
+          "isCorrect": false
+        },
+        {
+          "body": "Is optional and rarely introduced, while the Appropriation Bill is the only Bill legally required each year",
+          "isCorrect": false
+        },
+        {
+          "body": "Gives legal effect to the year's tax proposals; the Appropriation Bill authorises withdrawal from the Fund",
+          "isCorrect": true
+        },
+        {
+          "body": "Applies only to state government budgets, while the Appropriation Bill applies only to the Union Budget",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Finance Bill translates the Budget's tax proposals (new taxes, changes to existing rates, exemptions) into binding law, while the SEPARATE Appropriation Bill specifically authorises the government to actually withdraw the voted sums of money from the Consolidated Fund of India to meet approved expenditure -- reversing which Bill does which function (as the second option does) is the most common error. Both Bills apply to the UNION budget specifically (state legislatures pass their own analogous bills), and both -- not just one -- are essential, legally required components of completing the Union Budget process each year.",
+      "concept_group_id": "eco-bud-finance-bill-vs-appropriation-bill",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-012",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The key difference between 'Excise Duty' and 'Customs Duty' (both indirect taxes historically important in India) is that Excise Duty is levied on:",
+      "options": [
+        {
+          "body": "Goods made domestically in India; Customs Duty applies to goods crossing India's borders",
+          "isCorrect": true
+        },
+        {
+          "body": "Agricultural produce alone, while Customs Duty is levied on industrial produce alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Goods imported into India, while Customs Duty is levied on goods manufactured domestically",
+          "isCorrect": false
+        },
+        {
+          "body": "Services rendered domestically, while Customs Duty is levied on services rendered abroad",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Excise Duty was historically levied on the manufacture/production of goods WITHIN India, while Customs Duty is levied at the border on goods crossing it (imports, and in some cases exports) -- a domestic-production versus cross-border-trade distinction. Reversing which duty applies to imports versus domestic manufacture (as the second option does) is the most common confusion; neither duty is fundamentally a services-based tax (that would instead relate to Service Tax, now subsumed into GST along with most Excise Duty); and neither is restricted to a single sector like agriculture or industry alone.",
+      "concept_group_id": "eco-bud-excise-vs-customs-duty",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "eco-bud-013",
+      "subject": "Economy",
+      "topic": "Budget & Taxation",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "GST in India replaced most of the earlier indirect tax structure, but which of the following continues to be levied SEPARATELY, outside the GST framework, on specific goods like petroleum products and alcohol for human consumption?",
+      "options": [
+        {
+          "body": "Wealth tax on individuals who own shares in these specific companies",
+          "isCorrect": false
+        },
+        {
+          "body": "State-level VAT/sales tax and central excise duty on these specific excluded goods",
+          "isCorrect": true
+        },
+        {
+          "body": "Corporate tax on the net worth of companies in these specific industries",
+          "isCorrect": false
+        },
+        {
+          "body": "Income tax on the profits earned by companies producing these goods",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Petroleum products (crude oil, petrol, diesel, natural gas, ATF) and alcohol for human consumption were deliberately kept OUTSIDE the GST regime (at least initially), continuing to be taxed under the pre-GST structure of central excise duty and state VAT/sales tax -- a politically and fiscally significant carve-out, since these are major state revenue sources. Income tax, corporate tax, and wealth tax are all direct taxes on income/profit/net worth, entirely separate from the indirect, transaction-based taxation this question is specifically asking about.",
+      "concept_group_id": "eco-bud-gst-exclusions-petroleum-alcohol",
+      "source_citation": "Ramesh Singh, Indian Economy",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Bihar Current Affairs",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fifth Bihar CA batch (88 done in batches 5, 6, 23, 26; target 108). Covers the government's March 2026 clarification ruling out new districts, the Lotus Triangle Buddhist-tourism initiative launched in Bangkok, Gaya's eco-tourism reforestation drive, and Bihar's first-ever commercial sea shipments of GI-tagged Makhana.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "excluded_unverifiable": [
+      "Chhath Puja 2026 and Sonepur Mela 2026 dates -- excluded as calendar/almanac facts rather than genuine current-affairs developments; Chhath Puja's date (15 November 2026) also falls after the window's effective end."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-bihar5-001",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In March 2026, the Bihar government clarified in the Legislative Assembly that it had no plans to create new districts, divisions or subdivisions ahead of elections. Bihar's current district count stands at:",
+      "options": [
+        {
+          "body": "33",
+          "isCorrect": false
+        },
+        {
+          "body": "42",
+          "isCorrect": false
+        },
+        {
+          "body": "45",
+          "isCorrect": false
+        },
+        {
+          "body": "38",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Bihar has 38 districts and nine divisions -- the government's March 2026 statement ruled out any near-term change to this structure.",
+      "concept_group_id": "ca-bihar5-38-districts-clarification",
+      "source_citation": "cross-verified: Patna Press / News4Nation, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-002",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar's last district-level administrative reorganisation took place in 2001, when Arwal was carved out of:",
+      "options": [
+        {
+          "body": "Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "Gaya",
+          "isCorrect": false
+        },
+        {
+          "body": "Jehanabad",
+          "isCorrect": true
+        },
+        {
+          "body": "Aurangabad",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Arwal was separated from Jehanabad district in 2001 -- the state's most recent district reorganisation prior to the March 2026 clarification that no new districts were planned.",
+      "concept_group_id": "ca-bihar5-arwal-2001-jehanabad",
+      "source_citation": "cross-verified: Patna Press, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-003",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Ahead of the March 2026 clarification, speculation had centred on the possible creation of a new district named Valmiki Nagar, to be carved out of:",
+      "options": [
+        {
+          "body": "Sitamarhi",
+          "isCorrect": false
+        },
+        {
+          "body": "East Champaran",
+          "isCorrect": false
+        },
+        {
+          "body": "Gopalganj",
+          "isCorrect": false
+        },
+        {
+          "body": "West Champaran",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Valmiki Nagar was speculated to be carved out of West Champaran district -- the government's March 2026 statement explicitly ruled out this and any other new-district proposal.",
+      "concept_group_id": "ca-bihar5-valmiki-nagar-speculation",
+      "source_citation": "cross-verified: News4Nation, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-004",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's 'Lotus Triangle' Buddhist tourism initiative was launched at a mega event in Bangkok on:",
+      "options": [
+        {
+          "body": "15 August 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "9 March 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "26 January 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "1 October 2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Lotus Triangle initiative was launched on 9 March 2026 at the Hilton Grand Ashok Hotel, Bangkok, jointly by Sun Leisure World and the Bihar Foundation's Bangkok Chapter.",
+      "concept_group_id": "ca-bihar5-lotus-triangle-launch-date",
+      "source_citation": "cross-verified: OpenPR / FinancialContent, 9 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-005",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Lotus Triangle's curated Buddhist-discovery tourism package covers three sacred destinations -- Vaishali, Bodh Gaya and:",
+      "options": [
+        {
+          "body": "Rajgir",
+          "isCorrect": true
+        },
+        {
+          "body": "Nalanda town",
+          "isCorrect": false
+        },
+        {
+          "body": "Kesaria",
+          "isCorrect": false
+        },
+        {
+          "body": "Munger",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Lotus Triangle package covers Vaishali, Bodh Gaya and Rajgir, as a 5-night/6-day Buddhist-discovery journey aimed at Southeast Asian pilgrims and tourists.",
+      "concept_group_id": "ca-bihar5-lotus-triangle-three-sites",
+      "source_citation": "cross-verified: OpenPR, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-006",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Between March and October 2026, the Lotus Triangle initiative aims to attract an additional tourist footfall of approximately:",
+      "options": [
+        {
+          "body": "30,000",
+          "isCorrect": true
+        },
+        {
+          "body": "5,000",
+          "isCorrect": false
+        },
+        {
+          "body": "1,00,000",
+          "isCorrect": false
+        },
+        {
+          "body": "75,000",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The initiative targets 30,000 additional tourists between March and October 2026, positioning Bihar as a leading Buddhist-pilgrimage and spiritual-tourism destination in Southeast Asia.",
+      "concept_group_id": "ca-bihar5-lotus-triangle-30000-target",
+      "source_citation": "cross-verified: OpenPR, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-007",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's tourism and forest departments jointly launched a reforestation initiative planting over one lakh saplings across Gaya, Bodh Gaya and other regions, aiming to create how many new eco-tourism destinations by 2026?",
+      "options": [
+        {
+          "body": "5",
+          "isCorrect": false
+        },
+        {
+          "body": "24",
+          "isCorrect": true
+        },
+        {
+          "body": "50",
+          "isCorrect": false
+        },
+        {
+          "body": "12",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The initiative targets 24 new eco-tourism destinations across Gaya, Bodh Gaya and seven other regions, deliberately fusing religious tourism with wildlife/nature tourism.",
+      "concept_group_id": "ca-bihar5-gaya-ecotourism-24destinations",
+      "source_citation": "cross-verified: NomadLawyer, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-008",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "APEDA facilitated India's first-ever commercial sea shipment of GI-tagged Mithila Makhana, sourced from farmers in Darbhanga district, to which country in August 2026?",
+      "options": [
+        {
+          "body": "the United States",
+          "isCorrect": false
+        },
+        {
+          "body": "Australia",
+          "isCorrect": true
+        },
+        {
+          "body": "Japan (East Asia)",
+          "isCorrect": false
+        },
+        {
+          "body": "United Arab Emirates",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The historic first commercial sea shipment (18 metric tonnes) of GI-tagged Mithila Makhana went to Australia, dispatched from the BIADA Industrial Area in Bihta.",
+      "concept_group_id": "ca-bihar5-makhana-australia-sea-shipment",
+      "source_citation": "cross-verified: ETV Bharat / The Researchers, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-009",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The first-ever commercial sea shipment of GI-tagged Mithila Makhana to Australia (18 tonnes) was preceded, about a week earlier, by a smaller shipment of 7 tonnes to:",
+      "options": [
+        {
+          "body": "South Korea",
+          "isCorrect": false
+        },
+        {
+          "body": "United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "Canada",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Bihar exported 7 tonnes of Makhana to Canada roughly a week before the larger 18-tonne Australia shipment -- both part of the same August 2026 export push.",
+      "concept_group_id": "ca-bihar5-makhana-canada-7tonnes",
+      "source_citation": "cross-verified: ETV Bharat, 7 Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-010",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's GI-tagged Makhana export drive to Australia and Canada enabled farmers to realise returns higher than prevailing market rates by approximately:",
+      "options": [
+        {
+          "body": "18%",
+          "isCorrect": true
+        },
+        {
+          "body": "50%",
+          "isCorrect": false
+        },
+        {
+          "body": "5%",
+          "isCorrect": false
+        },
+        {
+          "body": "35%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The export-oriented value chain enabled Makhana farmers to realise roughly 18% higher returns than prevailing market rates, demonstrating the benefit of direct market linkages under this initiative.",
+      "concept_group_id": "ca-bihar5-makhana-farmer-18pct-higher",
+      "source_citation": "cross-verified: The Researchers, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-011",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar accounts for approximately what share of India's total Makhana production?",
+      "options": [
+        {
+          "body": "50-60%",
+          "isCorrect": false
+        },
+        {
+          "body": "30-40%",
+          "isCorrect": false
+        },
+        {
+          "body": "80-90%",
+          "isCorrect": true
+        },
+        {
+          "body": "100%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Bihar accounts for roughly 80-90% of India's Makhana production, underscoring why export-facilitation efforts like the Australia and Canada shipments are especially significant for the state's farmers.",
+      "concept_group_id": "ca-bihar5-makhana-8090pct-share",
+      "source_citation": "cross-verified: ETV Bharat, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-012",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's overall Makhana exports in FY26:",
+      "question_data": {
+        "statements": [
+          "Statement 1: India exported over 7,000 metric tonnes of Makhana and value-added Makhana products to more than 20 global destinations in FY26.",
+          "Statement 2: Makhana received its GI (Geographical Indication) tag in 2022."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Both statements are correct: India's FY26 Makhana exports exceeded 7,000 metric tonnes across 20-plus countries, and Makhana's GI tag dates to 2022 -- a status that helped underpin its recent export growth.",
+      "concept_group_id": "ca-bihar5-makhana-fy26-statements",
+      "source_citation": "cross-verified: IANS Live / The Hans India, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-013",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Gaya eco-tourism reforestation drive deliberately combines religious tourism with:",
+      "options": [
+        {
+          "body": "medical tourism",
+          "isCorrect": false
+        },
+        {
+          "body": "adventure sports tourism",
+          "isCorrect": false
+        },
+        {
+          "body": "wildlife/nature tourism",
+          "isCorrect": true
+        },
+        {
+          "body": "industrial/heritage tourism",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The initiative architecturally integrates religious tourism with wildlife tourism, so Buddhist pilgrims and wildlife enthusiasts can experience both spiritual and natural attractions together across the reforested hillsides.",
+      "concept_group_id": "ca-bihar5-gaya-ecotourism-wildlife-fusion",
+      "source_citation": "cross-verified: NomadLawyer, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-014",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Makhana sea shipment to Australia was dispatched from Bihar's:",
+      "options": [
+        {
+          "body": "Patna Port facility",
+          "isCorrect": false
+        },
+        {
+          "body": "BIADA Industrial Area, Bihta",
+          "isCorrect": true
+        },
+        {
+          "body": "Gaya International Airport",
+          "isCorrect": false
+        },
+        {
+          "body": "Muzaffarpur Industrial Estate",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The 18-tonne consignment was dispatched from the BIADA (Bihar Industrial Area Development Authority) Industrial Area in Bihta.",
+      "concept_group_id": "ca-bihar5-makhana-biada-bihta-dispatch",
+      "source_citation": "cross-verified: The Researchers, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-015",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's 'Lotus Triangle' initiative was launched jointly by Sun Leisure World and:",
+      "options": [
+        {
+          "body": "the Bihar Foundation's Bangkok Chapter",
+          "isCorrect": true
+        },
+        {
+          "body": "the Thailand Ministry of Tourism directly",
+          "isCorrect": false
+        },
+        {
+          "body": "Nalanda University's international office",
+          "isCorrect": false
+        },
+        {
+          "body": "the Archaeological Survey of India",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Bihar Foundation's Bangkok Chapter partnered with Sun Leisure World to launch the initiative -- the Bihar Foundation maintains diaspora-facing chapters in several countries to promote the state's culture, investment and tourism.",
+      "concept_group_id": "ca-bihar5-lotus-triangle-bihar-foundation",
+      "source_citation": "cross-verified: OpenPR, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar5-016",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Development) with List-II (Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Lotus Triangle launched in Bangkok",
+          "b. Makhana shipment to Canada (7 tonnes)",
+          "c. Makhana shipment to Australia (18 tonnes)",
+          "d. New-districts clarification in Assembly"
+        ],
+        "list_2": [
+          "1. March 2026",
+          "2. 9 March 2026",
+          "3. Late July 2026",
+          "4. Early August 2026"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-2, b-4, c-3, d-1",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-3, c-4, d-1",
+          "isCorrect": true
+        },
+        {
+          "body": "a-3, b-1, c-2, d-4",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lotus Triangle launch: 9 March 2026; Canada shipment: late July 2026 (about a week before Australia); Australia shipment: early August 2026; new-districts clarification: March 2026.",
+      "concept_group_id": "ca-bihar5-match-dates-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

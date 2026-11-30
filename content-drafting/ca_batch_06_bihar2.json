@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Bihar Current Affairs",
+    "total_questions": 11,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Second Bihar CA batch (43 done in batch 1; target 108). Several 'News in Short' items read from the magazine's pp.172-173 turned out, on verification, to predate the window (Operation Naya Savera: Jul-Aug 2025; Patrakar Samman pension hike: late Jul 2025; ABDM #1 ranking: established by ~Jun 2025; Bihar dairy-plant expansion and Mukhya Mantri Kalakar Pension Yojana: dates could not be pinned in-window) -- all excluded below rather than drafted on the magazine's implicit 'current' framing.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), Bihar CA pp.171-173. Secondary: web search, each fact independently cross-verified.",
+    "excluded_unverifiable": [
+      "Operation Naya Savera (anti-trafficking campaign) -- confirmed dated 31 Jul-14 Aug 2025, before the window.",
+      "Bihar Patrakar Samman Scheme pension hike (Rs 6,000 to Rs 15,000) -- confirmed announced late July 2025, before the window.",
+      "Bihar #1 ranking in Ayushman Bharat Digital Mission OPD registrations -- appears to have been established by around June 2025, before the window; the magazine presents it as current news.",
+      "Bihar's five new dairy plants (Darbhanga/Gaya/Gopalganj/Rohtas/Sitamarhi, ~Rs 316 crore) -- could not pin an in-window cabinet-approval date; related coverage suggests this cluster of dairy news dates to mid-2025 or earlier.",
+      "Mukhya Mantri Kalakar Pension Yojana (Rs 3,000/month for artists) -- could not pin an in-window approval date; adjacent cabinet-approval news from the same period (JP Senani pension, Patrakar Samman) is confirmed pre-window (Jul-Aug 2025), suggesting this is also stale content.",
+      "Adiyogi statue/yoga centre (Bhagalpur), Flying Training Hub (Birpur), Second Glass Bridge (Ajgaivinath Dham), Seven Wonders of the World Park (Bodh Gaya) -- all read from the magazine as proposals/in-progress projects with no specific 2025-26 announcement date given in the source pages; not drafted absent a checkable date."
+    ],
+    "flagged_for_extra_review": [
+      "ca-bihar2-006: the magazine states Shailesh Kumar's gold medal was in the Men's High Jump T63 event. Independent cross-verification (ETV Bharat, Olympics.com, The Bridge, Wikipedia -- four sources, consistent) confirms the event was T42, not T63. Corrected in the drafted question; flagging because getting a para-sport classification wrong is exactly the kind of magazine error the standing instruction asks to catch, not repeat."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-bihar2-001",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Two Bihar wetlands -- Gokul Jalashay (Buxar) and Udaipur Jheel (West Champaran) -- were added to the Ramsar list of Wetlands of International Importance around late September 2025, taking Bihar's total Ramsar sites to:",
+      "options": [
+        {
+          "body": "three",
+          "isCorrect": false
+        },
+        {
+          "body": "four",
+          "isCorrect": false
+        },
+        {
+          "body": "five",
+          "isCorrect": true
+        },
+        {
+          "body": "seven",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "With these two additions, Bihar's Ramsar-site count rose to five -- joining the pre-existing Kabar Jheel (Begusarai) and the Nagi and Nakti bird sanctuaries (Jamui). India's overall Ramsar tally rose to 93.",
+      "concept_group_id": "ca-bihar2-ramsar-sites-five-total",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.172; cross-verified: Drishti IAS / ETV Bharat, 27 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-002",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Gokul Jalashay, one of Bihar's two newest Ramsar sites, is formed by an oxbow curve of the Ganga in Buxar and spans approximately:",
+      "options": [
+        {
+          "body": "220 hectares",
+          "isCorrect": false
+        },
+        {
+          "body": "319 hectares",
+          "isCorrect": false
+        },
+        {
+          "body": "448 hectares",
+          "isCorrect": true
+        },
+        {
+          "body": "610 hectares",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Gokul Jalashay spans about 448 hectares. (319 hectares is a genuine but different figure -- the area of Udaipur Jheel, the OTHER new Ramsar site in West Champaran -- used as a near-miss distractor.)",
+      "concept_group_id": "ca-bihar2-gokul-jalashay-448ha",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.172; cross-verified: Outlook Traveller, Sep-Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-003",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'PANCHAM' (Panchayat Assistance and Messaging Chatbot) was officially launched in January 2026 by the Ministry of Panchayati Raj in collaboration with UNICEF. It operates primarily on which platform?",
+      "options": [
+        {
+          "body": "WhatsApp messaging",
+          "isCorrect": true
+        },
+        {
+          "body": "a standalone mobile app only",
+          "isCorrect": false
+        },
+        {
+          "body": "SMS/USSD (feature-phone based)",
+          "isCorrect": false
+        },
+        {
+          "body": "Telegram messaging",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PANCHAM is a WhatsApp-based AI tool, integrated with the BHASHINI engine to support 22 official Indian languages, giving Sarpanches, ward members and citizens access to scheme information and administrative support through a familiar interface.",
+      "concept_group_id": "ca-bihar2-pancham-whatsapp",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: IANS / Insights on India, 24-29 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-004",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Union Home Minister Amit Shah inaugurated SSB (Sashastra Seema Bal) border infrastructure projects at the Leti and Indarwa Border Outposts in Araria, Bihar on 26 February 2026, and announced a focused campaign against infiltration in which region?",
+      "options": [
+        {
+          "body": "Seemanchal",
+          "isCorrect": true
+        },
+        {
+          "body": "Mithilanchal",
+          "isCorrect": false
+        },
+        {
+          "body": "Magadh",
+          "isCorrect": false
+        },
+        {
+          "body": "Tirhut",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Shah announced a campaign against infiltration specifically in Seemanchal (Bihar's border region adjoining Nepal, comprising Kishanganj, Purnea, Araria and Katihar), while stressing continued vigilance along the India-Nepal border despite friendly bilateral relations.",
+      "concept_group_id": "ca-bihar2-ssb-araria-seemanchal",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.173; cross-verified: The Shillong Times / DD News, 26 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-005",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar Development Summit 2026, organised under the 'Let's Inspire Bihar' campaign to chart the state's roadmap to 2047, was held on 22 February 2026 at:",
+      "options": [
+        {
+          "body": "Talkatora Stadium, New Delhi",
+          "isCorrect": true
+        },
+        {
+          "body": "Vigyan Bhavan, New Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "Gandhi Maidan, Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "Pravasi Bharatiya Kendra, New Delhi",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The summit was held at Talkatora Stadium, New Delhi, inaugurated by Union Minister Giriraj Singh, with Bihar Deputy CM Vijay Sinha and Minister Dilip Jaiswal also present, drawing around 5,000 registered attendees.",
+      "concept_group_id": "ca-bihar2-development-summit-talkatora",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.173; cross-verified: Patna Press / News Analysis India, 22-23 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-006",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Para-athlete Shailesh Kumar, from Bihar's Jamui district, won India's first gold medal at the 12th World Para Athletics Championships (New Delhi, 28 September 2025) with a championship-record, Asian-record jump of 1.91m, in which event?",
+      "options": [
+        {
+          "body": "Men's High Jump T63",
+          "isCorrect": false
+        },
+        {
+          "body": "Men's High Jump T42",
+          "isCorrect": true
+        },
+        {
+          "body": "Men's High Jump T44",
+          "isCorrect": false
+        },
+        {
+          "body": "Men's Long Jump T63",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The event was Men's High Jump T42 -- the magazine's own text states 'T63,' but four independent sources (ETV Bharat, Olympics.com, The Bridge, Wikipedia) consistently confirm T42. USA's Ezra Frech took silver and India's Varun Singh Bhati bronze in the same event.",
+      "concept_group_id": "ca-bihar2-shailesh-kumar-t42-corrected",
+      "source_citation": "Cross-verified (corrects the magazine's stated classification -- see meta.flagged_for_extra_review): ETV Bharat / Olympics.com / The Bridge, 28 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-007",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar CM Nitish Kumar announced a cash reward for Shailesh Kumar's historic gold medal at the World Para Athletics Championships 2025, under the State Sports Award Scheme, of:",
+      "options": [
+        {
+          "body": "₹25 lakh",
+          "isCorrect": false
+        },
+        {
+          "body": "₹50 lakh",
+          "isCorrect": false
+        },
+        {
+          "body": "₹75 lakh",
+          "isCorrect": true
+        },
+        {
+          "body": "₹1 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "CM Nitish Kumar (then still CM, before the April 2026 transition) announced a ₹75 lakh reward and citation for Shailesh Kumar under the State Sports Award Scheme.",
+      "concept_group_id": "ca-bihar2-shailesh-kumar-reward-75lakh",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.173 (via Para Athletics item); cross-verified: newsonair.gov.in, 28 Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-008",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The BiharOne digital governance platform -- a ₹87 crore contract awarded to Corporate Infotech Pvt. Ltd. (CIPL) -- is designed to integrate government services into a single online system, targeting operational launch by:",
+      "options": [
+        {
+          "body": "March 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "July 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "December 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "January 2027",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "BiharOne is targeted to become operational by July 2026, integrating RTPS and non-RTPS government services with the Bihar Common Social Registry, and including AI-based chatbots in Hindi, English and local languages.",
+      "concept_group_id": "ca-bihar2-biharone-july2026-target",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: The Statesman / Patna Press, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-009",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about Bihar's two newest Ramsar sites:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Udaipur Jheel (West Champaran) supports the Common Pochard, a globally vulnerable migratory duck species.",
+          "Statement 2: Both Gokul Jalashay and Udaipur Jheel are located on the northern (Himalayan-facing) side of the Ganga."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Statement 1 is correct: Udaipur Jheel hosts the Common Pochard among ~35 migratory bird species wintering there. Statement 2 is incorrect: Gokul Jalashay lies on the SOUTHERN edge of the Ganga in Buxar (an oxbow formation), while Udaipur Jheel is in West Champaran, north of the Ganga -- the two sites are not both on the same side of the river.",
+      "concept_group_id": "ca-bihar2-ramsar-statements-pochard",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.172; cross-verified: Outlook Traveller / Drishti IAS, Sep-Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-010",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PANCHAM's core technology integration allows it to communicate in 22 official Indian languages by drawing on which national AI platform?",
+      "options": [
+        {
+          "body": "a separate, unrelated platform",
+          "isCorrect": false
+        },
+        {
+          "body": "the IndiaAI Mission's LLM stack",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhashantar, a MeitY initiative",
+          "isCorrect": false
+        },
+        {
+          "body": "BHASHINI, the Digital India AI platform",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "PANCHAM is integrated with BHASHINI, the Digital India multilingual AI platform under MeitY, enabling it to understand and respond in 22 official Indian languages via WhatsApp.",
+      "concept_group_id": "ca-bihar2-pancham-bhashini-integration",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.171; cross-verified: Insights on India, 29 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-bihar2-011",
+      "subject": "Current Affairs",
+      "topic": "Bihar Current Affairs",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the Bihar Development Summit 2026 (Talkatora Stadium, 22 February 2026), the ceremonial lamp was lit jointly by Union Minister Giriraj Singh and Bihar's Deputy CM:",
+      "options": [
+        {
+          "body": "Vijay Kumar Chaudhary",
+          "isCorrect": false
+        },
+        {
+          "body": "Vijay Sinha",
+          "isCorrect": true
+        },
+        {
+          "body": "Bijendra Prasad Yadav",
+          "isCorrect": false
+        },
+        {
+          "body": "Samrat Choudhary",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Deputy CM Vijay Sinha joined Giriraj Singh at the ceremonial lamp-lighting; Vijay Kumar Chaudhary and Bijendra Prasad Yadav became Deputy CMs only after the April 2026 government change, and Samrat Choudhary is the CM, not a Deputy CM.",
+      "concept_group_id": "ca-bihar2-summit-vijay-sinha-lamp",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Bihar CA p.173; cross-verified: Patna Press, 22-23 Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

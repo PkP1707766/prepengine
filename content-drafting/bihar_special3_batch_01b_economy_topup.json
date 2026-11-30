@@ -1,0 +1,541 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 01b (Economy topic top-up) -- 16 additional questions found via web research after the Orange Book's own Economy chapter was confirmed exhausted at just 4 durable facts",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted from cross-verified web research",
+    "total_questions": 16,
+    "target_cells": {
+      "Bihar_Economy_medium_mcq": 6,
+      "Bihar_Economy_hard_mcq": 10
+    },
+    "status_all": "draft",
+    "dedup_note": [
+      "Combined with the 4 questions in bihar_special3_batch_01_economy.json (2 medium + 2 hard), this batch's 6 medium + 10 hard brings Economy to a combined 8 medium + 12 hard = 20 total, matching the confirmed Paper III target_cells exactly.",
+      "Checked against all Economy facts live in Papers I+II (Ethanol Policy, JEEViKA, Startup Policy, Green Budget, BIADA, BREDA, litchi/silk/leather clusters, COMFED, thermal/fertiliser plants, single-window Act, CD ratio, AKIC/Gaya IMC, HURL Barauni fertiliser plant, land-holding stats, etc.) -- none of the 16 facts below overlap. Barauni Refinery (this batch) is a DIFFERENT PSU from the already-live HURL Barauni fertiliser plant, despite sharing a location.",
+      "POST-DRAFTING CORRECTION: two questions in this batch were caught by a keyword-overlap semantic-duplicate pass as genuine duplicates of already-live Paper I facts -- the original bs3-eco-705 (Barauni Refinery, 1964, Soviet/USSR collaboration) duplicated bs1-eco-barauni-refinery-ussr, and the original bs3-eco-707 (Marhowrah/Madhaura, first sugar mill, 1904) duplicated bs1-eco-first-sugar-mill-1904 (\"Marhowrah\" and \"Madhaura\" confirmed via web search to be alternate spellings of the same Saran-district mill). Both were replaced with unrelated facts (BSRDCL, BUIDCO) rather than reworded around the same subject; bs3-eco-711, which had been built on top of the disputed Marhowrah claim as a discriminator, was also redesigned around the (unrelated, unaffected) BSRDCL/BUIDCO/BRPNNL/BSRTC mandate distinction instead."
+    ],
+    "sourcing_note": [
+      "All 16 facts are cross-verified against at least one independent, preferably official/government-adjacent source: Wikipedia + IOCL's own site for Barauni Refinery; the bank's own official site for BSCB; multiple independent sources for the Marhowrah/Darbhanga sugar mills; Wikipedia + BSRTC's own site; multiple sources (incl. Bata's own history) for the Mokameh tannery; BRPNNL's own official site + an independent long-form piece for the bridge-corporation turnaround; multiple 2025/2026 sources for the Kajra solar project; company-registry (ROC) records for BSSC/BSWC/BSHHC; Business Standard's analysis for the Jharkhand-split economic transformation; Wikipedia (x3) + tariff filings for the BSEB unbundling; Drishti IAS + a government NSWS portal PDF for the 2022 Textile & Leather Policy; RBI/NSDP-based analysis pieces for the per-capita-income ranking.",
+      "The per-capita NSDP fact is deliberately phrased around Bihar's PERSISTENT last-place rank (holding since at least 1980-81) rather than any single year's rupee figure, to keep it durable rather than current-affairs-shaped."
+    ],
+    "flagged_for_extra_review": [],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy.",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Economy', type='mcq', difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft')."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-eco-705",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar State Road Development Corporation Limited (BSRDCL), incorporated in early 2009, is chiefly responsible for:",
+      "options": [
+        {
+          "body": "Running the state's inter-city and interstate bus services",
+          "isCorrect": false
+        },
+        {
+          "body": "Constructing, widening and maintaining the state's road network and bridges",
+          "isCorrect": true
+        },
+        {
+          "body": "Urban infrastructure such as water supply, sewerage and housing",
+          "isCorrect": false
+        },
+        {
+          "body": "Providing medium- and long-term industrial credit",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BSRDCL, incorporated on 17 February 2009 (established 20 April 2009), is a wholly state-owned company responsible for constructing, widening, strengthening and maintaining Bihar's roads and bridges -- distinct from BSRTC's bus-operating role, BUIDCO's urban-infrastructure mandate, or BSFC's industrial-lending function.",
+      "concept_group_id": "bs3-eco-bsrdcl-2009-roads",
+      "source_citation": "Cross-verified via BSRDCL's own official site and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-706",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar State Cooperative Bank (BSCB), the apex bank for cooperative societies in the state, was established in Patna in which year?",
+      "options": [
+        {
+          "body": "1935",
+          "isCorrect": false
+        },
+        {
+          "body": "1950",
+          "isCorrect": false
+        },
+        {
+          "body": "1914",
+          "isCorrect": true
+        },
+        {
+          "body": "1969",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BSCB was established in Patna in 1914, registered under the Co-operative Societies Act of 1912, and has since served as the apex institution coordinating credit for Bihar's cooperative societies.",
+      "concept_group_id": "bs3-eco-bscb-1914-patna",
+      "source_citation": "Cross-verified via the bank's own official site (biharscb.bank.in)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-707",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar Urban Infrastructure Development Corporation (BUIDCO), established in June 2009, focuses on which set of sectors?",
+      "options": [
+        {
+          "body": "Rural road connectivity and agricultural marketing",
+          "isCorrect": false
+        },
+        {
+          "body": "Water supply, sewerage, urban transport, housing and solid-waste management",
+          "isCorrect": true
+        },
+        {
+          "body": "Industrial estate development and single-window investment clearance",
+          "isCorrect": false
+        },
+        {
+          "body": "Cooperative credit and agricultural warehousing",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BUIDCO, established on 16 June 2009, functions as the apex body coordinating urban development projects across Bihar -- water supply, sewerage, stormwater drainage, urban transport, affordable housing and solid-waste management -- a distinctly urban mandate, unlike BSRDCL's rural/statewide road focus or BIADA's industrial-estate role.",
+      "concept_group_id": "bs3-eco-buidco-2009-urban-infra",
+      "source_citation": "Cross-verified via BUIDCO's own official site and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-708",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar State Road Transport Corporation (BSRTC) was formally set up in 1959, succeeding an earlier departmentally-run predecessor. What was that predecessor called?",
+      "options": [
+        {
+          "body": "Bihar Motor Transport Board",
+          "isCorrect": false
+        },
+        {
+          "body": "Provincial Road Transport Department",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar State Omnibus Service",
+          "isCorrect": false
+        },
+        {
+          "body": "Rajya Transport",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Road transport services in Bihar were run by 'Rajya Transport', set up in 1953 with the nationalisation of some routes, until BSRTC was formally established in May 1959 as a statutory corporation under the (central) State Road Transport Corporation Act, 1950.",
+      "concept_group_id": "bs3-eco-bsrtc-1959-rajya-transport",
+      "source_citation": "Cross-verified via Wikipedia and BSRTC's own official site",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-709",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bihar State Handloom & Handicrafts Corporation, incorporated in 1974, is chiefly engaged in which activity?",
+      "options": [
+        {
+          "body": "Spinning, weaving and finishing of textiles",
+          "isCorrect": true
+        },
+        {
+          "body": "Wholesale procurement and export of Bhagalpuri silk exclusively",
+          "isCorrect": false
+        },
+        {
+          "body": "Regulating handloom wages across the state",
+          "isCorrect": false
+        },
+        {
+          "body": "Financing handloom weavers through microloans",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar State Handloom & Handicrafts Corporation, a state government company incorporated on 21 May 1974, is engaged in spinning, weaving and finishing of textiles -- a production-oriented mandate, not a regulatory, wage-setting, or single-product-export role.",
+      "concept_group_id": "bs3-eco-bshhc-1974-spinning-weaving",
+      "source_citation": "Cross-verified via company registry (ROC Patna) records",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-710",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In 2024-25, the Bihar government began developing dedicated leather and textile industrial clusters. Beyond the flagship Mega Leather Park at Mahwal (Muzaffarpur), across which other districts is this cluster spread?",
+      "options": [
+        {
+          "body": "Gaya, Nawada and Jamui, in south Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Darbhanga, Samastipur and Begusarai",
+          "isCorrect": false
+        },
+        {
+          "body": "Rohtas, Kaimur and Aurangabad districts",
+          "isCorrect": false
+        },
+        {
+          "body": "Munger, Vaishali, Sitamarhi and Madhubani",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Beyond the Mega Leather Park at Mahwal (Muzaffarpur), Bihar's leather-and-textile cluster spans roughly 2,000 acres across Munger, Vaishali, Sitamarhi and Madhubani districts, part of a broader plan to develop industrial zones across 24,675 acres in 11 districts.",
+      "concept_group_id": "bs3-eco-leather-textile-cluster-2024",
+      "source_citation": "Cross-verified via Patna Press and BiharSay reporting on the 2024-25 leather/textile push",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-711",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bihar runs several similarly-named 'Bihar State ___ Corporation' bodies, each with a distinct infrastructure mandate. Which pairing is correct?",
+      "options": [
+        {
+          "body": "BSRDCL builds/maintains roads and bridges statewide; BUIDCO handles urban water, sewerage and housing; BRPNNL specialises in bridge construction; BSRTC runs bus services",
+          "isCorrect": true
+        },
+        {
+          "body": "BSRDCL runs bus services; BUIDCO builds roads and bridges; BRPNNL handles urban housing; BSRTC specialises in bridge construction",
+          "isCorrect": false
+        },
+        {
+          "body": "These four bodies perform the identical function, differing merely in which districts they are each assigned to",
+          "isCorrect": false
+        },
+        {
+          "body": "BUIDCO and BSRTC are the same organisation under two different names, one used before 2009 and one after",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BSRDCL (est. 2009) builds and maintains roads and bridges statewide; BUIDCO (est. 2009) handles urban infrastructure -- water, sewerage, housing; BRPNNL (est. 1975, revived 2005) specialises specifically in bridge construction; and BSRTC (est. 1959) runs the state's bus services. Despite overlapping-sounding names and, in BSRDCL/BRPNNL's case, overlapping subject matter (both touch bridges), each is a distinct entity with its own mandate and history -- not duplicates, renamed successors, or district-wise divisions of one body.",
+      "concept_group_id": "bs3-eco-state-corporations-mandate-discriminator",
+      "source_citation": "Cross-verified via each corporation's own official site and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-712",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar Rajya Pul Nirman Nigam Limited (BRPNNL), the state's bridge-construction corporation, has a notable turnaround story. Which statement correctly describes it?",
+      "options": [
+        {
+          "body": "Established in 1975, it steadily grew year after year with no major setbacks, reaching its current scale through gradual, uneventful expansion",
+          "isCorrect": false
+        },
+        {
+          "body": "Established in 1975 as a private company, it was nationalised by the state government in 2005 after facing financial difficulties",
+          "isCorrect": false
+        },
+        {
+          "body": "Established in 2005, it has focused exclusively on bridges and has not diversified into any other civil-engineering projects",
+          "isCorrect": false
+        },
+        {
+          "body": "Established 1975; revived from 2005 after years of poor performance, then built more bridges in 3 years than in its first 30",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BRPNNL was established in 1975 under the Companies Act, 1956, but performed poorly for decades and faced liquidation proceedings before the state government revived it in 2005. Post-revival, its output surged dramatically -- constructing more bridges in three years than the corporation had built in its first 30 -- and it has since expanded into buildings, irrigation works, sports complexes and medical colleges, not bridges alone.",
+      "concept_group_id": "bs3-eco-brpnnl-1975-2005-turnaround",
+      "source_citation": "Cross-verified via BRPNNL's own official site and an independent long-form account (India Together)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-713",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Which statement best captures the structural economic effect of Jharkhand's 2000 separation from Bihar?",
+      "options": [
+        {
+          "body": "Bihar lost a modest share of its land but retained the bulk of its industrial base and mineral revenue streams",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar lost roughly 40% of its land area but just a small, roughly proportionate share of its industrial and mineral base",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar lost roughly three-fourths of its industrial units and most mineral/coal reserves, becoming a largely agrarian, centrally-dependent economy",
+          "isCorrect": true
+        },
+        {
+          "body": "The separation had little economic effect on Bihar overall, since most heavy industry had already relocated out before 2000",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jharkhand's 2000 separation took with it the mineral-rich Chotanagpur Plateau and most of undivided Bihar's heavy industry and coal reserves (including centres like Jamshedpur, Bokaro and Dhanbad) -- Bihar lost roughly three-fourths of its industrial units, leaving it a largely agrarian economy with greater dependence on central financial transfers, disproportionate to the roughly 40% of land area involved.",
+      "concept_group_id": "bs3-eco-jharkhand-split-economic-transformation",
+      "source_citation": "Cross-verified via Business Standard's 2025 analysis of the 2000 bifurcation's long-term economic impact",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-714",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar State Electricity Board (BSEB) was unbundled in 2012. Which pairing correctly identifies two of the five successor companies and their roles?",
+      "options": [
+        {
+          "body": "BSPGCL handles power distribution statewide, while BSPTCL is responsible for generation instead",
+          "isCorrect": false
+        },
+        {
+          "body": "NBPDCL distributes power in south Bihar districts; SBPDCL distributes power in north Bihar districts",
+          "isCorrect": false
+        },
+        {
+          "body": "NBPDCL distributes power across 21 north Bihar districts; SBPDCL distributes power across 17 south Bihar districts",
+          "isCorrect": true
+        },
+        {
+          "body": "BSPHCL handles transmission duties; BSPTCL functions purely as the group holding company",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Effective 1 November 2012, BSEB was unbundled into five companies: BSPHCL (holding), BSPTCL (transmission), BSPGCL (generation), and two distribution companies -- North Bihar Power Distribution Company Limited (NBPDCL, serving 21 north Bihar districts) and South Bihar Power Distribution Company Limited (SBPDCL, serving 17 south Bihar districts). Getting the north/south pairing backwards, or mixing up which company handles generation versus transmission versus distribution, are the easiest mistakes here.",
+      "concept_group_id": "bs3-eco-bseb-unbundling-2012-nbpdcl-sbpdcl",
+      "source_citation": "Cross-verified via Wikipedia (BSPHCL, NBPDCL, SBPDCL pages) and SBPDCL's own tariff-petition filing",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-715",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar Textile & Leather Policy, 2022 is best understood as:",
+      "options": [
+        {
+          "body": "The same document as the Industrial Investment Promotion Policy, 2016, simply renamed for the textile sector",
+          "isCorrect": false
+        },
+        {
+          "body": "A purely advisory document with no financial incentives or grant support attached to it",
+          "isCorrect": false
+        },
+        {
+          "body": "A policy that replaced and fully superseded the 2016 Industrial Investment Promotion Policy",
+          "isCorrect": false
+        },
+        {
+          "body": "A sector-specific policy layered on the 2016 Industrial Policy, offering grants up to Rs. 10 crore for textile/leather investment",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar Textile & Leather Policy, 2022, unveiled on 8 June 2022, is a sector-specific policy building on the state's broader Industrial Investment Promotion Policy, 2016 framework (which continues to apply generally and has itself been amended over time) -- offering grants of up to Rs. 10 crore for textile and leather investment specifically, rather than replacing the 2016 policy or being a mere renaming of it.",
+      "concept_group_id": "bs3-eco-textile-leather-policy-2022-vs-2016",
+      "source_citation": "Cross-verified via Drishti IAS and the government's own NSWS portal PDF of the policy",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-716",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among Indian states, Bihar's per-capita Net State Domestic Product (NSDP) is best characterised by which statement?",
+      "options": [
+        {
+          "body": "It has fluctuated between the middle and bottom of the state rankings over the decades, without any consistent pattern",
+          "isCorrect": false
+        },
+        {
+          "body": "It has ranked last, or very close to last, among Indian states persistently for decades, including as far back as 1980-81",
+          "isCorrect": true
+        },
+        {
+          "body": "It moved from last place in the 1980s to a position comfortably above the national average by the 2020s",
+          "isCorrect": false
+        },
+        {
+          "body": "It has generally ranked in the top half of Indian states, held down briefly during the 2000 Jharkhand separation",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's per-capita NSDP has persistently ranked last, or very close to last, among Indian states for decades -- a pattern documented as far back as 1980-81 and continuing into recent RBI-based state comparisons, rather than a recent development or a temporary post-bifurcation dip.",
+      "concept_group_id": "bs3-eco-per-capita-nsdp-persistent-last",
+      "source_citation": "Cross-verified via RBI-data-based analysis (Business Standard) of state-level NSDP rankings across decades",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-717",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar State Sugar Corporation Limited and the Bihar State Warehousing Corporation serve two distinct functions. Which pairing is correct?",
+      "options": [
+        {
+          "body": "The Sugar Corporation (1974) runs state sugar mills; the Warehousing Corporation (1962 Act) handles scientific foodgrain storage",
+          "isCorrect": true
+        },
+        {
+          "body": "The Sugar Corporation provides cold storage for perishable goods; the Warehousing Corporation, instead, runs the state's sugar mills",
+          "isCorrect": false
+        },
+        {
+          "body": "Both corporations perform the same warehousing function, differing merely in which districts they cover",
+          "isCorrect": false
+        },
+        {
+          "body": "The Sugar Corporation was established under the 1962 Act; the Warehousing Corporation was incorporated in 1974",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar State Sugar Corporation Limited, incorporated on 28 December 1974, is the state entity associated with running Bihar's sugar mills, while the Bihar State Warehousing Corporation, operating under the Warehousing Corporation Act, 1962, is designated the 'State Storage Agency' for scientific storage of foodgrain and other notified commodities -- two distinct mandates, with the Act-year and incorporation-year easy to swap between them.",
+      "concept_group_id": "bs3-eco-bssc-vs-bswc-functions",
+      "source_citation": "Cross-verified via company registry (ROC) records and BSWC's own official site",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-718",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Bata's Mokameh Ghat tannery, set up by 1952, is significant for which distinction?",
+      "options": [
+        {
+          "body": "It was the first foreign-owned factory permitted in independent India",
+          "isCorrect": false
+        },
+        {
+          "body": "It became one of Asia's largest tanneries, ranked as the second-largest anywhere on the continent",
+          "isCorrect": true
+        },
+        {
+          "body": "It was Bata's very first factory anywhere in India, predating its Batanagar plant",
+          "isCorrect": false
+        },
+        {
+          "body": "It exclusively produced military footwear for the Indian Army",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "By 1952, Bata had built one of Asia's largest tanneries at Mokameh Ghat in Bihar, ranked as the second-largest on the continent -- part of Bata's wider Indian operations (incorporated 1931) that also included the older Batanagar and Digha plants, which predate Mokameh Ghat.",
+      "concept_group_id": "bs3-eco-bata-mokameh-tannery-1952",
+      "source_citation": "Cross-verified via multiple independent public sources on Bata's history in India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-719",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Kajra Solar Power Project, in Lakhisarai district, is notable for which specific distinction?",
+      "options": [
+        {
+          "body": "India's largest battery-based solar plant, pairing 185 MW of solar capacity (phase one) with a large battery storage system",
+          "isCorrect": true
+        },
+        {
+          "body": "India's first solar plant built to operate without any storage component whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "The world's largest floating solar installation, sited on a reservoir near Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar's first wind-solar hybrid power project, commissioned jointly with a private developer",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kajra Solar Power Project in Lakhisarai district became operational as India's largest battery-based solar power plant, with its first phase combining 185 MW of solar capacity with a 254 MWh battery storage system -- a solar-plus-storage installation, not a battery-free, floating, or wind-hybrid project.",
+      "concept_group_id": "bs3-eco-kajra-solar-lakhisarai-largest-battery",
+      "source_citation": "Cross-verified via SolarQuarter, Ornate Solar, and Patna Press reporting on the Kajra project",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-eco-720",
+      "subject": "Bihar-Specific",
+      "topic": "Economy",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar State Cooperative Bank (BSCB), founded in 1914 as an agriculture-focused credit institution, expanded into a new line of business starting in 1990. What was it?",
+      "options": [
+        {
+          "body": "International remittance handling for migrant workers",
+          "isCorrect": false
+        },
+        {
+          "body": "Non-agriculture sector financing, following NABARD guidelines",
+          "isCorrect": true
+        },
+        {
+          "body": "Direct equity investment in state-owned industrial corporations",
+          "isCorrect": false
+        },
+        {
+          "body": "Retail gold-loan services",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BSCB was originally confined to agricultural lending, but began financing the non-agriculture sector from 1990 onward, after NABARD issued guidelines permitting this expansion -- a later milestone distinct from the bank's 1914 founding.",
+      "concept_group_id": "bs3-eco-bscb-1990-non-agri-expansion",
+      "source_citation": "Cross-verified via the bank's own official site (biharscb.bank.in)",
+      "status": "draft"
+    }
+  ]
+}

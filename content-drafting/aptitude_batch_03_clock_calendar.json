@@ -1,0 +1,506 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 03 -- Clock Problems & Calendar",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 15,
+    "target_cells": {
+      "Reasoning & Aptitude_Clock Problems_medium_mcq": 7,
+      "Reasoning & Aptitude_Clock Problems_hard_mcq": 3,
+      "Reasoning & Aptitude_Calendar_medium_mcq": 5
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Every clock-angle, coincidence, right-angle, opposite-angle and gaining-clock answer was computed with a Python fractions-based script (not hand arithmetic) to avoid the rounding/branch-selection errors this topic is prone to -- e.g. apt-clk-009's two algebraic solutions were both computed and then checked against the 'minute hand ahead' condition explicitly rather than assumed.",
+      "Every calendar answer was cross-checked against Python's datetime module (proleptic Gregorian calendar) in addition to the odd-days method described in the explanations -- apt-cal-001 and apt-cal-003's given premises were confirmed to match the real Gregorian calendar (15 Aug 1947 is genuinely a Friday; 1 Jan 2025 is genuinely a Wednesday), which is a deliberate realism check, not a requirement of the puzzle itself.",
+      "apt-cal-004's answer year (2034) was found by brute-force search over candidate years checking both weekday match and leap-year-status match, not assumed from the common '28-year cycle' rule of thumb (which does not hold across Gregorian century-leap exceptions)."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-clk-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "What is the angle between the hour and minute hands of a clock at 4:20?",
+      "options": [
+        {
+          "body": "50 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "130 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "10 degrees",
+          "isCorrect": true
+        },
+        {
+          "body": "0 degrees",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using angle = |30*H - 5.5*M|: at 4:20, |30*4 - 5.5*20| = |120 - 110| = 10 degrees. The mistake of treating the hour hand as frozen exactly on the '4' mark (ignoring that it creeps forward as minutes pass) gives |120-6*20|=0 degrees; wrongly adding instead of subtracting gives |120+110|=130 degrees (taking the reflex side incorrectly); a generic arithmetic slip in the final subtraction gives 50 degrees.",
+      "concept_group_id": "apt-clk-angle-420-10deg",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "What is the angle between the hour and minute hands of a clock at 7:45?",
+      "options": [
+        {
+          "body": "37.5 degrees",
+          "isCorrect": true
+        },
+        {
+          "body": "97.5 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "60 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "45 degrees",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using angle = |30*H - 5.5*M|: at 7:45, |30*7 - 5.5*45| = |210 - 247.5| = 37.5 degrees. The mistake of treating the hour hand as frozen at '7' (using 6 degrees/minute for the minute hand only) gives |210-270|=60 degrees; wrongly adding instead of subtracting gives |210+247.5| reduced the wrong way to 97.5 degrees; a generic arithmetic slip gives 45 degrees.",
+      "concept_group_id": "apt-clk-angle-745-37-5deg",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At what time between 3 and 4 o'clock will the hour and minute hands of a clock coincide?",
+      "options": [
+        {
+          "body": "20 minutes past 3",
+          "isCorrect": false
+        },
+        {
+          "body": "16 4/11 minutes past 3",
+          "isCorrect": true
+        },
+        {
+          "body": "15 minutes past 3",
+          "isCorrect": false
+        },
+        {
+          "body": "21 9/11 minutes past 3",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The hands coincide when the minute hand (moving at 6 degrees/minute) catches up to the hour hand's position (30*3 + 0.5*M degrees): 6M = 90 + 0.5M, so 5.5M = 90, M = 180/11 = 16 4/11 minutes past 3. The mistake of guessing the naive quarter-hour mark (as if hands always met at :15) gives 15 minutes past 3; using the formula for the NEXT hour slot (4 o'clock) instead of 3 gives 21 9/11 minutes past 3; a generic round-number guess gives 20 minutes past 3.",
+      "concept_group_id": "apt-clk-coincide-3-to-4",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "How many times do the hour and minute hands of a clock coincide (point in exactly the same direction) in a 24-hour day?",
+      "options": [
+        {
+          "body": "22",
+          "isCorrect": true
+        },
+        {
+          "body": "12",
+          "isCorrect": false
+        },
+        {
+          "body": "11",
+          "isCorrect": false
+        },
+        {
+          "body": "24",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In every 12-hour period the hands coincide 11 times, not 12 -- because the coincidence that would fall exactly at 12:00 is shared between the end of one 12-hour cycle and the start of the next, so it is only counted once. Over a full 24-hour day this gives 11 x 2 = 22 coincidences. The mistake of assuming the hands coincide once every hour (naively expecting 24 in a day) gives 24; halving the correct count by mistake gives 12; using only the 12-hour count and forgetting to double it for the full day gives 11.",
+      "concept_group_id": "apt-clk-coincidences-per-day-22",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At what time between 2 and 3 o'clock will the hour and minute hands of a clock be at right angles (90 degrees apart) for the only time in that hour where the minute hand is ahead of the hour hand?",
+      "options": [
+        {
+          "body": "27 3/11 minutes past 2",
+          "isCorrect": true
+        },
+        {
+          "body": "15 minutes past 2",
+          "isCorrect": false
+        },
+        {
+          "body": "5 5/11 minutes past 2",
+          "isCorrect": false
+        },
+        {
+          "body": "30 minutes past 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Setting up |30*2 - 5.5*M| = 90 and solving for the branch where the minute hand is ahead of the hour hand: 5.5M = 60 + 90 = 150, so M = 300/11 = 27 3/11 minutes past 2. The mistake of guessing the naive quarter-hour mark gives 15 minutes past 2; using the other algebraic branch (5.5M = 60 - 90, which is negative and describes a different hour window, forced into a positive value) gives 5 5/11 minutes past 2; a generic round-number guess gives 30 minutes past 2.",
+      "concept_group_id": "apt-clk-right-angle-2-to-3",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A clock's reflection in a mirror shows the time as 4:20. What is the actual (real) time?",
+      "options": [
+        {
+          "body": "8:40",
+          "isCorrect": false
+        },
+        {
+          "body": "8:20",
+          "isCorrect": false
+        },
+        {
+          "body": "7:20",
+          "isCorrect": false
+        },
+        {
+          "body": "7:40",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For a 12-hour clock, the mirror-image time and the actual time always add up to 12:00 (720 minutes): actual = 11:60 - mirror reading. Here, 11:60 - 4:20 = 7:40. The mistake of subtracting from 12:00 without first converting it to 11 hours 60 minutes gives 8:40 (a borrowing error); swapping which quantity is the hour and which is the minute in the final answer gives 7:20; combining both mistakes gives 8:20.",
+      "concept_group_id": "apt-clk-mirror-time-420",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Through how many degrees does the minute hand of a clock move in 25 minutes?",
+      "options": [
+        {
+          "body": "125 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "25 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "300 degrees",
+          "isCorrect": false
+        },
+        {
+          "body": "150 degrees",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The minute hand moves 360 degrees in 60 minutes, i.e. 6 degrees per minute, so in 25 minutes it moves 25 x 6 = 150 degrees. The mistake of treating the rate as 1 degree per minute gives 25 degrees; using the hour hand's much slower rate context confused with a 12 degrees/minute figure gives 300 degrees; a plain arithmetic slip (5 x 25 instead of 6 x 25) gives 125 degrees.",
+      "concept_group_id": "apt-clk-minute-hand-degrees-25min",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A clock is set to show the correct time at 12 noon, but it runs fast and gains 5 minutes every hour. What time will it show when the actual (true) time is 6:00 PM the same day?",
+      "options": [
+        {
+          "body": "7:00 PM",
+          "isCorrect": false
+        },
+        {
+          "body": "6:00 PM",
+          "isCorrect": false
+        },
+        {
+          "body": "5:30 PM",
+          "isCorrect": false
+        },
+        {
+          "body": "6:30 PM",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since the clock gains 5 minutes every real hour, in every real 60 minutes it advances 65 minutes on its own face. In the true elapsed time of 6 hours (12 noon to 6 PM = 360 real minutes), the clock advances 360 x (65/60) = 390 minutes = 6 hours 30 minutes. So the clock shows 12:00 + 6:30 = 6:30 PM. The mistake of ignoring the gain entirely gives 6:00 PM; treating a 'gaining' clock as if it were 'losing' time gives 5:30 PM; overcounting the gain (e.g. rounding 5 minutes/hour up to a full extra hour over the 6-hour span) gives 7:00 PM.",
+      "concept_group_id": "apt-clk-gaining-clock-390min",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-009",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At what time between 4 and 5 o'clock will the angle between the hour and minute hands of a clock be 84 degrees, with the minute hand ahead of the hour hand?",
+      "options": [
+        {
+          "body": "37 1/11 minutes past 4",
+          "isCorrect": true
+        },
+        {
+          "body": "44 minutes past 4",
+          "isCorrect": false
+        },
+        {
+          "body": "30 minutes past 4",
+          "isCorrect": false
+        },
+        {
+          "body": "6 6/11 minutes past 4",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Setting up |30*4 - 5.5*M| = 84 gives two algebraic solutions: 5.5M = 120-84=36 (M = 6 6/11) and 5.5M = 120+84 = 204 (M = 37 1/11). Checking which branch has the minute hand ahead: at M = 37 1/11, the minute hand is at 6*37.09 = 222.5 degrees while the hour hand is at only 120+0.5*37.09 = 138.5 degrees, confirming the minute hand is ahead -- so the answer is 37 1/11 minutes past 4. The mistake of picking the other valid-looking algebraic branch (where the minute hand is actually still behind the hour hand) gives 6 6/11 minutes past 4; generic round-number guesses give 30 minutes past 4 and 44 minutes past 4.",
+      "concept_group_id": "apt-clk-angle-84-4-to-5-minute-ahead",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-clk-010",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Clock Problems",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At what time between 8 and 9 o'clock will the hour and minute hands of a clock point in exactly opposite directions (180 degrees apart)?",
+      "options": [
+        {
+          "body": "21 9/11 minutes past 8",
+          "isCorrect": false
+        },
+        {
+          "body": "10 10/11 minutes past 8",
+          "isCorrect": true
+        },
+        {
+          "body": "30 minutes past 8",
+          "isCorrect": false
+        },
+        {
+          "body": "8 o'clock exactly",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Setting up |30*8 - 5.5*M| = 180: 5.5M = 240-180 = 60, so M = 120/11 = 10 10/11 minutes past 8 (the other branch, 5.5M=420, gives M > 60 and falls outside this hour, so it is not valid here). The mistake of assuming the hands are opposite exactly on the hour (ignoring that at 8:00 the hour hand is not at the 2 o'clock mark opposite the minute hand) gives '8 o'clock exactly'; a generic round-number guess gives 30 minutes past 8; using the formula for the wrong hour slot gives 21 9/11 minutes past 8.",
+      "concept_group_id": "apt-clk-opposite-8-to-9",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cal-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Calendar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "What day of the week was 15 August 1947 (the day India became independent)?",
+      "options": [
+        {
+          "body": "Saturday",
+          "isCorrect": false
+        },
+        {
+          "body": "Wednesday",
+          "isCorrect": false
+        },
+        {
+          "body": "Friday",
+          "isCorrect": true
+        },
+        {
+          "body": "Thursday",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Applying the odd-days method (counting accumulated 'extra' days beyond whole weeks from a known reference date, accounting for leap years along the way) to 15 August 1947 gives Friday -- a fact that is also directly verifiable against the Gregorian calendar. The mistake of miscounting the accumulated odd days by one in either direction gives the neighbouring days Thursday or Saturday; wrongly missing or double-counting a leap year in the span gives Wednesday.",
+      "concept_group_id": "apt-cal-independence-day-friday",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cal-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Calendar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If 1 January 2001 was a Monday, what day of the week was 1 January 2002?",
+      "options": [
+        {
+          "body": "Sunday",
+          "isCorrect": false
+        },
+        {
+          "body": "Tuesday",
+          "isCorrect": true
+        },
+        {
+          "body": "Monday",
+          "isCorrect": false
+        },
+        {
+          "body": "Wednesday",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "2001 is not a leap year (365 days = 52 weeks + 1 odd day), so 1 January 2002 falls exactly 1 odd day after 1 January 2001: Monday + 1 = Tuesday. The mistake of forgetting to add the odd day at all gives Monday; wrongly treating 2001 as a leap year (adding 2 odd days instead of 1) gives Wednesday; subtracting the odd day instead of adding it gives Sunday.",
+      "concept_group_id": "apt-cal-jan-2001-to-2002-tuesday",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cal-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Calendar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If 1 January 2025 is a Wednesday, what day of the week will 1 January 2030 be?",
+      "options": [
+        {
+          "body": "Sunday",
+          "isCorrect": false
+        },
+        {
+          "body": "Monday",
+          "isCorrect": false
+        },
+        {
+          "body": "Tuesday",
+          "isCorrect": true
+        },
+        {
+          "body": "Wednesday",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "From 1 January 2025 to 1 January 2030 is 5 years, spanning one leap year (2028). That gives 4 normal years x 1 odd day + 1 leap year x 2 odd days = 6 odd days: Wednesday + 6 = Tuesday. The mistake of missing the leap year in the span (counting only 5 odd days) gives Monday; wrongly assuming the day of the week repeats unchanged after any 5-year span gives Wednesday; a larger miscount gives Sunday.",
+      "concept_group_id": "apt-cal-jan-2025-to-2030-tuesday",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cal-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Calendar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The calendar for the year 2023 (a non-leap year starting on a Sunday) will next be exactly the same as the calendar for which year?",
+      "options": [
+        {
+          "body": "2029",
+          "isCorrect": false
+        },
+        {
+          "body": "2028",
+          "isCorrect": false
+        },
+        {
+          "body": "2034",
+          "isCorrect": true
+        },
+        {
+          "body": "2033",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For a calendar to repeat exactly, the new year must start on the same day of the week AND have the same leap-year status. Accumulating odd days year by year from 2023 (skipping ahead by 1 odd day per normal year and 2 per leap year) until the running total returns to a multiple of 7 lands on 2034, which is also a non-leap year starting on a Sunday. The mistake of wrongly picking a year that matches only the weekday but not the leap-year status, or vice versa, gives the other options -- 2029 and 2033 do not realign the weekday correctly, and 2028 is itself a leap year, so it wrongly ignores that it cannot match 2023's non-leap calendar.",
+      "concept_group_id": "apt-cal-same-calendar-2023-2034",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-cal-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Calendar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If today is a Friday, what day of the week will it be 63 days from today?",
+      "options": [
+        {
+          "body": "Thursday",
+          "isCorrect": false
+        },
+        {
+          "body": "Friday",
+          "isCorrect": true
+        },
+        {
+          "body": "Saturday",
+          "isCorrect": false
+        },
+        {
+          "body": "Sunday",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "63 is exactly divisible by 7 (63 = 9 x 7), so 63 days from today is exactly 9 whole weeks later, landing on the same day of the week: Friday. The mistake of counting inclusively (treating today as day 1) gives Saturday; an off-by-one error the other way gives Thursday; miscounting the remainder after dividing by 7 gives Sunday.",
+      "concept_group_id": "apt-cal-63-days-from-friday",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    }
+  ]
+}

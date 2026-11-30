@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 03b (Polity & Governance topic top-up) -- 4 additional questions from material already read on Orange Book pages 90-97 plus one web-verified fact, bringing Polity to its full confirmed 20-question Paper III target",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 4,
+    "target_cells": {
+      "Bihar_Polity & Governance_medium_mcq": 2,
+      "Bihar_Polity & Governance_hard_mcq": 1,
+      "Bihar_Polity & Governance_hard_match_the_following": 1
+    },
+    "status_all": "draft",
+    "dedup_note": [
+      "Combined with the 16 questions in bihar_special3_batch_03_polity.json (6 medium + 7 hard_mcq + 3 hard_match), this batch's 2 medium + 1 hard_mcq + 1 hard_match brings Polity to 8 medium + 8 hard_mcq + 4 hard_match = 20 total, matching the confirmed Paper III target_cells exactly.",
+      "Checked against all 26 Polity facts live across Papers I+II+this batch's own batch_03 before drafting -- Gram Kachahri (a judicial, not administrative, panchayat function) is distinct from the already-used Mukhiya/Pramukh/Adhyaksha administrative-head facts. The reservation quota match uses only the PERCENTAGE FIGURES from the 2023 amendment table, a different fact from bs3-pol-901's population-SHARE figures from the same caste survey."
+    ],
+    "flagged_for_extra_review": [],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy, particularly bs3-pol-1204's 2026 rules given how recent they are.",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Polity & Governance', type, difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft'); the match_the_following row additionally carries question_data."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-pol-1201",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Gram Kachahri', a distinctive feature of Bihar's Panchayati Raj system, performs which specific function?",
+      "options": [
+        {
+          "body": "It prepares the Gram Panchayat's annual budget for the Gram Sabha's approval",
+          "isCorrect": false
+        },
+        {
+          "body": "It manages land records and mutation entries for the Gram Panchayat",
+          "isCorrect": false
+        },
+        {
+          "body": "It supervises the conduct of Panchayat elections at the village level",
+          "isCorrect": false
+        },
+        {
+          "body": "It acts as a judicial body, with the Sarpanch resolving minor local disputes",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Gram Kachahri is the judicial arm of Bihar's Panchayati Raj system, headed by an elected Sarpanch who resolves minor local civil and criminal disputes -- a distinct function from the Gram Panchayat's administrative role (budget-making, development works) or the Gram Sabha's watchdog function.",
+      "concept_group_id": "bs3-pol-gram-kachahri-sarpanch-judicial",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-1202",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Before the Delimitation of Parliamentary and Assembly Constituencies Order, 2008 fixed Bihar's Vidhan Sabha at its current 243 seats (based on 2001 Census data), how many seats did the Assembly have?",
+      "options": [
+        {
+          "body": "243, unchanged since independence",
+          "isCorrect": false
+        },
+        {
+          "body": "324",
+          "isCorrect": true
+        },
+        {
+          "body": "200",
+          "isCorrect": false
+        },
+        {
+          "body": "280",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's Vidhan Sabha had 324 seats before the 2008 Delimitation Order redrew constituency boundaries and reduced the total to its current 243, based on 2001 Census figures -- a reduction, not an increase, in the assembly's size.",
+      "concept_group_id": "bs3-pol-delimitation-2008-324-to-243",
+      "source_citation": "Cross-verified via the Election Commission's 2008 Delimitation Order and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-pol-1203",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Bihar's 2023 Reservation (Amendment) Act raised vertical reservation quotas for several categories. Match the category in List-I with its POST-2023 quota in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Under the 2023 amendment, EBC's quota (a) rose to 25% (matches 1), OBC/BC's quota (b) rose to 18% (matches 2), SC's quota (c) rose to 20% (matches 3), and ST's quota (d) rose to 2% (matches 4) -- together with the unchanged 10% EWS quota, taking Bihar's total reservation to 75%. These four percentages are easy to transpose since they were all raised in the same amendment and sit close together numerically.",
+      "concept_group_id": "bs3-pol-reservation-2023-quota-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. EBC (Extremely Backward Classes)",
+          "b. OBC/BC (Backward Classes)",
+          "c. SC (Scheduled Castes)",
+          "d. ST (Scheduled Tribes)"
+        ],
+        "list_2": [
+          "1. 25%",
+          "2. 18%",
+          "3. 20%",
+          "4. 2%"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-pol-1204",
+      "subject": "Bihar-Specific",
+      "topic": "Polity & Governance",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bihar Judicial Service (Amendment) Rules, 2026 introduced a 35% horizontal reservation for women in judicial service recruitment. What specific restriction accompanies this reservation?",
+      "options": [
+        {
+          "body": "It applies to the post of District Judge specifically, not to lower judicial posts",
+          "isCorrect": false
+        },
+        {
+          "body": "It is restricted to women who are domiciled residents of Bihar",
+          "isCorrect": true
+        },
+        {
+          "body": "It applies for a trial period of just two recruitment cycles",
+          "isCorrect": false
+        },
+        {
+          "body": "It is contingent on the candidate having a law degree from a Bihar-based university specifically",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bihar Judicial Service (Amendment) Rules, 2026 restrict the 35% horizontal reservation for women specifically to candidates domiciled in Bihar -- separately, the same reform updates the judicial service exam syllabus to reflect the new central criminal-law codes (Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam) in place of the older CrPC and Evidence Act.",
+      "concept_group_id": "bs3-pol-judicial-service-2026-domicile-reservation",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    }
+  ]
+}

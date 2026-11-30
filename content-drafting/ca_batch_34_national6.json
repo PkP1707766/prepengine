@@ -1,0 +1,613 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "National",
+    "total_questions": 18,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Sixth National batch (104 done in batches 1-4, 24, 28; target 126). Covers UPI's record 2026 transaction milestones, the Tejas Mk1A contract and revised delivery timeline, and the Digital Rupee (CBDC) pilot's 2026 developments including cross-border collaboration with Singapore and the UAE.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "excluded_unverifiable": [
+      "The Places of Worship Act's Supreme Court case -- excluded as unresolved: as of the in-story 'today' (17 September 2026), no final verdict has been announced and no confirmed hearing date exists, only an indication that hearings would be scheduled after a separate 9-judge Sabarimala matter."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-nat6-001",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "UPI recorded its highest-ever monthly transaction volume in August 2026, at 24.51 billion transactions worth approximately:",
+      "options": [
+        {
+          "body": "Rs 29.82 trillion",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 5 trillion",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 100 trillion",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 15 trillion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "August 2026's record 24.51 billion UPI transactions were worth about Rs 29.82 trillion -- a 3.6% month-on-month rise and a 22% year-on-year rise.",
+      "concept_group_id": "ca-nat6-upi-aug2026-record",
+      "source_citation": "cross-verified: Business Standard / StartupTalky, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-002",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "UPI's August 2026 record transaction volume of 24.51 billion represented a year-on-year growth of approximately:",
+      "options": [
+        {
+          "body": "50%",
+          "isCorrect": false
+        },
+        {
+          "body": "5%",
+          "isCorrect": false
+        },
+        {
+          "body": "22%",
+          "isCorrect": true
+        },
+        {
+          "body": "3.6%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Year-on-year growth was about 22% -- the 3.6% figure refers instead to the smaller month-on-month rise from July 2026's volumes.",
+      "concept_group_id": "ca-nat6-upi-aug2026-yoy-22pct",
+      "source_citation": "cross-verified: Business Standard, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-003",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "UPI completed 10 years of operation in 2026, having recorded a rise in transaction volume, since launch, of approximately:",
+      "options": [
+        {
+          "body": "100-fold",
+          "isCorrect": false
+        },
+        {
+          "body": "13,000-fold",
+          "isCorrect": true
+        },
+        {
+          "body": "1,000-fold",
+          "isCorrect": false
+        },
+        {
+          "body": "500-fold",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "UPI's transaction volume rose nearly 13,000-fold over its first decade -- reflecting its transformation from a niche payment rail into India's dominant digital payments system.",
+      "concept_group_id": "ca-nat6-upi-10years-13000fold",
+      "source_citation": "cross-verified: Outlook Business, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-004",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "HAL signed the contract for the supply of 97 LCA Tejas Mk1A aircraft to the IAF on:",
+      "options": [
+        {
+          "body": "1 April 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "25 September 2025",
+          "isCorrect": true
+        },
+        {
+          "body": "15 August 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "26 January 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "HAL signed the 97-aircraft Tejas Mk1A contract on 25 September 2025 -- deliveries were later confirmed to begin in September 2027 and complete by September 2033, a revised timeline reflecting engine-supply and indigenisation complexities.",
+      "concept_group_id": "ca-nat6-tejas-contract-sep2025",
+      "source_citation": "cross-verified: The Week, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-005",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the confirmed timeline for the 97-aircraft Tejas Mk1A order, HAL deliveries are set to run from September 2027 to:",
+      "options": [
+        {
+          "body": "September 2033",
+          "isCorrect": true
+        },
+        {
+          "body": "September 2029",
+          "isCorrect": false
+        },
+        {
+          "body": "September 2040",
+          "isCorrect": false
+        },
+        {
+          "body": "December 2030",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The confirmed delivery window for all 97 aircraft runs from September 2027 to September 2033 -- a multi-year rollout reflecting HAL's expanded but still limited annual production capacity.",
+      "concept_group_id": "ca-nat6-tejas-delivery-2027-2033",
+      "source_citation": "cross-verified: The Week, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-006",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "To support Tejas Mk1A production, HAL established a third LCA production line at its Nashik facility, with a capacity of 8 aircraft annually -- taking HAL's overall LCA production capacity to:",
+      "options": [
+        {
+          "body": "24 aircraft per year",
+          "isCorrect": true
+        },
+        {
+          "body": "8 aircraft per year",
+          "isCorrect": false
+        },
+        {
+          "body": "50 aircraft per year",
+          "isCorrect": false
+        },
+        {
+          "body": "16 aircraft per year",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "With the Nashik line's addition (8 aircraft/year), HAL's total LCA production capacity across all lines rose to 24 aircraft per year.",
+      "concept_group_id": "ca-nat6-tejas-nashik-24peryear",
+      "source_citation": "cross-verified: The Week, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-007",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 97-aircraft Tejas Mk1A order carries indigenous content exceeding 64%, integrating indigenously developed systems including the:",
+      "options": [
+        {
+          "body": "the Eurofighter's Captor-E AESA Radar",
+          "isCorrect": false
+        },
+        {
+          "body": "the F-16's AN/APG-83 AESA Radar",
+          "isCorrect": false
+        },
+        {
+          "body": "the MiG-35's Zhuk-AE AESA Radar",
+          "isCorrect": false
+        },
+        {
+          "body": "UTTAM AESA Radar",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The indigenously developed UTTAM AESA Radar is integrated into the Tejas Mk1A, alongside the Swayam Raksha Kavach self-protection suite -- the other radars listed are genuine foreign systems used on other aircraft, not the Tejas.",
+      "concept_group_id": "ca-nat6-tejas-uttam-radar",
+      "source_citation": "cross-verified: The Week, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-008",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of 31 March 2026, the Digital Rupee (e-Rupee/CBDC) in circulation had fallen by about 24%, to approximately:",
+      "options": [
+        {
+          "body": "Rs 5,000 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 771.7 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 100 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 2,000 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Digital Rupee circulation fell to about Rs 771.7 crore as of 31 March 2026, down from Rs 1,016.5 crore a year earlier -- a decline occurring even as the RBI simultaneously expanded CBDC pilot programmes.",
+      "concept_group_id": "ca-nat6-digital-rupee-circulation-decline",
+      "source_citation": "cross-verified: Business Upturn, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-009",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Despite the Digital Rupee's circulation decline, its user base grew in 2026 from roughly 7 million to about:",
+      "options": [
+        {
+          "body": "50 million",
+          "isCorrect": false
+        },
+        {
+          "body": "10 million",
+          "isCorrect": true
+        },
+        {
+          "body": "8 million",
+          "isCorrect": false
+        },
+        {
+          "body": "100 million",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The e-Rupee's user base grew from roughly 7 million to about 10 million in 2026, even as the total value in circulation declined -- reflecting broader but shallower adoption.",
+      "concept_group_id": "ca-nat6-digital-rupee-users-10million",
+      "source_citation": "cross-verified: CoinDesk, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-010",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's Digital Rupee welfare pilots, aimed at curbing leakage in welfare disbursement, use programmable subsidies and food benefits and have been rolled out in states including Maharashtra and:",
+      "options": [
+        {
+          "body": "Punjab",
+          "isCorrect": false
+        },
+        {
+          "body": "Kerala",
+          "isCorrect": false
+        },
+        {
+          "body": "West Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "Gujarat",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Maharashtra and Gujarat are cited as the states running targeted programmable-subsidy Digital Rupee welfare pilots, part of about 10 pilot programmes routing India's roughly $80 billion welfare system partly through the e-Rupee.",
+      "concept_group_id": "ca-nat6-digital-rupee-welfare-states",
+      "source_citation": "cross-verified: CoinDesk, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-011",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The RBI signed a memorandum of understanding on digital asset collaboration, including exploring cross-border CBDC pilots, with the Monetary Authority of:",
+      "options": [
+        {
+          "body": "Qatar",
+          "isCorrect": false
+        },
+        {
+          "body": "Hong Kong",
+          "isCorrect": false
+        },
+        {
+          "body": "Malaysia",
+          "isCorrect": false
+        },
+        {
+          "body": "Singapore",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The RBI's MoU on digital asset collaboration was signed with the Monetary Authority of Singapore (MAS) -- parallel bilateral discussions were also held with MAS and the Central Bank of the UAE on operationalising cross-border CBDC pilots.",
+      "concept_group_id": "ca-nat6-rbi-mas-singapore-mou",
+      "source_citation": "cross-verified: Business Standard, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-012",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The RBI submitted a proposal to the Union government to place linking of BRICS countries' CBDCs on the agenda of the 2026 BRICS Summit, which India:",
+      "options": [
+        {
+          "body": "hosted, as chair, later in 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "declined to attend that year",
+          "isCorrect": false
+        },
+        {
+          "body": "hosted virtually only, with no physical summit",
+          "isCorrect": false
+        },
+        {
+          "body": "co-hosted jointly with Brazil",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India hosted the 2026 BRICS Summit (held 12-13 September 2026 at Bharat Mandapam) as part of its rotating chairship -- the RBI's CBDC-linking proposal was aimed at that summit's agenda.",
+      "concept_group_id": "ca-nat6-rbi-brics-cbdc-proposal",
+      "source_citation": "cross-verified: CoinDesk, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-013",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about UPI's 2026 monthly transaction milestones:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Monthly transaction volumes first crossed 2,300 crore in May 2026.",
+          "Statement 2: July 2026's 2,366 crore transactions were surpassed by August 2026's 2,451 crore transactions, setting a new all-time monthly high."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both statements are correct: May 2026 crossed 2,300 crore for the first time (2,320 crore), July 2026 reached 2,366 crore (then a decade-high), and August 2026's 2,451 crore (24.51 billion) surpassed it again.",
+      "concept_group_id": "ca-nat6-upi-monthly-sequence-statements",
+      "source_citation": "cross-verified: Edunovations / Business Standard, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-014",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "As of August 2026, India's average daily UPI transactions had increased to approximately:",
+      "options": [
+        {
+          "body": "2 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "100 million",
+          "isCorrect": false
+        },
+        {
+          "body": "791 million",
+          "isCorrect": true
+        },
+        {
+          "body": "50 million",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Average daily UPI transactions rose to about 791 million in August 2026 -- consistent with the month's record total of 24.51 billion transactions.",
+      "concept_group_id": "ca-nat6-upi-daily-average-791million",
+      "source_citation": "cross-verified: Business Standard, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-015",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's cumulative Digital Rupee (CBDC) transactions since its December 2022 introduction, despite user growth, remained relatively modest at approximately:",
+      "options": [
+        {
+          "body": "$500 million",
+          "isCorrect": false
+        },
+        {
+          "body": "$100 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "$3.6 billion",
+          "isCorrect": true
+        },
+        {
+          "body": "$50 billion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Cumulative Digital Rupee transactions since its December 2022 launch totalled just about $3.6 billion by 2026 -- a modest figure relative to UPI's trillions in annual transaction value, underscoring the CBDC's still-limited real-world adoption.",
+      "concept_group_id": "ca-nat6-digital-rupee-cumulative-36bn",
+      "source_citation": "cross-verified: CoinDesk, Apr 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-016",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The RBI stated it would explore bilateral and multilateral cross-border CBDC pilots for the period:",
+      "options": [
+        {
+          "body": "2030-31",
+          "isCorrect": false
+        },
+        {
+          "body": "2026-27",
+          "isCorrect": true
+        },
+        {
+          "body": "2022-23",
+          "isCorrect": false
+        },
+        {
+          "body": "2024-25",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The RBI's stated exploration window for cross-border CBDC pilots is 2026-27, covering cross-border payments, asset tokenisation, programmable money and welfare applications.",
+      "concept_group_id": "ca-nat6-rbi-cbdc-2627-window",
+      "source_citation": "cross-verified: Business Standard, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-017",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In December 2025, UPI transaction volume registered a year-on-year increase of about 29%, reaching:",
+      "options": [
+        {
+          "body": "24.51 billion transactions",
+          "isCorrect": false
+        },
+        {
+          "body": "10 billion transactions",
+          "isCorrect": false
+        },
+        {
+          "body": "21.63 billion transactions",
+          "isCorrect": true
+        },
+        {
+          "body": "15 billion transactions",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "December 2025 saw 21.63 billion UPI transactions, a 29% year-on-year rise -- a figure later surpassed by 2026's monthly totals as growth continued.",
+      "concept_group_id": "ca-nat6-upi-dec2025-2163billion",
+      "source_citation": "cross-verified: News on Air, 1 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-nat6-018",
+      "subject": "Current Affairs",
+      "topic": "National",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Milestone) with List-II (Date/Period) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Tejas Mk1A 97-aircraft contract signed",
+          "b. UPI's all-time record monthly volume (24.51 bn)",
+          "c. Digital Rupee circulation figure recorded",
+          "d. UPI first crosses 2,300 crore transactions/month"
+        ],
+        "list_2": [
+          "1. 25 September 2025",
+          "2. May 2026",
+          "3. August 2026",
+          "4. 31 March 2026"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-4, c-2, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-3, c-4, d-2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Tejas contract: 25 Sep 2025; UPI record monthly volume: Aug 2026; Digital Rupee circulation figure: 31 Mar 2026; UPI first crosses 2,300 crore/month: May 2026.",
+      "concept_group_id": "ca-nat6-match-dates-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

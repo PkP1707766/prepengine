@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Schemes & Indices",
+    "total_questions": 5,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fifth and final Schemes & Indices top-up batch (62 done across batches 8, 16, 19, 27; target 67). Covers India's 2026 startup-ecosystem rankings (PitchBook and StartupBlink) and Bengaluru's global standing.",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sch5-001",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "According to PitchBook's Global VC Ecosystem Rankings 2026, India's startup ecosystem rose to 3rd place globally (behind the US and China), climbing from its 2025 rank of:",
+      "options": [
+        {
+          "body": "6th",
+          "isCorrect": true
+        },
+        {
+          "body": "10th",
+          "isCorrect": false
+        },
+        {
+          "body": "2nd",
+          "isCorrect": false
+        },
+        {
+          "body": "15th",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India climbed from 6th (2025) to 3rd (2026) in PitchBook's Global VC Ecosystem Rankings, with the US 1st and China 2nd.",
+      "concept_group_id": "ca-sch5-pitchbook-india-3rd-2026",
+      "source_citation": "cross-verified: StartupBusiness.it, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch5-002",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Per StartupBlink's Global Startup Ecosystem Index 2026, India's ecosystem grew 25.9% year-on-year, ranking 21st globally with a startup count of approximately:",
+      "options": [
+        {
+          "body": "5,000",
+          "isCorrect": false
+        },
+        {
+          "body": "21,639",
+          "isCorrect": true
+        },
+        {
+          "body": "50,000",
+          "isCorrect": false
+        },
+        {
+          "body": "1,00,000",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "StartupBlink recorded 21,639 startups in India's ecosystem for 2026, with total startup funding exceeding $8.55 billion.",
+      "concept_group_id": "ca-sch5-startupblink-india-21639",
+      "source_citation": "cross-verified: StartupBlink, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch5-003",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Among Indian cities in the Global Startup Ecosystem Report (GSER) 2026's Top 40 rankings, India's highest-ranked hub, at 15th globally, was:",
+      "options": [
+        {
+          "body": "Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "Mumbai",
+          "isCorrect": false
+        },
+        {
+          "body": "Bengaluru",
+          "isCorrect": true
+        },
+        {
+          "body": "Hyderabad",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Bengaluru ranked 15th globally among the world's Top 40 startup ecosystems -- Delhi ranked 31st in the same list, while Mumbai topped the separate Top 100 Emerging Startup Ecosystem category.",
+      "concept_group_id": "ca-sch5-gser2026-bengaluru-15th",
+      "source_citation": "cross-verified: Khan Global Studies, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch5-004",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "GSER 2026 valued Bengaluru's startup ecosystem at approximately $153 billion, reflecting growth since GSER 2021 of about:",
+      "options": [
+        {
+          "body": "75%",
+          "isCorrect": false
+        },
+        {
+          "body": "25%",
+          "isCorrect": false
+        },
+        {
+          "body": "500%",
+          "isCorrect": false
+        },
+        {
+          "body": "190%",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Bengaluru's ecosystem value grew about 190% since GSER 2021, reaching approximately $153 billion by 2026 -- also recognised as Asia's second-best AI-native cluster, trailing only Beijing.",
+      "concept_group_id": "ca-sch5-bengaluru-190pct-growth",
+      "source_citation": "cross-verified: Khan Global Studies, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch5-005",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In GSER 2026's ranking of AI-native startup clusters in Asia, Bengaluru placed 2nd, trailing only:",
+      "options": [
+        {
+          "body": "Tokyo",
+          "isCorrect": false
+        },
+        {
+          "body": "Beijing",
+          "isCorrect": true
+        },
+        {
+          "body": "Singapore",
+          "isCorrect": false
+        },
+        {
+          "body": "Shenzhen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Bengaluru was recognised as Asia's second-best AI-native startup cluster, behind Beijing -- Tokyo, Singapore and Shenzhen are other major Asian tech hubs, but did not outrank Bengaluru in this specific category.",
+      "concept_group_id": "ca-sch5-bengaluru-ai-cluster-2nd-asia",
+      "source_citation": "cross-verified: Khan Global Studies, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

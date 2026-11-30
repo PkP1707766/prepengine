@@ -1,0 +1,44 @@
+{
+  "name": "UPSC CSAT Paper II — coaching-consensus derived (2014-2026, recency-weighted)",
+  "scope": "UPSC CSAT Paper II only. Additive to GS1 config; does not modify it.",
+  "method": "No per-question decoder existed for CSAT (unlike GS1). Built from year-level subject-count breakdowns reported by UPSC coaching sites (ForumIAS, PWOnlyIAS, VisionIAS, Testbook), cross-checked against each other and against two years' worth of question text personally read and structurally parsed from VisionIAS's full answer-explanation PDFs (2024, 2025) — specifically the Reading-Comprehension count, which is countable directly from 'Directions for the following N items' markers rather than estimated.",
+  "years_included": ["2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025","2026"],
+  "recency_weighting": "linear 1..13, oldest(2014)->newest(2026)",
+  "known_data_quality_issue": "The single most-cited consolidated table (Testbook, spanning all 13 years) was checked against 3 independent sources for 2024 and found WRONG (claimed 23 Quant/24 Reasoning/40 RC; independent consensus + our own direct parse of the real paper all show ~38 Quant/15 Reasoning/27 RC). Testbook's 2024 row was discarded and replaced with the consensus figure; its other years (2014-2018, 2020, 2022) could not be cross-checked and are flagged low-confidence for that reason, not because they were individually disproven.",
+  "confidence_by_year": {
+    "2014": "low (single uncorroborated source)",
+    "2015": "low (single uncorroborated source)",
+    "2016": "low (single uncorroborated source)",
+    "2017": "low (single uncorroborated source)",
+    "2018": "low (single uncorroborated source)",
+    "2019": "medium (2 sources agree on Reading Comprehension count)",
+    "2020": "low (single uncorroborated source)",
+    "2021": "low-medium (quantitative split single-source; qualitatively consistent with VisionIAS's own 2021 observations report)",
+    "2022": "low (single uncorroborated source)",
+    "2023": "high (2 independent sources match exactly; Decision Making=0 explicitly confirmed by name)",
+    "2024": "high (3 independent sources agree; corroborated by our own direct structural parse of the real paper)",
+    "2025": "high (source split + our own structural Reading-Comprehension count match exactly: 29)",
+    "2026": "high (2 independent sources match exactly)"
+  },
+  "subcategory_weights_all_13_years_recency_weighted": {
+    "Quantitative Aptitude": 0.425,
+    "Logical Reasoning": 0.225,
+    "Reading Comprehension": 0.350
+  },
+  "subcategory_weights_high_confidence_years_only": {
+    "years": ["2019", "2023", "2024", "2025", "2026"],
+    "Quantitative Aptitude": 0.455,
+    "Logical Reasoning": 0.213,
+    "Reading Comprehension": 0.332
+  },
+  "recommended_weights": {
+    "note": "The two computations above agree within ~3pp on every category, so the full-13-year recency-weighted figures are used as the primary recommendation — they're not contradicted by the high-confidence subset, just less precise.",
+    "Quantitative Aptitude": 0.425,
+    "Logical Reasoning": 0.225,
+    "Reading Comprehension": 0.350,
+    "Decision Making": 0.0,
+    "General Mental Ability": 0.0
+  },
+  "decision_making_finding": "Decision Making appeared as a separately-reported scored category in 0 of 13 years surveyed (2014-2026). Explicitly confirmed at 0 questions by name for 2023 and 2024. No source for any other year reports a Decision Making count at all. Combined with direct reading of the 2024 and 2025 papers (found zero case-study-style Decision Making questions in either), this is a consistent multi-year finding: Decision Making is not currently a real, separately-scored CSAT component in practice, despite remaining listed in the nominal UPSC syllabus document. General Mental Ability shows the same pattern — no source treats it as a separately countable category either; in practice it appears folded into Quantitative Aptitude / Logical Reasoning items.",
+  "verified_tagged_sample": "upsc_csat_2024_2025_tagged.csv (157 questions, 2 years, correct_option from official upsc.gov.in keys, csat_subcategory from direct reading of VisionIAS's full explanation text — NOT the unreliable HTML decoder files, which don't cover CSAT at all)."
+}

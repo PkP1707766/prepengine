@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "batch": "Polity Batch 09 -- Centre-State Relations & Emergency Provisions",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 9,
+    "target_cells": {
+      "Polity_Centre-State Relations & Emergency Provisions_easy_mcq": 1,
+      "Polity_Centre-State Relations & Emergency Provisions_medium_mcq": 1,
+      "Polity_Centre-State Relations & Emergency Provisions_medium_statement_based": 5,
+      "Polity_Centre-State Relations & Emergency Provisions_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk vs. Bihar-Specific Polity & Governance -- Bihar's President's Rule row (bs3-pol-presidents-rule-1968-eight-times) is about Bihar's own specific historical instance count, not the general Article 356/355 grounds, procedure, or S.R. Bommai justiciability tested here.",
+      "Deliberately avoided re-testing Article 249 (Rajya Sabha's State-List resolution power), already covered in Batch 01 (Parliament & State Legislature).",
+      "This topic's statement_based share (5 of 9) is deliberately the heaviest of any batch -- its real 70-row PYQ sample showed 2/4 statement_based (50%), the highest rate of any sub-topic, so the target_cells derivation weighted it accordingly.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-cse-001",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Article 352 permits a Proclamation of National Emergency on which of the following grounds?",
+      "options": [
+        {
+          "body": "War, external aggression, or armed rebellion",
+          "isCorrect": true
+        },
+        {
+          "body": "A severe economic recession affecting government revenue",
+          "isCorrect": false
+        },
+        {
+          "body": "A natural disaster of national scale, such as a major earthquake",
+          "isCorrect": false
+        },
+        {
+          "body": "A breakdown of law and order in a single state alone",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 352 permits a National Emergency on the grounds of war, external aggression, or armed rebellion. The original text used 'internal disturbance' instead of 'armed rebellion', but the 44th Amendment Act, 1978 replaced it with the narrower 'armed rebellion' -- a deliberate post-Emergency reform intended to prevent the wide, easily-misused 'internal disturbance' ground (invoked controversially in 1975) from being used again.",
+      "concept_group_id": "pol-cse-national-emergency-grounds-art352",
+      "source_citation": "Article 352; 44th Amendment Act, 1978; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-002",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 248, in whom do the 'residuary powers' -- the power to legislate on any matter not enumerated in the Union, State, or Concurrent Lists -- vest?",
+      "options": [
+        {
+          "body": "Parliament",
+          "isCorrect": true
+        },
+        {
+          "body": "State legislatures collectively, through a joint resolution",
+          "isCorrect": false
+        },
+        {
+          "body": "The Supreme Court, which allocates such matters case by case",
+          "isCorrect": false
+        },
+        {
+          "body": "The Inter-State Council, by consensus among the states",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 248 vests residuary powers -- the power to make laws on any matter not enumerated in any of the Seventh Schedule's three lists -- exclusively in Parliament, including the power to impose any tax not mentioned in the State or Concurrent Lists. This follows the Canadian model of assigning residuary power to the Centre, in contrast to the American and Australian models, which assign it to the constituent states instead.",
+      "concept_group_id": "pol-cse-residuary-powers-parliament-art248",
+      "source_citation": "Article 248; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-003",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about President's Rule under Article 356:\n1. It can be proclaimed on the ground that the government of a state cannot be carried on in accordance with the provisions of the Constitution.\n2. The Supreme Court, in S.R. Bommai v. Union of India (1994), held that a proclamation under Article 356 is subject to judicial review.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 356's stated ground is the President's satisfaction that a state's governance cannot be carried on in accordance with the Constitution, based typically on a Governor's report. S.R. Bommai (1994) was a landmark ruling establishing that this satisfaction is not immune from judicial review -- courts can examine whether the proclamation was based on relevant material and was not mala fide, and can restore a dismissed state government if the proclamation is found unconstitutional.",
+      "concept_group_id": "pol-cse-article356-bommai-statements",
+      "source_citation": "Article 356; S.R. Bommai v. Union of India (1994); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-004",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Seventh Schedule's three Lists:\n1. The State List contains fewer subjects than the Union List.\n2. Under Article 254, in case of a conflict between a Union law and a state law on a Concurrent List subject, the Union law generally prevails.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. The Union List has traditionally contained more subjects than the State List, reflecting the Constitution's tilt toward a strong Centre. Article 254 resolves Union-State legislative conflicts on Concurrent List subjects in the Union law's favour, void to the extent of the repugnancy -- except where a state law has received the President's assent under Article 254(2), in which case that specific state law prevails within that state alone, unless Parliament later legislates further on the same matter.",
+      "concept_group_id": "pol-cse-seventh-schedule-lists-article254-statements",
+      "source_citation": "Seventh Schedule; Article 254; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-005",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about Financial Emergency under Article 360:\n1. It can be proclaimed if the President is satisfied that the financial stability or credit of India, or any part of its territory, is threatened.\n2. A Proclamation of Financial Emergency has never actually been issued since the Constitution commenced in 1950.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 360 permits a Financial Emergency when the President is satisfied that India's (or any part's) financial stability or credit is threatened, empowering directions to reduce salaries and reserve state Money Bills for Presidential consideration. Unlike the National Emergency (invoked three times) and President's Rule (invoked well over a hundred times across states), a Financial Emergency has never actually been proclaimed in India's constitutional history, even during periods of significant economic stress.",
+      "concept_group_id": "pol-cse-financial-emergency-never-invoked-statements",
+      "source_citation": "Article 360; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-006",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Inter-State Council:\n1. It was established under Article 263 by a Presidential order in 1990, on the recommendation of the Sarkaria Commission.\n2. It functions as an advisory body to discuss and coordinate policy between the Centre and the states, and among states themselves.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 263 empowers the President to establish an Inter-State Council if it appears that doing so would serve the public interest; this power was exercised in 1990, following the Sarkaria Commission's recommendation, to set up a permanent Inter-State Council chaired by the Prime Minister. Its role is advisory -- inquiring into and discussing disputes, subjects of common interest, and recommendations for better Centre-State and inter-state coordination -- rather than legislative or adjudicatory.",
+      "concept_group_id": "pol-cse-inter-state-council-sarkaria-statements",
+      "source_citation": "Article 263; Sarkaria Commission; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-007",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about Zonal Councils:\n1. They are constitutional bodies established directly under a dedicated Article of the Constitution.\n2. They were created by the States Reorganisation Act, 1956, dividing India into five zones for consultation and coordination.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Statement 2 is correct, statement 1 is not: Zonal Councils are statutory bodies, created by the States Reorganisation Act, 1956 (not by any constitutional provision), dividing India into five zones -- Northern, Central, Eastern, Western, and Southern -- to foster cooperative federal consultation on matters of common interest. The Union Home Minister serves as a common chairman across all the Councils, giving the arrangement some continuity despite each Council having its own membership of the states within that zone.",
+      "concept_group_id": "pol-cse-zonal-councils-statutory-statements",
+      "source_citation": "States Reorganisation Act, 1956; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-008",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Following the 44th Amendment Act, 1978's reforms, what specific safeguard applies to the dissolution of a state Legislative Assembly during President's Rule?",
+      "options": [
+        {
+          "body": "The Assembly must be dissolved immediately upon the proclamation, with no possibility of it being kept under suspended animation",
+          "isCorrect": false
+        },
+        {
+          "body": "Ordinarily, the Assembly should not be dissolved before Parliament approves the proclamation, so it can be revived if Parliament fails to approve it",
+          "isCorrect": true
+        },
+        {
+          "body": "The Assembly can be dissolved only with unanimous consent from the legislatures of the remaining states",
+          "isCorrect": false
+        },
+        {
+          "body": "The Assembly's dissolution during President's Rule requires a prior Supreme Court order in each individual case",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Before the 44th Amendment, a state Assembly could be dissolved immediately on a President's Rule proclamation, creating a fait accompli even if Parliament later declined to approve the proclamation. The 44th Amendment Act, 1978 added a safeguard: ordinarily, the Assembly should merely be kept under suspension (dissolved only later) until Parliament has approved the proclamation, so that if Parliament withholds approval, the Assembly can still be revived rather than having already been irreversibly dissolved.",
+      "concept_group_id": "pol-cse-44th-caa-assembly-dissolution-safeguard",
+      "source_citation": "44th Amendment Act, 1978; Article 356; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-cse-009",
+      "subject": "Polity",
+      "topic": "Centre-State Relations & Emergency Provisions",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Article 355 imposes a duty on the Union that is often read as the justification underlying Article 356's power. What is this duty?",
+      "options": [
+        {
+          "body": "A duty to consult the Inter-State Council before invoking any Emergency provision whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "A duty to protect states against aggression and internal disturbance, ensuring constitutional governance",
+          "isCorrect": true
+        },
+        {
+          "body": "A duty to compensate a state financially for any period it spends under President's Rule",
+          "isCorrect": false
+        },
+        {
+          "body": "A duty to hold fresh state elections within 3 months of any national general election taking place",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 355 casts on the Union the duty to protect states against external aggression and internal disturbance, and to ensure that each state's governance conforms to the Constitution. Courts and commentators have long read this duty and Article 356's power as two sides of the same coin -- Article 355 supplying the rationale for why the Union may need to step in under Article 356 when a state's constitutional machinery breaks down, even though the two provisions are also sometimes invoked independently of each other.",
+      "concept_group_id": "pol-cse-article355-union-duty",
+      "source_citation": "Article 355; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    }
+  ]
+}

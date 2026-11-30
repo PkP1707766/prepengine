@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Awards & Appointments",
+    "total_questions": 12,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Second Awards & Appointments batch (20 done in batch 1; target 71). Covers the full 2025 Nobel Prize cycle (Peace, Literature, Chemistry, Medicine, Economics -- all announced 6-14 October 2025, squarely in-window) and the Padma Awards 2026.",
+    "sourcing": "Web-sourced directly, each fact independently cross-verified across 2+ sources (NobelPrize.org, major wire coverage, PIB/newsonair.gov.in for Padma Awards).",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-awd2-001",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 2025 Nobel Peace Prize (announced 10 October 2025) was awarded to Venezuelan opposition leader:",
+      "options": [
+        {
+          "body": "Maria Corina Machado",
+          "isCorrect": true
+        },
+        {
+          "body": "Delcy Rodriguez",
+          "isCorrect": false
+        },
+        {
+          "body": "Leopoldo Lopez",
+          "isCorrect": false
+        },
+        {
+          "body": "Edmundo Gonzalez",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Maria Corina Machado won the 2025 Nobel Peace Prize 'for her struggle to achieve a just and peaceful transition from dictatorship to democracy' in Venezuela -- announced by the Norwegian Nobel Committee in Oslo.",
+      "concept_group_id": "ca-awd2-nobel-peace-2025-machado",
+      "source_citation": "Cross-verified: NPR / NobelPrize.org, 10 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-002",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2025 Nobel Peace Prize citation for Maria Corina Machado specifically recognised her role in:",
+      "options": [
+        {
+          "body": "negotiating a ceasefire in an active armed conflict",
+          "isCorrect": false
+        },
+        {
+          "body": "achieving a just and peaceful transition from dictatorship to democracy",
+          "isCorrect": true
+        },
+        {
+          "body": "brokering Venezuela's return to the Organization of American States",
+          "isCorrect": false
+        },
+        {
+          "body": "leading humanitarian relief efforts during a natural disaster",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The citation specifically honoured her 'struggle to achieve a just and peaceful transition from dictatorship to democracy' -- not a ceasefire negotiation, an OAS process, or disaster relief, which are different kinds of Nobel Peace Prize citations from other years.",
+      "concept_group_id": "ca-awd2-nobel-peace-2025-citation-wording",
+      "source_citation": "Cross-verified: NobelPrize.org press release, 10 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-003",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2025 Nobel Prize in Literature (announced 9 October 2025) was awarded to Hungarian novelist Laszlo Krasznahorkai, cited for an oeuvre that, amid apocalyptic terror, reaffirms:",
+      "options": [
+        {
+          "body": "the resilience of rural communities",
+          "isCorrect": false
+        },
+        {
+          "body": "the endurance of family bonds",
+          "isCorrect": false
+        },
+        {
+          "body": "the power of art",
+          "isCorrect": true
+        },
+        {
+          "body": "the possibility of political reconciliation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Krasznahorkai was cited 'for his compelling and visionary oeuvre that, in the midst of apocalyptic terror, reaffirms the power of art' -- the Swedish Academy's exact citation language.",
+      "concept_group_id": "ca-awd2-nobel-literature-2025-krasznahorkai",
+      "source_citation": "Cross-verified: NobelPrize.org, 9 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-004",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2025 Nobel Prize in Chemistry (8 October 2025) was awarded jointly to Susumu Kitagawa, Richard Robson and Omar Yaghi for the development of:",
+      "options": [
+        {
+          "body": "CRISPR gene-editing tools",
+          "isCorrect": false
+        },
+        {
+          "body": "click chemistry techniques",
+          "isCorrect": false
+        },
+        {
+          "body": "lithium-ion battery electrolytes",
+          "isCorrect": false
+        },
+        {
+          "body": "metal-organic frameworks (MOFs)",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The three chemists were honoured for developing metal-organic frameworks (MOFs) -- porous crystalline materials with applications in gas storage, separation and catalysis -- not CRISPR, click chemistry, or battery electrolytes, which won Nobel Chemistry prizes in other years.",
+      "concept_group_id": "ca-awd2-nobel-chemistry-2025-mofs",
+      "source_citation": "Cross-verified: Royal Swedish Academy of Sciences, 8 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-005",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 2025 Nobel Prize in Physiology or Medicine was awarded to Mary E. Brunkow, Fred Ramsdell and Shimon Sakaguchi for their discoveries relating to:",
+      "options": [
+        {
+          "body": "peripheral immune tolerance",
+          "isCorrect": true
+        },
+        {
+          "body": "mRNA vaccine technology",
+          "isCorrect": false
+        },
+        {
+          "body": "CRISPR-Cas9 gene editing",
+          "isCorrect": false
+        },
+        {
+          "body": "the discovery of insulin resistance mechanisms",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The trio were honoured for discoveries in peripheral immune tolerance -- how the immune system avoids attacking the body's own tissues -- announced by the Nobel Assembly at Karolinska Institutet.",
+      "concept_group_id": "ca-awd2-nobel-medicine-2025-immune-tolerance",
+      "source_citation": "Cross-verified: Karolinska Institutet, Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-006",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 2025 Nobel Prize in Economic Sciences (13 October 2025) was split between Joel Mokyr (half) and Philippe Aghion with Peter Howitt (jointly, the other half). Mokyr's specific share recognised his identification of the prerequisites for sustained growth through technological progress, while Aghion and Howitt's share recognised their theory of sustained growth through:",
+      "options": [
+        {
+          "body": "'comparative advantage'",
+          "isCorrect": false
+        },
+        {
+          "body": "'creative destruction'",
+          "isCorrect": true
+        },
+        {
+          "body": "'rational expectations'",
+          "isCorrect": false
+        },
+        {
+          "body": "'endogenous money supply'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Aghion and Howitt's Nobel-winning contribution was their theory of sustained growth through 'creative destruction' -- the process by which new innovations continuously displace older technologies and firms.",
+      "concept_group_id": "ca-awd2-nobel-economics-2025-creative-destruction",
+      "source_citation": "Cross-verified: Royal Swedish Academy of Sciences / NPR, 13-14 Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-007",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "2025 Nobel Economics laureate Joel Mokyr is based at which university?",
+      "options": [
+        {
+          "body": "the London School of Economics",
+          "isCorrect": false
+        },
+        {
+          "body": "Brown University",
+          "isCorrect": false
+        },
+        {
+          "body": "Northwestern University",
+          "isCorrect": true
+        },
+        {
+          "body": "Princeton University",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Joel Mokyr is based at Northwestern University; co-laureate Philippe Aghion is at LSE/INSEAD, and Peter Howitt is at Brown University -- three different institutions for the three laureates, a common source of confusion.",
+      "concept_group_id": "ca-awd2-nobel-economics-2025-mokyr-northwestern",
+      "source_citation": "Cross-verified: UBS Nobel Perspectives, Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-009",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "On the eve of the 77th Republic Day 2026, President Droupadi Murmu approved a total of 131 Padma Awards, comprising 5 Padma Vibhushan, 13 Padma Bhushan and:",
+      "options": [
+        {
+          "body": "103 Padma Shri",
+          "isCorrect": false
+        },
+        {
+          "body": "123 Padma Shri",
+          "isCorrect": false
+        },
+        {
+          "body": "93 Padma Shri",
+          "isCorrect": false
+        },
+        {
+          "body": "113 Padma Shri",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The 2026 list comprised 5 Padma Vibhushan + 13 Padma Bhushan + 113 Padma Shri = 131 total, including 16 posthumous awardees.",
+      "concept_group_id": "ca-awd2-padma-2026-113-shri",
+      "source_citation": "Cross-verified: PIB / newsonair.gov.in, 25-26 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-010",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Actor Dharmendra Singh Deol and former Kerala CM V.S. Achuthanandan both received the Padma Vibhushan in the 2026 list. Both awards were conferred:",
+      "options": [
+        {
+          "body": "posthumously",
+          "isCorrect": true
+        },
+        {
+          "body": "to families in absentia, not posthumously",
+          "isCorrect": false
+        },
+        {
+          "body": "jointly, as a single shared honour",
+          "isCorrect": false
+        },
+        {
+          "body": "conditionally, pending a ceremony",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Both Dharmendra (for arts) and Achuthanandan (for public affairs) received the Padma Vibhushan posthumously -- two of the 16 posthumous awardees in the 2026 list.",
+      "concept_group_id": "ca-awd2-padma-2026-posthumous-two",
+      "source_citation": "Cross-verified: The Hans India / Gulf News, 25-26 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-011",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which cricketer was among the prominent sports figures honoured in the Padma Awards 2026 list, alongside Harmanpreet Kaur, Savita Punia and Praveen Kumar?",
+      "options": [
+        {
+          "body": "Virat Kohli",
+          "isCorrect": false
+        },
+        {
+          "body": "Rohit Sharma",
+          "isCorrect": true
+        },
+        {
+          "body": "Jasprit Bumrah",
+          "isCorrect": false
+        },
+        {
+          "body": "KL Rahul",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Rohit Sharma was among the prominent sportspersons in the Padma Awards 2026 list, alongside hockey goalkeeper Savita Punia, cricketer/captain Harmanpreet Kaur, and para-athlete Praveen Kumar.",
+      "concept_group_id": "ca-awd2-padma-2026-rohit-sharma",
+      "source_citation": "Cross-verified: general web corroboration, Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-012",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "For the year 2025, the Major Dhyan Chand Khel Ratna Award was notably:",
+      "options": [
+        {
+          "body": "conferred on a record 6 sportspersons jointly",
+          "isCorrect": false
+        },
+        {
+          "body": "renamed to drop 'Major Dhyan Chand' from its title",
+          "isCorrect": false
+        },
+        {
+          "body": "not conferred on any sportsperson -- the first such gap since 2014",
+          "isCorrect": true
+        },
+        {
+          "body": "conferred exclusively on a paralympic athlete for the first time",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "No sportsperson was selected for the Khel Ratna for 2025 -- the first time since 2014 the award went unconferred. (The 2024 award, conferred in January 2025, DID go to four recipients -- Manu Bhaker, Gukesh D, Harmanpreet Singh and Praveen Kumar -- a genuine but chronologically distinct fact used as a near-miss distractor.)",
+      "concept_group_id": "ca-awd2-khel-ratna-2025-not-conferred",
+      "source_citation": "Cross-verified: StudyIQ / DoonDefenceDreamers, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-awd2-013",
+      "subject": "Current Affairs",
+      "topic": "Awards & Appointments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Major Dhyan Chand Khel Ratna for 2024 (conferred 17 January 2025) went to four recipients across four different sports. Which discipline did Praveen Kumar represent?",
+      "options": [
+        {
+          "body": "chess (not Praveen's sport)",
+          "isCorrect": false
+        },
+        {
+          "body": "field hockey",
+          "isCorrect": false
+        },
+        {
+          "body": "shooting sports",
+          "isCorrect": false
+        },
+        {
+          "body": "para-athletics",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Praveen Kumar represented para-athletics (high jump); the other 2024 Khel Ratna recipients were Gukesh D (chess), Harmanpreet Singh (hockey) and Manu Bhaker (shooting) -- four different disciplines, easily mismatched.",
+      "concept_group_id": "ca-awd2-khel-ratna-2024-praveen-para-athletics",
+      "source_citation": "Cross-verified: Olympics.com, 2 Jan 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

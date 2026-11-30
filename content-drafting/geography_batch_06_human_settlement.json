@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "batch": "Geography Batch 06 -- Human & Settlement Geography",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 9,
+    "target_cells": {
+      "Geography_Human & Settlement Geography_easy_mcq": 5,
+      "Geography_Human & Settlement Geography_medium_mcq": 4
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk vs. Bihar-Specific Geography -- Bihar's human-geography rows are its own Census density/sex-ratio/literacy figures and named-district superlatives; this batch tests national-level population facts and general human-geography concepts (migration, demographic transition) instead.",
+      "'India is now the world's most populous country' is a currency-sensitive claim -- web-verified as still accurate as of 2026 (India ~1.45 billion vs. China ~1.41 billion per a May 2026-dated source) before drafting.",
+      "Options written at comparable length across all 4 choices per question; answer position and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "geo-hum-001",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "As of current UN population estimates, which country has the world's largest population?",
+      "options": [
+        {
+          "body": "China",
+          "isCorrect": false
+        },
+        {
+          "body": "India",
+          "isCorrect": true
+        },
+        {
+          "body": "United States",
+          "isCorrect": false
+        },
+        {
+          "body": "Indonesia",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India overtook China as the world's most populous country in 2023, per United Nations population estimates, and has continued to hold that position since -- with a population of roughly 1.45 billion against China's approximately 1.41 billion.",
+      "concept_group_id": "geo-hum-india-most-populous-country",
+      "source_citation": "United Nations Department of Economic and Social Affairs (web-verified as current, 2026)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-002",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "As per the 2011 Census, which Indian state has the largest population?",
+      "options": [
+        {
+          "body": "Maharashtra",
+          "isCorrect": false
+        },
+        {
+          "body": "Uttar Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "West Bengal",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Uttar Pradesh recorded the largest population of any Indian state in the 2011 Census, at over 199 million -- more populous than most individual countries in the world -- ahead of Maharashtra, Bihar, and West Bengal.",
+      "concept_group_id": "geo-hum-up-most-populous-state",
+      "source_citation": "Census of India, 2011",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-003",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "As per the 2011 Census, which Indian state recorded the highest literacy rate?",
+      "options": [
+        {
+          "body": "Kerala",
+          "isCorrect": true
+        },
+        {
+          "body": "Mizoram",
+          "isCorrect": false
+        },
+        {
+          "body": "Goa",
+          "isCorrect": false
+        },
+        {
+          "body": "Tripura",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kerala recorded the highest literacy rate of any Indian state in the 2011 Census, at over 93% -- a position it has held for several census cycles, attributed to its long-standing focus on public education and healthcare.",
+      "concept_group_id": "geo-hum-kerala-highest-literacy",
+      "source_citation": "Census of India, 2011",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-004",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the most widely spoken first (native) language in India, as per the 2011 Census?",
+      "options": [
+        {
+          "body": "Bengali",
+          "isCorrect": false
+        },
+        {
+          "body": "Telugu",
+          "isCorrect": false
+        },
+        {
+          "body": "Hindi",
+          "isCorrect": true
+        },
+        {
+          "body": "Marathi",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Hindi is the most widely spoken first language in India according to the 2011 Census, spoken natively by a larger share of the population than any other single language, followed by Bengali.",
+      "concept_group_id": "geo-hum-hindi-most-spoken-language",
+      "source_citation": "Census of India, 2011",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-005",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which Indian state has the lowest population density, as per the 2011 Census?",
+      "options": [
+        {
+          "body": "Sikkim",
+          "isCorrect": false
+        },
+        {
+          "body": "Mizoram",
+          "isCorrect": false
+        },
+        {
+          "body": "Arunachal Pradesh",
+          "isCorrect": true
+        },
+        {
+          "body": "Nagaland",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Arunachal Pradesh recorded the lowest population density among Indian states in the 2011 Census, at roughly 17 persons per sq km -- a reflection of its large, sparsely-populated, mountainous terrain in the far north-east.",
+      "concept_group_id": "geo-hum-arunachal-lowest-density",
+      "source_citation": "Census of India, 2011",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-006",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the theory of migration, 'pull factors' refer to which of the following?",
+      "options": [
+        {
+          "body": "Conditions in the origin area that drive a person to leave, such as unemployment or conflict",
+          "isCorrect": false
+        },
+        {
+          "body": "Government policies that legally restrict movement between two regions",
+          "isCorrect": false
+        },
+        {
+          "body": "Conditions in the destination area that attract a person to move there, such as better job opportunities",
+          "isCorrect": true
+        },
+        {
+          "body": "Natural barriers, such as mountains or rivers, that physically prevent migration",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'Pull factors' are the attractive conditions at a migrant's destination -- such as better employment opportunities, higher wages, or improved living standards -- that draw people to move there, complementing 'push factors' (unfavourable conditions at the place of origin) in explaining migration decisions.",
+      "concept_group_id": "geo-hum-migration-pull-factors",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-007",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the Demographic Transition Model, the stage marked by high birth rates alongside sharply falling death rates -- producing rapid population growth -- is termed:",
+      "options": [
+        {
+          "body": "The first (high stationary) stage",
+          "isCorrect": false
+        },
+        {
+          "body": "The third (late expanding) stage",
+          "isCorrect": false
+        },
+        {
+          "body": "The fourth (low stationary) stage",
+          "isCorrect": false
+        },
+        {
+          "body": "The second (early expanding) stage",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The second stage of the Demographic Transition Model sees death rates fall sharply (due to improved healthcare, sanitation, and food supply) while birth rates remain high, producing the fastest phase of population growth -- a stage many developing countries, including India in the mid-20th century, passed through.",
+      "concept_group_id": "geo-hum-demographic-transition-second-stage",
+      "source_citation": "NCERT Class XII Fundamentals of Human Geography",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-008",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 'metropolitan city' or 'million-plus city', in Indian Census terminology, refers to an urban agglomeration with a population of at least:",
+      "options": [
+        {
+          "body": "5 lakh (500,000)",
+          "isCorrect": false
+        },
+        {
+          "body": "50 lakh (5 million)",
+          "isCorrect": false
+        },
+        {
+          "body": "1 crore (10 million)",
+          "isCorrect": false
+        },
+        {
+          "body": "10 lakh (1 million)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Census of India classifies an urban agglomeration or city with a population of 10 lakh (1 million) or more as a 'million-plus city' or metropolitan city -- a category that has grown substantially with each successive census as India's urban population has expanded.",
+      "concept_group_id": "geo-hum-million-plus-city-definition",
+      "source_citation": "Census of India, Urban Agglomeration classification",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "geo-hum-009",
+      "subject": "Geography",
+      "topic": "Human & Settlement Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Sex ratio' in Indian demographic usage is conventionally expressed as:",
+      "options": [
+        {
+          "body": "The number of females per 1,000 males",
+          "isCorrect": true
+        },
+        {
+          "body": "The number of males per 1,000 females",
+          "isCorrect": false
+        },
+        {
+          "body": "The percentage of females in the total population",
+          "isCorrect": false
+        },
+        {
+          "body": "The ratio of working-age males to working-age females",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "India's Census defines sex ratio as the number of females per 1,000 males -- the reverse convention from many Western countries, which typically express it as males per 1,000 (or per 100) females.",
+      "concept_group_id": "geo-hum-sex-ratio-convention-india",
+      "source_citation": "Census of India, definitional notes",
+      "status": "draft"
+    }
+  ]
+}

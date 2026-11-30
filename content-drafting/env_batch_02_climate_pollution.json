@@ -1,0 +1,1404 @@
+{
+  "meta": {
+    "subject": "Environment & Ecology",
+    "topic": "Climate & Pollution",
+    "total_questions": 42,
+    "target_cells": {
+      "Environment & Ecology_Climate & Pollution_easy_mcq": 24,
+      "Environment & Ecology_Climate & Pollution_medium_mcq": 18
+    },
+    "flagged_for_extra_review": [
+      "env-clm-013: tests the fixed historical fact that COP28 was hosted by the UAE in 2023, a completed and unchangeable past event, not any ongoing negotiation status or outcome that could be reinterpreted.",
+      "env-clm-014: tests the Montreal Protocol's original 1987 substance list (CFCs and halons) as a durable historical/legal fact, not current global ozone-layer recovery status, which is an evolving scientific assessment."
+    ],
+    "skipped_topics_worth_considering_for_future_batches": []
+  },
+  "questions": [
+    {
+      "batch_ref": "env-clm-001",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "On a clear afternoon in a city, exhaust gases and particulate matter from vehicles, factories, and burning of waste accumulate in the air people breathe. This accumulation of unwanted, harmful substances in the air, at a concentration that can harm human health, plants, or property, is termed:",
+      "options": [
+        {
+          "body": "Eutrophication, a nutrient-driven process affecting water bodies instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Biomagnification, a food-chain process affecting living tissue instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Air pollution, harmful substances accumulating in the atmosphere",
+          "isCorrect": true
+        },
+        {
+          "body": "Desertification, a land-degradation process affecting soil instead",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Air pollution refers to the presence of substances in the atmosphere -- from vehicle exhaust, industrial emissions, or waste burning -- at concentrations harmful to human health, other living organisms, or property. Eutrophication (nutrient enrichment of water bodies), biomagnification (a food-chain concentration process), and desertification (land degradation into desert-like conditions) are each distinct environmental processes affecting different media.",
+      "concept_group_id": "env-clm-air-pollution-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-002",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A municipal worker sorting household waste separates a banana peel and a newspaper into one bin, and a plastic bottle and a used battery into another bin, because the first group breaks down naturally through the action of microorganisms while the second does not. The first group of waste is correctly termed:",
+      "options": [
+        {
+          "body": "Non-biodegradable waste, which resists breakdown by microorganisms",
+          "isCorrect": false
+        },
+        {
+          "body": "Hazardous waste, defined instead by its toxicity rather than by decomposability",
+          "isCorrect": false
+        },
+        {
+          "body": "Radioactive waste, defined instead by radiation emission rather than decomposability",
+          "isCorrect": false
+        },
+        {
+          "body": "Biodegradable waste, which is broken down naturally by microorganisms",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Biodegradable waste (such as a banana peel or newspaper) can be broken down into simpler, harmless substances by the action of microorganisms like bacteria and fungi. Non-biodegradable waste (plastic, batteries) resists this natural breakdown and persists in the environment for a very long time. Hazardous and radioactive waste are classified by their toxicity or radioactivity respectively, which is a separate axis of classification from biodegradability.",
+      "concept_group_id": "env-clm-biodegradable-waste-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-003",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "On a cold, still winter morning, sunlight reacts with pollutants suspended in the air, combining with fog to form a thick, hazy layer that reduces visibility and irritates the respiratory tract. This specific combination of smoke and fog is termed:",
+      "options": [
+        {
+          "body": "Smog, formed when smoke and fog combine in polluted, still air",
+          "isCorrect": true
+        },
+        {
+          "body": "Acid rain, which involves precipitation rather than a hazy suspended layer",
+          "isCorrect": false
+        },
+        {
+          "body": "The greenhouse effect, a heat-trapping process rather than a visible haze",
+          "isCorrect": false
+        },
+        {
+          "body": "Ozone layer depletion, a stratospheric process rather than ground-level haze",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Smog is a visible form of air pollution formed when smoke (from vehicle exhaust, industrial emissions, or burning) combines with fog under calm, cold atmospheric conditions that trap pollutants close to the ground, reducing visibility and causing respiratory irritation. It is distinct from acid rain (pollutant-laden precipitation), the greenhouse effect (a heat-trapping atmospheric process), and stratospheric ozone depletion (a separate high-altitude phenomenon).",
+      "concept_group_id": "env-clm-smog-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-004",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Certain gases in the atmosphere allow incoming sunlight to pass through and warm the Earth's surface, but then trap the outgoing heat radiated back from that surface, keeping the planet warmer than it would otherwise be -- much like the glass panels of a greenhouse. This natural heat-trapping mechanism is called the:",
+      "options": [
+        {
+          "body": "Ozone layer, which instead absorbs harmful ultraviolet radiation from the sun",
+          "isCorrect": false
+        },
+        {
+          "body": "Greenhouse effect, the atmospheric trapping of outgoing heat radiation",
+          "isCorrect": true
+        },
+        {
+          "body": "Water cycle, the continuous natural circulation of water between reservoirs",
+          "isCorrect": false
+        },
+        {
+          "body": "Carbon cycle, the circulation of carbon among living organisms and environment",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The greenhouse effect is the natural process by which certain atmospheric gases (carbon dioxide, methane, water vapour, and others) allow sunlight in but trap outgoing infrared heat radiated from the Earth's surface, keeping the planet's average temperature warm enough to support life. It is a distinct mechanism from the ozone layer (which absorbs incoming ultraviolet radiation), the water cycle, and the carbon cycle, though all these systems interact.",
+      "concept_group_id": "env-clm-greenhouse-effect-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-005",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Beyond long-lived greenhouse gases like carbon dioxide and methane, scientists also track a short-lived airborne pollutant -- fine soot particles released by incomplete combustion of fossil fuels, biomass, and diesel engines -- which contributes to warming both by directly absorbing sunlight in the atmosphere and by darkening snow and ice when it settles on them, reducing their reflectivity and speeding up melting. This pollutant is:",
+      "options": [
+        {
+          "body": "Sulphur dioxide, a gas linked instead primarily to acid rain formation, not this soot-darkening mechanism",
+          "isCorrect": false
+        },
+        {
+          "body": "Nitrous oxide, a long-lived greenhouse gas, not a short-lived soot particulate",
+          "isCorrect": false
+        },
+        {
+          "body": "Black carbon (soot)",
+          "isCorrect": true
+        },
+        {
+          "body": "Chlorofluorocarbons, a gas targeted instead by the Montreal Protocol for ozone depletion",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Black carbon (soot), produced by incomplete combustion of fossil fuels, biomass, and diesel engines, is a short-lived climate pollutant that contributes to warming both by directly absorbing sunlight in the atmosphere and by darkening snow and ice surfaces when it settles on them, reducing their reflectivity (albedo) and accelerating melting. Unlike long-lived greenhouse gases such as carbon dioxide and nitrous oxide, which persist for decades to centuries, black carbon remains airborne for only days to weeks. Sulphur dioxide is linked primarily to acid rain, and chlorofluorocarbons are targeted by the Montreal Protocol for ozone depletion -- neither shares black carbon's specific soot-darkening mechanism.",
+      "concept_group_id": "env-clm-black-carbon-soot-short-lived-pollutant",
+      "source_citation": "Intergovernmental Panel on Climate Change (IPCC), short-lived climate pollutant assessments",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-006",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "High in the stratosphere, a particular gas absorbs most of the sun's harmful ultraviolet-B radiation before it reaches the Earth's surface, protecting living organisms from radiation damage that can cause skin cancer and harm crops. This protective stratospheric gas is:",
+      "options": [
+        {
+          "body": "Carbon dioxide, which instead traps outgoing infrared heat, not incoming UV",
+          "isCorrect": false
+        },
+        {
+          "body": "Methane, which instead traps outgoing infrared heat, not incoming UV",
+          "isCorrect": false
+        },
+        {
+          "body": "Nitrous oxide, which instead traps outgoing infrared heat, not incoming UV",
+          "isCorrect": false
+        },
+        {
+          "body": "Ozone (O3), which absorbs most incoming ultraviolet-B radiation",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The ozone layer, concentrated in the stratosphere, absorbs the majority of the sun's harmful ultraviolet-B radiation, shielding living organisms from radiation-induced damage such as skin cancer, cataracts, and harm to plant growth. Carbon dioxide, methane, and nitrous oxide are all significant greenhouse gases that trap outgoing infrared heat radiated from Earth's surface, an entirely different mechanism from ozone's role in absorbing incoming ultraviolet radiation.",
+      "concept_group_id": "env-clm-ozone-uv-absorption",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-007",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Certain synthetic compounds, once widely used as refrigerants and in aerosol spray cans, drift up into the stratosphere over years and break apart ozone molecules through a chain reaction, thinning the protective ozone layer. These compounds are:",
+      "options": [
+        {
+          "body": "Chlorofluorocarbons (CFCs), which break down ozone molecules in the stratosphere",
+          "isCorrect": true
+        },
+        {
+          "body": "Carbon monoxide, a toxic gas from incomplete combustion, not an ozone-depleting agent",
+          "isCorrect": false
+        },
+        {
+          "body": "Sulphur dioxide, a gas mainly linked to acid rain, not stratospheric ozone depletion",
+          "isCorrect": false
+        },
+        {
+          "body": "Methane, a potent greenhouse gas, but not the primary ozone-depleting agent historically identified",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Chlorofluorocarbons (CFCs), once widely used in refrigerants, air conditioners, and aerosol propellants, release chlorine atoms when broken down by ultraviolet radiation in the stratosphere; each chlorine atom can destroy thousands of ozone molecules in a catalytic chain reaction, thinning the ozone layer. Carbon monoxide (toxic from incomplete combustion) and sulphur dioxide (linked mainly to acid rain) act through entirely different pollution pathways; methane is a potent greenhouse gas but was not the substance originally identified as driving stratospheric ozone depletion.",
+      "concept_group_id": "env-clm-cfc-ozone-depletion-mechanism",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-008",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Every year on 16 September, countries observe an international day dedicated to raising awareness about protecting the stratospheric layer that shields life on Earth from harmful ultraviolet radiation. This observance is called:",
+      "options": [
+        {
+          "body": "World Environment Day, observed instead on 5 June each year",
+          "isCorrect": false
+        },
+        {
+          "body": "International Day for the Preservation of the Ozone Layer, observed on 16 September",
+          "isCorrect": true
+        },
+        {
+          "body": "World Wetlands Day, observed instead on 2 February each year",
+          "isCorrect": false
+        },
+        {
+          "body": "Earth Day, observed instead on 22 April each year",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The International Day for the Preservation of the Ozone Layer is observed on 16 September each year, marking the anniversary of the 1987 signing of the Montreal Protocol. World Environment Day (5 June), World Wetlands Day (2 February, marking the Ramsar Convention's signing), and Earth Day (22 April) are each separate international environmental observances tied to different dates and different underlying causes.",
+      "concept_group_id": "env-clm-ozone-day-16-september",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment); United Nations Environment Programme",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-009",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A farmer notices that a nearby stream running through fields treated with excess chemical fertiliser has developed a thick, green surface layer of algae that eventually dies off and depletes the water's dissolved oxygen, killing fish. This process, triggered by the fertiliser-driven nutrient enrichment of the water body, is called:",
+      "options": [
+        {
+          "body": "Desertification, the conversion of fertile land into desert-like conditions",
+          "isCorrect": false
+        },
+        {
+          "body": "Bioremediation, the deliberate use of organisms to clean up pollution",
+          "isCorrect": false
+        },
+        {
+          "body": "Eutrophication, nutrient-driven algal overgrowth that depletes dissolved oxygen",
+          "isCorrect": true
+        },
+        {
+          "body": "Ozone depletion, a stratospheric process unrelated to nutrient runoff in water",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Eutrophication occurs when excess nutrients (commonly nitrogen and phosphorus from fertiliser runoff or sewage) enter a water body, triggering explosive algal growth; when the algae eventually die and decompose, the decomposition process consumes dissolved oxygen, creating conditions that suffocate fish and other aquatic life. Desertification, bioremediation, and ozone depletion are unrelated environmental processes affecting different media through different mechanisms.",
+      "concept_group_id": "env-clm-eutrophication-fertiliser-runoff",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-010",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Sulphur dioxide and nitrogen oxides released by burning coal in power plants react with water vapour in the atmosphere to form sulphuric and nitric acid, which then fall to earth as precipitation, damaging forests, crops, and stone monuments. This phenomenon is called:",
+      "options": [
+        {
+          "body": "Photochemical smog, formed instead by sunlight reacting with vehicle exhaust gases",
+          "isCorrect": false
+        },
+        {
+          "body": "Thermal inversion, an atmospheric temperature pattern rather than a chemical reaction",
+          "isCorrect": false
+        },
+        {
+          "body": "Radioactive fallout, particles from a nuclear event rather than fossil-fuel combustion",
+          "isCorrect": false
+        },
+        {
+          "body": "Acid rain, formed when sulphur and nitrogen oxides react with atmospheric moisture",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Acid rain forms when sulphur dioxide and nitrogen oxides, released mainly from burning coal and other fossil fuels, react with water vapour and oxygen in the atmosphere to produce sulphuric and nitric acid, which fall as acidic precipitation, damaging forests, water bodies, crops, and even corroding stone monuments such as the Taj Mahal. Photochemical smog forms through a different sunlight-driven reaction pathway; thermal inversion is a temperature-layering weather pattern, not a chemical process; radioactive fallout arises from nuclear events, unrelated to fossil-fuel combustion.",
+      "concept_group_id": "env-clm-acid-rain-formation",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-011",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A factory situated on the bank of a river discharges its untreated waste directly into the water, raising the water's temperature and introducing chemical contaminants that harm aquatic life downstream. This form of environmental degradation, affecting a river or lake rather than the atmosphere, is termed:",
+      "options": [
+        {
+          "body": "Water pollution, the contamination of a water body by harmful substances or heat",
+          "isCorrect": true
+        },
+        {
+          "body": "Soil erosion, the physical displacement of topsoil by wind or water",
+          "isCorrect": false
+        },
+        {
+          "body": "Noise pollution, unwanted or excessive sound affecting human and animal health",
+          "isCorrect": false
+        },
+        {
+          "body": "Light pollution, excessive artificial lighting disrupting natural darkness",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Water pollution refers to the contamination of rivers, lakes, or groundwater by harmful substances -- chemical effluents, sewage, or even excess heat (thermal pollution) from industrial discharge -- degrading water quality and harming aquatic organisms. Soil erosion, noise pollution, and light pollution are each distinct forms of environmental degradation affecting different media through different physical mechanisms.",
+      "concept_group_id": "env-clm-water-pollution-industrial-discharge",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-012",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A city situated near a major airport and a set of busy highway flyovers records elevated levels of excessive and unwanted sound that residents report is disturbing their sleep and raising their stress levels. This particular form of environmental degradation is called:",
+      "options": [
+        {
+          "body": "Thermal pollution, an increase in water or air temperature from human activity",
+          "isCorrect": false
+        },
+        {
+          "body": "Noise pollution, excessive or unwanted sound affecting health and well-being",
+          "isCorrect": true
+        },
+        {
+          "body": "Radioactive pollution, contamination by ionising radiation from radioactive material",
+          "isCorrect": false
+        },
+        {
+          "body": "Visual pollution, an aesthetic degradation of landscape from unsightly structures",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Noise pollution is excessive or unwanted sound -- from traffic, aircraft, industry, or construction -- that can disturb sleep, elevate stress, and, at prolonged high intensity, cause hearing damage. Thermal pollution (heat discharge into water or air), radioactive pollution (ionising radiation contamination), and visual pollution (aesthetic landscape degradation) are each distinct pollution categories defined by an entirely different harmful agent.",
+      "concept_group_id": "env-clm-noise-pollution-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-013",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 28th Conference of the Parties (COP28) to the United Nations Framework Convention on Climate Change was held in 2023 in a Gulf nation, marking the first time this specific host country had convened the summit. The host country was:",
+      "options": [
+        {
+          "body": "Saudi Arabia, which has not hosted a UNFCCC Conference of the Parties",
+          "isCorrect": false
+        },
+        {
+          "body": "Qatar, which has not hosted a UNFCCC Conference of the Parties",
+          "isCorrect": false
+        },
+        {
+          "body": "The United Arab Emirates, hosting COP28 in 2023",
+          "isCorrect": true
+        },
+        {
+          "body": "Egypt, which instead hosted the preceding COP27 in 2022",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "COP28 was hosted by the United Arab Emirates in Dubai in 2023, where the summit concluded with an agreement referencing a transition away from fossil fuels for the first time in a COP outcome text. Egypt had hosted the preceding COP27 in Sharm el-Sheikh in 2022, while Saudi Arabia and Qatar have not hosted a UNFCCC Conference of the Parties. As a completed historical event, the host country and year are fixed facts regardless of when this question is attempted.",
+      "concept_group_id": "env-clm-cop28-uae-host-2023",
+      "source_citation": "United Nations Framework Convention on Climate Change, official COP28 records",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-014",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Montreal Protocol, finalised in 1987 as a global agreement to phase out substances that deplete the stratospheric ozone layer, originally targeted a specific category of chemicals used in refrigeration, air conditioning, and fire-suppression equipment. This originally-targeted category was:",
+      "options": [
+        {
+          "body": "Carbon dioxide and methane, which the Protocol does not directly regulate",
+          "isCorrect": false
+        },
+        {
+          "body": "Sulphur dioxide and nitrogen oxides, which the Protocol does not directly regulate",
+          "isCorrect": false
+        },
+        {
+          "body": "Radioactive isotopes, which the Protocol does not directly regulate",
+          "isCorrect": false
+        },
+        {
+          "body": "Chlorofluorocarbons (CFCs) and halons",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Montreal Protocol on Substances that Deplete the Ozone Layer, agreed in 1987, originally targeted chlorofluorocarbons (CFCs, used in refrigerants and aerosols) and halons (used in fire-suppression systems) for phase-out, later expanding through amendments to cover additional substances like hydrochlorofluorocarbons. Carbon dioxide and methane are greenhouse gases addressed instead under climate agreements like the Kyoto Protocol and Paris Agreement; sulphur dioxide and nitrogen oxides are acid-rain-linked pollutants; radioactive isotopes fall under an entirely separate regulatory framework.",
+      "concept_group_id": "env-clm-montreal-protocol-cfc-halon-1987",
+      "source_citation": "Montreal Protocol on Substances that Deplete the Ozone Layer, official text (1987)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-015",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Kyoto Protocol, an international treaty operationalising the UNFCCC, was adopted in the Japanese city of Kyoto in a specific year, committing industrialised countries to binding greenhouse gas emission-reduction targets. This treaty was adopted in:",
+      "options": [
+        {
+          "body": "1997",
+          "isCorrect": true
+        },
+        {
+          "body": "1992, the year of the Rio Earth Summit instead, a separate milestone",
+          "isCorrect": false
+        },
+        {
+          "body": "2015, the year the Paris Agreement was adopted instead",
+          "isCorrect": false
+        },
+        {
+          "body": "1987, the year the Montreal Protocol was adopted instead",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Kyoto Protocol was adopted in 1997 in Kyoto, Japan, and was the first international treaty to set legally binding greenhouse gas emission-reduction targets for industrialised countries. The Rio Earth Summit of 1992 produced the parent UNFCCC treaty itself (under which Kyoto later operated); the Paris Agreement was adopted in 2015; the Montreal Protocol, a separate ozone-focused treaty, was adopted in 1987. Sequencing these four milestone years correctly is a common examination trap.",
+      "concept_group_id": "env-clm-kyoto-protocol-1997",
+      "source_citation": "United Nations Framework Convention on Climate Change, Kyoto Protocol official text (1997)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-016",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Paris Agreement, adopted in 2015 under the UNFCCC, set a long-term global temperature goal for limiting the rise in average global temperature relative to pre-industrial levels. This goal is to keep the rise:",
+      "options": [
+        {
+          "body": "Well below 5 degrees Celsius, while pursuing efforts to limit it to 4 degrees Celsius",
+          "isCorrect": false
+        },
+        {
+          "body": "Well below 2 degrees Celsius, while pursuing efforts to limit it to 1.5 degrees Celsius",
+          "isCorrect": true
+        },
+        {
+          "body": "Exactly at 0 degrees Celsius, permitting absolutely no temperature rise whatsoever",
+          "isCorrect": false
+        },
+        {
+          "body": "Below 10 degrees Celsius, a threshold the Agreement itself does not specify",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Paris Agreement, adopted in 2015 at COP21 in Paris, sets the long-term goal of keeping the global average temperature rise well below 2 degrees Celsius above pre-industrial levels, while pursuing efforts to limit the increase further to 1.5 degrees Celsius. This specific numerical goal, agreed by consensus among UNFCCC parties, is a fixed feature of the treaty text itself rather than a figure subject to reinterpretation.",
+      "concept_group_id": "env-clm-paris-agreement-temperature-goal",
+      "source_citation": "Paris Agreement, official text (2015)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-017",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The United Nations Conference on the Human Environment, widely regarded as the starting point of modern international environmental diplomacy and the origin of World Environment Day, was held in 1972 in the city of:",
+      "options": [
+        {
+          "body": "Rio de Janeiro, Brazil, which instead hosted the 1992 Earth Summit",
+          "isCorrect": false
+        },
+        {
+          "body": "Kyoto, Japan, which instead hosted the 1997 Kyoto Protocol negotiations",
+          "isCorrect": false
+        },
+        {
+          "body": "Stockholm, Sweden",
+          "isCorrect": true
+        },
+        {
+          "body": "Copenhagen, Denmark, which instead hosted the 2009 COP15 summit",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The United Nations Conference on the Human Environment was held in Stockholm, Sweden, in June 1972 -- the first major international conference to treat environmental issues as a central global concern, and the origin of both World Environment Day (5 June, its opening date) and the UN Environment Programme it led to establishing. Rio de Janeiro hosted the 1992 Earth Summit two decades later, Kyoto hosted the 1997 Protocol negotiations, and Copenhagen hosted the 2009 COP15 climate summit -- each a separate later milestone.",
+      "concept_group_id": "env-clm-stockholm-conference-1972",
+      "source_citation": "United Nations Conference on the Human Environment, official records (1972)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-018",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 1992 United Nations Conference on Environment and Development, popularly known as the 'Earth Summit', was held in Rio de Janeiro and produced several landmark outcomes, including the parent treaty under which the Kyoto Protocol and Paris Agreement later operated. That parent treaty is the:",
+      "options": [
+        {
+          "body": "Ramsar Convention on Wetlands, which was instead adopted in 1971",
+          "isCorrect": false
+        },
+        {
+          "body": "Montreal Protocol, which was instead adopted in 1987 and targets ozone-depleting substances",
+          "isCorrect": false
+        },
+        {
+          "body": "Basel Convention, which instead governs the transboundary movement of hazardous waste",
+          "isCorrect": false
+        },
+        {
+          "body": "United Nations Framework Convention on Climate Change (UNFCCC)",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "The 1992 Rio Earth Summit produced the United Nations Framework Convention on Climate Change (UNFCCC), the parent treaty under whose framework subsequent agreements -- the 1997 Kyoto Protocol and the 2015 Paris Agreement -- were later negotiated and adopted. The Rio Summit also produced the Convention on Biological Diversity, but the Ramsar Convention (1971, wetlands) and Montreal Protocol (1987, ozone) predate Rio, and the Basel Convention addresses hazardous waste movement, an unrelated subject area.",
+      "concept_group_id": "env-clm-rio-summit-unfccc-parent-treaty",
+      "source_citation": "United Nations Conference on Environment and Development, official records (1992)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-019",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A power plant burns coal to generate electricity and, in the same process, releases carbon dioxide that had been locked away underground for millions of years back into the atmosphere. This return of long-stored carbon to the atmosphere through fossil fuel combustion is best understood as human interference in the:",
+      "options": [
+        {
+          "body": "Carbon cycle, the natural circulation of carbon between the atmosphere, living organisms, and geological reservoirs",
+          "isCorrect": true
+        },
+        {
+          "body": "Nitrogen cycle, which does not involve carbon-based fossil fuels",
+          "isCorrect": false
+        },
+        {
+          "body": "Water cycle, which does not involve carbon or fossil fuel combustion",
+          "isCorrect": false
+        },
+        {
+          "body": "Phosphorus cycle, a nutrient cycle unrelated to atmospheric gas exchange",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The carbon cycle describes the natural movement of carbon among the atmosphere, living organisms, oceans, and geological reservoirs such as fossil fuel deposits. Burning coal releases carbon that had been locked in underground deposits for millions of years back into the atmosphere far faster than natural processes would, disrupting the cycle's balance and contributing to the enhanced greenhouse effect. The nitrogen cycle, water cycle, and phosphorus cycle each involve different elements and are not directly implicated by fossil fuel combustion in this way.",
+      "concept_group_id": "env-clm-carbon-cycle-fossil-fuel-combustion",
+      "source_citation": "NCERT Class 12 Biology, Chapter 12 (Ecosystem)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-020",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A city's air quality monitoring station reports the concentration of a specific class of very fine airborne particles, small enough to penetrate deep into human lungs and even enter the bloodstream, as the primary health concern on a smoggy day. This class of pollutant is generically termed:",
+      "options": [
+        {
+          "body": "Volatile organic compounds, which are gaseous, not particulate, in physical form",
+          "isCorrect": false
+        },
+        {
+          "body": "Particulate matter (PM), fine airborne particles capable of penetrating deep into the lungs",
+          "isCorrect": true
+        },
+        {
+          "body": "Greenhouse gases, defined by their heat-trapping property rather than particle size",
+          "isCorrect": false
+        },
+        {
+          "body": "Radionuclides, defined by radioactive decay rather than particle size",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Particulate matter (PM), commonly measured as PM2.5 or PM10 based on particle diameter in micrometres, consists of fine solid or liquid particles suspended in air -- small enough (particularly PM2.5) to penetrate deep into the lungs and enter the bloodstream, making it a major air-quality health concern. Volatile organic compounds are gaseous pollutants, not particulate matter; greenhouse gases are classified by their heat-trapping property; radionuclides are classified by radioactivity, none matching the particle-size-based definition asked here.",
+      "concept_group_id": "env-clm-particulate-matter-pm-definition",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment); Central Pollution Control Board air quality standards",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-021",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Environmental scientists distinguish between weather and climate when discussing long-term change: weather describes short-term atmospheric conditions on a given day, while climate refers to:",
+      "options": [
+        {
+          "body": "The exact temperature recorded at a single location at a single moment",
+          "isCorrect": false
+        },
+        {
+          "body": "The amount of rainfall recorded during a single specific storm event",
+          "isCorrect": false
+        },
+        {
+          "body": "The average atmospheric conditions of a region over a long period, typically decades",
+          "isCorrect": true
+        },
+        {
+          "body": "The wind speed measured at an airport on a single specific day",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Climate refers to the average weather conditions -- temperature, precipitation, humidity, wind patterns -- of a region observed over a long period, typically 30 years or more, whereas weather describes short-term, day-to-day atmospheric conditions. This distinction matters directly for climate change discussions: a single unusually cold day does not disprove long-term global warming, since climate is defined by long-run averages and trends, not any single day's weather.",
+      "concept_group_id": "env-clm-weather-vs-climate-distinction",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-022",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A city dealing with growing volumes of discarded electronic devices -- old computers, mobile phones, and circuit boards -- containing toxic metals like lead and mercury, faces a distinct waste-management challenge from ordinary household garbage. This specific category of waste is termed:",
+      "options": [
+        {
+          "body": "Biomedical waste, generated instead from healthcare and hospital activities",
+          "isCorrect": false
+        },
+        {
+          "body": "Municipal solid waste, ordinary household garbage without hazardous components",
+          "isCorrect": false
+        },
+        {
+          "body": "Construction and demolition waste, generated instead from building activity",
+          "isCorrect": false
+        },
+        {
+          "body": "E-waste (electronic waste), discarded electronic devices containing hazardous materials",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "E-waste refers to discarded electronic devices and components -- computers, mobile phones, circuit boards -- which often contain hazardous materials such as lead, mercury, and cadmium, requiring specialised handling and recycling distinct from ordinary municipal solid waste. Biomedical waste (from healthcare activity) and construction and demolition waste (from building activity) are each separately regulated waste categories defined by their own distinct source and composition.",
+      "concept_group_id": "env-clm-e-waste-definition",
+      "source_citation": "Central Pollution Control Board, E-Waste (Management) Rules",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-023",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A region that once received regular rainfall and supported grassland vegetation gradually loses its topsoil and vegetation cover due to overgrazing, deforestation, and unsustainable farming, eventually coming to resemble an arid, desert-like landscape. This process of land degradation is called:",
+      "options": [
+        {
+          "body": "Desertification, the degradation of once-fertile land into desert-like conditions",
+          "isCorrect": true
+        },
+        {
+          "body": "Eutrophication, a nutrient-driven process that instead affects water bodies",
+          "isCorrect": false
+        },
+        {
+          "body": "Afforestation, the deliberate planting of trees on previously non-forest land",
+          "isCorrect": false
+        },
+        {
+          "body": "Bioremediation, the deliberate use of organisms to clean up pollution",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Desertification is the process by which fertile land becomes progressively degraded and desert-like, typically driven by a combination of overgrazing, deforestation, unsustainable agricultural practices, and climate variability, resulting in loss of topsoil, vegetation cover, and productive capacity. Eutrophication is an unrelated water-body process; afforestation is the opposite corrective action (deliberately planting trees); bioremediation is a pollution-cleanup technique, not a land-degradation process.",
+      "concept_group_id": "env-clm-desertification-land-degradation",
+      "source_citation": "NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-024",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A household segregates its waste into a green bin for kitchen scraps and vegetable peels, and a blue bin for plastic wrappers, glass bottles, and metal cans, following a municipal solid waste rule. This segregation-at-source practice is required primarily because it:",
+      "options": [
+        {
+          "body": "Has no practical effect on how the waste is eventually processed downstream",
+          "isCorrect": false
+        },
+        {
+          "body": "Allows biodegradable and non-biodegradable waste to be processed by different, appropriate methods",
+          "isCorrect": true
+        },
+        {
+          "body": "Is required for hazardous industrial waste, not ordinary household waste",
+          "isCorrect": false
+        },
+        {
+          "body": "Applies exclusively to biomedical waste generated in hospitals and clinics",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Segregating waste at source into biodegradable (kitchen scraps, garden waste) and non-biodegradable (plastic, glass, metal) categories allows each stream to be processed appropriately -- biodegradable waste through composting or biomethanation, and non-biodegradable waste through recycling or safe disposal -- rather than all waste being mixed and sent to a landfill, which wastes recyclable material and generates more methane from decomposing organics. This principle, embodied in India's Solid Waste Management Rules, applies to ordinary household waste, not only to hazardous or biomedical waste streams.",
+      "concept_group_id": "env-clm-waste-segregation-source-rationale",
+      "source_citation": "Solid Waste Management Rules, Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-025",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A wastewater treatment engineer measures the amount of dissolved oxygen that microorganisms in a water sample consume while decomposing the organic matter present in it, over a five-day period at a controlled temperature. This specific measurement, widely used as an indicator of a water body's organic pollution load, is called:",
+      "options": [
+        {
+          "body": "Total Dissolved Solids (TDS), a measure instead of dissolved mineral and salt content",
+          "isCorrect": false
+        },
+        {
+          "body": "pH value, a measure instead of a solution's acidity or alkalinity",
+          "isCorrect": false
+        },
+        {
+          "body": "Biochemical Oxygen Demand (BOD), the oxygen consumed by microbes decomposing organic matter",
+          "isCorrect": true
+        },
+        {
+          "body": "Turbidity, a measure instead of water's cloudiness from suspended particles",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Biochemical Oxygen Demand (BOD) measures the amount of dissolved oxygen consumed by microorganisms as they decompose organic matter in a water sample, typically over five days at a controlled temperature (the standard BOD5 test). A high BOD value indicates heavy organic pollution (such as sewage or industrial organic effluent), since more oxygen is being consumed by decomposer activity, threatening aquatic life through oxygen depletion. Total Dissolved Solids, pH, and turbidity are each separate, distinct water-quality parameters measuring different properties.",
+      "concept_group_id": "env-clm-bod-biochemical-oxygen-demand",
+      "source_citation": "Central Pollution Control Board, water quality standards",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-026",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A government policy analyst is asked to explain what specifically distinguishes 'global warming' from 'climate change' when both terms are frequently used together in the same news reports. The most accurate distinction is that:",
+      "options": [
+        {
+          "body": "The two terms are official synonyms with no distinction ever drawn between them by scientists",
+          "isCorrect": false
+        },
+        {
+          "body": "Global warming refers to the ozone layer's condition, unrelated to atmospheric temperature",
+          "isCorrect": false
+        },
+        {
+          "body": "Climate change refers to short-term daily weather variation, not any long-term trend",
+          "isCorrect": false
+        },
+        {
+          "body": "Global warming refers specifically to rising average temperatures, while climate change is the broader term covering all resulting shifts in weather patterns, sea level, and ecosystems",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Global warming specifically denotes the long-term rise in Earth's average surface temperature, primarily driven by the enhanced greenhouse effect from human greenhouse gas emissions. Climate change is the broader umbrella term, encompassing global warming as well as its wider consequences -- shifting precipitation patterns, more frequent extreme weather events, rising sea levels, and disrupted ecosystems. The two terms are related but not strictly interchangeable, and neither refers to ozone-layer condition or to short-term daily weather variation.",
+      "concept_group_id": "env-clm-global-warming-vs-climate-change",
+      "source_citation": "Intergovernmental Panel on Climate Change (IPCC), standard terminology",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-027",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Among the major greenhouse gases, one is released significantly by paddy field cultivation, livestock digestion, and landfill decomposition, and traps substantially more heat per molecule than carbon dioxide over a 20-year period, though it persists in the atmosphere for a much shorter time. This gas is:",
+      "options": [
+        {
+          "body": "Methane, released from paddy fields, livestock, and landfills",
+          "isCorrect": true
+        },
+        {
+          "body": "Carbon dioxide, which persists far longer in the atmosphere than this shorter-lived gas",
+          "isCorrect": false
+        },
+        {
+          "body": "Nitrogen, an inert atmospheric gas that plays no meaningful greenhouse role",
+          "isCorrect": false
+        },
+        {
+          "body": "Oxygen, essential for respiration but with no significant greenhouse warming effect",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Methane is released by anaerobic decomposition processes -- paddy field cultivation, livestock digestion (enteric fermentation in cattle), and landfill waste decomposition -- and, molecule for molecule, traps substantially more heat than carbon dioxide over a short timeframe, though it breaks down in the atmosphere within roughly a decade, unlike carbon dioxide's much longer atmospheric lifetime. Nitrogen and oxygen, despite being the atmosphere's two most abundant gases, do not function as significant greenhouse gases due to their molecular structure.",
+      "concept_group_id": "env-clm-methane-sources-potency",
+      "source_citation": "Intergovernmental Panel on Climate Change (IPCC), standard terminology",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-028",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A phenomenon associated with periodic warming of surface waters in the central and eastern tropical Pacific Ocean is known to disrupt monsoon rainfall patterns over India, often correlating with a weaker-than-normal monsoon in affected years. This Pacific Ocean phenomenon is:",
+      "options": [
+        {
+          "body": "La Nina, which instead denotes a periodic cooling phase of the same Pacific waters",
+          "isCorrect": false
+        },
+        {
+          "body": "El Nino, a periodic warming of central and eastern tropical Pacific surface waters",
+          "isCorrect": true
+        },
+        {
+          "body": "The Indian Ocean Dipole, a distinct phenomenon centred in the Indian Ocean instead",
+          "isCorrect": false
+        },
+        {
+          "body": "The Coriolis effect, a rotational force unrelated to ocean surface temperature cycles",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "El Nino refers to the periodic warming of surface waters in the central and eastern tropical Pacific Ocean, part of the El Nino-Southern Oscillation cycle, and is statistically associated with weaker Indian monsoon rainfall in many (though not all) years it occurs. Its opposite phase, La Nina (a cooling of the same waters), is often associated with stronger monsoons instead. The Indian Ocean Dipole is a related but geographically distinct Indian Ocean phenomenon, and the Coriolis effect is an unrelated rotational force governing wind and current direction, not ocean temperature cycles.",
+      "concept_group_id": "env-clm-el-nino-monsoon-disruption",
+      "source_citation": "India Meteorological Department; NCERT Class 10 Science, Chapter 13 (Our Environment)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-029",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A city government wants to reduce vehicular air pollution and decides to implement an odd-even scheme that restricts cars from being driven on alternating days based on their registration number's final digit. The scientific rationale most directly supporting such a measure is that reducing the total number of vehicles on the road at any given time:",
+      "options": [
+        {
+          "body": "Has no measurable relationship whatsoever to ambient air pollutant concentration",
+          "isCorrect": false
+        },
+        {
+          "body": "Works by reducing noise pollution, with no meaningful effect on air quality",
+          "isCorrect": false
+        },
+        {
+          "body": "Directly reduces the volume of exhaust emissions, including particulate matter and nitrogen oxides, entering the air",
+          "isCorrect": true
+        },
+        {
+          "body": "Primarily targets stratospheric ozone depletion rather than ground-level air quality",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Vehicle exhaust is a major source of urban air pollutants, including particulate matter, carbon monoxide, and nitrogen oxides; reducing the number of vehicles operating simultaneously directly reduces the volume of these emissions entering the air at any given time, which is the scientific rationale behind traffic-restriction measures like an odd-even vehicle scheme. Such measures target ground-level, tropospheric air quality, not stratospheric ozone depletion (which is driven by an entirely different class of substances, chiefly CFCs), and their intended effect operates through emissions reduction, not noise abatement.",
+      "concept_group_id": "env-clm-vehicle-restriction-emissions-rationale",
+      "source_citation": "Central Pollution Control Board, urban air quality management guidance",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-030",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A coastal city's planners are concerned about a long-term threat driven by two combined physical mechanisms: the thermal expansion of ocean water as it warms, and the addition of meltwater from land-based glaciers and ice sheets. Together these two mechanisms are the principal drivers of:",
+      "options": [
+        {
+          "body": "Ocean acidification, a separate chemical process driven by dissolved carbon dioxide",
+          "isCorrect": false
+        },
+        {
+          "body": "Eutrophication, a nutrient-driven process unrelated to ocean volume or temperature",
+          "isCorrect": false
+        },
+        {
+          "body": "Coastal erosion caused solely by wave action, unrelated to ocean warming or ice melt",
+          "isCorrect": false
+        },
+        {
+          "body": "Sea level rise, driven by thermal expansion of warming oceans and glacial meltwater input",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Sea level rise results principally from two combined mechanisms: thermal expansion (water physically expands in volume as it warms) and the addition of meltwater from land-based glaciers and polar ice sheets (melting sea ice alone does not raise sea level, since it already displaces its own weight in water). Ocean acidification is a separate chemical process driven by oceans absorbing atmospheric carbon dioxide, forming carbonic acid; eutrophication is a nutrient-driven water-quality process; wave-driven coastal erosion is a distinct physical process, though sea level rise can worsen it over time.",
+      "concept_group_id": "env-clm-sea-level-rise-mechanisms",
+      "source_citation": "Intergovernmental Panel on Climate Change (IPCC), standard terminology",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-031",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Oceans absorb roughly a quarter of the carbon dioxide humans emit into the atmosphere each year, which reduces the amount that would otherwise stay in the air, but this absorbed carbon dioxide reacts with seawater to form carbonic acid, lowering ocean pH and making it harder for organisms like corals and shellfish to build their calcium carbonate skeletons and shells. This chemical process is called:",
+      "options": [
+        {
+          "body": "Ocean acidification, the lowering of ocean pH from absorbed atmospheric carbon dioxide",
+          "isCorrect": true
+        },
+        {
+          "body": "Eutrophication, a nutrient-enrichment process unrelated to atmospheric carbon absorption",
+          "isCorrect": false
+        },
+        {
+          "body": "Thermal pollution, a temperature-based process unrelated to ocean chemical pH change",
+          "isCorrect": false
+        },
+        {
+          "body": "Biomagnification, a food-chain concentration process unrelated to ocean pH change",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Ocean acidification occurs as oceans absorb atmospheric carbon dioxide, which reacts with seawater to form carbonic acid, lowering ocean pH over time. This makes it progressively more difficult for calcifying marine organisms -- corals, mollusks, and some plankton -- to build and maintain their calcium carbonate shells and skeletons, threatening marine food webs and coral reef ecosystems. Eutrophication (nutrient enrichment), thermal pollution (heat discharge), and biomagnification (food-chain toxin concentration) are each distinct processes operating through different mechanisms.",
+      "concept_group_id": "env-clm-ocean-acidification-mechanism",
+      "source_citation": "Intergovernmental Panel on Climate Change (IPCC), standard terminology",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-032",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Grey hydrogen, blue hydrogen, and green hydrogen are three terms used to classify hydrogen fuel by its production method and associated carbon footprint, even though the hydrogen molecule produced is chemically identical in each case. Grey hydrogen specifically refers to hydrogen produced by:",
+      "options": [
+        {
+          "body": "Electrolysis of water powered by renewable electricity sources",
+          "isCorrect": false
+        },
+        {
+          "body": "Steam methane reforming of natural gas, without capturing the resulting carbon emissions",
+          "isCorrect": true
+        },
+        {
+          "body": "Steam methane reforming of natural gas, but with the resulting carbon emissions captured and stored",
+          "isCorrect": false
+        },
+        {
+          "body": "Nuclear-powered electrolysis of water, a distinct low-carbon production pathway",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Grey hydrogen is produced through steam methane reforming of natural gas, a process that releases carbon dioxide as a byproduct without any capture or storage, making it the most carbon-intensive of the common hydrogen production categories. Blue hydrogen uses the same steam methane reforming process but captures and stores the resulting carbon emissions, reducing its carbon footprint; green hydrogen is produced by electrolysing water using renewable electricity, making it effectively carbon-free at the point of production. The colour-coding classifies the production PROCESS, not any difference in the hydrogen molecule itself.",
+      "concept_group_id": "env-clm-grey-hydrogen-steam-methane-reforming",
+      "source_citation": "Ministry of New and Renewable Energy, National Green Hydrogen Mission documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-033",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Net metering', a term that appears in the context of rooftop solar power installations, refers to a billing arrangement in which:",
+      "options": [
+        {
+          "body": "A consumer is charged for the total electricity generated, regardless of how much is actually consumed",
+          "isCorrect": false
+        },
+        {
+          "body": "Electricity distribution companies are barred from connecting any rooftop solar installation to the grid",
+          "isCorrect": false
+        },
+        {
+          "body": "Surplus solar electricity a consumer generates and feeds back into the grid is credited against their electricity bill",
+          "isCorrect": true
+        },
+        {
+          "body": "A fixed flat fee is charged each month regardless of any electricity generated or consumed by the household",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Net metering is a billing mechanism that allows a rooftop solar power consumer to feed surplus electricity they generate but do not immediately use back into the electricity distribution grid, receiving a credit against their overall electricity bill for that surplus. This arrangement encourages rooftop solar adoption by making small-scale generation financially viable for individual households and businesses, rather than requiring them to store all generated power themselves or forfeit any unused surplus.",
+      "concept_group_id": "env-clm-net-metering-rooftop-solar",
+      "source_citation": "Ministry of New and Renewable Energy, rooftop solar policy documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-034",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Mission LiFE ('Lifestyle for Environment'), an India-led global mass movement promoting mindful and sustainable individual consumption habits over wasteful practices, was launched by the Prime Minister of India at a specific international climate summit. This launch took place at:",
+      "options": [
+        {
+          "body": "COP21, held in Paris in 2015, where the Paris Agreement was instead adopted",
+          "isCorrect": false
+        },
+        {
+          "body": "COP15, held in Copenhagen in 2009, a much earlier climate summit",
+          "isCorrect": false
+        },
+        {
+          "body": "The Rio Earth Summit, held in Rio de Janeiro in 1992, decades before this launch",
+          "isCorrect": false
+        },
+        {
+          "body": "COP26, held in Glasgow in 2021",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Mission LiFE was launched by the Prime Minister of India at COP26, held in Glasgow in November 2021, framing environmentally conscious individual lifestyle choices as a mass movement to complement policy-level climate action, with participants termed 'Pro Planet People'. COP21 (Paris, 2015) instead produced the Paris Agreement itself; COP15 (Copenhagen, 2009) was an earlier, largely unsuccessful attempt at a binding global agreement; the Rio Earth Summit (1992) predates Mission LiFE by three decades and produced the UNFCCC and CBD instead.",
+      "concept_group_id": "env-clm-mission-life-cop26-launch",
+      "source_citation": "Press Information Bureau, Government of India, November 2021",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-035",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The National Clean Air Programme (NCAP), launched by India's Ministry of Environment, Forest and Climate Change, sets a time-bound, city-level target aimed at reducing which specific type of air pollutant in identified non-attainment cities?",
+      "options": [
+        {
+          "body": "Particulate matter (PM2.5 and PM10) concentration",
+          "isCorrect": true
+        },
+        {
+          "body": "Stratospheric ozone concentration, which the Montreal Protocol governs instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Groundwater fluoride concentration, an unrelated water-quality parameter",
+          "isCorrect": false
+        },
+        {
+          "body": "Soil salinity levels, an unrelated land-quality parameter",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The National Clean Air Programme (NCAP), launched in January 2019, sets a time-bound target for identified non-attainment cities to reduce particulate matter (PM2.5 and PM10) concentrations, since particulate matter is the primary pollutant responsible for poor urban air quality across much of India. Stratospheric ozone concentration is instead addressed by the Montreal Protocol framework; groundwater fluoride and soil salinity are unrelated water- and land-quality parameters governed by entirely separate regulatory programmes.",
+      "concept_group_id": "env-clm-ncap-particulate-matter-target",
+      "source_citation": "National Clean Air Programme, Ministry of Environment, Forest and Climate Change, 2019",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-036",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Perform, Achieve and Trade (PAT) scheme, operating under India's National Mission for Enhanced Energy Efficiency, is a market-based mechanism that primarily works by:",
+      "options": [
+        {
+          "body": "Directly subsidising the retail price of household electricity for domestic consumers",
+          "isCorrect": false
+        },
+        {
+          "body": "Setting energy-efficiency targets for large energy-intensive industrial units, allowing units that exceed their target to trade certificates with units that fall short",
+          "isCorrect": true
+        },
+        {
+          "body": "Banning the use of coal across Indian industrial and power-generation sectors",
+          "isCorrect": false
+        },
+        {
+          "body": "Regulating vehicular emission standards for private passenger cars specifically",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The PAT scheme sets mandatory, sector-specific energy-efficiency improvement targets for large energy-intensive industries (such as cement, steel, and thermal power). Units that exceed their target earn tradeable Energy Saving Certificates, which they can sell to units that fall short of their own target, creating a market-based incentive for industrial energy efficiency without directly subsidising household electricity, banning coal outright, or regulating vehicle emissions -- those are separate policy instruments entirely.",
+      "concept_group_id": "env-clm-pat-scheme-energy-efficiency-trading",
+      "source_citation": "National Mission for Enhanced Energy Efficiency, Bureau of Energy Efficiency documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-037",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The MISHTI scheme, announced in India's Union Budget 2023-24, is focused specifically on restoring and expanding a particular type of coastal ecosystem valued for both carbon storage and protecting shorelines from storm surges. This ecosystem is:",
+      "options": [
+        {
+          "body": "Coral reefs, a distinct marine ecosystem not centred on woody vegetation",
+          "isCorrect": false
+        },
+        {
+          "body": "Alpine grasslands, a high-altitude ecosystem unrelated to the coast",
+          "isCorrect": false
+        },
+        {
+          "body": "Mangrove forests, restored and expanded along India's coastline under MISHTI",
+          "isCorrect": true
+        },
+        {
+          "body": "Desert scrubland, an arid inland ecosystem unrelated to the coast",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "MISHTI (Mangrove Initiative for Shoreline Habitats and Tangible Incomes), announced in the Union Budget 2023-24, focuses on the restoration and expansion of mangrove forests along India's coastline, valued both for their ability to store carbon (a 'blue carbon' ecosystem) and for buffering coastal communities against storm surges and erosion. Coral reefs, alpine grasslands, and desert scrubland are each distinct ecosystem types unrelated to the mangrove-specific focus of this scheme.",
+      "concept_group_id": "env-clm-mishti-mangrove-restoration-budget",
+      "source_citation": "Union Budget 2023-24, Ministry of Finance, Government of India",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-038",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A researcher notes that certain high-altitude Himalayan glaciers have been observed by scientists to have stopped flowing entirely, with their ice essentially static and no longer contributing meltwater downstream in the way an active glacier does. Such a glacier, once confirmed to have permanently ceased flowing, is often informally described by glaciologists as a:",
+      "options": [
+        {
+          "body": "Surging glacier, one that is instead moving at an unusually rapid rate",
+          "isCorrect": false
+        },
+        {
+          "body": "Tidewater glacier, defined instead by terminating directly in the ocean",
+          "isCorrect": false
+        },
+        {
+          "body": "Piedmont glacier, defined instead by spreading out onto a plain at its base",
+          "isCorrect": false
+        },
+        {
+          "body": "'Dead' glacier, one that has stopped flowing and is essentially static ice",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "A glacier that has stopped flowing entirely and become essentially static ice, no longer behaving as an active glacial system, is informally termed a 'dead' glacier by glaciologists -- a status confirmed for Nepal's Yala Glacier in 2025, illustrating the broader retreat of Himalayan glaciers under warming conditions. This is distinct from a surging glacier (moving unusually fast), a tidewater glacier (terminating in the ocean, a geographic classification), or a piedmont glacier (spreading onto a plain, a shape-based classification) -- each defined by an entirely different glacial characteristic.",
+      "concept_group_id": "env-clm-dead-glacier-terminology",
+      "source_citation": "International Centre for Integrated Mountain Development (ICIMOD), glaciological terminology",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-039",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The India State of Forest Report, published periodically by the Forest Survey of India, uses satellite-based remote sensing to assess India's forest and tree cover. This report is prepared and released by which body?",
+      "options": [
+        {
+          "body": "Forest Survey of India, an organisation under the Ministry of Environment, Forest and Climate Change",
+          "isCorrect": true
+        },
+        {
+          "body": "The Indian Space Research Organisation, which operates satellites but does not itself publish this report",
+          "isCorrect": false
+        },
+        {
+          "body": "The Central Pollution Control Board, which instead focuses on pollution monitoring and standards",
+          "isCorrect": false
+        },
+        {
+          "body": "The National Biodiversity Authority, which instead regulates access to biological resources",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The India State of Forest Report is prepared and published biennially by the Forest Survey of India (FSI), an organisation functioning under the Ministry of Environment, Forest and Climate Change, using satellite remote sensing data combined with field-based inventory to assess forest and tree cover, forest types, and carbon stock. While the underlying satellite imagery may originate from ISRO's earth-observation satellites, the report itself is compiled and released by FSI, not ISRO directly; the Central Pollution Control Board and National Biodiversity Authority are unrelated bodies with distinct separate mandates.",
+      "concept_group_id": "env-clm-forest-survey-india-state-of-forest-report",
+      "source_citation": "Forest Survey of India, Ministry of Environment, Forest and Climate Change",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-040",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In August 2019, the Indian government constituted a committee focused on the conservation of a particular scavenger bird species whose populations had collapsed catastrophically after widespread use of a veterinary anti-inflammatory drug that proved toxic to the bird when it fed on treated cattle carcasses. This committee's focus species is the:",
+      "options": [
+        {
+          "body": "Great Indian Bustard, a grassland bird species facing habitat loss and power-line collisions instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Vulture, whose population collapsed after exposure to the veterinary drug diclofenac",
+          "isCorrect": true
+        },
+        {
+          "body": "Sarus Crane, a wetland bird species facing habitat loss from agricultural expansion instead",
+          "isCorrect": false
+        },
+        {
+          "body": "Hornbill, a forest-dependent bird species facing habitat fragmentation instead",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "Vulture populations across India collapsed catastrophically from the 1990s onward after widespread veterinary use of diclofenac, an anti-inflammatory drug that proved fatally toxic to vultures feeding on the carcasses of treated cattle, causing kidney failure. This led to the constitution of state-level vulture-conservation initiatives -- including a committee in Tamil Nadu -- and a national Vulture Action Plan. The Great Indian Bustard, Sarus Crane, and Hornbill each face distinct conservation threats (power-line collision, agricultural habitat loss, and forest fragmentation respectively), unrelated to diclofenac toxicity.",
+      "concept_group_id": "env-clm-vulture-diclofenac-population-collapse",
+      "source_citation": "Ministry of Environment, Forest and Climate Change, Vulture Action Plan documentation",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-041",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Lisbon Declaration', adopted at a United Nations Ocean Conference, focuses international commitment on the conservation and sustainable use of a specific global commons. This declaration concerns:",
+      "options": [
+        {
+          "body": "The Antarctic continent, governed instead under the separate Antarctic Treaty System",
+          "isCorrect": false
+        },
+        {
+          "body": "Outer space, governed instead under the separate Outer Space Treaty",
+          "isCorrect": false
+        },
+        {
+          "body": "Oceans, their conservation and the sustainable use of marine resources",
+          "isCorrect": true
+        },
+        {
+          "body": "The stratospheric ozone layer, governed instead under the Montreal Protocol framework",
+          "isCorrect": false
+        }
+      ],
+      "question_data": {},
+      "explanation": "The Lisbon Declaration, adopted at the United Nations Ocean Conference held in Lisbon, Portugal, in 2022, reaffirmed international commitment to the conservation and sustainable use of oceans, seas, and marine resources, in line with Sustainable Development Goal 14 ('Life Below Water'). This is distinct from the Antarctic Treaty System (governing the Antarctic continent), the Outer Space Treaty (governing outer space), and the Montreal Protocol (governing ozone-depleting substances) -- each addressing a different global commons under its own separate legal framework.",
+      "concept_group_id": "env-clm-lisbon-declaration-oceans",
+      "source_citation": "United Nations Ocean Conference, official records, 2022",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "env-clm-042",
+      "subject": "Environment & Ecology",
+      "topic": "Climate & Pollution",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In late November 2022, an eruption event brought renewed global attention to a volcano in Hawaii recognised as the world's largest active volcano by volume, which had previously not erupted for 38 years before this event. This volcano is:",
+      "options": [
+        {
+          "body": "Kilauea, a separate, more frequently erupting volcano on the same Hawaiian island",
+          "isCorrect": false
+        },
+        {
+          "body": "Mount St. Helens, located instead in the continental United States, not Hawaii",
+          "isCorrect": false
+        },
+        {
+          "body": "Mount Etna, located instead in Italy, not Hawaii",
+          "isCorrect": false
+        },
+        {
+          "body": "Mauna Loa",
+          "isCorrect": true
+        }
+      ],
+      "question_data": {},
+      "explanation": "Mauna Loa, on the island of Hawaii, is recognised as the world's largest active volcano by volume, and it erupted in November-December 2022 (with continued global news coverage through early 2023) after a 38-year period of dormancy since its previous eruption in 1984. Kilauea is a separate, considerably more frequently erupting volcano on the same island; Mount St. Helens is located in the continental United States (Washington state); Mount Etna is located in Sicily, Italy -- neither is the Hawaiian volcano described here.",
+      "concept_group_id": "env-clm-mauna-loa-eruption-2022",
+      "source_citation": "United States Geological Survey, Hawaiian Volcano Observatory",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

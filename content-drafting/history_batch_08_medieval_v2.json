@@ -1,0 +1,905 @@
+{
+  "meta": {
+    "batch": "history_batch_08_medieval_v2",
+    "purpose": "Fresh Medieval-era History questions for a second full-length History test (Test 2), moderate-to-tough only, targeting sub-topics not covered by the existing 225-question bank.",
+    "difficulty_policy": "zero easy, ~60% medium / 40% hard"
+  },
+  "questions": [
+    {
+      "batch_ref": "hb08-001",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Razia Sultana, the first and only woman to rule the Delhi Sultanate, was the daughter of:",
+      "options": [
+        {
+          "body": "Iltutmish",
+          "isCorrect": true
+        },
+        {
+          "body": "Qutbuddin Aibak",
+          "isCorrect": false
+        },
+        {
+          "body": "Balban",
+          "isCorrect": false
+        },
+        {
+          "body": "Alauddin Khalji",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Razia Sultana, who ruled Delhi from 1236 to 1240, was the daughter of Iltutmish, who had nominated her as his successor over his own sons, judging her more capable -- though her reign faced strong opposition from the Turkish nobility.",
+      "concept_group_id": "hist-medieval-razia-sultana-iltutmish-daughter",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Delhi Sultanate references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-002",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Khalji dynasty of the Delhi Sultanate, distinct from the Slave (Mamluk) dynasty that preceded it, was founded by:",
+      "options": [
+        {
+          "body": "Alauddin Khalji",
+          "isCorrect": false
+        },
+        {
+          "body": "Jalaluddin Khalji",
+          "isCorrect": true
+        },
+        {
+          "body": "Ghiyasuddin Tughlaq",
+          "isCorrect": false
+        },
+        {
+          "body": "Bahlul Lodi",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Khalji dynasty was founded by Jalaluddin Khalji in 1290, marking the end of the earlier Mamluk (Slave) dynasty; his nephew and son-in-law Alauddin Khalji, remembered for his market-control reforms, later succeeded him as the dynasty's most famous ruler.",
+      "concept_group_id": "hist-medieval-jalaluddin-khalji-founder",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-003",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Malik Kafur, the general who led Alauddin Khalji's ambitious military campaigns deep into the Deccan and the far south, had originally been:",
+      "options": [
+        {
+          "body": "a Mongol prince taken captive after an invasion",
+          "isCorrect": false
+        },
+        {
+          "body": "a Rajput chieftain who defected to the Sultanate",
+          "isCorrect": false
+        },
+        {
+          "body": "a slave who rose to become one of Alauddin's most trusted commanders",
+          "isCorrect": true
+        },
+        {
+          "body": "a hereditary noble from the Khalji clan itself",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Malik Kafur began as a slave in Alauddin Khalji's household before rising to become his most trusted general, leading the Sultanate's celebrated Deccan and southern campaigns against the Yadavas, Kakatiyas, Hoysalas and the Pandyas of Madurai.",
+      "concept_group_id": "hist-medieval-malik-kafur-deccan-campaigns",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-004",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Muhammad bin Tughlaq's controversial decision to shift his capital, ordering much of Delhi's population to relocate, was to the city of:",
+      "options": [
+        {
+          "body": "Fatehpur Sikri, near Agra",
+          "isCorrect": false
+        },
+        {
+          "body": "Agra, on the Yamuna",
+          "isCorrect": false
+        },
+        {
+          "body": "Lahore, in the Punjab",
+          "isCorrect": false
+        },
+        {
+          "body": "Daulatabad, formerly Devagiri",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Muhammad bin Tughlaq ordered the transfer of his capital from Delhi to Daulatabad (formerly Devagiri) in the Deccan, a scheme intended to better govern his southern territories, but which proved highly unpopular and was eventually reversed.",
+      "concept_group_id": "hist-medieval-muhammad-bin-tughlaq-daulatabad-transfer",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-005",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Moroccan traveller Ibn Battuta, who left a valuable account of 14th-century India, visited the Delhi Sultanate during the reign of Muhammad bin Tughlaq and was later appointed to the position of:",
+      "options": [
+        {
+          "body": "qazi (judge) of Delhi",
+          "isCorrect": true
+        },
+        {
+          "body": "wazir (chief minister)",
+          "isCorrect": false
+        },
+        {
+          "body": "governor of Bengal",
+          "isCorrect": false
+        },
+        {
+          "body": "commander of the royal cavalry",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ibn Battuta, the Moroccan traveller, spent several years at the court of Muhammad bin Tughlaq, who appointed him qazi (judge) of Delhi -- and his travelogue, the Rihla, remains one of the richest foreign accounts of 14th-century Indian society.",
+      "concept_group_id": "hist-medieval-ibn-battuta-qazi-delhi",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-006",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The First Battle of Panipat (1526), in which Babur defeated the Delhi Sultanate ruler and established Mughal rule in India, was fought against:",
+      "options": [
+        {
+          "body": "Sikandar Lodi",
+          "isCorrect": false
+        },
+        {
+          "body": "Ibrahim Lodi",
+          "isCorrect": true
+        },
+        {
+          "body": "Sher Shah Suri",
+          "isCorrect": false
+        },
+        {
+          "body": "Hemu Vikramaditya",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "At the First Battle of Panipat in 1526, Babur decisively defeated Ibrahim Lodi, the last ruler of the Delhi Sultanate's Lodi dynasty, using superior artillery tactics -- a victory that laid the foundation of Mughal rule in India.",
+      "concept_group_id": "hist-medieval-first-panipat-1526-ibrahim-lodi",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-007",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Mughal emperor Humayun, after being decisively defeated and driven out of India, spent a period of exile in the court of:",
+      "options": [
+        {
+          "body": "the Uzbek Khanate",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ottoman Empire",
+          "isCorrect": false
+        },
+        {
+          "body": "Safavid Persia",
+          "isCorrect": true
+        },
+        {
+          "body": "Vijayanagara",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "After his defeat by Sher Shah Suri, Humayun spent years in exile at the Safavid Persian court, whose assistance later helped him raise the forces with which he eventually recovered his throne in India.",
+      "concept_group_id": "hist-medieval-humayun-persian-exile-sher-shah",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-008",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "At the Second Battle of Panipat (1556), the young emperor Akbar's forces, under the command of his regent Bairam Khan, defeated:",
+      "options": [
+        {
+          "body": "Sher Shah Suri",
+          "isCorrect": false
+        },
+        {
+          "body": "Rana Sanga of Mewar",
+          "isCorrect": false
+        },
+        {
+          "body": "Ibrahim Lodi",
+          "isCorrect": false
+        },
+        {
+          "body": "Hemu, the Sur commander",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "At the Second Battle of Panipat in 1556, the forces of the young emperor Akbar, commanded by his regent Bairam Khan, defeated Hemu (Hemchandra Vikramaditya), who had briefly seized control of Delhi -- securing Mughal rule at a critical, early moment in Akbar's reign.",
+      "concept_group_id": "hist-medieval-second-panipat-1556-hemu",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-009",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Akbar's Ibadat Khana ('House of Worship'), built at Fatehpur Sikri to host debates among scholars of different faiths, was initially intended for discussions among:",
+      "options": [
+        {
+          "body": "Muslim theologians of different schools of thought",
+          "isCorrect": true
+        },
+        {
+          "body": "European Jesuit missionaries alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Hindu and Jain ascetics exclusively",
+          "isCorrect": false
+        },
+        {
+          "body": "representatives of Akbar's own royal family only",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ibadat Khana was initially set up by Akbar for debates among Muslim theologians of different schools of thought; it was only later opened to scholars of other faiths -- Hindus, Jains, Zoroastrians and Jesuit Christians -- broadening into the wide-ranging religious discussions that eventually shaped his thinking on Din-i-Ilahi.",
+      "concept_group_id": "hist-medieval-ibadat-khana-fatehpur-sikri",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-010",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Akbar's abolition of the Jizya tax on non-Muslim subjects took place in:",
+      "options": [
+        {
+          "body": "1556",
+          "isCorrect": false
+        },
+        {
+          "body": "1564",
+          "isCorrect": true
+        },
+        {
+          "body": "1579",
+          "isCorrect": false
+        },
+        {
+          "body": "1605",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Akbar abolished the Jizya tax on non-Muslim subjects in 1564, an important step in his broader policy of religious tolerance -- a policy later reversed when Aurangzeb reimposed the tax in 1679.",
+      "concept_group_id": "hist-medieval-akbar-jizya-abolition-1564",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-011",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Shivaji's formal coronation as Chhatrapati, marking the establishment of an independent Maratha kingdom, took place in 1674 at:",
+      "options": [
+        {
+          "body": "Satara",
+          "isCorrect": false
+        },
+        {
+          "body": "Pune",
+          "isCorrect": false
+        },
+        {
+          "body": "Raigad",
+          "isCorrect": true
+        },
+        {
+          "body": "Panhala",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Shivaji was formally crowned Chhatrapati (sovereign) at his fort capital of Raigad in 1674, an event that marked the formal establishment of an independent Maratha kingdom.",
+      "concept_group_id": "hist-medieval-shivaji-coronation-1674-raigad",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-012",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Vijayanagara ruler Krishnadeva Raya, widely regarded as the empire's greatest king, was himself the author of a notable Telugu literary work titled:",
+      "options": [
+        {
+          "body": "Silappadikaram",
+          "isCorrect": false
+        },
+        {
+          "body": "Ramcharitmanas",
+          "isCorrect": false
+        },
+        {
+          "body": "Kavirajamarga",
+          "isCorrect": false
+        },
+        {
+          "body": "Amuktamalyada",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Krishnadeva Raya, the most celebrated Vijayanagara emperor, was himself a noted scholar and poet, authoring the Telugu work Amuktamalyada; he was also a patron of the Ashtadiggajas, a group of eight eminent Telugu poets at his court.",
+      "concept_group_id": "hist-medieval-krishnadeva-raya-amuktamalyada",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Vijayanagara references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-013",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bahmani kingdom of the Deccan eventually broke up into five successor sultanates, among which were Bijapur, Golconda, Ahmadnagar, Bidar and:",
+      "options": [
+        {
+          "body": "Berar",
+          "isCorrect": true
+        },
+        {
+          "body": "Khandesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Malwa",
+          "isCorrect": false
+        },
+        {
+          "body": "Gondwana",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Bahmani kingdom fragmented in the early 16th century into five successor Deccan sultanates: Bijapur, Golconda, Ahmadnagar, Bidar and Berar -- collectively known as the Deccan Sultanates, several of which later allied to defeat Vijayanagara at Talikota.",
+      "concept_group_id": "hist-medieval-bahmani-five-deccan-sultanates",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-014",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Raichur Doab, the fertile tract of land lying between the Krishna and Tungabhadra rivers, was a recurring flashpoint of conflict between Vijayanagara and:",
+      "options": [
+        {
+          "body": "the Mughal empire, much later",
+          "isCorrect": false
+        },
+        {
+          "body": "the Bahmani kingdom and its successors",
+          "isCorrect": true
+        },
+        {
+          "body": "the Chola dynasty of Tamil Nadu",
+          "isCorrect": false
+        },
+        {
+          "body": "the Portuguese at Goa",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Raichur Doab, situated between the Krishna and Tungabhadra rivers, was a fertile and strategically valuable region repeatedly contested between the Vijayanagara empire and the Bahmani kingdom (and, later, its Deccan successor sultanates).",
+      "concept_group_id": "hist-medieval-raichur-doab-vijayanagara-bahmani",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Vijayanagara-Deccan references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-015",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Portuguese explorer who, in 1498, became the first European to reach India by sea, landing at Calicut, was:",
+      "options": [
+        {
+          "body": "Bartolomeu Dias",
+          "isCorrect": false
+        },
+        {
+          "body": "Pedro Alvares Cabral",
+          "isCorrect": false
+        },
+        {
+          "body": "Vasco da Gama",
+          "isCorrect": true
+        },
+        {
+          "body": "Ferdinand Magellan",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vasco da Gama reached Calicut on the Malabar coast in 1498, becoming the first European to arrive in India by an all-sea route around the Cape of Good Hope -- opening the way for sustained European maritime contact and, eventually, colonial intervention in India.",
+      "concept_group_id": "hist-medieval-vasco-da-gama-1498-calicut",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-016",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Portuguese maritime dominions in Asia, administered from Goa after its capture in 1510, were collectively known as the:",
+      "options": [
+        {
+          "body": "Compagnie des Indes",
+          "isCorrect": false
+        },
+        {
+          "body": "Casa de Contratacion",
+          "isCorrect": false
+        },
+        {
+          "body": "Dutch East India Company territories",
+          "isCorrect": false
+        },
+        {
+          "body": "Estado da India",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Portuguese possessions and trading posts in Asia, administered from their capital at Goa (captured in 1510 under Afonso de Albuquerque), were collectively termed the Estado da India -- distinct from the later Dutch and French East India trading enterprises.",
+      "concept_group_id": "hist-medieval-estado-da-india-goa-portuguese",
+      "source_citation": "Standard references on early European trading presence in India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-017",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Charminar, an iconic monument of Hyderabad, was built by:",
+      "options": [
+        {
+          "body": "Muhammad Quli Qutb Shah",
+          "isCorrect": true
+        },
+        {
+          "body": "Mohammed Adil Shah",
+          "isCorrect": false
+        },
+        {
+          "body": "Malik Ambar",
+          "isCorrect": false
+        },
+        {
+          "body": "Ibrahim Adil Shah II",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Charminar was built in 1591 by Muhammad Quli Qutb Shah of the Golconda (Qutb Shahi) dynasty, marking the founding of the city of Hyderabad -- distinct from the Bijapur ruler Mohammed Adil Shah, associated instead with the Gol Gumbaz.",
+      "concept_group_id": "hist-medieval-charminar-muhammad-quli-qutb-shah",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Deccan architecture references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-018",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Gol Gumbaz at Bijapur, renowned for having one of the largest domes in the world, serves as the tomb of:",
+      "options": [
+        {
+          "body": "Muhammad Quli Qutb Shah",
+          "isCorrect": false
+        },
+        {
+          "body": "Mohammed Adil Shah",
+          "isCorrect": true
+        },
+        {
+          "body": "Malik Ambar",
+          "isCorrect": false
+        },
+        {
+          "body": "Yusuf Adil Shah",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Gol Gumbaz at Bijapur is the mausoleum of Mohammed Adil Shah of the Adil Shahi dynasty, and its dome is among the largest in the world, second in size only to a few other historic domed structures.",
+      "concept_group_id": "hist-medieval-gol-gumbaz-mohammed-adil-shah",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Deccan architecture references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-019",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Tukaram and Namdev, prominent Bhakti poet-saints of Maharashtra associated with the Varkari tradition, were principally devotees of:",
+      "options": [
+        {
+          "body": "the goddess Durga, in her fierce form",
+          "isCorrect": false
+        },
+        {
+          "body": "Shiva in his form as Nataraja",
+          "isCorrect": false
+        },
+        {
+          "body": "Vithoba, a form of Vishnu at Pandharpur",
+          "isCorrect": true
+        },
+        {
+          "body": "the formless Nirguna divine alone",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tukaram and Namdev were prominent poet-saints of the Varkari Bhakti tradition of Maharashtra, centred on devotion to Vithoba (Vitthal), a form of Vishnu worshipped at the pilgrimage town of Pandharpur.",
+      "concept_group_id": "hist-medieval-tukaram-namdev-varkari-vithoba",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II' (Bhakti movements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-020",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Surdas, the blind poet-saint celebrated for his devotional compositions on the childhood of Krishna, is traditionally linked to the Pushtimarg sect founded by:",
+      "options": [
+        {
+          "body": "Nimbarka",
+          "isCorrect": false
+        },
+        {
+          "body": "Ramananda",
+          "isCorrect": false
+        },
+        {
+          "body": "Chaitanya",
+          "isCorrect": false
+        },
+        {
+          "body": "Vallabhacharya",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Surdas, renowned for his Krishna-devotional poetry (notably the Sur Sagar), is traditionally associated with the Pushtimarg ('path of grace') sect founded by Vallabhacharya, a distinct Bhakti lineage from those founded by Ramananda or Chaitanya.",
+      "concept_group_id": "hist-medieval-surdas-pushtimarg-vallabhacharya",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II' (Bhakti movements)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-021",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Tulsidas, author of the influential devotional retelling of the Ramayana known as the Ramcharitmanas, composed his work primarily in the:",
+      "options": [
+        {
+          "body": "Awadhi language",
+          "isCorrect": true
+        },
+        {
+          "body": "Sanskrit language",
+          "isCorrect": false
+        },
+        {
+          "body": "Braj Bhasha",
+          "isCorrect": false
+        },
+        {
+          "body": "Maithili language",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Tulsidas composed the Ramcharitmanas primarily in Awadhi, a vernacular dialect of Hindi, making the Rama narrative widely accessible to ordinary people -- distinct from Valmiki's earlier Sanskrit Ramayana.",
+      "concept_group_id": "hist-medieval-tulsidas-ramcharitmanas-awadhi",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II' (Bhakti literature)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-022",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Naqshbandi Sufi order, whose prominent figure Sheikh Ahmad Sirhindi openly criticised Akbar's Din-i-Ilahi and liberal religious policies, is generally characterised as being:",
+      "options": [
+        {
+          "body": "entirely indifferent to questions of religious orthodoxy",
+          "isCorrect": false
+        },
+        {
+          "body": "more orthodox and insistent on strict adherence to Islamic law than orders like the Chishtis",
+          "isCorrect": true
+        },
+        {
+          "body": "founded specifically to support Akbar's religious experiments",
+          "isCorrect": false
+        },
+        {
+          "body": "focused solely on devotional music (sama) as a spiritual practice",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Naqshbandi order, associated prominently with Sheikh Ahmad Sirhindi, was more orthodox in outlook than orders such as the Chishtis, emphasising strict adherence to Islamic law, and its followers were notably critical of Akbar's liberal religious policies, including Din-i-Ilahi.",
+      "concept_group_id": "hist-medieval-naqshbandi-sirhindi-orthodoxy",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II' (Sufi orders)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-023",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Guru Gobind Singh, the tenth Sikh Guru, is notable for having declared before his death that the line of living Gurus would end, with future spiritual authority resting instead with the:",
+      "options": [
+        {
+          "body": "Golden Temple's chief priest",
+          "isCorrect": false
+        },
+        {
+          "body": "Akal Takht alone",
+          "isCorrect": false
+        },
+        {
+          "body": "Guru Granth Sahib",
+          "isCorrect": true
+        },
+        {
+          "body": "eldest male descendant of each Guru",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Guru Gobind Singh, the tenth Sikh Guru, declared that after him the sacred scripture -- the Guru Granth Sahib -- would be regarded as the eternal Guru, ending the tradition of a living human Guru; this is distinct from his earlier institution of the Khalsa in 1699.",
+      "concept_group_id": "hist-medieval-guru-gobind-singh-granth-sahib-guruship",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II' (Sikhism)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-024",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Rani Durgavati, the Gond queen of Gondwana who died resisting Mughal expansion into her territory, was defeated by a Mughal force led by:",
+      "options": [
+        {
+          "body": "Abdur Rahim Khan",
+          "isCorrect": false
+        },
+        {
+          "body": "Man Singh of Amber",
+          "isCorrect": false
+        },
+        {
+          "body": "Bairam Khan, the regent",
+          "isCorrect": false
+        },
+        {
+          "body": "Asaf Khan, a Mughal commander",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rani Durgavati of Gondwana was defeated and died in battle in 1564 while resisting an invading Mughal force led by the general Asaf Khan, acting under Akbar's expansionist policy in central India.",
+      "concept_group_id": "hist-medieval-rani-durgavati-gondwana-asaf-khan",
+      "source_citation": "Standard references on Mughal expansion into central India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-025",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Malik Ambar, the regent and military leader of the Ahmadnagar Sultanate famed for his sustained guerrilla resistance against Mughal expansion in the Deccan, had originally arrived in India as a/an:",
+      "options": [
+        {
+          "body": "Abyssinian (Habshi) slave",
+          "isCorrect": true
+        },
+        {
+          "body": "Ottoman diplomat",
+          "isCorrect": false
+        },
+        {
+          "body": "Portuguese mercenary",
+          "isCorrect": false
+        },
+        {
+          "body": "Central Asian refugee prince",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Malik Ambar, who rose to become the effective regent and military strategist of the Ahmadnagar Sultanate, had arrived in India as an Abyssinian (Habshi) slave, and is remembered for his effective use of guerrilla tactics in resisting Mughal advances into the Deccan.",
+      "concept_group_id": "hist-medieval-malik-ambar-habshi-ahmadnagar",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Deccan history references",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-026",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The celebrated Kohinoor diamond, before entering Mughal and later British possession, is historically associated with the mines of:",
+      "options": [
+        {
+          "body": "Panna",
+          "isCorrect": false
+        },
+        {
+          "body": "Golconda",
+          "isCorrect": true
+        },
+        {
+          "body": "Kolar",
+          "isCorrect": false
+        },
+        {
+          "body": "Raichur",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kohinoor diamond is historically associated with the diamond mines around Golconda, once among the most productive diamond-producing regions in the world before it passed through Mughal and, eventually, British hands.",
+      "concept_group_id": "hist-medieval-kohinoor-golconda-diamond-mines",
+      "source_citation": "Standard references on Deccan trade and gemstone history",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-027",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Battle of Haldighati (1576), in which Rana Pratap of Mewar resisted a Mughal force, was fought against Mughal forces commanded by:",
+      "options": [
+        {
+          "body": "Asaf Khan",
+          "isCorrect": false
+        },
+        {
+          "body": "Bairam Khan",
+          "isCorrect": false
+        },
+        {
+          "body": "Man Singh of Amber",
+          "isCorrect": true
+        },
+        {
+          "body": "Todar Mal",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "At the Battle of Haldighati in 1576, Rana Pratap of Mewar fought against a Mughal force commanded by Man Singh of Amber -- himself a Rajput serving under Akbar -- in an inconclusive but historically celebrated engagement.",
+      "concept_group_id": "hist-medieval-haldighati-1576-man-singh",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb08-028",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Purana Qila in Delhi, associated with the reign of Humayun and, briefly, Sher Shah Suri, is traditionally identified by some scholars with the site of the legendary ancient city of:",
+      "options": [
+        {
+          "body": "Pataliputra",
+          "isCorrect": false
+        },
+        {
+          "body": "Hastinapur",
+          "isCorrect": false
+        },
+        {
+          "body": "Ayodhya",
+          "isCorrect": false
+        },
+        {
+          "body": "Indraprastha",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Purana Qila, whose construction began under Humayun and continued under Sher Shah Suri during his brief interregnum, is traditionally associated by some scholars and popular tradition with the legendary Mahabharata-era city of Indraprastha, though this identification remains debated among historians.",
+      "concept_group_id": "hist-medieval-purana-qila-indraprastha-tradition",
+      "source_citation": "NCERT Class VII Social Science, 'Our Pasts II'; standard Delhi monuments references",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Schemes & Indices",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Third Schemes & Indices batch (30 done in batches 8, 16; target 67). Covers Global Innovation Index 2025, WEF Global Gender Gap 2026, a fresh India-rank angle on GHI 2025 (distinct from the global-composite facts already tested in batch 12), PM Vishwakarma's 3-year milestone, Jal Jeevan Mission 2.0, Green Hydrogen pricing, and PM Surya Ghar's Budget 2026-27 allocation.",
+    "sourcing": "Fully web-sourced (this batch's facts fall outside the magazine's page range or post-date its coverage); each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target."
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sch3-001",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In the WIPO Global Innovation Index (GII) 2025, covering 139 economies, India was ranked:",
+      "options": [
+        {
+          "body": "58th",
+          "isCorrect": false
+        },
+        {
+          "body": "48th",
+          "isCorrect": false
+        },
+        {
+          "body": "28th",
+          "isCorrect": false
+        },
+        {
+          "body": "38th",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "India ranked 38th in GII 2025, retaining its position as the top performer in Central and Southern Asia -- Switzerland, Sweden, the US, South Korea and Singapore led the global rankings.",
+      "concept_group_id": "ca-sch3-gii2025-india-38th",
+      "source_citation": "cross-verified: WIPO gii-ranking (wipo.int/gii-ranking/en/india) / Lexology, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-002",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's GII rank has climbed from 81st in 2015 to 38th in 2025 -- a rise of 43 places in a decade. In GII 2025, India's single strongest indicator, ranked 1st globally, was:",
+      "options": [
+        {
+          "body": "unicorn valuation",
+          "isCorrect": false
+        },
+        {
+          "body": "domestic market scale",
+          "isCorrect": false
+        },
+        {
+          "body": "ICT services exports",
+          "isCorrect": true
+        },
+        {
+          "body": "patent filings by residents",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India ranked 1st globally in ICT services exports; it also placed 3rd in domestic market scale and 11th in unicorn valuation -- strong, but not the top-ranked indicator.",
+      "concept_group_id": "ca-sch3-gii2025-ict-exports-1st",
+      "source_citation": "cross-verified: Lexology / Mondaq, Sep 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-003",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The WEF Global Gender Gap Index 2026 placed India at 131st position (out of 145 countries), a rank that was:",
+      "options": [
+        {
+          "body": "the lowest India has ever recorded",
+          "isCorrect": false
+        },
+        {
+          "body": "an improvement of 10 places over 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "a decline of 15 places from 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "unchanged from 2025",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "India's rank stayed at 131st, even as its parity score edged up slightly to 64.5% -- Iceland, Finland and Norway held the top three spots.",
+      "concept_group_id": "ca-sch3-gender-gap-2026-unchanged",
+      "source_citation": "cross-verified: Free Press Journal / Telangana Today, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-004",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's overall gender-parity score in the Global Gender Gap Index 2026 stood at 64.5%, representing a cumulative rise since 2006 of approximately:",
+      "options": [
+        {
+          "body": "15 percentage points, driven mainly by political-empowerment gains",
+          "isCorrect": false
+        },
+        {
+          "body": "4.3 percentage points, driven mainly by educational-attainment gains",
+          "isCorrect": true
+        },
+        {
+          "body": "1 percentage point, with no clear driver",
+          "isCorrect": false
+        },
+        {
+          "body": "8 percentage points, driven mainly by economic-participation gains",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's score rose by 4.3 percentage points since 2006, with the gain attributed primarily to progress in educational attainment rather than economic participation or political empowerment, which remain India's weaker sub-indices.",
+      "concept_group_id": "ca-sch3-gender-gap-since2006-rise",
+      "source_citation": "cross-verified: Insights on India, 17 Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-005",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Global Hunger Index 2025 ranked India 102nd, an improvement from its 2024 rank of:",
+      "options": [
+        {
+          "body": "111th",
+          "isCorrect": false
+        },
+        {
+          "body": "105th",
+          "isCorrect": true
+        },
+        {
+          "body": "98th",
+          "isCorrect": false
+        },
+        {
+          "body": "115th",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's GHI rank improved from 105th in 2024 to 102nd in 2025 (score 25.8), though it remains in the 'serious' hunger category -- a modest gain rather than a category change.",
+      "concept_group_id": "ca-sch3-ghi2025-india-rank-102nd",
+      "source_citation": "cross-verified: StudyIQ / Utkarsh, Oct 2025 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-006",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "PM Vishwakarma, the scheme supporting traditional artisans and craftspeople, completed three years in September 2026, hitting its registration target of:",
+      "options": [
+        {
+          "body": "1 crore beneficiaries",
+          "isCorrect": false
+        },
+        {
+          "body": "10 lakh beneficiaries",
+          "isCorrect": false
+        },
+        {
+          "body": "50 lakh beneficiaries",
+          "isCorrect": false
+        },
+        {
+          "body": "30 lakh beneficiaries",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "PM Vishwakarma achieved its 30-lakh registration target within three years of launch, delivering skill training, toolkits, credit support, digital incentives and market linkages.",
+      "concept_group_id": "ca-sch3-vishwakarma-30lakh-target",
+      "source_citation": "cross-verified: Punjab Kesari (English) / APAC News Network, 15-16 Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-007",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of mid-September 2026, PM Vishwakarma had sanctioned over 6.19 lakh credit loans to beneficiaries, worth approximately:",
+      "options": [
+        {
+          "body": "Rs 5,316 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 1,200 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 12,000 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 850 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Credit support worth about Rs 5,316 crore had been sanctioned across 6.19 lakh loans, helping beneficiaries buy inputs, upgrade tools and expand operations -- alongside over 8.11 lakh beneficiaries receiving digital incentives worth more than Rs 42 crore.",
+      "concept_group_id": "ca-sch3-vishwakarma-credit-5316cr",
+      "source_citation": "cross-verified: The Hawk / Social News XYZ, 16 Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-008",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Union Cabinet approved Jal Jeevan Mission (JJM) 2.0 on 10 March 2026, marking a shift in the mission's approach from:",
+      "options": [
+        {
+          "body": "a state-funded model to a fully central-funded model",
+          "isCorrect": false
+        },
+        {
+          "body": "an infrastructure-centric approach to a service-delivery model",
+          "isCorrect": true
+        },
+        {
+          "body": "urban focus to exclusively rural focus",
+          "isCorrect": false
+        },
+        {
+          "body": "voluntary participation to mandatory enrolment",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "JJM 2.0 reoriented the mission from simply building tap-connection infrastructure toward ensuring reliable, functional service delivery -- also extending the mission's implementation period to December 2028 to achieve full saturation.",
+      "concept_group_id": "ca-sch3-jjm2-service-delivery-shift",
+      "source_citation": "cross-verified: PIB / Plutus IAS, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-009",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under JJM 2.0, the mission's implementation period was extended to achieve full saturation of rural tap-water connections by:",
+      "options": [
+        {
+          "body": "December 2028",
+          "isCorrect": true
+        },
+        {
+          "body": "December 2027",
+          "isCorrect": false
+        },
+        {
+          "body": "March 2030",
+          "isCorrect": false
+        },
+        {
+          "body": "December 2026",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The revised deadline for 100% saturation under JJM 2.0 is December 2028 -- rural tap-water coverage stood at roughly 82% as of mid-2026, up from the scheme's 2019 baseline of under 17%.",
+      "concept_group_id": "ca-sch3-jjm2-deadline-dec2028",
+      "source_citation": "cross-verified: Plutus IAS / Sanskriti IAS, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-010",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's lowest-ever discovered green hydrogen price, reached via a tender linked to Numaligarh Refinery Limited under the SIGHT incentive programme, was approximately:",
+      "options": [
+        {
+          "body": "Rs 279 per kg",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 550 per kg",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 120 per kg",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 900 per kg",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Rs 279/kg (about $3.08/kg) price was discovered through a Numaligarh Refinery-linked tender -- a milestone toward the National Green Hydrogen Mission's long-term $2/kg cost target.",
+      "concept_group_id": "ca-sch3-green-hydrogen-279-price",
+      "source_citation": "cross-verified: Energetica India, Feb 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-011",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "SIGHT, the incentive programme under the National Green Hydrogen Mission, has a total outlay of Rs 17,490 crore, split between electrolyzer manufacturing incentives and:",
+      "options": [
+        {
+          "body": "green ammonia export subsidies",
+          "isCorrect": false
+        },
+        {
+          "body": "green hydrogen production incentives",
+          "isCorrect": true
+        },
+        {
+          "body": "state-level infrastructure grants",
+          "isCorrect": false
+        },
+        {
+          "body": "consumer rooftop subsidies",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "SIGHT splits its Rs 17,490 crore outlay into Rs 4,440 crore for electrolyzer manufacturing incentives and Rs 13,050 crore for green hydrogen production incentives.",
+      "concept_group_id": "ca-sch3-sight-outlay-split",
+      "source_citation": "cross-verified: MNRE (mnre.gov.in) / Energetica India, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-012",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under the Union Budget 2026-27, the allocation for PM Surya Ghar: Muft Bijli Yojana was raised to Rs 22,000 crore, up from the FY26 revised estimate of:",
+      "options": [
+        {
+          "body": "Rs 17,000 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "Rs 10,000 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 25,000 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Rs 30,000 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Budget 2026-27 allocation of Rs 22,000 crore (about $2.44 billion) marked a substantial rise over the FY26 revised estimate of Rs 17,000 crore, reflecting the scheme's continued scale-up toward its 1-crore-household target by FY27.",
+      "concept_group_id": "ca-sch3-surya-ghar-budget-22000cr",
+      "source_citation": "cross-verified: IBEF, 2026 Budget coverage (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-013",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about PM Surya Ghar: Muft Bijli Yojana's progress as of mid-2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: The scheme had crossed 40 lakh beneficiary households by mid-2026.",
+          "Statement 2: The government's target is 75 lakh beneficiary households by December 2026, en route to 1 crore households by FY27."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Both statements are correct: the scheme crossed 40 lakh beneficiary households by mid-2026, with the government targeting 75 lakh by December 2026 en route to its overall 1-crore-household goal by FY27.",
+      "concept_group_id": "ca-sch3-surya-ghar-statements",
+      "source_citation": "cross-verified: news coverage of MNRE progress data, mid-2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-014",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PM Vishwakarma's IIM Mumbai-led evaluation, covering 11,591 beneficiaries, found that what share of surveyed beneficiaries reported a moderate-to-significant income increase after training?",
+      "options": [
+        {
+          "body": "78%",
+          "isCorrect": false
+        },
+        {
+          "body": "65%",
+          "isCorrect": false
+        },
+        {
+          "body": "93%",
+          "isCorrect": true
+        },
+        {
+          "body": "50%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The IIM Mumbai evaluation found 93% of the 11,591 surveyed beneficiaries reported a moderate-to-significant income increase after undergoing PM Vishwakarma's skill training.",
+      "concept_group_id": "ca-sch3-vishwakarma-iim-eval-93pct",
+      "source_citation": "cross-verified: The Hawk, 16 Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-015",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "In the WEF Global Gender Gap Index 2026, India ranked 131st out of 145 countries assessed, meaning the number of countries ranked below India was:",
+      "options": [
+        {
+          "body": "4",
+          "isCorrect": false
+        },
+        {
+          "body": "34",
+          "isCorrect": false
+        },
+        {
+          "body": "14",
+          "isCorrect": true
+        },
+        {
+          "body": "24",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "With 145 countries assessed and India at rank 131, exactly 14 countries were ranked below India -- a detail useful for cross-checking against any figure quoted for the total number of countries covered.",
+      "concept_group_id": "ca-sch3-gender-gap-countries-below",
+      "source_citation": "cross-verified: Insights on India, 17 Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch3-016",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Index/Scheme) with List-II (Key 2025-26 Figure) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. Global Innovation Index 2025",
+          "b. Global Hunger Index 2025",
+          "c. WEF Global Gender Gap Index 2026",
+          "d. PM Vishwakarma"
+        ],
+        "list_2": [
+          "1. India rank 38th",
+          "2. India rank 102nd",
+          "3. India rank 131st",
+          "4. 30 lakh registration target"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-3, b-2, c-1, d-4",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "GII 2025: India 38th; GHI 2025: India 102nd; Global Gender Gap 2026: India 131st; PM Vishwakarma: 30 lakh registration target achieved at its 3-year mark.",
+      "concept_group_id": "ca-sch3-match-indices-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "International",
+    "total_questions": 26,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Third International batch (59 done in batches 1-2; target 172). Covers major diplomatic/multilateral events: BRICS FM Meeting, UNSC elections, WTO MC-14, Raisina Dialogue, the India-EU Summit/FTA, the G20 Inequality Report, World Food India, and Nepal's post-Gen Z-protest political transition.",
+    "sourcing": "Primary: Sam-Samayik Ghatna Chakra (Drishti), 2026 Edition 10 No.1 (English), International Affairs pp.75-81. Secondary: web search, each fact independently cross-verified.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "flagged_for_extra_review": [
+      "ca-intl3-018: Sushila Karki was sworn in as Nepal's interim PM on 12 September 2025 -- ONE DAY before the window opens (13 Sept 2025) -- so her swearing-in date itself is excluded as a tested fact. The question instead tests her interim government's in-window role overseeing the March 2026 parliamentary election, which is squarely within the window.",
+      "ca-intl3-013: independently re-confirms (via 3+ sources: newsonair.gov.in's own 15 Jan 2026 advance announcement, India TV, and the EU's own summit press materials) that Antonio Costa and Ursula von der Leyen were the Republic Day 2026 chief guests -- a fact that could NOT be confirmed in an earlier National-topic batch (flagged there as excluded_unverifiable) despite genuine search effort at the time. Using it here since it is now solidly corroborated; the earlier National batch's exclusion note has not been retroactively edited, per no request to revisit delivered batches, but this is the resolution for your awareness.",
+      "ca-intl3-014: see ca-intl3-013's note -- same underlying re-confirmation applies to this companion question."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-intl3-001",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "India hosted the BRICS Foreign Ministers' Meeting on 14-15 May 2026 at Bharat Mandapam, New Delhi, chaired by External Affairs Minister:",
+      "options": [
+        {
+          "body": "Dr. S. Jaishankar",
+          "isCorrect": true
+        },
+        {
+          "body": "Rajnath Singh",
+          "isCorrect": false
+        },
+        {
+          "body": "Amit Shah",
+          "isCorrect": false
+        },
+        {
+          "body": "Piyush Goyal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Dr. S. Jaishankar chaired the meeting -- the first major ministerial engagement of India's 2026 BRICS chairship, under the theme 'Building for Resilience, Innovation, Cooperation and Sustainability.'",
+      "concept_group_id": "ca-intl3-brics-fm-jaishankar",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.75; cross-verified: IMPRI / Daily Pioneer, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-002",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India's 2026 BRICS chairship (which included hosting the May 2026 Foreign Ministers' Meeting) is India's fourth term chairing the grouping, after earlier terms in 2012, 2016 and:",
+      "options": [
+        {
+          "body": "2019",
+          "isCorrect": false
+        },
+        {
+          "body": "2021",
+          "isCorrect": true
+        },
+        {
+          "body": "2023",
+          "isCorrect": false
+        },
+        {
+          "body": "2018",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India previously chaired BRICS in 2012, 2016 and 2021, making 2026 its fourth term -- taken over from Brazil.",
+      "concept_group_id": "ca-intl3-brics-india-fourth-chairship",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.75; cross-verified: Anantam IAS, May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-003",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "On 3 June 2026, the UN General Assembly elected five countries as non-permanent UNSC members for the 2027-28 term. Which of these secured its seat for the FIRST TIME ever, replacing Pakistan in the Asia-Pacific Group seat?",
+      "options": [
+        {
+          "body": "Zimbabwe",
+          "isCorrect": false
+        },
+        {
+          "body": "Portugal",
+          "isCorrect": false
+        },
+        {
+          "body": "Kyrgyzstan",
+          "isCorrect": true
+        },
+        {
+          "body": "Trinidad and Tobago",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kyrgyzstan won its seat for the first time ever, after four rounds of voting against the Philippines, replacing Pakistan in the Asia-Pacific Group. Austria and Portugal replaced Greece and Denmark respectively (Western European and Others Group), while Zimbabwe replaced Somalia (African Group).",
+      "concept_group_id": "ca-intl3-unsc-kyrgyzstan-first-time",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.75; cross-verified: UN News / PassBlue, 3-4 Jun 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-004",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The five UNSC non-permanent members elected on 3 June 2026 will take up their seats on:",
+      "options": [
+        {
+          "body": "1 July 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "1 January 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "3 June 2026, immediately",
+          "isCorrect": false
+        },
+        {
+          "body": "1 January 2027",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The newly-elected members take their seats on 1 January 2027 and serve through 31 December 2028 -- election and term-start are always separated by roughly six months under UNSC practice.",
+      "concept_group_id": "ca-intl3-unsc-term-start-2027",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.75; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-005",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The WTO's 14th Ministerial Conference (MC-14, 26-30 March 2026, Yaounde, Cameroon) failed to reach a broad consensus package, chiefly due to differences over WTO reform and:",
+      "options": [
+        {
+          "body": "the e-commerce moratorium",
+          "isCorrect": true
+        },
+        {
+          "body": "intellectual property rights for vaccines",
+          "isCorrect": false
+        },
+        {
+          "body": "currency manipulation rules",
+          "isCorrect": false
+        },
+        {
+          "body": "agricultural export subsidies for developed nations alone",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The e-commerce moratorium (in place since 1998, under which WTO members don't impose customs duties on electronic transmissions) was a major flashpoint at MC-14, with members failing to agree on extending it.",
+      "concept_group_id": "ca-intl3-wto-mc14-ecommerce-moratorium",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: PIB / Manorama Yearbook, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-006",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "India's delegation to the WTO's 14th Ministerial Conference in Yaounde was led by:",
+      "options": [
+        {
+          "body": "Nirmala Sitharaman, Finance Minister",
+          "isCorrect": false
+        },
+        {
+          "body": "Piyush Goyal, Commerce and Industry Minister",
+          "isCorrect": true
+        },
+        {
+          "body": "S. Jaishankar, External Affairs Minister",
+          "isCorrect": false
+        },
+        {
+          "body": "Ajay Seth, Economic Affairs Secretary",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Commerce and Industry Minister Piyush Goyal led the Indian delegation, pressing for a transparent, member-driven WTO reform process and emphasising Global South priorities.",
+      "concept_group_id": "ca-intl3-wto-mc14-goyal-led",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: PIB, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-007",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The WTO Agreement on Fisheries Subsidies -- whose extension to more comprehensive disciplines was discussed at MC-14 -- itself entered into force on:",
+      "options": [
+        {
+          "body": "26 March 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "1 January 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "15 September 2025",
+          "isCorrect": true
+        },
+        {
+          "body": "15 September 2024",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The WTO Agreement on Fisheries Subsidies entered into force on 15 September 2025 -- just two days into this batch's tracking window -- with MC-14 (March 2026) taking up further, more comprehensive disciplines as a follow-on agenda item.",
+      "concept_group_id": "ca-intl3-wto-fisheries-subsidies-inforce",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-008",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 11th Raisina Dialogue (5-7 March 2026, New Delhi) was held under the theme 'Samskara: Assertion, Accommodation, Advancement,' with which foreign head of state as Chief Guest?",
+      "options": [
+        {
+          "body": "Chancellor Friedrich Merz of Germany",
+          "isCorrect": false
+        },
+        {
+          "body": "President Emmanuel Macron of France",
+          "isCorrect": false
+        },
+        {
+          "body": "PM Keir Starmer of the United Kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "President Alexander Stubb of Finland",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Finland's President Alexander Stubb was Chief Guest, jointly inaugurating the dialogue with PM Modi and addressing India's growing role in shaping the next world order.",
+      "concept_group_id": "ca-intl3-raisina2026-stubb-chief-guest",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: Drishti IAS / ANI, 5 Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-009",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Raisina Dialogue is India's flagship conference on geopolitics and geo-economics, organised annually since 2016 by the Observer Research Foundation (ORF) in partnership with:",
+      "options": [
+        {
+          "body": "the Ministry of External Affairs (MEA)",
+          "isCorrect": true
+        },
+        {
+          "body": "the Ministry of Defence (MoD)",
+          "isCorrect": false
+        },
+        {
+          "body": "NITI Aayog directly",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ministry of Commerce and Industry",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Raisina Dialogue is organised by ORF in partnership with the Ministry of External Affairs, held annually in New Delhi since 2016.",
+      "concept_group_id": "ca-intl3-raisina-orf-mea-partnership",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-010",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "At Raisina Dialogue 2026, a new initiative called the Raisina Science Diplomacy Initiative (SDI) was launched, aimed at integrating science, technology and innovation with:",
+      "options": [
+        {
+          "body": "domestic industrial policy only",
+          "isCorrect": false
+        },
+        {
+          "body": "foreign policy and diplomacy",
+          "isCorrect": true
+        },
+        {
+          "body": "military procurement exclusively",
+          "isCorrect": false
+        },
+        {
+          "body": "higher education accreditation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The SDI aims to integrate science, technology and innovation with foreign policy and diplomacy, launched by the Office of the Principal Scientific Adviser jointly with ORF, focused on areas like AI governance, semiconductor supply chains, and Digital Public Infrastructure.",
+      "concept_group_id": "ca-intl3-raisina-sdi-launch",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-011",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At the 16th India-EU Summit (27 January 2026, New Delhi), European Commission President Ursula von der Leyen described the concluded India-EU Free Trade Agreement as:",
+      "options": [
+        {
+          "body": "a 'once-in-a-generation opportunity'",
+          "isCorrect": false
+        },
+        {
+          "body": "the 'gold standard for South-South trade'",
+          "isCorrect": false
+        },
+        {
+          "body": "the 'mother of all trade deals'",
+          "isCorrect": true
+        },
+        {
+          "body": "a 'modest but meaningful first step'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Von der Leyen called the concluded FTA the 'mother of all trade deals' -- the agreement cuts roughly €4 billion in tariffs for exporters and substantially reduces tariff and non-tariff barriers.",
+      "concept_group_id": "ca-intl3-eu-fta-mother-of-deals",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: India TV / WION, 27 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-012",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India-EU FTA negotiations, concluded at the 16th Summit in January 2026, originally began in 2007. Between which years did the talks stall before resuming in June 2022?",
+      "options": [
+        {
+          "body": "2010 to 2018",
+          "isCorrect": false
+        },
+        {
+          "body": "2016 to 2020",
+          "isCorrect": false
+        },
+        {
+          "body": "2007 to 2015",
+          "isCorrect": false
+        },
+        {
+          "body": "2013 to 2022",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Negotiations began in 2007, stalled from 2013, and resumed only in June 2022 -- a near-decade-long hiatus before finally concluding in January 2026, nearly two decades after talks first began.",
+      "concept_group_id": "ca-intl3-eu-fta-2013-stall",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-013",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "President Antonio Costa (European Council) and President Ursula von der Leyen (European Commission), in India for the 16th India-EU Summit, were also Chief Guests at India's 77th Republic Day parade on 26 January 2026 -- a first because:",
+      "options": [
+        {
+          "body": "it was the first time EU leaders had participated as Chief Guests at the Republic Day parade",
+          "isCorrect": true
+        },
+        {
+          "body": "it was the first time any foreign leader attended Republic Day since 1950",
+          "isCorrect": false
+        },
+        {
+          "body": "it was the first time two Chief Guests attended in the same year for any reason",
+          "isCorrect": false
+        },
+        {
+          "body": "it was the first Republic Day parade held outside Delhi",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "This was the first time leaders of the European Union participated in the Republic Day parade as Chief Guests -- not the first foreign attendance ever (India has hosted a foreign Chief Guest most years since 1950), and not the first time multiple guests attended together (joint chief guests have occurred before).",
+      "concept_group_id": "ca-intl3-republic-day-eu-first",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77 + PTR p.6; cross-verified: newsonair.gov.in (advance announcement 15 Jan 2026) / India TV, 26-27 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-014",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Ahead of the EU Council and Commission Presidents' January 2026 visit, the EU's Vice President/Trade Commissioner arrived in India on a separate, first official visit on 24 January 2026. This commissioner was:",
+      "options": [
+        {
+          "body": "Maros Sefcovic",
+          "isCorrect": false
+        },
+        {
+          "body": "Kaja Kallas",
+          "isCorrect": true
+        },
+        {
+          "body": "Valdis Dombrovskis",
+          "isCorrect": false
+        },
+        {
+          "body": "Josep Borrell",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kaja Kallas, Vice-President of the European Commission, arrived in India on 24 January 2026 for her first official visit -- ahead of the main Summit. (Maros Sefcovic is a genuine EU Trade Commissioner who separately spoke on the FTA's near-conclusion around the same period -- a plausible near-miss.)",
+      "concept_group_id": "ca-intl3-kaja-kallas-first-visit",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.77; cross-verified: newsonair.gov.in, 24 Jan 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-015",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The first G20 Global Inequality Report (released November 2025, under South Africa's G20 Presidency) was prepared by a committee chaired by Nobel laureate:",
+      "options": [
+        {
+          "body": "Amartya Sen",
+          "isCorrect": false
+        },
+        {
+          "body": "Abhijit Banerjee",
+          "isCorrect": false
+        },
+        {
+          "body": "Joseph E. Stiglitz",
+          "isCorrect": true
+        },
+        {
+          "body": "Esther Duflo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The G20 Extraordinary Committee of Independent Experts on Global Inequality was chaired by Joseph E. Stiglitz, with members including Jayati Ghosh, Winnie Byanyima, Adriana Abdenur, Imraan Valodia and Wanga Zembe-Mkabile.",
+      "concept_group_id": "ca-intl3-g20-inequality-stiglitz",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.78; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-016",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The G20 Global Inequality Report's key statistical tool, the Gini coefficient, was originally developed in 1912 by:",
+      "options": [
+        {
+          "body": "British economist John Maynard Keynes",
+          "isCorrect": false
+        },
+        {
+          "body": "American economist Simon Kuznets",
+          "isCorrect": false
+        },
+        {
+          "body": "French economist Thomas Piketty",
+          "isCorrect": false
+        },
+        {
+          "body": "Italian statistician Corrado Gini",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Gini coefficient was developed by Italian statistician Corrado Gini in 1912 -- Kuznets and Piketty are genuine, prominent economists associated with inequality research, but much later and not the coefficient's originators, used as near-miss distractors.",
+      "concept_group_id": "ca-intl3-gini-coefficient-corrado-gini",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.78; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-017",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the G20 Global Inequality Report (November 2025):",
+      "question_data": {
+        "statements": [
+          "Statement 1: Between 2000 and 2024, the world's top 1% captured 41% of all new wealth generated, while the bottom 50% received only 1%.",
+          "Statement 2: In India specifically, the report found that consumption-based Gini inequality increased sharply over the same period, even as the wealth of the richest 1% grew."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": true
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Statement 1 is correct. Statement 2 is incorrect: the report found India's CONSUMPTION-based Gini DECLINED over the period, even as wealth inequality (the richest 1%'s wealth grew ~62%) remained high -- a deliberate contrast the report itself highlights between consumption and wealth measures.",
+      "concept_group_id": "ca-intl3-g20-inequality-india-statements",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.78; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-018",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Nepal's interim government, led by former Chief Justice Sushila Karki following the September 2025 Gen Z protests, oversaw parliamentary elections in March 2026 that brought which leader to power as PM?",
+      "options": [
+        {
+          "body": "K.P. Sharma Oli, returning for another term",
+          "isCorrect": false
+        },
+        {
+          "body": "Balendra 'Balen' Shah of the Rastriya Swatantra Party (RSP)",
+          "isCorrect": true
+        },
+        {
+          "body": "Sushila Karki herself, confirmed in the election",
+          "isCorrect": false
+        },
+        {
+          "body": "Pushpa Kamal Dahal 'Prachanda'",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kathmandu's former Mayor Balendra Shah, leading the Rastriya Swatantra Party, won the March 2026 election, becoming Nepal's youngest-ever PM. K.P. Sharma Oli had already resigned amid the September 2025 protests; Karki's role was as INTERIM caretaker, not a candidate.",
+      "concept_group_id": "ca-intl3-nepal-balendra-shah-youngest-pm",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.81; cross-verified: NPR / Al Jazeera, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-019",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Before entering politics, Balendra Shah -- Nepal's PM after the March 2026 election -- was previously known professionally as a:",
+      "options": [
+        {
+          "body": "a cricketer",
+          "isCorrect": false
+        },
+        {
+          "body": "a Bollywood/Nepali film actor",
+          "isCorrect": false
+        },
+        {
+          "body": "a rapper and engineer",
+          "isCorrect": true
+        },
+        {
+          "body": "a career diplomat",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Balendra Shah is a rapper, engineer, and former Mayor of Kathmandu, who later joined the Rastriya Swatantra Party -- his rise reflected Nepali youth voters' anti-corruption, anti-establishment sentiment.",
+      "concept_group_id": "ca-intl3-balendra-shah-rapper-engineer",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.81; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-020",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India hosted the 4th edition of World Food India, inaugurated by PM Modi on 25 September 2025 at Bharat Mandapam, New Delhi, organised by:",
+      "options": [
+        {
+          "body": "the Ministry of Commerce and Industry",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ministry of Agriculture and Farmers Welfare",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ministry of Consumer Affairs, Food and Public Distribution",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ministry of Food Processing Industries",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "World Food India 2025 was organised by the Ministry of Food Processing Industries (MoFPI) as its flagship international event, promoting investment in India's food processing sector, drawing 90+ countries and 2,000+ exhibitors.",
+      "concept_group_id": "ca-intl3-world-food-india-mofpi",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.79; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-021",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "At World Food India 2025, which two countries participated as official 'Partner Countries' (a step above the 'Focus Country' category)?",
+      "options": [
+        {
+          "body": "New Zealand and Saudi Arabia",
+          "isCorrect": true
+        },
+        {
+          "body": "Japan and UAE",
+          "isCorrect": false
+        },
+        {
+          "body": "Vietnam and Russia",
+          "isCorrect": false
+        },
+        {
+          "body": "United States and Germany",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "New Zealand and Saudi Arabia participated as Partner Countries, while Japan, UAE, Vietnam and Russia participated as Focus Countries -- a two-tier participation structure at the event.",
+      "concept_group_id": "ca-intl3-world-food-india-partner-countries",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.79; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-022",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "On 16 September 2025, India signed an MoU with which UN specialised agency to develop the International Reference Classification of Occupations (IRCO)?",
+      "options": [
+        {
+          "body": "the World Health Organization (WHO)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Intl Labour Organization (ILO)",
+          "isCorrect": true
+        },
+        {
+          "body": "UNESCO (cultural agency)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Intl Organization for Migration (IOM)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India signed the MoU with the ILO in Geneva, aimed at improving global recognition of skills and labour mobility for Indian workers -- signed by India's Ambassador Arindam Bagchi and ILO Director-General Gilbert F. Houngbo.",
+      "concept_group_id": "ca-intl3-india-ilo-irco-mou",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.80; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-023",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The ILO is described as the only UN agency with a distinctive institutional structure, bringing together representatives of governments, employers and workers from its 187 member states. This structure is called:",
+      "options": [
+        {
+          "body": "bicameral",
+          "isCorrect": false
+        },
+        {
+          "body": "federative",
+          "isCorrect": false
+        },
+        {
+          "body": "tripartite",
+          "isCorrect": true
+        },
+        {
+          "body": "confederal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The ILO's 'tripartite' structure -- uniquely among UN agencies -- gives governments, employers and workers each a seat at the table, distinguishing it from purely intergovernmental UN bodies.",
+      "concept_group_id": "ca-intl3-ilo-tripartite-structure",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.80; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-024",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Timor-Leste (East Timor) was admitted as ASEAN's 11th member on 26 October 2025 at the ASEAN Summit in Kuala Lumpur -- the first new ASEAN member since:",
+      "options": [
+        {
+          "body": "the 1960s",
+          "isCorrect": false
+        },
+        {
+          "body": "2010",
+          "isCorrect": false
+        },
+        {
+          "body": "2015",
+          "isCorrect": false
+        },
+        {
+          "body": "the 1990s",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Timor-Leste became ASEAN's first new member since the 1990s (when Vietnam, Laos, Myanmar and Cambodia joined in that decade), taking the bloc's membership to 11.",
+      "concept_group_id": "ca-intl3-timor-leste-asean-11th",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.79; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-025",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "India declared 2026 as the ASEAN-India Year of Maritime Cooperation, alongside announcing the East Asia Summit Maritime Heritage Festival to be held at:",
+      "options": [
+        {
+          "body": "Lothal, Gujarat",
+          "isCorrect": true
+        },
+        {
+          "body": "Kochi, Kerala",
+          "isCorrect": false
+        },
+        {
+          "body": "Visakhapatnam, Andhra Pradesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Chennai, Tamil Nadu",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lothal, Gujarat -- site of an ancient Indus Valley dockyard, and future home of India's National Maritime Heritage Complex -- was announced as the venue for the East Asia Summit Maritime Heritage Festival.",
+      "concept_group_id": "ca-intl3-maritime-heritage-festival-lothal",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs p.79; cross-verified: general web corroboration, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-intl3-026",
+      "subject": "Current Affairs",
+      "topic": "International",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match List-I (Event) with List-II (2026 Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. India-EU Summit (16th)",
+          "b. Raisina Dialogue (11th)",
+          "c. WTO MC-14",
+          "d. BRICS Foreign Ministers' Meeting"
+        ],
+        "list_2": [
+          "1. 27 January",
+          "2. 5-7 March",
+          "3. 26-30 March",
+          "4. 14-15 May"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-2, b-1, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-3, c-2, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-2, c-3, d-1",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India-EU Summit: 27 January; Raisina Dialogue: 5-7 March; WTO MC-14: 26-30 March; BRICS FM Meeting: 14-15 May -- a sequence of major diplomatic events across the first half of 2026.",
+      "concept_group_id": "ca-intl3-match-2026-diplomatic-calendar",
+      "source_citation": "Ghatna Chakra Drishti 2026(1), Intl Affairs pp.75-77; cross-verified against each event's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "meta": {
+    "batch": "Polity Batch 02 -- Panchayati Raj & Local Self-Government",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 21,
+    "target_cells": {
+      "Polity_Panchayati Raj & Local Self-Government_easy_mcq": 4,
+      "Polity_Panchayati Raj & Local Self-Government_medium_mcq": 12,
+      "Polity_Panchayati Raj & Local Self-Government_medium_statement_based": 2,
+      "Polity_Panchayati Raj & Local Self-Government_hard_mcq": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "Highest overlap-risk topic vs. Bihar-Specific Polity & Governance -- checked all 30 live Bihar rows before drafting, especially the 4 flagged clusters. Deliberately avoided: 73rd/74th CAA Part/Schedule mapping (bs3-pol-73rd-74th-caa-parts-schedules-match tests Part IX vs IX-A, 11th vs 12th Schedule subject counts directly), Mayor-vs-Commissioner split (bs3-pol-ulb-mayor-vs-commissioner), local-body head-title matching (bs1-pol-local-body-heads-match), and Bihar's 'first state to reserve 50% for women' fact (bs1-pol-pri-50pct-women-2006). Instead drew on: Gram Sabha's constitutional definition, the committees behind the 73rd CAA (Balwant Rai Mehta/Ashok Mehta/GVK Rao/L.M. Singhvi), PESA 1996, State Election/Finance Commission, the national 1/3rd women-reservation floor (a different angle from Bihar's own 50% record), and Panchayats' tax/dissolution provisions -- none of which any live Bihar-Specific row touches.",
+      "District Planning Committee / Metropolitan Planning Committee (Article 243ZD/243ZE) deliberately excluded from this batch even though untested elsewhere, since it sits too close to the already-tested Article-matching row's subject matter.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position cycled 0/1/2/3 from the start."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-pri-001",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The 73rd Constitutional Amendment Act was passed by Parliament in 1992. In which year did it actually come into force?",
+      "options": [
+        {
+          "body": "1993",
+          "isCorrect": true
+        },
+        {
+          "body": "1992, the same year it was passed",
+          "isCorrect": false
+        },
+        {
+          "body": "1996",
+          "isCorrect": false
+        },
+        {
+          "body": "1995",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 73rd Amendment Act was enacted by Parliament in December 1992 but came into force on 24 April 1993 -- a date now observed annually as National Panchayati Raj Day. States were then required to pass their own conforming Panchayati Raj legislation within a year of that commencement.",
+      "concept_group_id": "pol-pri-73rd-caa-commencement-1993",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Panchayati Raj",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-002",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which committee's 1957 recommendation is credited with laying the foundation of India's three-tier Panchayati Raj structure (Gram Panchayat, Panchayat Samiti, Zila Parishad)?",
+      "options": [
+        {
+          "body": "L.M. Singhvi Committee",
+          "isCorrect": false
+        },
+        {
+          "body": "Ashok Mehta Committee",
+          "isCorrect": false
+        },
+        {
+          "body": "Balwant Rai Mehta Committee",
+          "isCorrect": true
+        },
+        {
+          "body": "G.V.K. Rao Committee",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Balwant Rai Mehta Committee (1957), tasked with reviewing community development programmes, recommended a three-tier structure of democratic decentralization -- Gram Panchayat at the village level, Panchayat Samiti at the block level, and Zila Parishad at the district level -- decades before this structure received constitutional status via the 73rd Amendment in 1992.",
+      "concept_group_id": "pol-pri-balwant-rai-mehta-three-tier-1957",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Panchayati Raj",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-003",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 243E, what is the normal tenure of a Panchayat from the date appointed for its first meeting?",
+      "options": [
+        {
+          "body": "5 years",
+          "isCorrect": true
+        },
+        {
+          "body": "3 years",
+          "isCorrect": false
+        },
+        {
+          "body": "6 years",
+          "isCorrect": false
+        },
+        {
+          "body": "4 years",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243E(1) fixes a Panchayat's term at 5 years, mirroring the term of the Lok Sabha and State Assemblies. A Panchayat may, however, be dissolved earlier under state law, subject to the constitutional safeguard that fresh elections must be held within 6 months of any such dissolution.",
+      "concept_group_id": "pol-pri-panchayat-tenure-5-years",
+      "source_citation": "Article 243E(1); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-004",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 243D, what is the nationally-mandated minimum floor for reservation of seats for women in every Panchayat (inclusive of SC/ST women)?",
+      "options": [
+        {
+          "body": "Not less than one-third of total seats",
+          "isCorrect": true
+        },
+        {
+          "body": "Not less than one-fourth of total seats",
+          "isCorrect": false
+        },
+        {
+          "body": "Exactly one-fifth of total seats",
+          "isCorrect": false
+        },
+        {
+          "body": "No fixed national floor -- left wholly to each state's discretion",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243D(3) mandates that not less than one-third of the total seats in every Panchayat be reserved for women, including seats reserved for SC/ST women, with seats allotted by rotation among different constituencies. This is the national constitutional floor -- individual states remain free to legislate a higher share, as several (including Bihar) have done by raising it to 50%.",
+      "concept_group_id": "pol-pri-women-reservation-one-third-floor",
+      "source_citation": "Article 243D(3); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-005",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 243(b) constitutionally defines the 'Gram Sabha'. What does this definition specify?",
+      "options": [
+        {
+          "body": "A body of persons on the electoral rolls of a village within a Panchayat area",
+          "isCorrect": true
+        },
+        {
+          "body": "The elected executive committee that runs the day-to-day affairs of a Gram Panchayat",
+          "isCorrect": false
+        },
+        {
+          "body": "A nominated advisory council of retired officials attached to each Panchayat Samiti",
+          "isCorrect": false
+        },
+        {
+          "body": "The state-level apex body that coordinates and supervises Gram Panchayats in a district",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243(b) defines the Gram Sabha as a body consisting of persons registered in the electoral rolls relating to a village comprised within the area of a Panchayat at the village level -- in effect, the entire adult population of the village, not an elected or nominated subset. Its powers and functions are left to be specified by state law under Article 243A.",
+      "concept_group_id": "pol-pri-gram-sabha-definition-art243b",
+      "source_citation": "Article 243(b); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-006",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which committee, in 1986, first recommended granting constitutional status to Panchayati Raj institutions -- an idea later realized through the 73rd Amendment?",
+      "options": [
+        {
+          "body": "Balwant Rai Mehta Committee",
+          "isCorrect": false
+        },
+        {
+          "body": "Ashok Mehta Committee",
+          "isCorrect": false
+        },
+        {
+          "body": "G.V.K. Rao Committee",
+          "isCorrect": false
+        },
+        {
+          "body": "L.M. Singhvi Committee",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The L.M. Singhvi Committee (1986), constituted to prepare a concept paper on 'Revitalisation of Panchayati Raj Institutions for Democracy and Development', was the first to recommend that PRIs be constitutionally recognized and protected -- a proposal that took concrete shape six years later as the 73rd Amendment Act, 1992.",
+      "concept_group_id": "pol-pri-lm-singhvi-constitutional-status-1986",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Panchayati Raj",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-007",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ashok Mehta Committee (1977-78) reviewed the working of Panchayati Raj and departed from the Balwant Rai Mehta model in one key structural respect. What did it recommend?",
+      "options": [
+        {
+          "body": "Abolishing Panchayati Raj altogether in favour of direct district administration",
+          "isCorrect": false
+        },
+        {
+          "body": "A four-tier system, adding a state-level Panchayat council above the Zila Parishad",
+          "isCorrect": false
+        },
+        {
+          "body": "A two-tier system, replacing the existing three-tier structure",
+          "isCorrect": true
+        },
+        {
+          "body": "Retaining the three-tier structure but making the Panchayat Samiti tier optional for each state",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ashok Mehta Committee recommended replacing the three-tier Balwant Rai Mehta structure with a two-tier system: the Zila Parishad at the district level and the Mandal Panchayat covering a group of villages, with the district as the first point of decentralization below the state. This particular recommendation was not what the eventual 73rd Amendment adopted, which retained a three-tier design as the default.",
+      "concept_group_id": "pol-pri-ashok-mehta-two-tier-recommendation",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Panchayati Raj",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-008",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The G.V.K. Rao Committee (1985) diagnosed a specific problem with Panchayati Raj institutions, famously describing the situation with a phrase borrowed from a British administrator. What was its core criticism?",
+      "options": [
+        {
+          "body": "That PRIs had been given excessive, largely unchecked financial powers relative to state governments",
+          "isCorrect": false
+        },
+        {
+          "body": "That PRIs were too politically polarized to function as effective development bodies",
+          "isCorrect": false
+        },
+        {
+          "body": "That the three-tier system was administratively redundant and should be merged into a single tier",
+          "isCorrect": false
+        },
+        {
+          "body": "That excessive bureaucratic centralization had reduced PRIs to grassroots neglect -- a 'grammar of anarchy'",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The G.V.K. Rao Committee held that development administration had become increasingly centralized through bureaucratic control, sidelining Panchayati Raj bodies and leaving grassroots democracy neglected -- it used the phrase 'grammar of anarchy' to describe this state of affairs, and recommended that PRIs be activated and treated as the central vehicles of rural development.",
+      "concept_group_id": "pol-pri-gvk-rao-grammar-of-anarchy",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Panchayati Raj",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-009",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 73rd Amendment Act's Panchayati Raj provisions do NOT automatically extend to which of the following?",
+      "options": [
+        {
+          "body": "Any state with a population below one crore",
+          "isCorrect": false
+        },
+        {
+          "body": "Any Union Territory without a legislature",
+          "isCorrect": false
+        },
+        {
+          "body": "States that have not yet held Assembly elections since 1993",
+          "isCorrect": false
+        },
+        {
+          "body": "Nagaland, Meghalaya, and Mizoram",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243M exempts Nagaland, Meghalaya, and Mizoram from the 73rd Amendment's Part IX provisions, in view of their existing traditional tribal self-governance institutions protected under other constitutional arrangements. Hill areas of Manipur with autonomous district councils, and certain other Sixth Schedule tribal areas, are similarly excluded or only partially covered.",
+      "concept_group_id": "pol-pri-73rd-caa-exempted-northeastern-states",
+      "source_citation": "Article 243M; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-010",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If a Panchayat is dissolved before the expiry of its normal 5-year term, what does Article 243E require regarding fresh elections?",
+      "options": [
+        {
+          "body": "Fresh elections must be completed within 6 months of the date of dissolution",
+          "isCorrect": true
+        },
+        {
+          "body": "Fresh elections may be deferred indefinitely at the state government's discretion",
+          "isCorrect": false
+        },
+        {
+          "body": "The state government directly administers the Panchayat's functions for the remainder of the original term, with no fresh election required",
+          "isCorrect": false
+        },
+        {
+          "body": "Fresh elections must be held within 1 year of dissolution, aligned with the state's Assembly election cycle",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243E(3) requires that an election to reconstitute a Panchayat be completed within 6 months of its dissolution. If the remainder of the original 5-year term at that point is less than 6 months, however, no fresh election is constitutionally required merely to serve out that short remaining period.",
+      "concept_group_id": "pol-pri-dissolution-fresh-election-6-months",
+      "source_citation": "Article 243E(3); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-011",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 243K, who conducts elections to all Panchayats (and, under the parallel Article 243ZA, to Municipalities) in a state?",
+      "options": [
+        {
+          "body": "The Election Commission of India, exactly as for Parliament and State Assemblies",
+          "isCorrect": false
+        },
+        {
+          "body": "The State Finance Commission, alongside its financial-devolution functions",
+          "isCorrect": false
+        },
+        {
+          "body": "The respective District Magistrate of each district, under the Collector's supervision",
+          "isCorrect": false
+        },
+        {
+          "body": "A State Election Commission, headed by a State Election Commissioner appointed by the Governor",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243K creates a State Election Commission -- distinct from the Election Commission of India -- for the superintendence, direction, and control of elections to Panchayats (and, under Article 243ZA, Municipalities). Its head, the State Election Commissioner, is appointed by the Governor and enjoys security of tenure comparable to a High Court judge, insulating the office from state government pressure.",
+      "concept_group_id": "pol-pri-state-election-commission-art243k",
+      "source_citation": "Article 243K; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-012",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 243-I, how frequently must a Governor constitute a State Finance Commission to review the financial position of Panchayats?",
+      "options": [
+        {
+          "body": "Once in 3 years",
+          "isCorrect": false
+        },
+        {
+          "body": "Once, permanently, at the commencement of the 73rd Amendment, with no requirement to reconstitute it",
+          "isCorrect": false
+        },
+        {
+          "body": "Once in 5 years",
+          "isCorrect": true
+        },
+        {
+          "body": "Only when specifically requested by a majority of Zila Parishads in the state",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243-I requires the Governor to constitute a State Finance Commission every 5 years to review Panchayats' financial position and recommend principles governing the distribution of taxes, duties, and grants-in-aid between the state and its Panchayats -- functionally the state-level counterpart to the Union Finance Commission's role between the Centre and the states.",
+      "concept_group_id": "pol-pri-state-finance-commission-5-years",
+      "source_citation": "Article 243-I; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-013",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 243G empowers state legislatures to endow Panchayats with powers and authority to function as institutions of self-government. What is the key limitation embedded in this Article's wording?",
+      "options": [
+        {
+          "body": "It directly and automatically confers a fixed, uniform list of powers on Panchayats nationwide",
+          "isCorrect": false
+        },
+        {
+          "body": "It applies only to Zila Parishads, not to Gram Panchayats or Panchayat Samitis",
+          "isCorrect": false
+        },
+        {
+          "body": "It requires prior Presidential assent before any power can be devolved to a Panchayat",
+          "isCorrect": false
+        },
+        {
+          "body": "It leaves devolution to whatever law the state legislature enacts -- real functional power is a matter of state discretion",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243G's phrase 'subject to the provisions of this Constitution, the Legislature of a State may, by law, endow the Panchayats...' means the Eleventh Schedule's 29 subjects represent a menu of possible devolution, not a self-executing guarantee -- actual transfer of functions, funds, and functionaries depends entirely on each state's own legislative choices, which is why the real extent of Panchayat empowerment varies widely across India.",
+      "concept_group_id": "pol-pri-article243g-state-discretion-limitation",
+      "source_citation": "Article 243G; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-014",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Panchayats (Extension to Scheduled Areas) Act, 1996 (PESA) was enacted to address what specific gap left by the 73rd Amendment?",
+      "options": [
+        {
+          "body": "It extended reservation for women in Panchayats to Union Territories, which the 73rd Amendment had not covered",
+          "isCorrect": false
+        },
+        {
+          "body": "It extended a modified Panchayati Raj framework, respecting customary law, to Fifth Schedule Scheduled Areas",
+          "isCorrect": true
+        },
+        {
+          "body": "It created the first Panchayat structure specifically for Jammu & Kashmir before its reorganization",
+          "isCorrect": false
+        },
+        {
+          "body": "It made the 73rd Amendment's provisions binding on Nagaland, Meghalaya, and Mizoram for the first time",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 73rd Amendment did not automatically apply to Fifth Schedule Scheduled Areas. PESA, 1996, extended Part IX to these areas but with significant modifications -- notably requiring state laws to be consistent with customary law, social and religious practices, and traditional management practices of community resources, and giving Gram Sabhas a much stronger role (including consultation before land acquisition) than in non-Scheduled areas.",
+      "concept_group_id": "pol-pri-pesa-1996-scheduled-areas",
+      "source_citation": "PESA Act, 1996; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-015",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 243Q, a 'Nagar Panchayat' is constituted for which kind of area?",
+      "options": [
+        {
+          "body": "A large metropolitan area with a population exceeding 10 lakh",
+          "isCorrect": false
+        },
+        {
+          "body": "An area in transition from a rural to an urban area",
+          "isCorrect": true
+        },
+        {
+          "body": "A smaller urban area governed directly by a Municipal Council",
+          "isCorrect": false
+        },
+        {
+          "body": "Any Cantonment Board area under Ministry of Defence control",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243Q provides for three types of Municipalities depending on the urban area's size and character: a Nagar Panchayat for an area transitioning from rural to urban, a Municipal Council for a smaller urban area, and a Municipal Corporation for a larger urban area -- with the Governor empowered to specify, having regard to factors like population density and revenue, which category a given area falls into.",
+      "concept_group_id": "pol-pri-nagar-panchayat-transitional-area",
+      "source_citation": "Article 243Q; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-016",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Following the Balwant Rai Mehta Committee's 1957 recommendation, which state was the first to formally launch the three-tier Panchayati Raj system?",
+      "options": [
+        {
+          "body": "Uttar Pradesh, in 1957 itself",
+          "isCorrect": false
+        },
+        {
+          "body": "Rajasthan, in Nagaur district in 1959",
+          "isCorrect": true
+        },
+        {
+          "body": "Andhra Pradesh, in 1959",
+          "isCorrect": false
+        },
+        {
+          "body": "Maharashtra, in 1960",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rajasthan was the first state to adopt the three-tier Panchayati Raj system recommended by the Balwant Rai Mehta Committee, inaugurating it in Nagaur district on 2 October 1959. Andhra Pradesh followed soon after in the same year, and several other states adopted similar frameworks through the 1960s, well before the system received uniform constitutional backing in 1993.",
+      "concept_group_id": "pol-pri-rajasthan-first-nagaur-1959",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Panchayati Raj",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-017",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the geographic reach of the 73rd Constitutional Amendment Act:\n1. The 73rd Amendment's provisions do not automatically extend to Nagaland, Meghalaya, and Mizoram.\n2. The Panchayats (Extension to Scheduled Areas) Act, 1996 extended a modified Panchayati Raj framework to Fifth Schedule Scheduled Areas, respecting local customary law.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 243M exempts Nagaland, Meghalaya, and Mizoram (and certain other tribal/hill areas) from Part IX's direct application, given their existing traditional self-governance arrangements. Separately, since the 73rd Amendment also left Fifth Schedule Scheduled Areas outside its automatic reach, Parliament enacted PESA in 1996 to extend a Panchayati Raj framework there, but one adapted to respect customary law, community resource rights, and a stronger Gram Sabha role than elsewhere.",
+      "concept_group_id": "pol-pri-73rd-caa-exemptions-pesa-statements",
+      "source_citation": "Article 243M; PESA Act, 1996; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-018",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about reservation of seats in Panchayats under Article 243D:\n1. Seats are reserved for SC and ST in every Panchayat in proportion to their respective population share in that Panchayat area.\n2. Not less than one-third of the seats reserved for SC and ST must be further reserved for SC and ST women respectively.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 243D(1) reserves seats for SC and ST in each Panchayat in proportion to their population in that Panchayat's area (not a uniform national percentage), and Article 243D(1) further requires not less than one-third of those SC/ST-reserved seats to be reserved for SC/ST women -- layered on top of, and additional to, the separate one-third-for-women floor that applies across all seats generally.",
+      "concept_group_id": "pol-pri-article243d-sc-st-reservation-statements",
+      "source_citation": "Article 243D(1); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-019",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Regarding reservation for Scheduled Castes and Scheduled Tribes in Panchayat elections, Article 243D(1) prescribes population-proportional reservation. How does this interact with the offices of Chairperson?",
+      "options": [
+        {
+          "body": "Chairperson offices are reserved for SC/ST only at the Zila Parishad level, not at Gram Panchayat or Panchayat Samiti level",
+          "isCorrect": false
+        },
+        {
+          "body": "Article 243D(4) separately requires Chairperson offices at all three levels to be reserved for SC, ST, and women",
+          "isCorrect": true
+        },
+        {
+          "body": "Chairperson reservation is left wholly unaddressed by the Constitution, decided solely by post-election consensus",
+          "isCorrect": false
+        },
+        {
+          "body": "Chairperson offices are permanently held by whichever community wins the largest number of seats, with no rotation",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Beyond reserving ordinary seats, Article 243D(4) separately mandates that the offices of Chairperson in Panchayats at all levels be reserved for SC, ST, and women, in a manner the state legislature may by law provide -- meaning reservation operates on two distinct layers: the composition of the general membership, and separately, who may hold the leadership office itself, typically implemented through rotation across constituencies over successive terms.",
+      "concept_group_id": "pol-pri-chairperson-reservation-art243d4",
+      "source_citation": "Article 243D(4); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-020",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Article 243H addresses the financial powers of Panchayats. What does it actually authorize?",
+      "options": [
+        {
+          "body": "It directly levies a uniform national Panchayat tax, collected by the Union and transferred onward to the states",
+          "isCorrect": false
+        },
+        {
+          "body": "It lets the state legislature authorize a Panchayat to levy specified taxes and assign it state-collected revenue",
+          "isCorrect": true
+        },
+        {
+          "body": "It bars Panchayats from levying any tax whatsoever, confining them wholly to state grants-in-aid",
+          "isCorrect": false
+        },
+        {
+          "body": "It transfers the Union Finance Commission's entire mandate to the State Finance Commissions for Panchayat matters",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 243H does not itself create any tax; rather, it empowers the state legislature to authorize a Panchayat to levy, collect, and appropriate specified taxes, duties, tolls, and fees, to assign to it revenue collected by the state government, and to provide for grants-in-aid from the state's Consolidated Fund -- leaving the actual financial architecture, once again, to state-level legislative choice rather than a constitutionally fixed scheme.",
+      "concept_group_id": "pol-pri-article243h-taxation-powers",
+      "source_citation": "Article 243H; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-pri-021",
+      "subject": "Polity",
+      "topic": "Panchayati Raj & Local Self-Government",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Sixth Schedule tribal areas (parts of Assam, Meghalaya, Tripura, and Mizoram) governed by Autonomous District Councils are treated differently from Fifth Schedule Scheduled Areas under the Panchayati Raj framework. What is this key difference?",
+      "options": [
+        {
+          "body": "Sixth Schedule areas received Panchayati Raj through PESA in 1996, exactly as Fifth Schedule areas did",
+          "isCorrect": false
+        },
+        {
+          "body": "Sixth Schedule areas have their own Autonomous Councils and generally sit outside Panchayati Raj, unlike Fifth Schedule areas covered via PESA",
+          "isCorrect": true
+        },
+        {
+          "body": "Sixth Schedule areas are run by ordinary Zila Parishads, with no distinct constitutional protection of their own",
+          "isCorrect": false
+        },
+        {
+          "body": "There is no meaningful difference -- both are treated identically under Article 243M of the Constitution",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sixth Schedule areas already possess their own distinct constitutional mechanism -- Autonomous District and Regional Councils with legislative, judicial, and executive powers under paragraph 3 of the Sixth Schedule -- which generally makes the separate Panchayati Raj framework inapplicable there. This is a materially different arrangement from Fifth Schedule Scheduled Areas, which lacked any comparable self-governing structure and were instead brought within a modified Panchayati Raj system via PESA, 1996.",
+      "concept_group_id": "pol-pri-sixth-schedule-vs-pesa-fifth-schedule",
+      "source_citation": "Sixth Schedule; PESA Act, 1996; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    }
+  ]
+}

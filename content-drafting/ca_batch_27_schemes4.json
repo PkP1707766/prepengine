@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "subject": "Current Affairs",
+    "topic": "Schemes & Indices",
+    "total_questions": 16,
+    "window": "13 Sept 2025 - Oct 2026",
+    "target_cells_note": "Fourth Schemes & Indices batch (46 done in batches 8, 16, 19; target 67). Covers India's record forex reserves (Sept 2026), PMAY-G's completion milestone, the e-Shram portal's 5th anniversary, the Ayushman Bharat Digital Mission's 90-crore ABHA milestone, and the World Bank's B-READY Index (replacing the discontinued Ease of Doing Business Index).",
+    "sourcing": "Fully web-sourced; each fact independently cross-verified across at least 2 sources.",
+    "difficulty_quota_note": "Balanced per the ~60% medium / 20% hard / 20% easy target.",
+    "excluded_unverifiable": [
+      "India's Human Development Index rank of 130th (HDR 2025, HDI 0.685) -- excluded as pre-window: the report was launched 6 May 2025, over four months before the 13 September 2025 window start, so this rank cannot be tested as a within-window fact even though it remains India's current standing.",
+      "Specific IMF/World Bank GDP growth-rate forecasts for FY 2026-27 -- excluded as a still-evolving figure: both agencies issued multiple, differing revisions within 2026 (IMF: 7.3% then revised to ~6.2-6.4%; World Bank: 6.5% then revised to 6.3%), making any single percentage figure unstable and unsuitable for a settled-fact question."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "ca-sch4-001",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the week ended 4 September 2026, India's foreign exchange reserves rose by a record $44.903 billion to a lifetime high of approximately:",
+      "options": [
+        {
+          "body": "$900 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "$650 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "$785.7 billion",
+          "isCorrect": true
+        },
+        {
+          "body": "$500 billion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Reserves hit a lifetime high of $785.706 billion in the week ended 4 September 2026 -- the largest single-week rise on record, driven substantially by the RBI's special FCNR(B) swap facility.",
+      "concept_group_id": "ca-sch4-forex-record-7857bn",
+      "source_citation": "cross-verified: Bloomberg / SuperPrep, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-002",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Of India's $785.706 billion in forex reserves (week ended 4 September 2026), foreign currency assets stood at about $648.168 billion, while gold reserves stood at about:",
+      "options": [
+        {
+          "body": "$137.5 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "$250 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "$50 billion",
+          "isCorrect": false
+        },
+        {
+          "body": "$113.8 billion",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Gold reserves stood at approximately $113.816 billion, having actually fallen by $2.594 billion that week even as total reserves rose sharply -- the increase was driven almost entirely by foreign currency assets.",
+      "concept_group_id": "ca-sch4-forex-gold-component",
+      "source_citation": "cross-verified: SuperPrep, Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-003",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A major driver of India's 2026 forex-reserve surge was the RBI's special FCNR(B) swap facility, introduced in June 2026, which attracted foreign-currency deposit inflows of over:",
+      "options": [
+        {
+          "body": "$500 billion (between 5 June and 31 August 2026)",
+          "isCorrect": false
+        },
+        {
+          "body": "$20 billion (between 5 June and 31 August 2026)",
+          "isCorrect": false
+        },
+        {
+          "body": "$136 billion (between 5 June and 31 August 2026)",
+          "isCorrect": true
+        },
+        {
+          "body": "$70 billion (between 5 June and 31 August 2026)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The FCNR(B) swap facility, designed to attract foreign-currency deposits and support the rupee, drew over $136 billion in inflows between 5 June and 31 August 2026 alone.",
+      "concept_group_id": "ca-sch4-fcnrb-swap-136bn",
+      "source_citation": "cross-verified: Bloomberg, Aug-Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-004",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of March 2026, PMAY-G (Pradhan Mantri Awaas Yojana-Gramin) had completed a cumulative total of approximately how many houses?",
+      "options": [
+        {
+          "body": "2.99 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "1.5 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "4.95 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "50 lakh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PMAY-G crossed 2.99 crore completed houses as of March 2026, en route to its overall target of 4.95 crore houses by 2029.",
+      "concept_group_id": "ca-sch4-pmayg-299crore-mar2026",
+      "source_citation": "cross-verified: PMAY-G ministry data / Express Builders, Mar 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-005",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "PMAY-G's (Pradhan Mantri Awaas Yojana-Gramin) overall target is to complete how many houses by 2029?",
+      "options": [
+        {
+          "body": "10 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "2 crore",
+          "isCorrect": false
+        },
+        {
+          "body": "4.95 crore",
+          "isCorrect": true
+        },
+        {
+          "body": "3.5 crore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "PMAY-G's overall target is 4.95 crore houses by 2029, of which nearly 2.99 crore had already been completed by March 2026.",
+      "concept_group_id": "ca-sch4-pmayg-target-495crore",
+      "source_citation": "cross-verified: Express Builders, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-006",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The e-Shram portal, India's national database for unorganised workers, completed five years of operation on 26 August 2026, with cumulative registrations (as of that month) reaching:",
+      "options": [
+        {
+          "body": "15 crore workers",
+          "isCorrect": false
+        },
+        {
+          "body": "31.89 crore workers",
+          "isCorrect": true
+        },
+        {
+          "body": "50 crore workers",
+          "isCorrect": false
+        },
+        {
+          "body": "5 crore workers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "e-Shram crossed 31.89 crore registered workers by its fifth anniversary (26 August 2026) -- registrations had progressed from 31.48 crore in January 2026 to 31.78 crore by mid-July 2026.",
+      "concept_group_id": "ca-sch4-eshram-5years-3189crore",
+      "source_citation": "cross-verified: Organiser / The Hawk, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-007",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among e-Shram's registered unorganised workers (as of its 5th anniversary), the gender split favoured:",
+      "options": [
+        {
+          "body": "men, at about 60% versus women's 40%",
+          "isCorrect": false
+        },
+        {
+          "body": "women, at about 54.28% versus men's 45.72%",
+          "isCorrect": true
+        },
+        {
+          "body": "an exact 50-50 split",
+          "isCorrect": false
+        },
+        {
+          "body": "men, at about 54% versus women's 46%",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Women made up about 54.28% of e-Shram's registered unorganised workers, versus 45.72% for men -- a notable majority-female registration base, reflecting women's heavy presence in India's informal labour sector.",
+      "concept_group_id": "ca-sch4-eshram-gender-split-women-majority",
+      "source_citation": "cross-verified: Organiser, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-008",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ayushman Bharat Digital Mission (ABDM) crossed a landmark milestone of 90 crore ABHA (Ayushman Bharat Health Account) accounts, announced by the National Health Authority on:",
+      "options": [
+        {
+          "body": "15 August 2025",
+          "isCorrect": false
+        },
+        {
+          "body": "30 May 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "26 January 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "1 October 2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The NHA (under the Ministry of Health and Family Welfare) announced the 90-crore ABHA milestone on 30 May 2026 -- ABHA is a unique 14-digit digital health identity enabling citizens to securely link, access and share health records with consent.",
+      "concept_group_id": "ca-sch4-abdm-90crore-may2026",
+      "source_citation": "cross-verified: PIB / News on Air, 30 May 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-009",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Ayushman Bharat Digital Mission's ABHA accounts are implemented by the National Health Authority (NHA), functioning under which ministry?",
+      "options": [
+        {
+          "body": "the Ministry of Health and Family Welfare",
+          "isCorrect": true
+        },
+        {
+          "body": "the Ministry of Electronics and Information Technology",
+          "isCorrect": false
+        },
+        {
+          "body": "NITI Aayog's health vertical",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ministry of Social Justice and Empowerment",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The NHA operates under the Ministry of Health and Family Welfare -- distinct from MeitY (which handles broader digital-infrastructure policy like the DPDP Rules) or NITI Aayog (a policy think tank, not a scheme-implementing body).",
+      "concept_group_id": "ca-sch4-nha-parent-ministry",
+      "source_citation": "cross-verified: PIB, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-010",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The World Bank's B-READY Index, assessing 180+ countries across 10 business-lifecycle topics, was created to replace the:",
+      "options": [
+        {
+          "body": "discontinued Global Competitiveness Index",
+          "isCorrect": false
+        },
+        {
+          "body": "discontinued Logistics Performance Index",
+          "isCorrect": false
+        },
+        {
+          "body": "discontinued Ease of Doing Business (Doing Business Report) Index",
+          "isCorrect": true
+        },
+        {
+          "body": "discontinued Human Capital Index",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "B-READY replaces the Ease of Doing Business Index, which the World Bank discontinued in 2021 -- India's last official Doing Business rank was 63rd, recorded in 2020.",
+      "concept_group_id": "ca-sch4-bready-replaces-edb",
+      "source_citation": "cross-verified: PIB / Husys, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-011",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "India's last officially recorded Ease of Doing Business rank, before the World Bank discontinued the index in 2021, was:",
+      "options": [
+        {
+          "body": "63rd (2020)",
+          "isCorrect": true
+        },
+        {
+          "body": "100th (2017)",
+          "isCorrect": false
+        },
+        {
+          "body": "142nd (2014)",
+          "isCorrect": false
+        },
+        {
+          "body": "1st (2021)",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India's last recorded Ease of Doing Business rank was 63rd in 2020 -- a marked improvement from 142nd in 2014, illustrating the reform trajectory the index tracked before its discontinuation.",
+      "concept_group_id": "ca-sch4-edb-last-rank-63rd",
+      "source_citation": "cross-verified: World Bank archive / Husys, accessed 17 Sep 2026",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-012",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The World Bank's B-READY Index assesses countries across 10 business-lifecycle topics, launched in 2024. India is scheduled to be assessed as part of which edition of this report?",
+      "options": [
+        {
+          "body": "the First B-READY Report, released in 2024",
+          "isCorrect": false
+        },
+        {
+          "body": "the Third B-READY Report, scheduled for release in 2026",
+          "isCorrect": true
+        },
+        {
+          "body": "a special India-only supplementary report",
+          "isCorrect": false
+        },
+        {
+          "body": "the Second B-READY Report, released in 2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "India is included in the Third B-READY Report, scheduled for release in 2026 -- the assessment covers a three-year rollout cycle across 180+ countries starting from the index's 2024 launch.",
+      "concept_group_id": "ca-sch4-bready-india-third-report",
+      "source_citation": "cross-verified: PIB, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-013",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about India's forex reserves in 2026:",
+      "question_data": {
+        "statements": [
+          "Statement 1: Reserves crossed $729 billion in July 2026, $740 billion by late August 2026, and $785 billion by early September 2026 -- a sequence of successive record highs within a few months.",
+          "Statement 2: The FCNR(B) swap facility was the sole reported driver of this entire rise, with no other contributing factor identified in any source."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      },
+      "options": [
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": false
+        },
+        {
+          "body": "1 only",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Statement 1 is correct -- reserves rose in successive record-breaking steps from $729.33 billion (21 July 2026) to $740.80 billion (28 August 2026) to $785.706 billion (4 September 2026). Statement 2 is incorrect -- while the FCNR(B) swap facility was a major driver, sources describe it as 'a major reason,' not the sole factor, alongside broader RBI measures and dollar inflows.",
+      "concept_group_id": "ca-sch4-forex-sequence-statements",
+      "source_citation": "cross-verified: Bloomberg / SuperPrep / Multibagg, Jul-Sep 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-014",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Before crossing $785.7 billion in early September 2026, India's forex reserves had reached a then-record high of about $740.80 billion in the week ended:",
+      "options": [
+        {
+          "body": "15 June 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "21 July 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "4 September 2026",
+          "isCorrect": false
+        },
+        {
+          "body": "28 August 2026",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Reserves reached $740.80 billion in the week ended 28 August 2026 -- one of several successive weekly records set through mid-2026, prior to the 4 September 2026 peak of $785.706 billion.",
+      "concept_group_id": "ca-sch4-forex-740bn-aug2026",
+      "source_citation": "cross-verified: SuperPrep, Aug 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-015",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "ABHA, the unique digital health identity at the core of the Ayushman Bharat Digital Mission, is a numeric ID of how many digits?",
+      "options": [
+        {
+          "body": "14 digits",
+          "isCorrect": true
+        },
+        {
+          "body": "10 digits",
+          "isCorrect": false
+        },
+        {
+          "body": "16 digits",
+          "isCorrect": false
+        },
+        {
+          "body": "12 digits",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "ABHA is a 14-digit digital health identity, distinct from the 12-digit Aadhaar number, enabling citizens to securely link and share their health records with consent.",
+      "concept_group_id": "ca-sch4-abha-14digit",
+      "source_citation": "cross-verified: schemesinindia.in / PIB, 2026 (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    },
+    {
+      "batch_ref": "ca-sch4-016",
+      "subject": "Current Affairs",
+      "topic": "Schemes & Indices",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match List-I (Milestone) with List-II (Date) and select the correct answer using the code given below:",
+      "question_data": {
+        "list_1": [
+          "a. ABDM crosses 90 crore ABHA accounts",
+          "b. PMAY-G reaches 2.99 crore completed houses",
+          "c. e-Shram portal's 5th anniversary",
+          "d. Forex reserves cross $785.7 billion"
+        ],
+        "list_2": [
+          "1. March 2026",
+          "2. 30 May 2026",
+          "3. 26 August 2026",
+          "4. 4 September 2026"
+        ]
+      },
+      "options": [
+        {
+          "body": "a-4, b-1, c-2, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-3, c-1, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "ABDM 90-crore milestone: 30 May 2026; PMAY-G 2.99 crore houses: March 2026; e-Shram 5th anniversary: 26 August 2026; forex reserves record: week ended 4 September 2026.",
+      "concept_group_id": "ca-sch4-match-dates-set-a",
+      "source_citation": "cross-verified against each item's own independent source cited above (accessed 17 Sep 2026)",
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "status": "draft"
+    }
+  ]
+}

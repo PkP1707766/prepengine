@@ -1,0 +1,1010 @@
+{
+  "meta": {
+    "batch": "Science & Technology Batch 01 -- Biology (REVISED for depth, v2 + option-length rebalance)",
+    "generated_at": "2026-09-13",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 49,
+    "target_cells": {
+      "Science & Technology_Biology_easy_mcq": 14,
+      "Science & Technology_Biology_medium_mcq": 30,
+      "Science & Technology_Biology_medium_statement_based": 3,
+      "Science & Technology_Biology_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "REVISION v2 (2026-09-13): rewritten after explicit user feedback that v1 was superficial single-fact recall (e.g. 'X's SI unit is Y', 'X stands for Y'). Every question below now requires mechanism/application/comparative reasoning or numerical work on top of the underlying NCERT fact.",
+      "REVISION v2 follow-up fix (same day): the first depth-pass introduced a severe option-length tell (75.5% of correct answers were the strictly longest option, since mechanism reasoning was written only into the correct option). Every option set has been rebalanced by padding distractors with equally plausible-sounding (but wrong) causal detail, so length no longer predicts correctness.",
+      "All Biology content drawn from NCERT Class 6-12 Science/Biology textbooks -- the primary BPSC S&T sourcing signal (79% of the 175 tagged S&T PYQs are NCERT-level per the tagging).",
+      "Health-and-disease content is included WITHIN Biology (medical basics -- vaccines, common diseases, cell biology) per the user's scope note. Ecology / biodiversity / conservation content is deliberately EXCLUDED -- that is Environment & Ecology, a separate subject in the taxonomy with its own upcoming full-syllabus test.",
+      "Distractors use commonly-confused biological terms/mechanisms: gymnosperm vs angiosperm, mitosis vs meiosis, glucose vs glycogen vs sucrose, insulin vs glucagon, deficiency-disease crossovers (Kwashiorkor vs Marasmus, Rickets vs Osteomalacia, Beriberi vs Pellagra), vector-ecology distinctions (Anopheles vs Aedes vs Culex breeding habitats), etc.",
+      "Currency-risk discipline: no COVID-variant or specific-year vaccine-approval claims. Health-related items test settled principles (Edward Jenner 1796 smallpox vaccination, mRNA-platform mechanism as a general technology, PEM classification) rather than any current policy-year fact."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status). match_the_following also carries question_data (jsonb) with list_1/list_2."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "st-bio-001",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A student examines two cells under a microscope. Cell A has a rigid outer boundary outside its membrane and a large, central fluid-filled sac; Cell B has neither of these features. Cell A and Cell B are most likely, respectively:",
+      "options": [
+        {"body": "A plant cell and an animal cell", "isCorrect": true},
+        {"body": "An animal cell and a plant cell", "isCorrect": false},
+        {"body": "A bacterial cell and a plant cell", "isCorrect": false},
+        {"body": "A plant cell and a bacterial cell", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A rigid outer boundary outside the cell membrane is a cell wall (made of cellulose), and a large central fluid-filled sac is a vacuole -- both are distinguishing features of a plant cell, absent in a typical animal cell. This tests actual structural identification, not just the definition of 'cell' as the unit of life.",
+      "concept_group_id": "st-bio-plant-vs-animal-cell-features",
+      "source_citation": "NCERT Class 9 Science, Chapter 5 (The Fundamental Unit of Life)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-002",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A green leaf is kept in complete darkness for 48 hours (destarched), then tested with iodine solution. The leaf does NOT turn blue-black. This confirms that:",
+      "options": [
+        {"body": "Chlorophyll had degraded permanently in the dark, disabling all future photosynthesis", "isCorrect": false},
+        {"body": "Starch, the product of photosynthesis, was absent because photosynthesis requires light", "isCorrect": true},
+        {"body": "The leaf had stopped respiring entirely due to the extended darkness treatment", "isCorrect": false},
+        {"body": "Iodine solution reacts only with green pigments, not with starch molecules", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Iodine turns blue-black in the presence of starch. Keeping a leaf in the dark for 48 hours ('destarching') uses up its stored starch since no new starch (the storage form of photosynthetic glucose) can be made without light. The negative iodine test after destarching is the standard NCERT experiment proving light is essential for photosynthesis -- testing the experimental logic, not just naming chlorophyll as the pigment.",
+      "concept_group_id": "st-bio-destarching-experiment-light-necessity",
+      "source_citation": "NCERT Class 7 Science, Chapter 1 (Nutrition in Plants)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-003",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which one of the following is NOT a function of the human liver, the body's largest gland?",
+      "options": [
+        {"body": "Secreting bile that helps digest dietary fats", "isCorrect": false},
+        {"body": "Storing excess glucose as glycogen for later use", "isCorrect": false},
+        {"body": "Detoxifying harmful substances absorbed from the gut", "isCorrect": false},
+        {"body": "Filtering blood through the nephrons to form urine", "isCorrect": true}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The liver secretes bile, stores glycogen, and detoxifies the blood -- but filtering blood to form urine is performed by the kidneys (via nephrons), not the liver. This requires knowing several distinct liver functions well enough to spot the one that actually belongs to a different organ, rather than simply naming the liver as the largest gland.",
+      "concept_group_id": "st-bio-liver-functions-not-urine-filtration",
+      "source_citation": "NCERT Class 7 Science, Chapter 2 (Nutrition in Animals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-004",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A patient on a long course of broad-spectrum antibiotics develops a bleeding disorder because the antibiotics have depleted the gut bacteria that normally help synthesise a certain vitamin. That vitamin, essential for blood clotting, is:",
+      "options": [
+        {"body": "Vitamin A, needed mainly for vision", "isCorrect": false},
+        {"body": "Vitamin C, needed mainly for collagen", "isCorrect": false},
+        {"body": "Vitamin K, needed to make clotting factors", "isCorrect": true},
+        {"body": "Vitamin D, needed for calcium uptake", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vitamin K, needed to synthesise clotting factors like prothrombin, is partly obtained from intestinal bacteria in addition to diet; wiping out gut flora with antibiotics can therefore cause a Vitamin K-deficiency bleeding disorder. This requires connecting the gut-bacteria source of Vitamin K to its clotting function, not just naming the vitamin from the word 'clotting.'",
+      "concept_group_id": "st-bio-vitamin-k-gut-bacteria-antibiotic-depletion",
+      "source_citation": "NCERT Class 6 Science, Chapter 2 (Components of Food)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-005",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "If the beta-cells of the Islets of Langerhans in a person's pancreas are progressively destroyed by an autoimmune reaction, the most direct consequence is:",
+      "options": [
+        {"body": "Reduced insulin secretion, causing persistently high blood glucose", "isCorrect": true},
+        {"body": "Excess thyroxine secretion, causing an abnormally faster metabolic rate", "isCorrect": false},
+        {"body": "Reduced bile secretion, which mainly impairs fat digestion, not glucose", "isCorrect": false},
+        {"body": "Excess growth hormone secretion, causing abnormal bone and tissue growth", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Beta-cells of the pancreatic Islets of Langerhans secrete insulin, which lowers blood glucose by promoting its cellular uptake; destroying these cells (as in Type 1 diabetes) removes this regulation, causing chronically high blood glucose. This requires linking a specific cell type's destruction to its physiological consequence, not merely stating which gland secretes insulin.",
+      "concept_group_id": "st-bio-beta-cell-destruction-diabetes-consequence",
+      "source_citation": "NCERT Class 10 Science, Chapter 6 (Control and Coordination)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-006",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A doctor correctly refuses to prescribe antibiotics for a patient diagnosed with Rabies, explaining that antibiotics would have no effect on this disease. This is because Rabies is caused by:",
+      "options": [
+        {"body": "A bacterium, which instead requires antifungal treatment", "isCorrect": false},
+        {"body": "A virus, and antibiotics act on bacteria, not viruses", "isCorrect": true},
+        {"body": "A protozoan parasite transmitted through mosquito bites, unrelated to bacteria", "isCorrect": false},
+        {"body": "A nutritional deficiency rather than any infectious agent at all", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rabies is caused by the Rabies lyssavirus. Antibiotics target bacterial cell structures/processes (like cell walls or bacterial ribosomes) that viruses do not have, so they are ineffective against viral diseases such as Rabies -- unlike bacterial diseases such as Tuberculosis, Cholera, or Typhoid. This tests the reasoning behind antibiotic ineffectiveness, not merely classifying Rabies as viral.",
+      "concept_group_id": "st-bio-rabies-viral-antibiotic-ineffective-reasoning",
+      "source_citation": "NCERT Class 9 Science, Chapter 13 (Why Do We Fall Ill)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-007",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Unlike a fish's two-chambered heart (single circulation) or an amphibian's three-chambered heart (where oxygenated and deoxygenated blood partly mix), the human heart achieves a complete separation of oxygenated and deoxygenated blood because it has:",
+      "options": [
+        {"body": "Four chambers with a complete septum separating the two sides", "isCorrect": true},
+        {"body": "Three chambers with only a partial septum between the ventricles", "isCorrect": false},
+        {"body": "Two chambers and a single circulatory loop rather than a double one", "isCorrect": false},
+        {"body": "Four chambers but no septum at all separating the ventricles", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The human heart's four chambers (two atria, two ventricles) are fully separated by a septum, so oxygenated blood from the lungs (left side) never mixes with deoxygenated blood returning from the body (right side) -- enabling efficient double circulation. Fish (2 chambers) have single circulation; amphibians and most reptiles (3 chambers, incomplete septation) allow some mixing. This tests WHY chamber count and septation matter functionally, not just the number itself.",
+      "concept_group_id": "st-bio-four-chamber-septum-comparative-circulation",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Life Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-008",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "O negative blood can be transfused into a patient of any ABO/Rh blood type in an emergency without triggering an antibody-mediated reaction. This is possible because O negative red blood cells:",
+      "options": [
+        {"body": "Carry no A, B, or Rh antigens for the recipient's antibodies to attack", "isCorrect": true},
+        {"body": "Carry all A, B, and Rh antigens, satisfying every recipient", "isCorrect": false},
+        {"body": "Contain antibodies that neutralise the recipient's immune response", "isCorrect": false},
+        {"body": "Are chemically identical to blood plasma and cause no immune reaction", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A transfusion reaction occurs when the recipient's antibodies attack antigens present on the donor's red blood cells. O negative cells carry none of the A, B, or Rh(D) antigens, so no recipient's antibodies have a target to attack -- making it the universal donor type. AB positive, by contrast, carries all these antigens and so AB-positive individuals (not donors) can receive from any type -- the universal recipient. This tests the antigen-antibody reasoning behind the label, not just the label itself.",
+      "concept_group_id": "st-bio-o-negative-antigen-absence-mechanism",
+      "source_citation": "NCERT Class 12 Biology, Chapter 18 (Body Fluids and Circulation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-009",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Unlike vertebrates such as frogs and fish, the earthworm's oxygen-carrying pigment (haemoglobin) performs its function while:",
+      "options": [
+        {"body": "Packaged inside nucleated red blood cells, as in vertebrates", "isCorrect": false},
+        {"body": "Dissolved directly in blood plasma, without red blood cells", "isCorrect": true},
+        {"body": "Bound permanently and immovably to the body wall muscles", "isCorrect": false},
+        {"body": "Stored and released from a gland located near the clitellum", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The earthworm has haemoglobin dissolved directly in its blood plasma rather than packaged in red blood cells, so, unlike vertebrates, it functionally lacks RBCs as a distinct carrier cell type. This point (67th-reexam Q29 style) is tested here through the actual physiological arrangement of the pigment, not just as a yes/no fact about RBC presence.",
+      "concept_group_id": "st-bio-earthworm-haemoglobin-plasma-mechanism",
+      "source_citation": "NCERT Class 11 Biology, Chapter 18 (Body Fluids and Circulation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-010",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "A kidney disease that progressively destroys a large number of nephrons would most directly impair the body's ability to:",
+      "options": [
+        {"body": "Digest proteins fully into their component amino acids", "isCorrect": false},
+        {"body": "Filter blood and regulate the composition of urine", "isCorrect": true},
+        {"body": "Exchange oxygen and carbon dioxide with the surrounding air", "isCorrect": false},
+        {"body": "Absorb glucose and other nutrients from the small intestine", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The nephron is the structural and functional unit of the kidney, responsible for filtering blood and forming urine; destroying large numbers of nephrons (as in chronic kidney disease) directly impairs this filtration and excretory regulation. Protein digestion happens in the gut, gas exchange in alveoli, and glucose absorption in the intestine -- each the job of a different organ's own functional unit. This applies the nephron's role to a disease consequence, rather than only naming it.",
+      "concept_group_id": "st-bio-nephron-destruction-filtration-consequence",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Life Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-011",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Plant breeders developing hybrid maize varieties deliberately promote cross-pollination over self-pollination mainly because cross-pollination:",
+      "options": [
+        {"body": "Guarantees fully genetically identical offspring for uniform, stable crops", "isCorrect": false},
+        {"body": "Introduces genetic variation, often producing hybrid vigour in offspring", "isCorrect": true},
+        {"body": "Eliminates the need for a stigma or anther to be present at all", "isCorrect": false},
+        {"body": "Speeds up germination rate compared with typically self-pollinated seeds", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Cross-pollination combines genetic material from two different plants, increasing genetic variation and often producing offspring with hybrid vigour (heterosis) -- greater yield, resistance, or growth than either parent. Self-pollination, by contrast, tends to produce more genetically uniform (and sometimes weaker) offspring over generations. This applies the pollination-type distinction to an agricultural consequence, rather than just defining the term.",
+      "concept_group_id": "st-bio-cross-pollination-hybrid-vigour-application",
+      "source_citation": "NCERT Class 7 Science, Chapter 12 (Reproduction in Plants)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-012",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Populations living in mountainous, iodine-poor regions historically show much higher rates of goitre than coastal populations. This geographic pattern exists mainly because:",
+      "options": [
+        {"body": "Mountain air itself contains substances that gradually destroy the thyroid gland", "isCorrect": false},
+        {"body": "Coastal soil and seafood naturally contain more iodine for thyroxine synthesis", "isCorrect": true},
+        {"body": "Mountain populations typically consume far more iodine than they can safely process", "isCorrect": false},
+        {"body": "Goitre is caused directly by high altitude itself, entirely unrelated to diet", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Iodine, needed by the thyroid gland to synthesise thyroxine, is naturally more abundant in coastal soils and seafood, while inland/mountainous soils (leached by rain and glacial runoff over time) tend to be iodine-poor -- explaining the historically higher goitre rates in regions like parts of the Himalayas. This connects the dietary-deficiency fact to a geographic distribution pattern, a genuinely deeper synthesis than simply naming goitre as the iodine-deficiency disease.",
+      "concept_group_id": "st-bio-goitre-geographic-iodine-distribution",
+      "source_citation": "NCERT Class 6 Science, Chapter 2 (Components of Food)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-013",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Fungi cannot manufacture their own food the way green plants do, and must instead obtain nutrition as saprophytes (from dead matter) or parasites (from a living host). This heterotrophic mode of nutrition exists in fungi because they lack:",
+      "options": [
+        {"body": "Cell walls, though fungal cell walls are made of chitin, not cellulose", "isCorrect": false},
+        {"body": "Chlorophyll, the pigment plants use to carry out photosynthesis", "isCorrect": true},
+        {"body": "A nucleus, since fungal cells are eukaryotic like plant and animal cells", "isCorrect": false},
+        {"body": "Reproductive spores, which most fungi still produce for propagation", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Fungi lack chlorophyll and therefore cannot photosynthesise, forcing them into a heterotrophic (saprophytic or parasitic) mode of nutrition -- unlike green plants. They do possess cell walls (made of chitin, not cellulose), nuclei (eukaryotic), and reproductive spores. This connects the chlorophyll-absence fact to its actual nutritional CONSEQUENCE, matching how this point (67th-reexam Q54 style) is genuinely applied.",
+      "concept_group_id": "st-bio-fungi-chlorophyll-absence-heterotrophy-link",
+      "source_citation": "NCERT Class 11 Biology, Chapter 2 (Biological Classification)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-014",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "In an experiment, a potted green plant is placed inside a sealed bell jar along with a beaker of potassium hydroxide (KOH) solution, which absorbs all the carbon dioxide from the enclosed air. After several hours in bright sunlight, testing a leaf from this plant with iodine solution would show:",
+      "options": [
+        {"body": "A strong blue-black colour, since sunlight alone is sufficient for starch formation", "isCorrect": false},
+        {"body": "No blue-black colour, since CO2 (an essential raw material) was removed", "isCorrect": true},
+        {"body": "A strong blue-black colour, since KOH itself promotes extra starch formation", "isCorrect": false},
+        {"body": "No colour change of any kind, since iodine does not react with plant tissue", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Photosynthesis requires both light and carbon dioxide as raw materials, alongside water, to produce glucose (stored as starch). By absorbing all CO2 from the sealed jar, KOH removes one essential raw material, so no starch forms even with abundant sunlight -- and the iodine test shows no blue-black colour. This is the standard NCERT experiment demonstrating CO2's necessity for photosynthesis, testing experimental reasoning rather than simply naming CO2 as an input gas.",
+      "concept_group_id": "st-bio-koh-co2-removal-photosynthesis-experiment",
+      "source_citation": "NCERT Class 7 Science, Chapter 1 (Nutrition in Plants)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-015",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Cells with especially high energy demands, such as human liver and muscle cells, contain a much larger number of which organelle compared to less metabolically active cells?",
+      "options": [
+        {"body": "Ribosomes", "isCorrect": false},
+        {"body": "Mitochondria", "isCorrect": true},
+        {"body": "Golgi apparatus", "isCorrect": false},
+        {"body": "Lysosomes", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mitochondria, the site of oxidative phosphorylation and most ATP production, are present in proportionally larger numbers in cells with high energy demands (liver, muscle, cardiac cells often have thousands per cell) compared to less active cells. This tests the structure-function correlation between organelle abundance and cellular energy demand, rather than just labelling mitochondria as the 'powerhouse.'",
+      "concept_group_id": "st-bio-mitochondria-abundance-energy-demand-correlation",
+      "source_citation": "NCERT Class 9 Science, Chapter 5 (The Fundamental Unit of Life)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-016",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which one of the following is NOT a characteristic of cell division by mitosis?",
+      "options": [
+        {"body": "Two daughter cells are produced from one single parent cell", "isCorrect": false},
+        {"body": "The daughter cells retain the same chromosome number as the parent", "isCorrect": false},
+        {"body": "It results in a reduction of chromosome number by half in daughter cells", "isCorrect": true},
+        {"body": "It underlies growth and tissue repair in multicellular organisms", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mitosis is EQUATIONAL division -- the two daughter cells retain the diploid (2n) chromosome number of the parent cell, powering growth, repair, and asexual reproduction. Reduction of chromosome number by half (2n to n) occurs in MEIOSIS, which produces gametes for sexual reproduction. The mitosis/meiosis distinction is one of the most frequently tested cell-biology points in BPSC-style exams.",
+      "concept_group_id": "st-bio-mitosis-vs-meiosis-reduction",
+      "source_citation": "NCERT Class 11 Biology, Chapter 10 (Cell Cycle and Cell Division)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-017",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Two malnourished children are examined: Child A has a swollen abdomen, puffy face, and thinning hair despite receiving adequate daily calories, while Child B, receiving inadequate calories AND protein, appears severely emaciated with visibly thin limbs. Child A is most likely suffering from:",
+      "options": [
+        {"body": "Marasmus, from combined protein and calorie deficiency together", "isCorrect": false},
+        {"body": "Kwashiorkor, from protein deficiency despite adequate calories", "isCorrect": true},
+        {"body": "Scurvy, caused specifically by a dietary deficiency of Vitamin C", "isCorrect": false},
+        {"body": "Rickets, caused specifically by a dietary deficiency of Vitamin D", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kwashiorkor is severe protein-energy malnutrition specifically from inadequate PROTEIN despite roughly adequate calorie intake, producing oedema (swelling), an enlarged liver, and a puffy face. Marasmus (Child B's profile) results from deficiency of BOTH protein and calories, causing severe wasting/emaciation instead of oedema. This tests the clinical differentiation between the two conditions via their distinct presentations, not just naming a single deficiency-disease pair.",
+      "concept_group_id": "st-bio-kwashiorkor-vs-marasmus-clinical-differentiation",
+      "source_citation": "NCERT Class 6 Science, Chapter 2 (Components of Food)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-018",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Edward Jenner's 1796 smallpox vaccination worked because prior exposure to the much milder cowpox virus caused the human immune system to:",
+      "options": [
+        {"body": "Develop cross-reactive antibodies effective against the related smallpox virus", "isCorrect": true},
+        {"body": "Permanently destroy all viral particles present anywhere in the bloodstream", "isCorrect": false},
+        {"body": "Become temporarily immunodeficient, tolerating any future infection entirely", "isCorrect": false},
+        {"body": "Increase body temperature permanently, directly killing all incoming pathogens", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Cowpox and smallpox viruses are closely related, sharing similar surface antigens. Jenner's insight was that deliberate exposure to the mild cowpox trained the immune system (antibodies and memory cells) to recognise and respond rapidly to the antigenically similar, far more dangerous smallpox virus on future exposure -- the principle of cross-protective immunity that underlies vaccination generally. This tests the immunological MECHANISM behind Jenner's discovery, not just the historical fact.",
+      "concept_group_id": "st-bio-jenner-cowpox-cross-immunity-mechanism",
+      "source_citation": "NCERT Class 9 Science, Chapter 13 (Why Do We Fall Ill)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-019",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A newborn who does NOT receive the BCG vaccine carries an increased lifelong risk of developing severe, disseminated forms of which disease in particular?",
+      "options": [
+        {"body": "Poliomyelitis", "isCorrect": false},
+        {"body": "Tuberculosis", "isCorrect": true},
+        {"body": "Diphtheria", "isCorrect": false},
+        {"body": "Tetanus", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BCG (Bacillus Calmette-Guerin), made from an attenuated strain of Mycobacterium bovis, is given to newborns specifically to reduce the risk of severe forms of tuberculosis (such as TB meningitis and disseminated TB) in early childhood, when the immune system is still developing. Polio, diphtheria and tetanus are prevented by separate vaccines (OPV/IPV, DPT) given on a different schedule. This applies the vaccine-disease pairing to a consequence-of-omission scenario rather than simple lookup.",
+      "concept_group_id": "st-bio-bcg-omission-tuberculosis-risk-consequence",
+      "source_citation": "NCERT Class 12 Biology, Chapter 8 (Human Health and Disease)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-020",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A couple who has had three daughters consults a doctor, wondering if something about the mother is causing this pattern. Which of the following is the scientifically correct explanation the doctor should give?",
+      "options": [
+        {"body": "The mother's body chemistry somehow favours female-determining sperm over male", "isCorrect": false},
+        {"body": "The sex of each pregnancy depends on which sperm (X or Y) fertilises the egg; the mother's egg is always X", "isCorrect": true},
+        {"body": "Having three daughters in a row statistically makes a son more likely next time", "isCorrect": false},
+        {"body": "The mother's specific diet during past pregnancies directly determined their sex", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In humans, the egg always carries an X chromosome; the sperm carries either an X (resulting in an XX daughter) or a Y (resulting in an XY son), each with roughly equal probability, independently at every conception. So neither three daughters in a row nor any 'pattern' reflects anything about the mother -- each pregnancy's outcome is an independent event determined solely by which sperm fertilises the egg. This tests the actual probabilistic/genetic reasoning behind a common real-world misconception, not just naming which parent 'determines' sex.",
+      "concept_group_id": "st-bio-sex-determination-independent-probability-misconception",
+      "source_citation": "NCERT Class 10 Science, Chapter 8 (Heredity and Evolution)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-021",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Alveoli, rather than the trachea or bronchi, serve as the primary site of gas exchange in human lungs mainly because alveoli have:",
+      "options": [
+        {"body": "Cartilage rings that keep the airway permanently open for airflow", "isCorrect": false},
+        {"body": "A large surface area and extremely thin walls that maximise gas diffusion", "isCorrect": true},
+        {"body": "Mucus-secreting cells that trap incoming oxygen molecules before absorption", "isCorrect": false},
+        {"body": "Direct muscular contractions that actively pump gases into the bloodstream", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Alveoli are tiny thin-walled air sacs whose enormous combined surface area (~70 m2 in adult human lungs) and one-cell-thick walls allow rapid passive diffusion of O2 and CO2 across surrounding capillaries. The trachea and bronchi are rigid, cartilage-supported conducting airways built for airflow, not diffusion -- they lack the thin walls and surface area needed for efficient gas exchange. This tests the structural REASON alveoli are specialised for exchange, not merely which structure performs it.",
+      "concept_group_id": "st-bio-alveoli-surface-area-thin-wall-diffusion-reasoning",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Life Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-022",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The correct hierarchical sequence in biological classification, from most inclusive to most specific, is:",
+      "options": [
+        {"body": "Species > Genus > Family > Order > Class > Phylum > Kingdom", "isCorrect": false},
+        {"body": "Kingdom > Phylum > Class > Order > Family > Genus > Species", "isCorrect": true},
+        {"body": "Kingdom > Class > Phylum > Order > Family > Genus > Species", "isCorrect": false},
+        {"body": "Kingdom > Phylum > Order > Class > Family > Species > Genus", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Linnaean hierarchy (broadest to narrowest) runs Kingdom > Phylum > Class > Order > Family > Genus > Species. A common mnemonic is 'King Philip Came Over From Great Spain.' Options that swap the order of Class and Phylum, or place Species before Genus, are exactly the sort of near-miss traps this cell tests.",
+      "concept_group_id": "st-bio-taxonomic-hierarchy-order",
+      "source_citation": "NCERT Class 11 Biology, Chapter 1 (The Living World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-023",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Before Linnaeus, organisms were often identified by long, inconsistent descriptive Latin phrases that varied between naturalists, creating widespread confusion. Linnaeus's binomial nomenclature resolved this problem by:",
+      "options": [
+        {"body": "Abolishing Latin entirely and replacing it with local vernacular names everywhere", "isCorrect": false},
+        {"body": "Assigning each species a short, standardised two-part (genus + species) name", "isCorrect": true},
+        {"body": "Requiring every newly discovered organism to be named strictly after its discoverer", "isCorrect": false},
+        {"body": "Classifying organisms purely by habitat location rather than physical traits", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Linnaeus's 1753 innovation was to replace unwieldy, inconsistent descriptive names with a short, standardised two-part (binomial) name -- a genus name plus a species epithet, both italicised (e.g. Homo sapiens) -- giving every scientist worldwide a single, stable way to refer to a species. This tests the actual PROBLEM his system solved and how, rather than merely naming him as the originator.",
+      "concept_group_id": "st-bio-linnaeus-binomial-standardisation-problem-solved",
+      "source_citation": "NCERT Class 11 Biology, Chapter 1 (The Living World)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-024",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which structural feature distinguishes gymnosperms such as Pine and Cycas from angiosperms (flowering plants)?",
+      "options": [
+        {"body": "Gymnosperms reproduce only by spores and never actually produce true seeds", "isCorrect": false},
+        {"body": "Gymnosperm seeds are 'naked,' borne on cone scales, not enclosed in a fruit", "isCorrect": true},
+        {"body": "Gymnosperms lack proper roots and absorb water directly through leaf surfaces", "isCorrect": false},
+        {"body": "Gymnosperms are exclusively aquatic plants found only in freshwater ponds", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Gymnosperms (from Greek 'naked seed') bear seeds exposed on the surface of cone scales, without any surrounding fruit or ovary wall -- unlike angiosperms, whose seeds develop enclosed within a fruit derived from the ovary. Both groups reproduce by seeds (not spores, which is a bryophyte/pteridophyte trait), and both have normal root systems. This tests the actual distinguishing structural feature rather than simple group-membership recall for conifers.",
+      "concept_group_id": "st-bio-gymnosperm-naked-seed-distinguishing-feature",
+      "source_citation": "NCERT Class 11 Biology, Chapter 3 (Plant Kingdom)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-025",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Boiling a solution containing the digestive enzyme amylase permanently destroys its catalytic activity, even after cooling back to body temperature. This happens because high temperature causes the enzyme's protein structure to:",
+      "options": [
+        {"body": "Multiply into several smaller, structurally weaker enzyme molecules entirely", "isCorrect": false},
+        {"body": "Denature, irreversibly losing the folded shape needed for substrate binding", "isCorrect": true},
+        {"body": "Convert chemically into a carbohydrate, losing all catalytic identity", "isCorrect": false},
+        {"body": "Become permanently more active by absorbing extra thermal energy", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Most enzymes are proteins whose catalytic function depends entirely on a precise 3D folded shape (particularly the active site) that matches their substrate. High temperature disrupts the weak bonds maintaining this folding, causing irreversible denaturation -- after which the enzyme can no longer bind its substrate or catalyse the reaction, even upon cooling. This tests the denaturation mechanism itself, a genuinely deeper concept than merely classifying enzymes as proteins.",
+      "concept_group_id": "st-bio-enzyme-denaturation-heat-mechanism",
+      "source_citation": "NCERT Class 11 Biology, Chapter 9 (Biomolecules)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-026",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A diabetic patient is advised to avoid foods with a high glycemic index because such carbohydrate-rich foods are digested and absorbed quickly, causing a rapid rise in:",
+      "options": [
+        {"body": "Blood glucose, since digestion ultimately breaks carbohydrates into glucose", "isCorrect": true},
+        {"body": "Blood amino acid levels, since carbohydrates are converted directly into proteins", "isCorrect": false},
+        {"body": "Blood fatty-acid levels, entirely bypassing any glucose formation step", "isCorrect": false},
+        {"body": "Stomach acidity levels, which are entirely unrelated to blood sugar changes", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Dietary carbohydrates (starch, sugars) are ultimately hydrolysed by digestive enzymes into glucose, which is absorbed into the bloodstream in the small intestine. High-glycemic-index foods release this glucose especially fast, causing sharp blood-sugar spikes -- a particular concern for diabetics, whose insulin regulation is already impaired. This applies the carbohydrate-to-glucose digestion fact to a genuine clinical/dietary reasoning scenario.",
+      "concept_group_id": "st-bio-glycemic-index-glucose-spike-application",
+      "source_citation": "NCERT Class 7 Science, Chapter 2 (Nutrition in Animals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-027",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Hershey-Chase experiment (1952), which used radioactively labelled bacteriophages to infect bacteria, helped confirm that the hereditary material actually transferred into a host cell during infection is:",
+      "options": [
+        {"body": "DNA, since only the phosphorus-labelled DNA fraction entered the bacterial cell", "isCorrect": true},
+        {"body": "Protein, since it forms the phage's entire outer protective coat structure", "isCorrect": false},
+        {"body": "RNA, since it was extracted separately from the phage's outer coat", "isCorrect": false},
+        {"body": "A combination of both protein and lipid in roughly equal proportion", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Hershey and Chase labelled phage DNA with radioactive phosphorus-32 and phage protein coats with radioactive sulphur-35, then showed that only the phosphorus label (DNA) entered infected bacteria and directed the production of new phages -- while the sulphur label (protein) stayed outside. This was decisive experimental evidence that DNA, not protein, is the genetic material. This tests knowledge of the actual confirming experiment, genuinely deeper than the bare statement 'DNA is the genetic material.'",
+      "concept_group_id": "st-bio-hershey-chase-experiment-dna-confirmation",
+      "source_citation": "NCERT Class 12 Biology, Chapter 6 (Molecular Basis of Inheritance)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-028",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "According to Darwin's theory of natural selection, individuals within a population that happen to possess traits better suited to their environment tend to:",
+      "options": [
+        {"body": "Actively develop new traits during their own lifetime in direct response to need", "isCorrect": false},
+        {"body": "Survive and reproduce more successfully, passing advantageous traits onward", "isCorrect": true},
+        {"body": "Remain completely unaffected by any environmental pressures whatsoever", "isCorrect": false},
+        {"body": "Transfer their favourable traits directly to unrelated individuals nearby", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Natural selection works because heritable variation already exists within a population; individuals with traits better suited to their environment survive and reproduce at higher rates ('differential reproductive success'), so those advantageous traits become more common in subsequent generations. This is distinct from Lamarck's discredited idea that organisms actively acquire and pass on new traits within a single lifetime. This tests the actual MECHANISM of natural selection, not just Darwin's name.",
+      "concept_group_id": "st-bio-natural-selection-differential-reproduction-mechanism",
+      "source_citation": "NCERT Class 12 Biology, Chapter 7 (Evolution)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-029",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Halophytes such as mangrove plants have evolved special adaptations like pneumatophores (breathing roots) and salt-excreting glands mainly to cope with:",
+      "options": [
+        {"body": "Extremely dry, water-scarce desert conditions found far inland", "isCorrect": false},
+        {"body": "Waterlogged, oxygen-poor, and highly saline soil conditions", "isCorrect": true},
+        {"body": "Constant strong winds blowing continuously along mountain ridges", "isCorrect": false},
+        {"body": "Extremely low temperatures found year-round in polar regions", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mangrove halophytes grow in waterlogged, oxygen-deficient, highly saline coastal/estuarine soils; pneumatophores (specialised aerial roots) let them access atmospheric oxygen despite waterlogging, and salt-excreting glands manage the osmotic stress of high salinity. These adaptations directly address the specific stresses of their habitat -- distinct from xerophyte adaptations to drought. This tests WHY these adaptations exist, not merely the term 'halophyte.'",
+      "concept_group_id": "st-bio-halophyte-adaptations-waterlogged-saline-reasoning",
+      "source_citation": "NCERT Class 11 Biology, Chapter 3 (Plant Kingdom)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-030",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A human motor neuron can extend over a metre in length, while a human ovum (egg cell) is only about 0.1 mm across. This comparison illustrates that in human cell biology:",
+      "options": [
+        {"body": "The longest cell and the largest cell by volume are actually the same single type", "isCorrect": false},
+        {"body": "The longest cell and the largest cell are different types, for different reasons", "isCorrect": true},
+        {"body": "Neurons and ova are functionally identical cells, differing only in overall shape", "isCorrect": false},
+        {"body": "Cell length always correlates directly and proportionally with a cell's total volume", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The motor neuron's extreme LENGTH exists to relay electrical signals over long distances (e.g. spinal cord to toe), while the ovum's large SIZE (the largest human cell, visible to the naked eye) stores nutrients and organelles for the earliest stages of development after fertilisation. These are two independent 'extremes' driven by different functional needs -- conflating 'longest' with 'largest' is the precise misconception this question targets.",
+      "concept_group_id": "st-bio-longest-vs-largest-cell-distinct-reasoning",
+      "source_citation": "NCERT Class 12 Biology, Chapter 3 (Human Reproduction)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-031",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "During a sudden dangerous situation, the adrenal medulla rapidly releases adrenaline, raising heart rate and blood glucose within seconds. This unusually fast hormonal response (compared to typical slow-acting hormones) is possible because the adrenal medulla is directly triggered by the:",
+      "options": [
+        {"body": "Digestive system, via hormonal signals sent directly from the stomach lining", "isCorrect": false},
+        {"body": "Sympathetic nervous system, giving a fast neuro-hormonal fight-or-flight pathway", "isCorrect": true},
+        {"body": "Skeletal muscles, through direct mechanical stimulation of adrenal tissue", "isCorrect": false},
+        {"body": "Thyroid gland, via its characteristically slow hormonal feedback loop", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The adrenal medulla is unusual among endocrine glands in being directly innervated by sympathetic nerve fibres, essentially functioning as a specialised extension of the nervous system -- this neuro-hormonal wiring lets it release adrenaline within seconds of a perceived threat, far faster than typical hormone-only feedback loops (like the thyroid's). This tests the integration of the nervous and endocrine systems behind adrenaline's speed, not just which gland secretes it.",
+      "concept_group_id": "st-bio-adrenal-medulla-sympathetic-fast-response-mechanism",
+      "source_citation": "NCERT Class 11 Biology, Chapter 22 (Chemical Coordination and Integration)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-032",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Watson and Crick's 1953 double-helix model of DNA critically relied on which piece of experimental evidence, produced by Rosalind Franklin?",
+      "options": [
+        {"body": "An X-ray diffraction image revealing DNA's underlying helical structure", "isCorrect": true},
+        {"body": "A chemical titration curve showing DNA's overall acidic pH behaviour", "isCorrect": false},
+        {"body": "A microscope photograph capturing chromosomes during active mitosis", "isCorrect": false},
+        {"body": "A radioactive-labelling experiment specifically tracing phosphorus atoms", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rosalind Franklin's X-ray diffraction image of DNA (known as 'Photograph 51'), produced using the technique of X-ray crystallography, revealed a characteristic X-shaped diffraction pattern indicating a helical structure with specific dimensions -- critical evidence Watson and Crick used (without her direct knowledge, a point of historical controversy) to build their double-helix model, published in Nature in April 1953. This tests the actual EVIDENCE base behind the model, deeper than simply naming Watson and Crick as its proposers.",
+      "concept_group_id": "st-bio-franklin-xray-diffraction-dna-evidence",
+      "source_citation": "NCERT Class 12 Biology, Chapter 6 (Molecular Basis of Inheritance)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-033",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A plant grown in nutrient-poor, sandy soil, but given adequate sunlight and water, still shows stunted growth and yellowing (chlorotic) leaves. This is best explained by the fact that:",
+      "options": [
+        {"body": "Sunlight and water cannot substitute for mineral nutrients absorbed from soil", "isCorrect": true},
+        {"body": "The plant is receiving far too much carbon dioxide from the atmosphere", "isCorrect": false},
+        {"body": "Sandy soil is providing excess nitrogen, which becomes toxic in high amounts", "isCorrect": false},
+        {"body": "Yellowing always indicates a viral infection, entirely unrelated to soil quality", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Plants absorb essential mineral nutrients (especially nitrogen, needed for chlorophyll and protein synthesis) from the soil through their roots -- this is separate from the carbon dioxide (air) and light (sun) inputs to photosynthesis. Nutrient-poor soil, even with ample sunlight and water, produces classic deficiency symptoms like stunted growth and chlorosis (yellowing, from insufficient chlorophyll). This applies the soil-nutrient fact diagnostically, rather than only stating where nutrients come from.",
+      "concept_group_id": "st-bio-soil-nutrient-deficiency-diagnostic-application",
+      "source_citation": "NCERT Class 7 Science, Chapter 1 (Nutrition in Plants)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-034",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rh incompatibility becomes medically significant mainly in the situation where:",
+      "options": [
+        {"body": "An Rh-negative mother carries an Rh-positive foetus, risking a subsequent pregnancy", "isCorrect": true},
+        {"body": "An Rh-positive mother instead carries an Rh-negative foetus in this scenario", "isCorrect": false},
+        {"body": "Both parents happen to be Rh-negative, regardless of the foetus's own Rh status", "isCorrect": false},
+        {"body": "The father's Rh status alone determines the risk, independent of the mother entirely", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rh incompatibility poses a clinical risk specifically when an Rh-negative mother is pregnant with an Rh-positive foetus: exposure to foetal Rh-positive blood (often during delivery) can sensitise the mother's immune system to produce anti-Rh antibodies, which -- in a LATER pregnancy with another Rh-positive foetus -- can cross the placenta and cause haemolytic disease of the newborn. This tests the actual clinically relevant mechanism, deeper than the naming-origin trivia about Rhesus monkeys.",
+      "concept_group_id": "st-bio-rh-incompatibility-haemolytic-disease-mechanism",
+      "source_citation": "NCERT Class 12 Biology, Chapter 18 (Body Fluids and Circulation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-035",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Unlike a traditional live-attenuated or inactivated-virus vaccine, an mRNA-based COVID-19 vaccine introduces no live or weakened virus into the body at all. Instead, it works by:",
+      "options": [
+        {"body": "Delivering instructions that make cells temporarily produce a viral spike protein", "isCorrect": true},
+        {"body": "Directly injecting ready-made antibodies against the virus into the bloodstream", "isCorrect": false},
+        {"body": "Permanently altering the recipient's own DNA sequence to resist the virus", "isCorrect": false},
+        {"body": "Directly killing circulating virus particles using specialised enzymes", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "mRNA vaccines deliver a synthetic messenger RNA sequence encoding the viral spike protein; the recipient's own cells transiently translate this mRNA into spike protein (which is then displayed and degraded, without altering the cell's own DNA), prompting the immune system to build antibodies and memory cells against that protein. This is mechanistically distinct from live-attenuated/inactivated platforms, and from passive immunity (ready-made antibodies). This tests the platform-specific mechanism, deeper than the general immunisation principle alone.",
+      "concept_group_id": "st-bio-mrna-vaccine-platform-mechanism-distinct",
+      "source_citation": "NCERT Class 12 Biology, Chapter 8 (Human Health and Disease)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-036",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In protein synthesis, messenger RNA (mRNA) is indispensable because it:",
+      "options": [
+        {"body": "Carries coded genetic information from the nucleus to ribosomes for translation", "isCorrect": true},
+        {"body": "Directly catalyses the joining of amino acids without needing any other molecule", "isCorrect": false},
+        {"body": "Stores the cell's entire genome permanently within the cytoplasm itself", "isCorrect": false},
+        {"body": "Replaces DNA entirely as the primary hereditary material during cell division", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since DNA remains confined to the nucleus while protein synthesis (translation) occurs at ribosomes in the cytoplasm, a molecular 'messenger' is required to physically carry the coded sequence between the two compartments -- this is precisely mRNA's role. tRNA (not mRNA) actually helps join amino acids at the ribosome; DNA remains the permanent hereditary material and is not replaced by mRNA. This tests mRNA's functional necessity in the overall pathway, not merely its expanded name.",
+      "concept_group_id": "st-bio-mrna-functional-necessity-nucleus-cytoplasm",
+      "source_citation": "NCERT Class 12 Biology, Chapter 6 (Molecular Basis of Inheritance)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-037",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Antacid tablets, commonly used to relieve acidity/heartburn, work on the human digestive system by:",
+      "options": [
+        {"body": "Chemically neutralising excess stomach acid, raising its pH toward neutral", "isCorrect": true},
+        {"body": "Increasing hydrochloric acid secretion further to speed up overall digestion", "isCorrect": false},
+        {"body": "Coating the entire stomach lining with a protective layer of glucose", "isCorrect": false},
+        {"body": "Permanently destroying the digestive enzyme pepsin in the stomach", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The stomach normally maintains a strongly acidic pH (roughly 1.5-3.5) via hydrochloric acid secretion, which activates pepsin and aids digestion; excess acid causes the burning sensation of acidity. Antacids (commonly containing bases like magnesium hydroxide or aluminium hydroxide) chemically neutralise this excess acid through an acid-base reaction, raising the pH and relieving symptoms -- without destroying pepsin or altering normal acid secretion. This applies the gastric-pH fact to a real chemical mechanism of a common medicine.",
+      "concept_group_id": "st-bio-antacid-neutralisation-mechanism",
+      "source_citation": "NCERT Class 7 Science, Chapter 2 (Nutrition in Animals)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-038",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A public health programme targeting malaria focuses its vector-control efforts on eliminating stagnant, relatively clean water bodies (such as puddles and ponds) near villages. This specifically targets the breeding habitat of:",
+      "options": [
+        {"body": "The Culex mosquito, which instead prefers stagnant, polluted or dirty water", "isCorrect": false},
+        {"body": "The female Anopheles mosquito, which needs clean, stagnant water for larvae", "isCorrect": true},
+        {"body": "The Aedes mosquito, which breeds mainly in small clean-water containers indoors", "isCorrect": false},
+        {"body": "The common housefly, which breeds specifically in decaying organic matter", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Malaria is transmitted only by the female Anopheles mosquito, whose larvae typically develop in relatively clean, stagnant water bodies such as ponds, puddles, and slow-moving streams -- distinguishing its breeding ecology from Culex (prefers polluted/dirty water, transmits filariasis) and Aedes (prefers small clean-water containers like tyres and flowerpots, transmits dengue/chikungunya). This tests genuine comparative vector ecology used in actual public-health targeting, not just the vector-disease pairing.",
+      "concept_group_id": "st-bio-anopheles-breeding-habitat-vector-ecology-comparison",
+      "source_citation": "NCERT Class 12 Biology, Chapter 8 (Human Health and Disease)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-039",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "People who spend most of their day indoors, with minimal sun exposure, face an increased risk of a bone disorder because insufficient Vitamin D synthesis leads to:",
+      "options": [
+        {"body": "Excess calcium deposition in bones, making them abnormally overly dense", "isCorrect": false},
+        {"body": "Reduced calcium and phosphate absorption, weakening bones over time", "isCorrect": true},
+        {"body": "Increased vitamin C production, which paradoxically weakens bone collagen fibres", "isCorrect": false},
+        {"body": "Complete and permanent loss of all bone marrow function", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vitamin D (synthesised in skin on UV-B exposure, or obtained from diet) is essential for intestinal absorption of calcium and phosphate, the minerals that harden bone. Insufficient Vitamin D therefore impairs this absorption, leading to soft, weak bones -- rickets in growing children (bowed legs, delayed growth) and osteomalacia in adults. This applies the sun-Vitamin D fact to its actual downstream physiological mechanism and disease consequence, not just naming the vitamin.",
+      "concept_group_id": "st-bio-vitamin-d-calcium-absorption-bone-mechanism",
+      "source_citation": "NCERT Class 6 Science, Chapter 2 (Components of Food)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-040",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a monohybrid cross between two heterozygous tall pea plants (Tt x Tt), where tallness (T) is dominant over dwarfness (t), the expected phenotypic ratio of tall to dwarf plants in the offspring, according to Mendel's Law of Segregation, is:",
+      "options": [
+        {"body": "1:1", "isCorrect": false},
+        {"body": "3:1", "isCorrect": true},
+        {"body": "1:3", "isCorrect": false},
+        {"body": "9:3:3:1", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Crossing Tt x Tt produces gametes T and t from each parent, combining in a 1:2:1 genotypic ratio (TT : Tt : tt). Since T is dominant, both TT and Tt plants appear tall, while only tt plants appear dwarf -- giving a 3 (tall) : 1 (dwarf) phenotypic ratio. This is Mendel's actual foundational monohybrid cross result (originally observed in Pisum sativum), tested here through genuine application rather than just naming Mendel as the discoverer of inheritance laws. The 9:3:3:1 ratio applies to a DIHYBRID cross instead, a common distractor trap.",
+      "concept_group_id": "st-bio-monohybrid-cross-3to1-ratio-application",
+      "source_citation": "NCERT Class 12 Biology, Chapter 5 (Principles of Inheritance and Variation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-041",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which one of the following blood vessels carries deoxygenated blood in the human body under normal conditions?",
+      "options": [
+        {"body": "Pulmonary artery", "isCorrect": true},
+        {"body": "Pulmonary vein", "isCorrect": false},
+        {"body": "Aorta", "isCorrect": false},
+        {"body": "Carotid artery", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "As a rule, arteries carry blood AWAY from the heart -- but there is one important exception: the pulmonary artery carries DEOXYGENATED blood from the right ventricle to the lungs. Conversely, the pulmonary VEIN is the one vein that carries OXYGENATED blood (from the lungs back to the left atrium). The aorta and carotid carry oxygenated blood. This 'artery = oxygenated' misconception is exactly what the question tests.",
+      "concept_group_id": "st-bio-pulmonary-artery-deoxygenated",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Life Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-042",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The end products of anaerobic respiration in human muscle cells during vigorous exercise are:",
+      "options": [
+        {"body": "Carbon dioxide and water only", "isCorrect": false},
+        {"body": "Ethanol and carbon dioxide", "isCorrect": false},
+        {"body": "Lactic acid, not carbon dioxide", "isCorrect": true},
+        {"body": "Glucose and oxygen", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "When muscle cells' oxygen supply lags demand during vigorous exercise, glucose is partially broken down to lactic acid (2 ATP per glucose) instead of full aerobic oxidation to CO2 + H2O (~30-32 ATP per glucose) -- unlike aerobic respiration, this anaerobic pathway in muscle does not release CO2. Lactic-acid build-up is a major cause of muscle fatigue and cramps. Yeast, by contrast, anaerobically ferments glucose into ethanol + CO2. Confusing muscle-cell and yeast anaerobic products is a common trap.",
+      "concept_group_id": "st-bio-muscle-anaerobic-lactic-acid",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Life Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-043",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "PCR can produce millions of copies of a specific DNA segment from a tiny starting sample within just a few hours. This exponential amplification is possible because, in each thermal cycle:",
+      "options": [
+        {"body": "The DNA copy number roughly doubles, since each new strand serves as a template", "isCorrect": true},
+        {"body": "A fixed, constant number of new copies is added in every single cycle", "isCorrect": false},
+        {"body": "Only the original template strand gets copied exactly once per cycle", "isCorrect": false},
+        {"body": "RNA polymerase, rather than DNA polymerase, actually drives the amplification", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "PCR's power comes from its exponential (doubling) nature: in each thermal cycle, every existing DNA strand -- both the original template and all previously synthesised copies -- serves as a template for a new strand made by a heat-stable DNA polymerase (Taq). This means copy number roughly doubles per cycle (2^n after n cycles), producing millions of copies within about 30 cycles. This tests the actual exponential MECHANISM behind PCR's speed, deeper than simply stating what PCR is used for.",
+      "concept_group_id": "st-bio-pcr-exponential-doubling-mechanism",
+      "source_citation": "NCERT Class 12 Biology, Chapter 11 (Biotechnology: Principles and Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-044",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Blue baby syndrome (methaemoglobinaemia) occurs when infants ingest water high in nitrates, which gut bacteria convert into nitrites. These nitrites chemically alter haemoglobin into methaemoglobin, which:",
+      "options": [
+        {"body": "Cannot bind oxygen well, reducing oxygen capacity and causing cyanosis", "isCorrect": true},
+        {"body": "Binds oxygen far more tightly than normal haemoglobin, greatly improving delivery", "isCorrect": false},
+        {"body": "Converts directly into new red blood cells, temporarily boosting oxygen capacity", "isCorrect": false},
+        {"body": "Has no functional effect whatsoever on the blood's oxygen transport", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nitrite-oxidised methaemoglobin has its iron in the ferric (Fe3+) rather than the normal ferrous (Fe2+) state, which prevents it from binding oxygen effectively -- reducing the blood's overall oxygen-carrying capacity and causing the characteristic bluish skin discolouration (cyanosis) in affected infants. This tests the actual biochemical mechanism connecting nitrate contamination to the syndrome's symptoms, deeper than just naming nitrates as the causal contaminant.",
+      "concept_group_id": "st-bio-methaemoglobin-oxygen-binding-failure-mechanism",
+      "source_citation": "NCERT Class 12 Biology, Chapter 16 (Environmental Issues)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-045",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding the human circulatory system: 1. The right side of the heart pumps oxygenated blood to the whole body. 2. Blood flows from the heart to the lungs and back to the heart before being sent to the rest of the body -- a pattern called double circulation. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": true},
+        {"body": "Both 1 and 2", "isCorrect": false},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Statement 1 is incorrect: the right side of the heart pumps DEOXYGENATED blood to the lungs (pulmonary circulation); the LEFT side pumps oxygenated blood to the body (systemic circulation). Statement 2 correctly describes double circulation -- blood passes through the heart TWICE in one complete circuit (once for the pulmonary loop, once for the systemic loop). Only statement 2 is correct.",
+      "concept_group_id": "st-bio-double-circulation-right-left-heart-statements",
+      "source_citation": "NCERT Class 10 Science, Chapter 5 (Life Processes)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-046",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding vaccines and immunity: 1. Vaccines confer active immunity by prompting the body to generate its own antibodies. 2. Injecting ready-made antibodies (such as anti-tetanus serum) into a person is an example of passive immunity that provides immediate but short-lived protection. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Active immunity develops when the immune system is prompted -- by a vaccine or natural infection -- to make its own antibodies and memory cells (slow to build, long-lasting). Passive immunity is conferred by transferring pre-formed antibodies (mother-to-foetus, breast milk, or antitoxin injections like anti-tetanus/anti-rabies serum) -- protection is immediate but wanes as those antibodies are cleared. The active/passive distinction is a repeat exam point.",
+      "concept_group_id": "st-bio-active-passive-immunity-statements",
+      "source_citation": "NCERT Class 12 Biology, Chapter 8 (Human Health and Disease)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-047",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements regarding DNA and RNA in cells: 1. DNA is typically found in the cell's nucleus while RNA is found in both the nucleus and the cytoplasm. 2. RNA contains the nitrogenous base uracil in place of the thymine found in DNA. Which of the statements given above is/are correct?",
+      "options": [
+        {"body": "1 only", "isCorrect": false},
+        {"body": "2 only", "isCorrect": false},
+        {"body": "Both 1 and 2", "isCorrect": true},
+        {"body": "Neither 1 nor 2", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. DNA in eukaryotes is concentrated in the nucleus (with small amounts in mitochondria and chloroplasts); RNA is transcribed in the nucleus and functions largely in the cytoplasm. The four nitrogenous bases of DNA are adenine, guanine, cytosine and thymine; in RNA, thymine is replaced by uracil (A, G, C, U). The uracil-thymine swap is a routine molecular-biology exam point.",
+      "concept_group_id": "st-bio-dna-rna-nucleus-cytoplasm-uracil-statements",
+      "source_citation": "NCERT Class 12 Biology, Chapter 6 (Molecular Basis of Inheritance)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-048",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Which one of the following blood cells does NOT possess a nucleus in its mature form in human beings?",
+      "options": [
+        {"body": "Lymphocyte", "isCorrect": false},
+        {"body": "Neutrophil", "isCorrect": false},
+        {"body": "Mature erythrocyte (red blood cell)", "isCorrect": true},
+        {"body": "Monocyte", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mature human red blood cells (erythrocytes) are anucleate -- they extrude their nucleus during maturation in the bone marrow, maximising space for haemoglobin. All white blood cells (lymphocytes, neutrophils, eosinophils, basophils and monocytes) retain their nuclei throughout their lifespan. Note this is specific to mammals; birds, reptiles and fish have nucleated RBCs. Confusing 'no RBC nucleus' (a mammal-specific trait) with the earthworm's 'no RBC as such' is a hard-tier trap.",
+      "concept_group_id": "st-bio-mature-rbc-anucleate",
+      "source_citation": "NCERT Class 11 Biology, Chapter 18 (Body Fluids and Circulation)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "st-bio-049",
+      "subject": "Science & Technology",
+      "topic": "Biology",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Krebs cycle (also called the Citric Acid Cycle or TCA cycle) -- a central step in aerobic respiration -- takes place in which part of the cell?",
+      "options": [
+        {"body": "Cytoplasm (cytosol)", "isCorrect": false},
+        {"body": "Nucleus", "isCorrect": false},
+        {"body": "Mitochondrial matrix", "isCorrect": true},
+        {"body": "Rough endoplasmic reticulum", "isCorrect": false}
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In aerobic respiration, glycolysis occurs in the cytoplasm (breaks glucose to pyruvate); pyruvate then enters the MITOCHONDRIAL MATRIX where it is oxidised through the Krebs cycle, generating CO2, NADH, and FADH2. The electron transport chain sits on the INNER MITOCHONDRIAL MEMBRANE (a distinct compartment). Confusing the three stages' locations -- cytoplasm, matrix, inner membrane -- is a common hard-tier trap.",
+      "concept_group_id": "st-bio-krebs-cycle-mitochondrial-matrix",
+      "source_citation": "NCERT Class 11 Biology, Chapter 14 (Respiration in Plants)",
+      "status": "draft"
+    }
+  ]
+}

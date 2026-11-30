@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 07 -- Mensuration, Number System & Algebra, P&C, TSD, Time & Work",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 19,
+    "target_cells": {
+      "Reasoning & Aptitude_Mensuration_easy_mcq": 2,
+      "Reasoning & Aptitude_Mensuration_medium_mcq": 3,
+      "Reasoning & Aptitude_Number System & Algebra_medium_mcq": 3,
+      "Reasoning & Aptitude_Number System & Algebra_hard_mcq": 2,
+      "Reasoning & Aptitude_Permutation & Combination_medium_mcq": 3,
+      "Reasoning & Aptitude_Time, Speed & Distance_medium_mcq": 3,
+      "Reasoning & Aptitude_Time & Work_medium_mcq": 3
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "All 19 answers were computed with a Python script (fractions/math modules) and cross-checked before being written into this batch -- e.g. apt-nsa-004's LCM-based count (33) was verified by explicit boundary-multiple arithmetic, and apt-tsd-003's relative-speed answer was verified with exact fractions rather than rounded decimals.",
+      "apt-nsa-005 was deliberately designed as a fresh algebraic-identity question (x+1/x=5, find x^2+1/x^2) rather than reusing the real PYQ's 'product 2400, sum of squares 5200' simultaneous-equation structure, to avoid a near-duplicate of existing item-bank content.",
+      "apt-tsd-003 deliberately tests the classic same-direction-vs-opposite-direction relative-speed rule (sum vs difference of speeds), with the 'wrong rule' answer (90 seconds) included as a distractor."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-men-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Mensuration",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Find the area of a rectangle with length 12 cm and breadth 7 cm.",
+      "options": [
+        {
+          "body": "19 sq cm",
+          "isCorrect": false
+        },
+        {
+          "body": "84 sq cm",
+          "isCorrect": true
+        },
+        {
+          "body": "91 sq cm",
+          "isCorrect": false
+        },
+        {
+          "body": "38 sq cm",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Area of a rectangle = length x breadth = 12 x 7 = 84 sq cm. The mistake of computing the perimeter instead of the area gives 2(12+7)=38 sq cm; the mistake of simply adding the length and breadth gives 19; a plain arithmetic slip gives 91.",
+      "concept_group_id": "apt-men-rectangle-area-12-7",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-men-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Mensuration",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Find the perimeter of a square with side 9 cm.",
+      "options": [
+        {
+          "body": "45 cm",
+          "isCorrect": false
+        },
+        {
+          "body": "36 cm",
+          "isCorrect": true
+        },
+        {
+          "body": "81 cm",
+          "isCorrect": false
+        },
+        {
+          "body": "18 cm",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Perimeter of a square = 4 x side = 4 x 9 = 36 cm. The mistake of computing the area instead of the perimeter gives 9^2=81 cm; the mistake of forgetting a square has 4 sides and using only 2 x side gives 18; a plain arithmetic slip gives 45.",
+      "concept_group_id": "apt-men-square-perimeter-9",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-men-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Mensuration",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The diagonals of a rhombus are 16 cm and 12 cm. Find the area of the rhombus.",
+      "options": [
+        {
+          "body": "96 sq cm",
+          "isCorrect": true
+        },
+        {
+          "body": "192 sq cm",
+          "isCorrect": false
+        },
+        {
+          "body": "28 sq cm",
+          "isCorrect": false
+        },
+        {
+          "body": "48 sq cm",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Area of a rhombus = (1/2) x d1 x d2 = (1/2) x 16 x 12 = 96 sq cm. The mistake of forgetting the 1/2 factor and just multiplying the diagonals gives 192; the mistake of adding the diagonals instead of multiplying gives 28; the mistake of halving the correct answer a second time by mistake gives 48.",
+      "concept_group_id": "apt-men-rhombus-area-diagonals",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-men-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Mensuration",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A rectangular field has a perimeter of 100 m and a length of 30 m. Find its area.",
+      "options": [
+        {
+          "body": "600 sq m",
+          "isCorrect": true
+        },
+        {
+          "body": "50 sq m",
+          "isCorrect": false
+        },
+        {
+          "body": "1500 sq m",
+          "isCorrect": false
+        },
+        {
+          "body": "900 sq m",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since perimeter = 2(length+breadth) = 100, length+breadth = 50, so breadth = 50-30 = 20 m; area = 30 x 20 = 600 sq m. The mistake of wrongly assuming the field is a square and using length^2 gives 30^2=900 sq m; the mistake of multiplying the length by the half-perimeter instead of the breadth gives 30x50=1500 sq m; confusing the half-perimeter value itself with the area gives 50.",
+      "concept_group_id": "apt-men-rectangle-area-from-perimeter",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-men-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Mensuration",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The area of a circle is 154 sq cm. Find its radius (use pi = 22/7).",
+      "options": [
+        {
+          "body": "14 cm",
+          "isCorrect": false
+        },
+        {
+          "body": "49 cm",
+          "isCorrect": false
+        },
+        {
+          "body": "11 cm",
+          "isCorrect": false
+        },
+        {
+          "body": "7 cm",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Area = pi x r^2 = 154, so r^2 = 154 x 7/22 = 49, giving r = 7 cm. The mistake of finding the diameter instead of the radius gives 14 cm; the mistake of forgetting to take the square root and leaving the answer as r^2 gives 49; a plain arithmetic slip in the division before the square root gives 11.",
+      "concept_group_id": "apt-men-circle-radius-from-area",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-nsa-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number System & Algebra",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the sum of the first 20 natural numbers.",
+      "options": [
+        {
+          "body": "190",
+          "isCorrect": false
+        },
+        {
+          "body": "210",
+          "isCorrect": true
+        },
+        {
+          "body": "200",
+          "isCorrect": false
+        },
+        {
+          "body": "420",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using the formula n(n+1)/2 with n=20: 20x21/2 = 210. The mistake of wrongly using n^2/2 instead of n(n+1)/2 gives 400/2=200; the mistake of summing only the first 19 numbers (an off-by-one error) gives 190; doubling the correct answer by mistake gives 420.",
+      "concept_group_id": "apt-nsa-sum-first-20-naturals",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-nsa-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number System & Algebra",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "What is the largest 3-digit number that is exactly divisible by 7?",
+      "options": [
+        {
+          "body": "1001",
+          "isCorrect": false
+        },
+        {
+          "body": "993",
+          "isCorrect": false
+        },
+        {
+          "body": "990",
+          "isCorrect": false
+        },
+        {
+          "body": "994",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Dividing 999 by 7 gives 142 remainder 5, so the largest multiple of 7 not exceeding 999 is 142x7=994. The mistake of picking the nearest multiple of 7 above 1000 without checking it is still a 3-digit number gives 1001 (a 4-digit number, which violates the question's own condition); an off-by-one slip in the floor-division step gives 993; confusing this with a multiple of a different divisor gives 990.",
+      "concept_group_id": "apt-nsa-largest-3digit-divisible-7",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-nsa-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number System & Algebra",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The sum of two numbers is 25 and their difference is 7. Find the product of the two numbers.",
+      "options": [
+        {
+          "body": "128",
+          "isCorrect": false
+        },
+        {
+          "body": "175",
+          "isCorrect": false
+        },
+        {
+          "body": "112",
+          "isCorrect": false
+        },
+        {
+          "body": "144",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Solving x+y=25 and x-y=7 gives x=16 and y=9 (since 2x=32, x=16, and y=25-16=9); their product is 16x9=144. The mistake of multiplying the sum and the difference directly instead of solving for the numbers first gives 25x7=175; a plain arithmetic slip gives 128; using an incorrect pair of numbers that does not actually satisfy both given conditions gives 112.",
+      "concept_group_id": "apt-nsa-sum-difference-find-product",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-nsa-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number System & Algebra",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "How many numbers between 100 and 500 (inclusive) are exactly divisible by both 4 and 6?",
+      "options": [
+        {
+          "body": "34",
+          "isCorrect": false
+        },
+        {
+          "body": "32",
+          "isCorrect": false
+        },
+        {
+          "body": "33",
+          "isCorrect": true
+        },
+        {
+          "body": "25",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A number divisible by both 4 and 6 must be divisible by their LCM, which is 12. The smallest multiple of 12 that is at least 100 is 108 (=12x9), and the largest multiple of 12 that is at most 500 is 492 (=12x41); the count of multiples from the 9th to the 41st is 41-9+1=33. The mistake of forgetting to include one of the two boundary multiples gives 32; the mistake of wrongly including an extra multiple beyond 500 gives 34; wrongly using 16 (a common but incorrect guess) instead of the correct LCM of 12 gives 25.",
+      "concept_group_id": "apt-nsa-count-divisible-lcm-12",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-nsa-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number System & Algebra",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "If x + 1/x = 5, find the value of x^2 + 1/x^2.",
+      "options": [
+        {
+          "body": "23",
+          "isCorrect": true
+        },
+        {
+          "body": "21",
+          "isCorrect": false
+        },
+        {
+          "body": "27",
+          "isCorrect": false
+        },
+        {
+          "body": "25",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Squaring both sides of x+1/x=5 gives x^2 + 2 + 1/x^2 = 25, so x^2+1/x^2 = 25-2 = 23. The mistake of forgetting to subtract the extra '2' term that appears from squaring gives 25 (just the square of 5); wrongly subtracting 4 instead of 2 gives 21; wrongly adding 2 instead of subtracting it gives 27.",
+      "concept_group_id": "apt-nsa-algebraic-identity-x-plus-reciprocal",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pc-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Permutation & Combination",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In how many ways can 4 different books be arranged on a shelf?",
+      "options": [
+        {
+          "body": "16",
+          "isCorrect": false
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        },
+        {
+          "body": "24",
+          "isCorrect": true
+        },
+        {
+          "body": "12",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The number of ways to arrange 4 distinct items in a row is 4! = 4x3x2x1 = 24. The mistake of stopping the multiplication early (4x3) gives 12; the mistake of using 4^2 instead of 4! gives 16; forgetting to multiply at all and just using the count of books gives 4.",
+      "concept_group_id": "apt-pc-arrange-4-books-factorial",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pc-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Permutation & Combination",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In how many ways can a committee of 3 people be chosen from a group of 6 people?",
+      "options": [
+        {
+          "body": "15",
+          "isCorrect": false
+        },
+        {
+          "body": "18",
+          "isCorrect": false
+        },
+        {
+          "body": "20",
+          "isCorrect": true
+        },
+        {
+          "body": "120",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Since the order of selection does not matter, this is a combination: C(6,3) = 6!/(3!x3!) = 20. The mistake of using the permutation formula P(6,3)=6x5x4=120 instead (which would count different orderings of the same 3 people as distinct) gives 120; a plain arithmetic slip gives 18; wrongly computing C(6,2) instead of C(6,3) gives 15.",
+      "concept_group_id": "apt-pc-committee-combination-6-choose-3",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-pc-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Permutation & Combination",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In how many distinct ways can the letters of the word 'LEVEL' be arranged?",
+      "options": [
+        {
+          "body": "120",
+          "isCorrect": false
+        },
+        {
+          "body": "15",
+          "isCorrect": false
+        },
+        {
+          "body": "30",
+          "isCorrect": true
+        },
+        {
+          "body": "60",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "LEVEL has 5 letters, but L repeats twice and E repeats twice, so the number of distinct arrangements is 5!/(2!x2!) = 120/4 = 30. The mistake of treating all 5 letters as distinct and forgetting to correct for the repeated letters gives the plain 5!=120; the mistake of dividing by only one of the two repeated pairs (correcting for just L or just E, not both) gives 60; over-dividing by an extra factor gives 15.",
+      "concept_group_id": "apt-pc-arrange-level-repeated-letters",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-tsd-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Time, Speed & Distance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A car travels 180 km in 3 hours. Find its speed in km/h.",
+      "options": [
+        {
+          "body": "90 km/h",
+          "isCorrect": false
+        },
+        {
+          "body": "540 km/h",
+          "isCorrect": false
+        },
+        {
+          "body": "183 km/h",
+          "isCorrect": false
+        },
+        {
+          "body": "60 km/h",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Speed = distance/time = 180/3 = 60 km/h. The mistake of multiplying instead of dividing gives 180x3=540 km/h; the mistake of simply adding the two given numbers gives 183 km/h; a plain arithmetic slip gives 90 km/h.",
+      "concept_group_id": "apt-tsd-speed-180km-3hr",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-tsd-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Time, Speed & Distance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A train 200 m long crosses a pole in 20 seconds. Find its speed in km/h.",
+      "options": [
+        {
+          "body": "20 km/h",
+          "isCorrect": false
+        },
+        {
+          "body": "36 km/h",
+          "isCorrect": true
+        },
+        {
+          "body": "10 km/h",
+          "isCorrect": false
+        },
+        {
+          "body": "72 km/h",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Speed = distance/time = 200/20 = 10 m/s, and converting to km/h by multiplying by 18/5 gives 10x18/5 = 36 km/h. The mistake of leaving the answer in m/s and forgetting to convert to km/h gives 10 km/h; the mistake of using 36/5 instead of 18/5 as the conversion factor (doubling it) gives 72 km/h; a plain arithmetic slip gives 20 km/h.",
+      "concept_group_id": "apt-tsd-train-crosses-pole-speed",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-tsd-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Time, Speed & Distance",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Two trains 150 m and 100 m long are running in opposite directions at speeds of 30 km/h and 20 km/h respectively. Find the time taken for them to completely cross each other.",
+      "options": [
+        {
+          "body": "36 seconds",
+          "isCorrect": false
+        },
+        {
+          "body": "25 seconds",
+          "isCorrect": false
+        },
+        {
+          "body": "18 seconds",
+          "isCorrect": true
+        },
+        {
+          "body": "90 seconds",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For trains moving in opposite directions, the relative speed is the SUM of their speeds: 30+20=50 km/h = 50x5/18 = 125/9 m/s. The total distance to be covered is the sum of both train lengths: 150+100=250 m. Time = 250/(125/9) = 250x9/125 = 18 seconds. The mistake of wrongly using the DIFFERENCE of speeds (30-20=10 km/h, the rule that applies only when trains move in the SAME direction) instead of the sum gives 90 seconds; a plain arithmetic slip gives 25 seconds; forgetting to include one train's length in the total distance gives 36 seconds.",
+      "concept_group_id": "apt-tsd-two-trains-opposite-direction-crossing",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-tw-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Time & Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A can do a piece of work in 10 days and B can do it in 15 days. In how many days will they finish the work together?",
+      "options": [
+        {
+          "body": "6 days",
+          "isCorrect": true
+        },
+        {
+          "body": "25 days",
+          "isCorrect": false
+        },
+        {
+          "body": "5 days",
+          "isCorrect": false
+        },
+        {
+          "body": "12.5 days",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A's rate is 1/10 of the work per day and B's rate is 1/15 per day; combined rate = 1/10+1/15 = 3/30+2/30 = 5/30 = 1/6 of the work per day, so together they finish in 6 days. The common mistake of simply averaging the two individual times ((10+15)/2=12.5) instead of combining their work rates gives 12.5 days; the mistake of adding the two times directly gives 25 days; a plain arithmetic slip gives 5 days.",
+      "concept_group_id": "apt-tw-combined-work-rate-10-15",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-tw-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Time & Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A can do a work in 12 days. He works for 4 days and then leaves. B finishes the remaining work in 4 days. In how many days can B alone do the whole work?",
+      "options": [
+        {
+          "body": "6 days",
+          "isCorrect": true
+        },
+        {
+          "body": "8 days",
+          "isCorrect": false
+        },
+        {
+          "body": "16 days",
+          "isCorrect": false
+        },
+        {
+          "body": "12 days",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In 4 days, A completes 4/12=1/3 of the work, leaving 2/3 of the work for B to finish in 4 days, so B's rate is (2/3)/4=1/6 of the work per day -- meaning B alone would take 6 days for the whole work. The mistake of simply copying A's total time instead of computing B's own rate gives 12 days; a plain arithmetic slip gives 8 days; a generic near-miss guess gives 16 days.",
+      "concept_group_id": "apt-tw-partial-work-then-finish",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-tw-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Time & Work",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A and B together can complete a work in 12 days. A alone can complete it in 20 days. In how many days can B alone complete the work?",
+      "options": [
+        {
+          "body": "15 days",
+          "isCorrect": false
+        },
+        {
+          "body": "30 days",
+          "isCorrect": true
+        },
+        {
+          "body": "40 days",
+          "isCorrect": false
+        },
+        {
+          "body": "8 days",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The combined rate is 1/12 of the work per day, and A's rate alone is 1/20 per day, so B's rate is 1/12-1/20 = 5/60-3/60 = 2/60 = 1/30 per day, meaning B alone takes 30 days. The mistake of wrongly adding the two given rates instead of subtracting (1/12+1/20=8/60=1/7.5) gives roughly 8 days; a generic near-miss guess gives 15 days; a plain arithmetic slip gives 40 days.",
+      "concept_group_id": "apt-tw-find-b-alone-from-combined",
+      "source_citation": "R.S. Aggarwal, Quantitative Aptitude for Competitive Examinations",
+      "status": "draft"
+    }
+  ]
+}

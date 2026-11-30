@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "batch": "Polity Batch 07 -- Constitutional & Statutory Bodies",
+    "generated_at": "2026-09-05",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 9,
+    "target_cells": {
+      "Polity_Constitutional & Statutory Bodies_easy_mcq": 2,
+      "Polity_Constitutional & Statutory Bodies_medium_mcq": 6,
+      "Polity_Constitutional & Statutory Bodies_hard_mcq": 1
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk found vs. Bihar-Specific Polity & Governance -- Bihar's Lokayukta/Finance-Commission-for-Panchayats rows are Bihar-specific institutions or applied-to-Panchayats facts, distinct from these general national bodies (ECI, CAG, UPSC, Union Finance Commission, GST Council, NITI Aayog, Law Commission, NCSC, CVC).",
+      "Deliberately distinguishes constitutional bodies (ECI, CAG, UPSC, Finance Commission, GST Council, NCSC) from purely executive-resolution bodies (NITI Aayog, Law Commission) and from a body that moved from non-statutory to statutory (CVC) -- this three-way distinction is the topic's core testable nuance.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position rebalanced and absolutist wording reviewed via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-body-001",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 324, the Election Commission of India is responsible for the superintendence, direction, and control of elections to which of the following?",
+      "options": [
+        {
+          "body": "Parliament, State Legislatures, and the offices of President and Vice-President",
+          "isCorrect": true
+        },
+        {
+          "body": "Panchayats and Municipalities only",
+          "isCorrect": false
+        },
+        {
+          "body": "Cooperative societies registered under state cooperative laws",
+          "isCorrect": false
+        },
+        {
+          "body": "Internal elections within registered political parties",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 324 vests the Election Commission of India with superintendence, direction, and control over elections to Parliament, State Legislatures, and the offices of President and Vice-President. Elections to Panchayats and Municipalities are instead the responsibility of a separate State Election Commission under Articles 243K and 243ZA -- a distinct body in each state, not the ECI.",
+      "concept_group_id": "pol-body-eci-jurisdiction-art324",
+      "source_citation": "Article 324; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-002",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Comptroller and Auditor General (CAG) of India, established under Article 148, is often described by what title reflecting its core function?",
+      "options": [
+        {
+          "body": "'Guardian of the Constitution'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Watchdog of Fundamental Rights'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Custodian of the Consolidated Fund'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Guardian of the Public Purse'",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The CAG audits the accounts of the Union and state governments and reports on the regularity and propriety of public expenditure, which has earned it the description 'Guardian of the Public Purse'. Its reports are examined by the Public Accounts Committee, giving Parliament and state legislatures a mechanism to hold the executive accountable for how sanctioned funds were actually spent.",
+      "concept_group_id": "pol-body-cag-guardian-public-purse",
+      "source_citation": "Article 148; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-003",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Union Public Service Commission (UPSC), constituted under Article 315, enjoys a specific safeguard regarding removal of its members. What is it?",
+      "options": [
+        {
+          "body": "Members can be removed at any time by a simple executive order issued by the Union Cabinet",
+          "isCorrect": false
+        },
+        {
+          "body": "A member can be removed only after the Supreme Court, on Presidential reference, holds an inquiry and recommends it",
+          "isCorrect": true
+        },
+        {
+          "body": "Members serve at the pleasure of Parliament and can be removed by a simple majority resolution in either House",
+          "isCorrect": false
+        },
+        {
+          "body": "Members cannot be removed under any circumstances whatsoever during their fixed term of office",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 317 protects UPSC members' independence by requiring that removal (on grounds such as misbehaviour) happen only after the President refers the matter to the Supreme Court, which holds an inquiry and reports on whether removal is warranted -- a safeguard structurally similar to the process protecting judges, reflecting the UPSC's intended insulation from routine political pressure.",
+      "concept_group_id": "pol-body-upsc-removal-supreme-court-inquiry",
+      "source_citation": "Article 317; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-004",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 280, how frequently is the Union Finance Commission constituted, and what is its principal function?",
+      "options": [
+        {
+          "body": "Once in 10 years; its role is to draft the Union Budget on behalf of the Finance Ministry each year",
+          "isCorrect": false
+        },
+        {
+          "body": "Once in 2 years; its role is to fix the salaries of All India Service officers across the country",
+          "isCorrect": false
+        },
+        {
+          "body": "Only once, at the Constitution's commencement, with no provision anywhere for its reconstitution",
+          "isCorrect": false
+        },
+        {
+          "body": "Once in 5 years; to recommend how net tax proceeds are shared between the Union and the states",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 280 requires the President to constitute a Finance Commission every 5 years (or earlier if necessary) to recommend how net proceeds of taxes should be distributed between the Union and the states, and how the states' share should be allocated among themselves -- alongside recommendations on grants-in-aid and measures needed to augment a state's Consolidated Fund to support its Panchayats and Municipalities.",
+      "concept_group_id": "pol-body-union-finance-commission-5-years",
+      "source_citation": "Article 280; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-005",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Goods and Services Tax (GST) Council, established under Article 279A by the 101st Constitutional Amendment Act, 2016, is chaired by whom?",
+      "options": [
+        {
+          "body": "The Prime Minister",
+          "isCorrect": false
+        },
+        {
+          "body": "The Chairman of the Finance Commission",
+          "isCorrect": false
+        },
+        {
+          "body": "The Union Finance Minister",
+          "isCorrect": true
+        },
+        {
+          "body": "The Cabinet Secretary",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 279A establishes the GST Council, chaired by the Union Finance Minister, with the Union Minister of State for Finance and each state's own Finance/Revenue Minister as members. It makes recommendations on GST rates, exemptions, and related rules -- one of the few constitutional bodies that formally brings Union and state finance ministers together as voting participants in a shared decision-making forum.",
+      "concept_group_id": "pol-body-gst-council-chairperson-fm",
+      "source_citation": "Article 279A; 101st Amendment Act, 2016; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-006",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "NITI Aayog, which replaced the Planning Commission in 2015, holds what constitutional or statutory status?",
+      "options": [
+        {
+          "body": "It is a constitutional body, created directly by a specific Constitutional Amendment Act",
+          "isCorrect": false
+        },
+        {
+          "body": "It is a statutory body, created by a dedicated Act of Parliament establishing its powers",
+          "isCorrect": false
+        },
+        {
+          "body": "It is neither constitutional nor statutory -- set up by Cabinet resolution, like the Planning Commission before it",
+          "isCorrect": true
+        },
+        {
+          "body": "It is a quasi-judicial body holding powers broadly equivalent to those of a civil court",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Like the Planning Commission it replaced, NITI Aayog (National Institution for Transforming India) has no constitutional or statutory basis -- it was established purely through a Union Cabinet resolution in January 2015, functioning as the government's policy think tank rather than as a body with independent constitutional authority or one created by an Act of Parliament.",
+      "concept_group_id": "pol-body-niti-aayog-non-constitutional-executive-resolution",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on NITI Aayog",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-007",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Law Commission of India, which reviews and recommends reform of laws, holds what institutional status?",
+      "options": [
+        {
+          "body": "It is a permanent constitutional body functioning under its own dedicated Article of the Constitution",
+          "isCorrect": false
+        },
+        {
+          "body": "It is a permanent statutory body, fixed in place by its own standing Act of Parliament",
+          "isCorrect": false
+        },
+        {
+          "body": "It is non-statutory, periodically reconstituted by Law Ministry order, with no continuous existence",
+          "isCorrect": true
+        },
+        {
+          "body": "It is a specialized Supreme Court bench dedicated exclusively to hearing law-reform references",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Law Commission of India has no constitutional or standing statutory basis at all -- each 'Commission' (the current one being one in a numbered series since 1955) is periodically reconstituted for a fixed term through an executive order of the Ministry of Law and Justice, lapsing when that term ends unless a fresh Commission is separately notified.",
+      "concept_group_id": "pol-body-law-commission-non-statutory-periodic",
+      "source_citation": "M. Laxmikanth, Indian Polity, Ch. on Law Commission",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-008",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The National Commission for Scheduled Castes (NCSC), a constitutional body under Article 338, took its present separate form following which development?",
+      "options": [
+        {
+          "body": "The 89th Amendment, 2003, splitting the combined SC/ST Commission into Article 338 (SC) and new Article 338A (ST) bodies",
+          "isCorrect": true
+        },
+        {
+          "body": "The original 1950 Constitution, which provided wholly separate SC and ST commissions from the very outset",
+          "isCorrect": false
+        },
+        {
+          "body": "The 42nd Amendment Act, 1976, which first created any commission for SCs or STs",
+          "isCorrect": false
+        },
+        {
+          "body": "A Supreme Court directive in the Indra Sawhney case, mandating that the commission be created",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 338 originally established a single National Commission for Scheduled Castes and Scheduled Tribes. The 89th Amendment Act, 2003 split this into two distinct constitutional bodies: the National Commission for Scheduled Castes (retained under Article 338) and a new National Commission for Scheduled Tribes (under the newly inserted Article 338A), giving each community's concerns a dedicated body.",
+      "concept_group_id": "pol-body-ncsc-89th-caa-split",
+      "source_citation": "Article 338; Article 338A; 89th Amendment Act, 2003; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-body-009",
+      "subject": "Polity",
+      "topic": "Constitutional & Statutory Bodies",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Central Vigilance Commission (CVC) illustrates a distinctive institutional trajectory among India's anti-corruption/oversight bodies. What is it?",
+      "options": [
+        {
+          "body": "It was created directly by the Constitution in 1950 and has remained a constitutional body from that point forward",
+          "isCorrect": false
+        },
+        {
+          "body": "It began in 1964 as a non-statutory body (Santhanam Committee's idea), gaining statutory status only via the CVC Act, 2003",
+          "isCorrect": true
+        },
+        {
+          "body": "It was a statutory body from its 1964 inception, later upgraded to full constitutional status in 2003",
+          "isCorrect": false
+        },
+        {
+          "body": "It has remained purely non-statutory throughout, like NITI Aayog and the Law Commission, without any change in status",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Unlike bodies that started and remain non-statutory (NITI Aayog, the Law Commission) or bodies with constitutional status from the outset (UPSC, CAG, ECI), the CVC's status actually changed over time: it was set up in 1964 purely through a Union Government executive resolution, based on the Santhanam Committee's recommendation on preventing corruption, and it was only in 2003 -- through the CVC Act -- that Parliament gave it a statutory (though still not constitutional) foundation.",
+      "concept_group_id": "pol-body-cvc-non-statutory-to-statutory-2003",
+      "source_citation": "CVC Act, 2003; M. Laxmikanth, Indian Polity, Ch. on Central Vigilance Commission",
+      "status": "draft"
+    }
+  ]
+}

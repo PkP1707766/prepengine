@@ -1,0 +1,918 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 05b (History & Culture topic) -- Part B: 27 fresh questions, drawing on Orange Book pages 22-23 (Medieval History, previously only lightly mined) and pages 48-58 (Art & Culture/Language & Literature/Architecture, almost entirely untouched by Papers I+II)",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 27,
+    "target_cells": {
+      "Bihar_History & Culture_easy_mcq": 2,
+      "Bihar_History & Culture_medium_mcq": 13,
+      "Bihar_History & Culture_hard_mcq": 10,
+      "Bihar_History & Culture_hard_statement_based": 1,
+      "Bihar_History & Culture_hard_match_the_following": 1
+    },
+    "status_all": "draft",
+    "dedup_note": [
+      "Combined with the 29 questions in bihar_special3_batch_05_history_culture_reserve.json (18 medium + 11 hard), this batch's 2 easy + 13 medium + 10 hard_mcq + 1 hard_statement + 1 hard_match brings History & Culture to 2 easy + 31 medium + 21 hard_mcq + 1 hard_statement + 1 hard_match = 56 total, matching the confirmed Paper III target_cells exactly.",
+      "Papers I+II's History & Culture content (150 questions total) leaned heavily on Ancient/Medieval/Modern political and dynastic history, with only a thin slice of Culture proper (Madhubani's Kachni-vs-Bharni styles, one specific Chhath ritual day, Vidyapati's Nachari-Bhakti genre, Angika, Kaithi script, Jhijhiya, Devkinandan Khatri, Bidesia's Kolkata-migration-critique angle, Panji Prabandh genealogy, Shravani Mela). This batch deliberately targets the largely-untouched REST of the Art & Culture/Language & Literature/Architecture chapters: folk dance forms beyond Jhijhiya, the music/gharana chapter entirely, most festivals beyond one Chhath day, most major literary figures (Renu, Dinkar, Baba Nagarjun, Ramvriksh Benipuri), and specific architecture (Maner Sharif) and art (Manjusha, Madhubani patronage) not yet tested.",
+      "Two items needed care to stay distinct from already-live facts: the Chhath statement_based question (bs3-hc-1352) tests Days 1, 2 and 4 of the ritual, deliberately avoiding Day 3 (Sandhya Arghya), which Paper I's bs1-hc-chhath-sandhya-arghya-day3 already covers. Bidesia (bs3-hc-1330) is anchored to its basic definition and Bhikhari Thakur's authorship, not the Kolkata-migration-critique angle Paper II's bs2-hc-bidesia-kolkata-migration-critique already tested.",
+      "Vidyapati appears again here (bs3-hc-1344, epithet 'Maithil Kokil' and his Padavali) after already being used in Paper I for the Nachari/Bhakti genre -- these are two distinct facts about the same historical figure (an epithet+major-work identification vs. a specific devotional genre he is credited with), the same pattern as this project's other 'same person/place, different fact' questions.",
+      "POST-DRAFTING CORRECTION: bs3-hc-1341 originally drafted as a Maner Sharif/Chhoti Dargah/Makhdum Daulat question, then caught by a keyword-overlap semantic-duplicate pass as WORD-FOR-WORD identical to the already-live bs1-hc-maner-sharif-two-dargahs (whose own explanation already names Chhoti Dargah/Makhdum Daulat/1616/Ibrahim Khan). Replaced with a fresh, unrelated fact (Rahul Sankrityayan's honorific title) rather than reworded around the same subject, to avoid any residual repetition risk."
+    ],
+    "sourcing_note": [
+      "The Medieval-chapter facts (pages 22-23) and the Art & Culture/Literature/Architecture facts (pages 48-58) are both drawn directly from the Orange Book, cited per this project's standard practice for book-sourced content."
+    ],
+    "flagged_for_extra_review": [],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy.",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='History & Culture', type, difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft'); match_the_following/statement_based rows additionally carry question_data."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-hc-1330",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Bidesia', a folk theatre form from the Bhojpuri-speaking region, was created by which figure, remembered as the 'Shakespeare of Bhojpuri'?",
+      "options": [
+        {
+          "body": "Bhikhari Thakur",
+          "isCorrect": true
+        },
+        {
+          "body": "Vidyapati",
+          "isCorrect": false
+        },
+        {
+          "body": "Devkinandan Khatri",
+          "isCorrect": false
+        },
+        {
+          "body": "Baba Nagarjun",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bhikhari Thakur, remembered as the 'Shakespeare of Bhojpuri', created the Bidesia folk theatre form, addressing themes of migration and its social costs -- distinct from Vidyapati's Maithili devotional poetry, Devkinandan Khatri's Hindi fantasy fiction, or Baba Nagarjun's Hindi/Maithili verse.",
+      "concept_group_id": "bs3-hc-bidesia-bhikhari-thakur-definition",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1331",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Chaita', a Bihar folk-song form sung in the Hindu month of Chait (spring), is thematically centred on:",
+      "options": [
+        {
+          "body": "Bidding farewell to a soldier heading to war",
+          "isCorrect": false
+        },
+        {
+          "body": "The spring season's mood, often using the word 'Rama' as a refrain",
+          "isCorrect": true
+        },
+        {
+          "body": "A bride's grief at leaving her natal home",
+          "isCorrect": false
+        },
+        {
+          "body": "Praise for a newly-installed village deity",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'Chaita' is sung in the spring month of Chait, its lyrics typically reflecting the season's mood and often using 'Rama' as a refrain -- distinct from the monsoon-themed Kajari, the separation-themed Birha, or bridal-farewell songs.",
+      "concept_group_id": "bs3-hc-chaita-spring-song",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1332",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Birha', a folk-song form popular in Bihar's Bhojpuri-speaking region, centres on which theme?",
+      "options": [
+        {
+          "body": "Devotional praise of Surya, the sun god",
+          "isCorrect": false
+        },
+        {
+          "body": "Celebration of a good harvest",
+          "isCorrect": false
+        },
+        {
+          "body": "The pain of separation, often linked to migration",
+          "isCorrect": true
+        },
+        {
+          "body": "A wedding-day blessing sung by the groom's family",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'Birha' centres on the pain of separation (viraha), frequently tied to the social reality of migration -- a distinct emotional register from harvest songs, sun-worship devotionals, or wedding blessings.",
+      "concept_group_id": "bs3-hc-birha-separation-song",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1333",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Phaguwa' songs are specifically associated with which festival?",
+      "options": [
+        {
+          "body": "Chhath",
+          "isCorrect": false
+        },
+        {
+          "body": "Sama-Chakeva",
+          "isCorrect": false
+        },
+        {
+          "body": "Makar Sankranti",
+          "isCorrect": false
+        },
+        {
+          "body": "Holi",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'Phaguwa' songs are sung specifically during Holi (named for the Hindu month of Phalgun), forming part of Bihar's broader folk-music tradition alongside seasonal and life-cycle songs tied to other festivals.",
+      "concept_group_id": "bs3-hc-phaguwa-holi-songs",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1334",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Sonepur Mela, held on Kartik Purnima at the confluence of the Ganga and Gandak, is best known as:",
+      "options": [
+        {
+          "body": "Asia's largest cattle fair",
+          "isCorrect": true
+        },
+        {
+          "body": "India's oldest continuously-running book fair",
+          "isCorrect": false
+        },
+        {
+          "body": "The largest annual gathering of Bihar's folk-theatre troupes",
+          "isCorrect": false
+        },
+        {
+          "body": "A dedicated handicrafts export exhibition",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sonepur Mela, held annually on Kartik Purnima at the historic Hariharkshetra (the Ganga-Gandak confluence), is known as Asia's largest cattle fair -- a livestock and trade event with ancient origins, not a book fair, theatre gathering, or handicrafts exhibition.",
+      "concept_group_id": "bs3-hc-sonepur-mela-asia-largest-cattle-fair",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1335",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Sama-Chakeva', a winter folk festival celebrated chiefly in the Mithila region, marks which relationship?",
+      "options": [
+        {
+          "body": "The bond between a village and its presiding deity",
+          "isCorrect": false
+        },
+        {
+          "body": "The bond between brothers and sisters",
+          "isCorrect": true
+        },
+        {
+          "body": "The bond between a guru and disciple",
+          "isCorrect": false
+        },
+        {
+          "body": "The bond between a farmer and the land",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sama-Chakeva celebrates the bond between brothers and sisters: girls fashion clay idols of the birds Sama and Chakeva and recount folk tales built around their story, a Mithila-region tradition distinct from Raksha Bandhan though addressing a similar theme.",
+      "concept_group_id": "bs3-hc-sama-chakeva-brother-sister",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1336",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Madhushravani', observed by newly-married women in the Mithila region during Shravan, features storytelling centred on which deity?",
+      "options": [
+        {
+          "body": "Vishahari",
+          "isCorrect": false
+        },
+        {
+          "body": "Chhathi Maiya",
+          "isCorrect": false
+        },
+        {
+          "body": "Mansa Devi, the snake goddess",
+          "isCorrect": true
+        },
+        {
+          "body": "Durga",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Madhushravani, a Mithila tradition observed by newly-married women during the month of Shravan, centres on storytelling about Mansa Devi, the snake goddess -- a theme it shares in spirit, though not in specific ritual form, with Bhagalpur's separate Bihula-Vishahari tradition.",
+      "concept_group_id": "bs3-hc-madhushravani-mansa-devi",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1337",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Bihula-Vishahari', an annual observance in the Anga region (Bhagalpur), is centred on protection from which danger?",
+      "options": [
+        {
+          "body": "Crop failure due to drought",
+          "isCorrect": false
+        },
+        {
+          "body": "Epidemic disease",
+          "isCorrect": false
+        },
+        {
+          "body": "River flooding",
+          "isCorrect": false
+        },
+        {
+          "body": "Snakebite",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihula-Vishahari, observed chiefly in the Anga region around Bhagalpur, centres on worship of Mansa Devi for protection from snakebite -- distinct from drought, flood, or epidemic-focused observances elsewhere in Bihar's festival calendar.",
+      "concept_group_id": "bs3-hc-bihula-vishahari-snakebite-bhagalpur",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1338",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Malmas Mela', held at Rajgir, occurs on which cycle?",
+      "options": [
+        {
+          "body": "On a three-year cycle, timed to the intercalary 'Adhik Maas'",
+          "isCorrect": true
+        },
+        {
+          "body": "Annually, during the month of Kartik",
+          "isCorrect": false
+        },
+        {
+          "body": "On a twelve-year cycle, like the Kumbh Mela",
+          "isCorrect": false
+        },
+        {
+          "body": "Twice yearly, at each equinox",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Malmas Mela at Rajgir is held roughly once every three years, timed to the intercalary lunar month known as 'Adhik Maas' (or Malmas) -- a distinct cycle from the annual Kartik-Purnima-timed Sonepur Mela or the twelve-year Kumbh cycle.",
+      "concept_group_id": "bs3-hc-malmas-mela-rajgir-adhik-maas",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1339",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "'Manjusha Art', a scroll-painting tradition from the Anga region (Bhagalpur) built around the Bihula-Vishahari folklore, is distinctive for which stylistic constraint?",
+      "options": [
+        {
+          "body": "It is painted exclusively on dried banana leaves",
+          "isCorrect": false
+        },
+        {
+          "body": "It is limited to a palette of three colours: pink, green and yellow",
+          "isCorrect": true
+        },
+        {
+          "body": "It depicts aquatic animals and river scenes as its sole subject matter",
+          "isCorrect": false
+        },
+        {
+          "body": "It may be practised exclusively by temple priests",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Manjusha Art is distinctive for its limited palette of just three colours -- pink, green and yellow -- used to depict the Bihula-Vishahari folklore in scroll form, a constraint distinct from Madhubani painting's much broader natural-pigment palette.",
+      "concept_group_id": "bs3-hc-manjusha-art-three-colours",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1340",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Vajjika', spoken in the Vaishali-Muzaffarpur-Sitamarhi belt, is generally regarded as:",
+      "options": [
+        {
+          "body": "A wholly separate language, unrelated to any other Bihari language",
+          "isCorrect": false
+        },
+        {
+          "body": "A dialect of Bhojpuri specific to the Vaishali region",
+          "isCorrect": false
+        },
+        {
+          "body": "A dialect of Maithili, associated with the ancient land of the Lichhavis",
+          "isCorrect": true
+        },
+        {
+          "body": "A liturgical language reserved specifically for Jain religious texts",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Vajjika is generally regarded as a dialect of Maithili, spoken across the Vaishali-Muzaffarpur-Sitamarhi belt -- the ancient territory of the Lichhavis -- rather than an unrelated language, a Bhojpuri dialect, or a purely liturgical Jain language.",
+      "concept_group_id": "bs3-hc-vajjika-maithili-dialect-lichhavi",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1341",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rahul Sankrityayan, closely associated with Bihar's literary and political history, is widely honoured with which title?",
+      "options": [
+        {
+          "body": "'Bhojpuri ka Shakespeare'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Kalam ka Jadugar'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Rashtrakavi'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Father of Indian Travelogue' (Ghumakkad Shastra)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rahul Sankrityayan, a polyglot scholar closely tied to Bihar's Kisan Andolan and Hindi literary tradition, is honoured as the 'Father of Indian Travelogue' for pioneering the genre with his 'Ghumakkad Shastra' -- the other three titles belong respectively to Bhikhari Thakur, Ramvriksh Benipuri, and Ramdhari Singh Dinkar.",
+      "concept_group_id": "bs3-hc-rahul-sankrityayan-travelogue-father",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1342",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Madhubani painting's rise to national and international acclaim is particularly associated with which two artists?",
+      "options": [
+        {
+          "body": "Jagdamba Devi and Mahasundari Devi",
+          "isCorrect": true
+        },
+        {
+          "body": "Sewak Ram and Hulas Lal",
+          "isCorrect": false
+        },
+        {
+          "body": "Dhiman and Vitpala",
+          "isCorrect": false
+        },
+        {
+          "body": "Amrita Sher-Gil and Nandalal Bose",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jagdamba Devi and Mahasundari Devi are the two artists most closely associated with bringing Madhubani painting to national and international acclaim -- Sewak Ram and Hulas Lal are instead associated with the separate Patna Qalam miniature-painting tradition.",
+      "concept_group_id": "bs3-hc-madhubani-jagdamba-mahasundari-devi",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1343",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "'Sohar' songs, sung by women in Bihar, are traditionally associated with which occasion?",
+      "options": [
+        {
+          "body": "A funeral procession",
+          "isCorrect": false
+        },
+        {
+          "body": "Childbirth",
+          "isCorrect": true
+        },
+        {
+          "body": "The start of the monsoon",
+          "isCorrect": false
+        },
+        {
+          "body": "A newly-elected Panchayat member taking office",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "'Sohar' songs are traditionally sung by women to celebrate childbirth, most commonly the birth of a son -- one of several life-cycle and seasonal song forms (alongside Chaita, Kajari and Birha) in Bihar's folk-music tradition.",
+      "concept_group_id": "bs3-hc-sohar-childbirth-songs",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1344",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Shehnai maestro Ustad Bismillah Khan, honoured with the Bharat Ratna in 2001, was born in which Bihar town?",
+      "options": [
+        {
+          "body": "Bettiah",
+          "isCorrect": false
+        },
+        {
+          "body": "Darbhanga",
+          "isCorrect": false
+        },
+        {
+          "body": "Dumraon",
+          "isCorrect": true
+        },
+        {
+          "body": "Gaya",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ustad Bismillah Khan was born in Dumraon, Bihar, and went on to become the shehnai's most celebrated exponent, honoured with the Bharat Ratna in 2001 -- Dumraon, not any of the three Dhrupad-gharana towns, is his birthplace.",
+      "concept_group_id": "bs3-hc-bismillah-khan-dumraon-bharat-ratna",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1345",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In Bihar's folk-music tradition, which pairing correctly matches an instrument to its typical role?",
+      "options": [
+        {
+          "body": "Dholak: reserved for professional male musicians; Harmonium: reserved for women performers",
+          "isCorrect": false
+        },
+        {
+          "body": "Dholak: reserved strictly for classical Dhrupad performances; Harmonium: used specifically in Buddhist monasteries",
+          "isCorrect": false
+        },
+        {
+          "body": "Dholak: a wind instrument; Harmonium: a stringed instrument",
+          "isCorrect": false
+        },
+        {
+          "body": "Dholak: the standard rhythmic backbone of village music and weddings; Harmonium: melodic accompaniment for folk singers",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Dholak, a two-sided hand drum, is the rhythmic backbone of Bihar's village music and wedding celebrations, while the Harmonium provides melodic accompaniment for folk singers performing forms like Bidesia and Kajari -- neither is a wind or stringed instrument, and neither is restricted to classical, monastic, or gender-specific use.",
+      "concept_group_id": "bs3-hc-dholak-harmonium-folk-instruments",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1346",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under King Devapala, the Pala empire is described as reaching its widest territorial extent. Devapala is also associated with which specific act concerning the Pala capital?",
+      "options": [
+        {
+          "body": "He shifted the capital to Munger",
+          "isCorrect": true
+        },
+        {
+          "body": "He shifted the capital from Vikramshila to Nalanda",
+          "isCorrect": false
+        },
+        {
+          "body": "He permanently relocated the capital outside Bihar altogether",
+          "isCorrect": false
+        },
+        {
+          "body": "He abolished the concept of a fixed capital, ruling from a mobile court",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Devapala, under whom the Pala empire reached its widest territorial extent, is associated with shifting the Pala capital to Munger -- a specific administrative act distinct from the empire's separately-noted monastic patronage (Vikramshila, founded by his father Dharmapala) or its military expansion.",
+      "concept_group_id": "bs3-hc-devapala-capital-munger",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1347",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among the Sena dynasty's rulers, how do its founder and its first great (most celebrated) ruler differ?",
+      "options": [
+        {
+          "body": "They are the same person -- Vijay Sen founded the dynasty and was also its most celebrated ruler",
+          "isCorrect": false
+        },
+        {
+          "body": "Samanta Sen founded the dynasty; Vijay Sen, a later successor, is remembered as its first great ruler",
+          "isCorrect": true
+        },
+        {
+          "body": "Vijay Sen founded the dynasty; Samanta Sen, a later successor, is remembered as its first great ruler",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither Samanta Sen nor Vijay Sen belonged to the Sena dynasty",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Samanta Sen founded the Sena dynasty, but it was Vijay Sen, a later successor, who is remembered as its first great (most celebrated) ruler -- a founder-versus-most-celebrated-ruler distinction similar in shape to other Bihar dynastic sequences where the dynasty's true founder is less famous than a later consolidator.",
+      "concept_group_id": "bs3-hc-sena-samanta-vs-vijay-founder",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1348",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Sena dynasty's rise marked a religious shift in the Bihar-Bengal region, compared to the preceding Pala period. What was this shift?",
+      "options": [
+        {
+          "body": "From Brahmanical Hinduism back toward Buddhist patronage",
+          "isCorrect": false
+        },
+        {
+          "body": "From Buddhism directly to Islam, bypassing any Hindu revival",
+          "isCorrect": false
+        },
+        {
+          "body": "From the Palas' Buddhist patronage toward a more explicitly Brahmanical-Hindu orientation",
+          "isCorrect": true
+        },
+        {
+          "body": "No meaningful religious shift occurred between the Palas and the Senas",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Sena dynasty's rise marked a shift from the preceding Palas' strong Buddhist patronage (Vikramshila, Odantapuri) toward a more explicitly Brahmanical-Hindu religious orientation -- a genuine change in royal religious affiliation, not a reversion, a direct jump to Islam, or an absence of change.",
+      "concept_group_id": "bs3-hc-sena-brahmanical-shift-from-pala-buddhism",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1349",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The renowned Sanskrit poet Jayadeva, author of the 'Geet Govind', is associated with which royal court?",
+      "options": [
+        {
+          "body": "The Pala court under Devapala",
+          "isCorrect": false
+        },
+        {
+          "body": "The Mauryan court under Ashoka",
+          "isCorrect": false
+        },
+        {
+          "body": "The Gupta court under Samudragupta",
+          "isCorrect": false
+        },
+        {
+          "body": "The Sena court",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jayadeva, author of the devotional Sanskrit poem 'Geet Govind' centred on Radha-Krishna, was associated with the Sena court -- part of the same Brahmanical-Hindu cultural flowering that distinguished Sena patronage from the preceding Buddhist-leaning Palas.",
+      "concept_group_id": "bs3-hc-jayadeva-geet-govind-sena-court",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1350",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 'Ashtasahasrika Prajnaparamita' is significant to Bihar's Buddhist manuscript tradition chiefly as:",
+      "options": [
+        {
+          "body": "An example of the illustrated Buddhist manuscripts produced under Pala-era patronage",
+          "isCorrect": true
+        },
+        {
+          "body": "The earliest known Pali-language inscription found in Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "The founding charter establishing Nalanda as a monastic university",
+          "isCorrect": false
+        },
+        {
+          "body": "A legal code governing conduct within Vikramshila's monastic community",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 'Ashtasahasrika Prajnaparamita' is significant as an example of the illustrated Buddhist manuscripts produced under Pala-era royal and monastic patronage -- a manuscript-tradition artefact, not an inscription, a founding charter, or a legal code.",
+      "concept_group_id": "bs3-hc-ashtasahasrika-prajnaparamita-pala-manuscript",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1351",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Phanishwar Nath Renu, a pioneer of 'Anchalik' (regional) Hindi fiction, set his best-known novel 'Maila Anchal' in which part of Bihar, and which of his stories became the film 'Teesri Kasam'?",
+      "options": [
+        {
+          "body": "Set in rural Purnia; the story 'Panchlait' became 'Teesri Kasam'",
+          "isCorrect": false
+        },
+        {
+          "body": "Set in rural Purnia; the story 'Mare Gaye Gulfam' became 'Teesri Kasam'",
+          "isCorrect": true
+        },
+        {
+          "body": "Set in rural Champaran; the story 'Mare Gaye Gulfam' became 'Teesri Kasam'",
+          "isCorrect": false
+        },
+        {
+          "body": "Set in rural Gaya; a story of the same title, 'Teesri Kasam', became the film",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Renu's 'Maila Anchal' is set in rural Purnia district, portraying regional life in vivid dialect-inflected Hindi; separately, his story 'Mare Gaye Gulfam' was adapted into the acclaimed film 'Teesri Kasam' -- two distinct works, easy to conflate since both are closely associated with Renu's Purnia-rooted fiction.",
+      "concept_group_id": "bs3-hc-renu-maila-anchal-purnia-teesri-kasam",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1352",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Ramdhari Singh 'Dinkar', honoured as India's 'Rashtrakavi', was born in which Bihar location, and which of his works won the Jnanpith Award?",
+      "options": [
+        {
+          "body": "Born in Muzaffarpur; his work 'Urvashi' won the Jnanpith Award",
+          "isCorrect": false
+        },
+        {
+          "body": "Born in Simariya (Begusarai); his work 'Rashmirathi' won the Jnanpith Award",
+          "isCorrect": false
+        },
+        {
+          "body": "Born in Simariya (Begusarai); his work 'Urvashi' won the Jnanpith Award",
+          "isCorrect": true
+        },
+        {
+          "body": "Born in Simariya (Begusarai); his work 'Kurukshetra' won the Jnanpith Award",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ramdhari Singh 'Dinkar', India's 'Rashtrakavi' (National Poet), was born in Simariya, Begusarai district. Among his major works -- Rashmirathi, Urvashi, Kurukshetra, and Sanskriti ke Char Adhyaya -- it was 'Urvashi' specifically that won him the Jnanpith Award, India's highest literary honour.",
+      "concept_group_id": "bs3-hc-dinkar-simariya-urvashi-jnanpith",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1353",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Baba Nagarjun, honoured as a 'Janakavi' (People's Poet), wrote in Hindi and Maithili under which pen name specifically for his Maithili work?",
+      "options": [
+        {
+          "body": "'Sahitya Ratna'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Dinkar'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Kokil'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Yatri'",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Baba Nagarjun wrote his Maithili-language work under the pen name 'Yatri', while publishing his Hindi work (such as 'Yugdhara' and 'Balchanwa') under his own name -- 'Dinkar' and 'Kokil' belong to entirely different Bihar literary figures (Ramdhari Singh Dinkar, and Vidyapati's 'Maithil Kokil' epithet, respectively).",
+      "concept_group_id": "bs3-hc-baba-nagarjun-yatri-pen-name",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1354",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Ramvriksh Benipuri, honoured with the epithet 'Kalam ka Jadugar' (Magician of the Pen), is particularly remembered for which work?",
+      "options": [
+        {
+          "body": "'Maati Ki Moortein'",
+          "isCorrect": true
+        },
+        {
+          "body": "'Chandrakanta'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Maila Anchal'",
+          "isCorrect": false
+        },
+        {
+          "body": "'Padavali'",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ramvriksh Benipuri, called 'Kalam ka Jadugar' (Magician of the Pen), is particularly remembered for 'Maati Ki Moortein' -- distinct from Devkinandan Khatri's 'Chandrakanta', Renu's 'Maila Anchal', or Vidyapati's 'Padavali'.",
+      "concept_group_id": "bs3-hc-benipuri-kalam-jadugar-maati-ki-moortein",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-hc-1355",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the Bihar folk dance form in List-I with the region or community it is chiefly associated with in List-II.",
+      "options": [
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-3, c-2, d-1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Jat-Jatin (a) is danced in the Mithila and Kosi regions during the monsoon (matches 1). Paika (b) is a martial dance from the tribal, Chotanagpur-influenced areas of south Bihar (matches 2). Bidesia (c), created by Bhikhari Thakur, belongs to the Bhojpuri-speaking region (matches 3). Kajari (d), performed across the whole state during the rainy season, is not tied to one specific sub-region (matches 4) -- so a-1, b-2, c-3, d-4 is correct. Kajari's pan-Bihar spread, unlike the other three region-specific dances, is the detail most likely to be mismatched.",
+      "concept_group_id": "bs3-hc-folk-dances-region-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Jat-Jatin",
+          "b. Paika",
+          "c. Bidesia",
+          "d. Kajari"
+        ],
+        "list_2": [
+          "1. Mithila and Kosi regions (monsoon)",
+          "2. Tribal, Chotanagpur-influenced areas",
+          "3. Bhojpuri-speaking region",
+          "4. Performed statewide, not region-specific"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-hc-1356",
+      "subject": "Bihar-Specific",
+      "topic": "History & Culture",
+      "type": "statement_based",
+      "difficulty": "hard",
+      "body": "Consider the following statements about the four-day ritual structure of Chhath Puja:",
+      "options": [
+        {
+          "body": "Only statement 1 is correct",
+          "isCorrect": false
+        },
+        {
+          "body": "Only statement 2 is correct",
+          "isCorrect": false
+        },
+        {
+          "body": "Both statements are correct",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither statement is correct",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Day 1 (Nahay-Khay) involves a ritual bath and a simple meal of lauki-bhaat; Day 2 (Kharna) is a day-long fast broken only in the evening with rasiaw-kheer and roti. Day 4 (Usha Arghya) closes the observance with an offering to the rising sun after a continuous fast of roughly 36 hours -- distinct from Day 3 (Sandhya Arghya), the evening offering to the setting sun, which is a separate ritual step in the same four-day sequence.",
+      "concept_group_id": "bs3-hc-chhath-four-day-structure-statements",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "statements": [
+          "Statement 1: Day 1 of Chhath (Nahay-Khay) involves a ritual bath followed by a simple meal of lauki-bhaat, while Day 2 (Kharna) is a day-long fast broken only in the evening with rasiaw-kheer and roti.",
+          "Statement 2: Day 4 of Chhath (Usha Arghya) closes the observance with an offering to the rising sun, marking the end of a continuous fast of roughly 36 hours."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      }
+    }
+  ]
+}

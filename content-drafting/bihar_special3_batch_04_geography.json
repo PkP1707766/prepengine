@@ -1,0 +1,1253 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 04 (Geography topic) -- 37 questions: ~21 from a full re-read of the Orange Book's least-mined pages (83-89: Minerals, Transport, District-wise), ~16 from cross-verified web research after Papers I+II turned out to have already drawn 94 questions from this chapter",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 37,
+    "target_cells": {
+      "Bihar_Geography_easy_mcq": 3,
+      "Bihar_Geography_medium_mcq": 23,
+      "Bihar_Geography_medium_statement_based": 1,
+      "Bihar_Geography_medium_match_the_following": 1,
+      "Bihar_Geography_hard_mcq": 8,
+      "Bihar_Geography_hard_match_the_following": 1
+    },
+    "status_all": "draft",
+    "dedup_note": [
+      "Every fact below was checked against all 94 live bs1-geo-*/bs2-geo-* rows (Papers I+II) before drafting -- this batch deliberately avoids the mineral-belt arc, pyrite/Amjhore monopoly, Jamui gold rush, NW-1 identity, first railway, NH31, Patna's runway constraint, ECR/Hajipur, the West Champaran/Muzaffarpur/Gopalganj/Katihar/Someshwar/Kishanganj facts, the district-superlatives match (largest/smallest district, literacy, jute), Kanwar Jheel, Valmiki National Park's basic identity, Bhimbandh/Kaimur/Pant/Gautam Buddha sanctuaries, and Vikramshila Dolphin Sanctuary -- all already tested.",
+      "Two items needed special handling: Valmiki National Park (already tested for its basic 'only NP+Tiger Reserve' identity in Paper I) reappears here ONLY for the distinct, nested-area fact that the surrounding Valmiki Wildlife Sanctuary is a different, larger protected area than the National Park within it -- not a restatement. Munger's lowest sex ratio is a genuinely different metric from Paper II's already-used Gopalganj-highest fact, not a repeat."
+    ],
+    "sourcing_note": [
+      "The ~16 web-sourced facts are all cross-verified against at least one additional independent source (government/PIB/official-portal preferred): the 5 Ramsar sites against MoEF's own PDF list, the flood/embankment figures against India Water Portal + government FMISC data, the arsenic-contamination figures against peer-reviewed (NCBI/PMC) studies, the protected-areas list against Wikipedia's consolidated table.",
+      "One fact carries a residual figure discrepancy, flagged below rather than silently resolved: total National Highway length in Bihar is given as '5,900+ km and growing' by the Orange Book but '5,358 km' in a 2024 PIB parliamentary answer -- likely different measurement dates. The PIB figure (more recent, more authoritative) is used, with the Orange Book figure noted as an acceptable range in the explanation rather than picking one as definitively 'the' number."
+    ],
+    "flagged_for_extra_review": [
+      "bs3-geo-1036 (NH length 5,358 km per 2024 PIB data vs Orange Book's 5,900+ km): SME should confirm which figure to treat as authoritative before publishing, given the two respectable sources disagree by a non-trivial margin."
+    ],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy, especially bs3-geo-1036 (flagged above).",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Geography', type, difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft'); match_the_following/statement_based rows additionally carry question_data."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-geo-1001",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Which is the most recently created of Bihar's 38 districts?",
+      "options": [
+        {
+          "body": "Arwal",
+          "isCorrect": true
+        },
+        {
+          "body": "Sheikhpura",
+          "isCorrect": false
+        },
+        {
+          "body": "Shivhar",
+          "isCorrect": false
+        },
+        {
+          "body": "Banka",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Arwal, carved out of Jehanabad district in August 2001, is Bihar's most recently created district, and now forms part of the Magadh division with its headquarters about 65 km south of Patna.",
+      "concept_group_id": "bs3-geo-arwal-newest-district-2001",
+      "source_citation": "Cross-verified via Arwal district's own official government site (arwal.nic.in)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1002",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "The Bihar Remote Sensing Applications Centre (BRSAC), which supports the state with satellite-based mapping and monitoring, was established in which year?",
+      "options": [
+        {
+          "body": "1998",
+          "isCorrect": false
+        },
+        {
+          "body": "2005",
+          "isCorrect": false
+        },
+        {
+          "body": "1972",
+          "isCorrect": false
+        },
+        {
+          "body": "1985",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "BRSAC was established in 1985 to provide the Bihar government (and central agencies) with remote-sensing and geospatial support for planning, land-use, and disaster-monitoring applications.",
+      "concept_group_id": "bs3-geo-brsac-1985",
+      "source_citation": "Cross-verified via Bihar Prashasnik Sudhar Mission Society's asset records",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1003",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Patna's Sanjay Gandhi Biological Park, one of the oldest protected areas in the state, is best described as:",
+      "options": [
+        {
+          "body": "A riverine wetland bird sanctuary",
+          "isCorrect": false
+        },
+        {
+          "body": "A zoo (zoological park), established in 1969",
+          "isCorrect": true
+        },
+        {
+          "body": "A dry deciduous forest reserve",
+          "isCorrect": false
+        },
+        {
+          "body": "A dedicated gharial-breeding centre",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sanjay Gandhi Biological Park, in Patna, is a zoological park established in 1969 -- making it one of the oldest entries on Bihar's list of protected areas, though a zoo rather than a wildlife sanctuary or forest reserve in the stricter sense.",
+      "concept_group_id": "bs3-geo-sanjay-gandhi-park-1969",
+      "source_citation": "Cross-verified via Wikipedia's consolidated Protected Areas of Bihar list",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1004",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar is administratively grouped into 9 divisions (Pramandal), each comprising 3-6 districts. Which of the following is NOT one of these 9 divisions?",
+      "options": [
+        {
+          "body": "Tirhut",
+          "isCorrect": false
+        },
+        {
+          "body": "Kosi",
+          "isCorrect": false
+        },
+        {
+          "body": "Mithila",
+          "isCorrect": true
+        },
+        {
+          "body": "Saran",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's 9 divisions are Patna, Tirhut, Saran, Darbhanga, Kosi, Purnia, Bhagalpur, Munger and Magadh. 'Mithila' is a well-known cultural-linguistic region spanning several of these divisions (chiefly Darbhanga, Tirhut and Kosi) but is not itself one of the 9 administrative divisions.",
+      "concept_group_id": "bs3-geo-nine-divisions-not-mithila",
+      "source_citation": "Cross-verified via Wikipedia's Administrative divisions of Bihar page",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1005",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Nagi and Nakti Bird Sanctuaries, both formed around irrigation dams in Jamui district, were designated Ramsar sites (India's 81st and 82nd) in which year?",
+      "options": [
+        {
+          "body": "2020",
+          "isCorrect": false
+        },
+        {
+          "body": "2023",
+          "isCorrect": true
+        },
+        {
+          "body": "2018",
+          "isCorrect": false
+        },
+        {
+          "body": "2024",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nagi Bird Sanctuary (formed by the Nagi dam) and Nakti Bird Sanctuary (formed by the Nakti dam), both in Jamui district, were designated as India's 81st and 82nd Ramsar sites on 11 October 2023.",
+      "concept_group_id": "bs3-geo-nagi-nakti-ramsar-2023",
+      "source_citation": "Cross-verified via Down To Earth and the Ramsar Sites Information Service (rsis.ramsar.org)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1006",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In 2024, Bihar added two more Ramsar sites beyond Kanwar Jheel and the Jamui pair. Which two, and in which districts?",
+      "options": [
+        {
+          "body": "Gogabil Lake (Katihar) and Baraila Wetland (Vaishali)",
+          "isCorrect": false
+        },
+        {
+          "body": "Nagi Dam (Jamui) and Barh Wetland (Patna)",
+          "isCorrect": false
+        },
+        {
+          "body": "Kusheshwar Asthan (Darbhanga) and Motihari Lake (East Champaran)",
+          "isCorrect": false
+        },
+        {
+          "body": "Gokul Jalashay (Buxar) and Udaipur Jheel (West Champaran)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Gokul Jalashay in Buxar district (448 hectares) and Udaipur Jheel in West Champaran district (319 hectares) were both designated Ramsar sites in 2024, bringing Bihar's total to five.",
+      "concept_group_id": "bs3-geo-gokul-udaipur-ramsar-2024",
+      "source_citation": "Cross-verified via MoEF's official Ramsar Sites of India PDF (14.08.2024 edition)",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1007",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of 2024, how many Ramsar-designated wetland sites does Bihar have in total?",
+      "options": [
+        {
+          "body": "1",
+          "isCorrect": false
+        },
+        {
+          "body": "3",
+          "isCorrect": false
+        },
+        {
+          "body": "5",
+          "isCorrect": true
+        },
+        {
+          "body": "8",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar has 5 Ramsar sites as of 2024: Kanwar Jheel/Kabartal (2020), Nagi and Nakti Bird Sanctuaries (2023), and Gokul Jalashay and Udaipur Jheel (2024) -- together protecting roughly 4,500 hectares along the Central Asian Flyway.",
+      "concept_group_id": "bs3-geo-five-ramsar-sites-total",
+      "source_citation": "Cross-verified via MoEF's official Ramsar Sites of India PDF and the Bihar State Wetland Authority's site",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1008",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Mahatma Gandhi Setu, connecting Patna to Hajipur across the Ganga, is notable chiefly for being:",
+      "options": [
+        {
+          "body": "The first bridge across the Ganga to rely solely on private financing",
+          "isCorrect": false
+        },
+        {
+          "body": "One of India's longest river bridges",
+          "isCorrect": true
+        },
+        {
+          "body": "A bridge built for rail traffic, with no provision for road traffic",
+          "isCorrect": false
+        },
+        {
+          "body": "The narrowest of Bihar's major Ganga crossings",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Mahatma Gandhi Setu, linking Patna and Hajipur, is a road bridge across the Ganga and one of India's longest river bridges -- distinct from Bihar's other notable Ganga crossings such as the Digha-Sonpur JP Setu and the Aunta-Simaria bridge.",
+      "concept_group_id": "bs3-geo-mg-setu-patna-hajipur",
+      "source_citation": "Cross-verified via multiple independent public sources describing the Mahatma Gandhi Setu",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1009",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Kosi Rail Mahasetu holds particular significance for which reason?",
+      "options": [
+        {
+          "body": "It was the first bridge in India built specifically to carry high-speed rail",
+          "isCorrect": false
+        },
+        {
+          "body": "It replaced a much older bridge that had been washed away within a year of construction",
+          "isCorrect": false
+        },
+        {
+          "body": "A bridge built without any government funding, unlike Bihar's other major river crossings",
+          "isCorrect": false
+        },
+        {
+          "body": "It restored a rail link between the Mithila and Kosi regions that had been severed for decades",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Kosi Rail Mahasetu is historically significant for reconnecting the Mithila and Kosi regions by rail after a long-severed link -- a case where restoring old connectivity, not creating an entirely new route, was the achievement.",
+      "concept_group_id": "bs3-geo-kosi-rail-mahasetu",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1010",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bihar's multi-modal cargo terminals at Gaunipur and Kalughat, developed to ease trade with Bangladesh and the North-East, are located in which districts respectively?",
+      "options": [
+        {
+          "body": "Patna and Saran",
+          "isCorrect": true
+        },
+        {
+          "body": "Bhagalpur and Munger",
+          "isCorrect": false
+        },
+        {
+          "body": "Vaishali and Muzaffarpur",
+          "isCorrect": false
+        },
+        {
+          "body": "Patna and Bhagalpur",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Gaunipur (in Patna district) and Kalughat (in Saran district) are the two multi-modal terminals developed along National Waterway-1 to facilitate cargo movement toward Bangladesh and the North-East.",
+      "concept_group_id": "bs3-geo-gaunipur-kalughat-terminals",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1011",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which National Highway segment passing through Bihar forms part of the Golden Quadrilateral, and through which districts does it run?",
+      "options": [
+        {
+          "body": "NH-19 (old NH-2), through Kaimur, Rohtas and Aurangabad",
+          "isCorrect": true
+        },
+        {
+          "body": "NH-31, through Purnia, Kishanganj and Katihar",
+          "isCorrect": false
+        },
+        {
+          "body": "NH-28, through Muzaffarpur, Darbhanga and Madhubani",
+          "isCorrect": false
+        },
+        {
+          "body": "NH-30, through Patna, Arrah and Buxar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NH-19 (renumbered from the old NH-2) forms part of the Golden Quadrilateral and passes through Kaimur, Rohtas and Aurangabad in south Bihar -- distinct from NH-31, which serves the north-eastern districts and connects Bihar toward Assam.",
+      "concept_group_id": "bs3-geo-nh19-golden-quadrilateral",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1012",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following districts does NOT share a border with Jharkhand?",
+      "options": [
+        {
+          "body": "Rohtas",
+          "isCorrect": false
+        },
+        {
+          "body": "Banka",
+          "isCorrect": false
+        },
+        {
+          "body": "Munger",
+          "isCorrect": true
+        },
+        {
+          "body": "Nawada",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's 8 districts bordering Jharkhand (to the south) are Rohtas, Aurangabad, Gaya, Nawada, Jamui, Banka, Bhagalpur and Katihar. Munger, though close by and part of the same general mineral-belt region, does not itself touch the Jharkhand border.",
+      "concept_group_id": "bs3-geo-jharkhand-border-districts-not-munger",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1013",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Begusarai district's newer alluvial (Khadar) soil is particularly associated with which signature crop?",
+      "options": [
+        {
+          "body": "Litchi",
+          "isCorrect": false
+        },
+        {
+          "body": "Jute",
+          "isCorrect": false
+        },
+        {
+          "body": "Winter maize, where Begusarai ranks among the world's most productive belts",
+          "isCorrect": true
+        },
+        {
+          "body": "Makhana",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Begusarai's Khadar (newer alluvium) soil supports winter maize cultivation at a scale and productivity that places the district among the world's leading maize-growing belts -- a distinct crop identity from the litchi/jute/makhana associations of other Bihar districts.",
+      "concept_group_id": "bs3-geo-begusarai-khadar-winter-maize",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1014",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Mokama, in Patna district, sits on 'Tal' soil and is chiefly known for which agricultural specialisation?",
+      "options": [
+        {
+          "body": "Sugarcane",
+          "isCorrect": false
+        },
+        {
+          "body": "Cotton",
+          "isCorrect": false
+        },
+        {
+          "body": "Tobacco",
+          "isCorrect": false
+        },
+        {
+          "body": "Pulses such as lentils (masoor)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mokama's Tal soil, a seasonally-flooded backwater tract, supports pulse cultivation -- particularly lentils (masoor) -- as its signature crop, distinct from the rice-wheat, maize, or jute identities of Bihar's other soil-crop pairings.",
+      "concept_group_id": "bs3-geo-mokama-tal-lentils",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1015",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 'Adhwara Group' is a drainage-network term associated with which two districts?",
+      "options": [
+        {
+          "body": "Sitamarhi and Madhubani",
+          "isCorrect": true
+        },
+        {
+          "body": "Saharsa and Supaul",
+          "isCorrect": false
+        },
+        {
+          "body": "Gopalganj and Siwan",
+          "isCorrect": false
+        },
+        {
+          "body": "Purnia and Kishanganj",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Adhwara Group refers to a complex network of drainage channels in Sitamarhi and Madhubani districts, shaped by their proximity to Nepal's own intricate drainage system feeding into north Bihar.",
+      "concept_group_id": "bs3-geo-adhwara-group-sitamarhi-madhubani",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1016",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which district is often referred to as the 'Industrial Capital of Bihar', owing to its concentration of refinery and fertiliser plants?",
+      "options": [
+        {
+          "body": "Munger",
+          "isCorrect": false
+        },
+        {
+          "body": "Begusarai",
+          "isCorrect": true
+        },
+        {
+          "body": "Bhagalpur",
+          "isCorrect": false
+        },
+        {
+          "body": "Muzaffarpur",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Begusarai is often called Bihar's 'Industrial Capital' because of its concentration of large industrial units, including refinery and fertiliser plants, distinguishing it from Munger's gun-factory/cigarette-manufacturing identity or Bhagalpur's silk-weaving reputation.",
+      "concept_group_id": "bs3-geo-begusarai-industrial-capital",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1017",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Beyond its historic association with gun manufacturing, Munger is also known today for which modern industry?",
+      "options": [
+        {
+          "body": "Cigarette production",
+          "isCorrect": true
+        },
+        {
+          "body": "Automobile assembly",
+          "isCorrect": false
+        },
+        {
+          "body": "Petrochemical refining",
+          "isCorrect": false
+        },
+        {
+          "body": "Shipbuilding",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Munger, historically known for its gun factory established under Mir Qasim, is also home to a modern cigarette-manufacturing industry -- a present-day economic identity distinct from its colonial-era arms-manufacturing history.",
+      "concept_group_id": "bs3-geo-munger-cigarette-industry",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1018",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Patna's own geographic footprint is best described as:",
+      "options": [
+        {
+          "body": "A compact, roughly circular city centred well away from the Ganga",
+          "isCorrect": false
+        },
+        {
+          "body": "A hill-station-style settlement spread across elevated terrain",
+          "isCorrect": false
+        },
+        {
+          "body": "A city built primarily on the Ganga's northern bank",
+          "isCorrect": false
+        },
+        {
+          "body": "A linear city stretched along the Ganga's southern bank",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Patna is geographically distinctive as a linear city, stretched along the Ganga's southern bank rather than growing outward in a compact, radial pattern -- a shape that also makes it Bihar's most urbanised and highest per-capita-income district.",
+      "concept_group_id": "bs3-geo-patna-linear-city",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1019",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Gaya's landscape is marked by isolated, weathered granite hills such as Mangalagauri and Brahmayoni. What are such isolated hills on an otherwise flat plain called?",
+      "options": [
+        {
+          "body": "Piedmont fans",
+          "isCorrect": false
+        },
+        {
+          "body": "Monadnocks",
+          "isCorrect": false
+        },
+        {
+          "body": "Inselbergs",
+          "isCorrect": true
+        },
+        {
+          "body": "Levees",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mangalagauri and Brahmayoni are inselbergs -- isolated, erosion-resistant rock hills rising abruptly from an otherwise flat plain -- lending Gaya its distinctive 'Holy City' hill-and-temple landscape.",
+      "concept_group_id": "bs3-geo-gaya-inselbergs",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1020",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which Bihar district records the state's smallest population, per the 2011 Census?",
+      "options": [
+        {
+          "body": "Shivhar",
+          "isCorrect": false
+        },
+        {
+          "body": "Sheikhpura",
+          "isCorrect": true
+        },
+        {
+          "body": "Arwal",
+          "isCorrect": false
+        },
+        {
+          "body": "Lakhisarai",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sheikhpura records Bihar's smallest total population per the 2011 Census -- a distinct metric from Shivhar's status as the smallest district by area, and from Sheikhpura's own separately-noted status as the district with the smallest forest cover.",
+      "concept_group_id": "bs3-geo-sheikhpura-least-populous",
+      "source_citation": "Cross-verified via census2011.co.in's district list",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1021",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Vaishali and Vikramshila are both on UNESCO's Tentative List for World Heritage status. What does 'Tentative List' status mean for these two sites?",
+      "options": [
+        {
+          "body": "They have been formally inscribed as World Heritage Sites already, with no further step required",
+          "isCorrect": false
+        },
+        {
+          "body": "UNESCO has rejected their nomination and closed the matter permanently",
+          "isCorrect": false
+        },
+        {
+          "body": "They were once inscribed as World Heritage Sites but have since been delisted",
+          "isCorrect": false
+        },
+        {
+          "body": "They have been nominated by India as candidates for future World Heritage inscription, but are not yet inscribed",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A UNESCO Tentative List entry is a formal step where a country signals its intent to nominate a site for future World Heritage inscription -- Vaishali (ancient republic, Buddha's last sermon) and Vikramshila (ancient university remains) are both on India's Tentative List for Bihar, alongside a separately-proposed Mauryan-Gupta trade route, but none are yet fully inscribed World Heritage Sites.",
+      "concept_group_id": "bs3-geo-unesco-tentative-vaishali-vikramshila",
+      "source_citation": "Cross-verified via multiple independent public sources on UNESCO's Tentative List entries for Bihar",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1022",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Barela Jheel (Salim Ali) Bird Sanctuary, named after India's leading ornithologist, is located in which district?",
+      "options": [
+        {
+          "body": "Vaishali",
+          "isCorrect": true
+        },
+        {
+          "body": "Begusarai",
+          "isCorrect": false
+        },
+        {
+          "body": "Samastipur",
+          "isCorrect": false
+        },
+        {
+          "body": "Muzaffarpur",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Barela Jheel (Salim Ali) Bird Sanctuary, established in 1997 and named after ornithologist Salim Ali, is located in Vaishali district -- a smaller, less-discussed entry on Bihar's list of protected wetland areas compared to Kanwar Jheel or the Nagi-Nakti pair.",
+      "concept_group_id": "bs3-geo-barela-jheel-salim-ali-vaishali",
+      "source_citation": "Cross-verified via Wikipedia's Protected Areas of Bihar list",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1023",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The 2011 Census recorded Bihar's overall population density and sex ratio as approximately:",
+      "options": [
+        {
+          "body": "1,106 persons per sq km, with a sex ratio of 916 females per 1,000 males",
+          "isCorrect": true
+        },
+        {
+          "body": "800 persons per sq km, with a sex ratio of 950 females per 1,000 males",
+          "isCorrect": false
+        },
+        {
+          "body": "1,106 persons per sq km, with a sex ratio of 970 females per 1,000 males",
+          "isCorrect": false
+        },
+        {
+          "body": "600 persons per sq km, with a sex ratio of 900 females per 1,000 males",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's 2011 Census figures record an overall population density of approximately 1,106 persons per sq km -- among the highest of any Indian state -- and an overall sex ratio of 916 females per 1,000 males.",
+      "concept_group_id": "bs3-geo-census-2011-density-sexratio",
+      "source_citation": "Cross-verified via census2011.co.in's state summary",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1024",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Per the 2011 Census, Bihar's overall literacy rate, and the approximate gap between its male and female literacy rates, were:",
+      "options": [
+        {
+          "body": "63.82% overall, with male literacy (73.39%) roughly 20 percentage points ahead of female literacy (53.33%)",
+          "isCorrect": true
+        },
+        {
+          "body": "63.82% overall, with male and female literacy almost equal, differing by under 5 percentage points",
+          "isCorrect": false
+        },
+        {
+          "body": "80.82% overall, with male literacy (85%) modestly ahead of female literacy (75%)",
+          "isCorrect": false
+        },
+        {
+          "body": "63.82% overall, with female literacy (73.39%) ahead of male literacy (53.33%)",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar's 2011 Census recorded an overall literacy rate of 63.82%, with a wide gender gap: male literacy at 73.39% against female literacy at 53.33%, a gap of roughly 20 percentage points -- among the largest such gaps of any major Indian state at the time.",
+      "concept_group_id": "bs3-geo-census-2011-literacy-gender-gap",
+      "source_citation": "Cross-verified via census2011.co.in's state summary",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1025",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "match_the_following",
+      "difficulty": "medium",
+      "body": "Match the railway manufacturing/repair facility in List-I with the town it is located in, in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-3, b-4, c-1, d-2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Electric Locomotive Factory (a) is at Madhepura (matches 1). The Diesel Locomotive Factory (b) is at Marhaura, Saran district (matches 2). The Rail Wheel Plant (c) is at Bela, Saran district (matches 3). The Railway Carriage Repair Workshop (d) is at Harnaut, Nalanda district (matches 4) -- so a-1, b-2, c-3, d-4 is correct. Marhaura and Bela, though both in Saran district, are distinct towns with distinct facilities, which is what makes swapping b and c an easy mistake.",
+      "concept_group_id": "bs3-geo-railway-facilities-town-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Electric Locomotive Factory",
+          "b. Diesel Locomotive Factory",
+          "c. Rail Wheel Plant",
+          "d. Railway Carriage Repair Workshop"
+        ],
+        "list_2": [
+          "1. Madhepura",
+          "2. Marhaura",
+          "3. Bela",
+          "4. Harnaut"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-geo-1026",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about flooding and flood-control infrastructure in Bihar:",
+      "options": [
+        {
+          "body": "Only statement 1 is correct",
+          "isCorrect": false
+        },
+        {
+          "body": "Only statement 2 is correct",
+          "isCorrect": false
+        },
+        {
+          "body": "Both statements are correct",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither statement is correct",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Bihar's flood-prone area covers roughly 73% of its geographical territory, making it India's most flood-prone state by this measure. Separately, embankment construction has expanded dramatically -- from about 160 km in 1954 to roughly 3,790 km across 13 rivers today -- yet the flood-prone area has grown rather than shrunk over the same period, a widely-documented paradox attributed to embankments altering natural drainage and silt-deposition patterns rather than eliminating flood risk.",
+      "concept_group_id": "bs3-geo-flood-embankment-paradox-statements",
+      "source_citation": "Cross-verified via India Water Portal, Dialogue Earth, and Bihar's Water Resources Department (FMISC) records",
+      "status": "draft",
+      "question_data": {
+        "statements": [
+          "Statement 1: Bihar's flood-prone area covers roughly 73% of its total geographical territory, making it India's most flood-prone state by this measure.",
+          "Statement 2: Despite embankment length growing from about 160 km in 1954 to roughly 3,790 km today, Bihar's total flood-prone area has increased rather than decreased over the same period."
+        ],
+        "closing": "Which of the statements given above is/are correct?"
+      }
+    },
+    {
+      "batch_ref": "bs3-geo-1027",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Groundwater arsenic contamination in Bihar is best described by which statement?",
+      "options": [
+        {
+          "body": "It is confined to a small handful of districts near the Nepal border and has remained unchanged since it was first studied",
+          "isCorrect": false
+        },
+        {
+          "body": "It results primarily from industrial effluent discharge into rivers, concentrated near Patna and Munger",
+          "isCorrect": false
+        },
+        {
+          "body": "It is geogenic in origin, associated with iron and manganese in the aquifer, and the number of affected districts has grown from 11 (in a 2007 study) to 22 in more recent assessments",
+          "isCorrect": true
+        },
+        {
+          "body": "It affects surface water rather than groundwater, and poses no risk to drinking-water sources drawn from tube wells",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Groundwater arsenic contamination in Bihar is geogenic (naturally occurring, linked to iron/manganese-rich, low-redox aquifer geochemistry) rather than industrial in origin, and specifically affects groundwater drawn from tube wells. A 2007 study identified 11 affected districts; more recent assessments report 22 of Bihar's 38 districts as arsenic-impacted, indicating the problem is more widespread than earlier understood, not static or shrinking.",
+      "concept_group_id": "bs3-geo-groundwater-arsenic-geogenic",
+      "source_citation": "Cross-verified via peer-reviewed studies (NCBI/PMC) on arsenic contamination in Bihar's groundwater",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1028",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Illegal sand mining, sometimes called the 'Sand Mafia' problem, is concentrated on which two Bihar rivers, and with what consequence?",
+      "options": [
+        {
+          "body": "The Kosi and Gandak, causing accelerated channel-shifting (avulsion) further upstream",
+          "isCorrect": false
+        },
+        {
+          "body": "The Son and Punpun, causing riverbed erosion and loss of state revenue",
+          "isCorrect": true
+        },
+        {
+          "body": "The Ganga and Ghaghra, causing large-scale fish-population collapse",
+          "isCorrect": false
+        },
+        {
+          "body": "The Burhi Gandak and Bagmati, causing embankment failures downstream",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Illegal sand mining is a particular problem on the Son and Punpun rivers, both valued for their distinctive construction-grade sand -- the practice causes riverbed erosion and represents a loss of legitimate state revenue, an environmental and law-enforcement challenge distinct from the mineral sector's other 'double-edged sword' issue of exporting raw, unprocessed ore.",
+      "concept_group_id": "bs3-geo-sand-mafia-son-punpun",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1029",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Since Jharkhand's separation in 2000 took most of undivided Bihar's mineral-rich territory, Bihar's mineral sector is best characterised today by which statement?",
+      "options": [
+        {
+          "body": "Bihar retains a broad, diversified mineral base comparable to before 2000, modestly reduced in scale",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar has had no commercially viable minerals of any kind since the 2000 reorganisation",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar's post-2000 mineral output is now dominated by coal, extracted from newly-discovered reserves in the Kaimur range",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar is now essentially mineral-poor overall, but retains a striking national monopoly in one mineral -- pyrite, concentrated at Amjhore, Rohtas",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bihar lost the bulk of its mineral wealth -- along with most of its coal and metallic-ore reserves -- when Jharkhand separated in 2000, leaving it a largely mineral-poor, agrarian economy. The striking exception is pyrite: Bihar (specifically Amjhore, Rohtas) still holds a near-total national monopoly, supplying around 95% of India's pyrite reserves, making the pyrite fact a genuine outlier rather than representative of the sector as a whole.",
+      "concept_group_id": "bs3-geo-post-2000-mineral-poor-except-pyrite",
+      "source_citation": "Cross-verified via Business Standard's analysis of the 2000 bifurcation's economic impact, alongside the Orange Book's pyrite-monopoly figure",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1030",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "A recurring policy criticism of Bihar's mineral sector is its 'value-addition gap'. What does this refer to?",
+      "options": [
+        {
+          "body": "Mineral royalties are set too low compared to neighbouring states, reducing state revenue",
+          "isCorrect": false
+        },
+        {
+          "body": "A significant share of Bihar's minerals is exported as raw, unprocessed ore rather than being processed locally into higher-value goods",
+          "isCorrect": true
+        },
+        {
+          "body": "Mining licenses are issued faster than environmental clearances can be processed",
+          "isCorrect": false
+        },
+        {
+          "body": "Bihar's mineral workforce is paid below the national average for equivalent mining work",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 'value-addition gap' refers to Bihar exporting much of its mineral output as raw, unprocessed ore rather than processing it locally -- for instance, silica extracted for glassmaking could support local glass factories rather than being shipped out as raw material, a distinct policy concern from the sector's revenue-generation or illegal-mining issues.",
+      "concept_group_id": "bs3-geo-mineral-value-addition-gap",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1031",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Recent geological surveys have identified two distinct trace minerals near Gaya's hills. Which pairing correctly matches mineral to the survey method that found it?",
+      "options": [
+        {
+          "body": "Lithium traces, found via radiation mapping; Uranium traces, found via battery-grade mineral exploration",
+          "isCorrect": false
+        },
+        {
+          "body": "Lithium traces, found via battery-grade mineral exploration; Uranium traces, found via radiation mapping",
+          "isCorrect": true
+        },
+        {
+          "body": "Both Lithium and Uranium traces were found through the same single radiation-mapping survey",
+          "isCorrect": false
+        },
+        {
+          "body": "Neither Lithium nor Uranium traces have been reported near Gaya; both are Jamui-district findings",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Lithium traces near Gaya were identified through battery-grade mineral exploration, prompting interest given lithium's role in modern battery technology. Uranium traces near Gaya's hills, by contrast, were picked up incidentally during radiation mapping -- two distinct minerals found through two distinct survey purposes, both still at the 'trace' stage rather than confirmed commercial reserves.",
+      "concept_group_id": "bs3-geo-gaya-lithium-uranium-traces",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1032",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Which Bihar district records the state's lowest sex ratio?",
+      "options": [
+        {
+          "body": "Gopalganj",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhagalpur",
+          "isCorrect": false
+        },
+        {
+          "body": "Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "Munger",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Munger records Bihar's lowest sex ratio, the opposite extreme from Gopalganj, which records the state's highest -- two ends of the same statistical measure, easy to confuse with each other.",
+      "concept_group_id": "bs3-geo-munger-lowest-sex-ratio",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1033",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Valmiki National Park and the Valmiki Wildlife Sanctuary, both in West Champaran, are related but distinct protected areas. Which statement correctly captures the relationship?",
+      "options": [
+        {
+          "body": "They are two names for the exact same protected area, with the difference being purely administrative rather than physical",
+          "isCorrect": false
+        },
+        {
+          "body": "The National Park (about 336 sq km) is a core zone within the larger Wildlife Sanctuary (about 881 sq km)",
+          "isCorrect": true
+        },
+        {
+          "body": "The Wildlife Sanctuary is a small buffer zone inside the much larger National Park",
+          "isCorrect": false
+        },
+        {
+          "body": "They are unrelated protected areas located in altogether different districts",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Valmiki National Park (about 335.65 sq km) sits as a more strictly-protected core zone within the considerably larger Valmiki Wildlife Sanctuary (about 880.78 sq km), both in West Champaran -- a common pattern where a National Park forms the ecologically most sensitive nucleus of a broader Wildlife Sanctuary, rather than the two being identical or the Sanctuary being the smaller of the pair.",
+      "concept_group_id": "bs3-geo-valmiki-np-vs-wls-nested",
+      "source_citation": "Cross-verified via Wikipedia's Protected Areas of Bihar consolidated list",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1034",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "For transporting bulk commodities such as coal, sand and foodgrain, water transport along National Waterway-1 is generally preferred over road or rail in Bihar chiefly because:",
+      "options": [
+        {
+          "body": "It is faster than road or rail for time-sensitive bulk cargo",
+          "isCorrect": false
+        },
+        {
+          "body": "It is the mode best able to keep operating through the monsoon season",
+          "isCorrect": false
+        },
+        {
+          "body": "Road and rail routes are legally barred from carrying these specific commodities in Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "It is considerably cheaper per tonne for heavy, low-value bulk goods, even though slower",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Water transport's advantage for bulk commodities like coal, sand and foodgrain is primarily cost, not speed -- it is considerably cheaper per tonne than road or rail for heavy, low-value cargo where transit time matters less, which is why NW-1's multi-modal terminals target this kind of freight rather than time-sensitive shipments.",
+      "concept_group_id": "bs3-geo-nw1-bulk-cargo-cost-advantage",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1035",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "match_the_following",
+      "difficulty": "hard",
+      "body": "Match the minor mineral in List-I with the location it is chiefly extracted from in List-II.",
+      "options": [
+        {
+          "body": "a-1, b-2, c-3, d-4",
+          "isCorrect": true
+        },
+        {
+          "body": "a-2, b-1, c-3, d-4",
+          "isCorrect": false
+        },
+        {
+          "body": "a-1, b-2, c-4, d-3",
+          "isCorrect": false
+        },
+        {
+          "body": "a-4, b-3, c-2, d-1",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sone Sand (a), prized for construction, is extracted from the Son riverbed (matches 1). Granite and Gneiss (b), used for building facades and road ballast, come from the ancient hills of Gaya and Jehanabad (matches 2). Steatite/Soapstone (c), used in paper, paint and cosmetics, is found in the Kharagpur hills (matches 3). Feldspar (d), used in ceramics and glass, is extracted from pegmatites in Jamui and Munger (matches 4) -- so a-1, b-2, c-3, d-4 is correct. These 'minor minerals' are easy to confuse with the major mineral belt (pyrite, bauxite, mica) since several share the same general Munger-Jamui-Gaya geography.",
+      "concept_group_id": "bs3-geo-minor-minerals-location-match",
+      "source_citation": "Perfection IAS (Dhananjay IAS), Bihar Special Orange Book",
+      "status": "draft",
+      "question_data": {
+        "list_1": [
+          "a. Sone Sand",
+          "b. Granite and Gneiss",
+          "c. Steatite (Soapstone)",
+          "d. Feldspar"
+        ],
+        "list_2": [
+          "1. Son riverbed",
+          "2. Gaya and Jehanabad hills",
+          "3. Kharagpur hills",
+          "4. Jamui and Munger pegmatites"
+        ]
+      }
+    },
+    {
+      "batch_ref": "bs3-geo-1036",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "As of a 2024 parliamentary answer, the total length of National Highways in Bihar is closest to:",
+      "options": [
+        {
+          "body": "5,358 km",
+          "isCorrect": true
+        },
+        {
+          "body": "2,900 km",
+          "isCorrect": false
+        },
+        {
+          "body": "8,200 km",
+          "isCorrect": false
+        },
+        {
+          "body": "12,000 km",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "A 2024 parliamentary (PIB) answer records Bihar's total National Highway length at approximately 5,358 km; a different figure ('5,900+ km and growing') appears in other secondary sources, likely reflecting a different measurement date, so the exact current figure should be treated as approximate rather than fixed to a single number.",
+      "concept_group_id": "bs3-geo-nh-total-length-5358km",
+      "source_citation": "PIB parliamentary answer on National Highways in Bihar (2024) -- flagged for SME cross-check against the Orange Book's differing figure, see meta.flagged_for_extra_review",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-geo-1037",
+      "subject": "Bihar-Specific",
+      "topic": "Geography",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Which of the following is NOT among Bihar's newest Ramsar-designated wetlands (2023-2024)?",
+      "options": [
+        {
+          "body": "Nagi Bird Sanctuary",
+          "isCorrect": false
+        },
+        {
+          "body": "Nakti Bird Sanctuary",
+          "isCorrect": false
+        },
+        {
+          "body": "Kabartal Wetland",
+          "isCorrect": true
+        },
+        {
+          "body": "Udaipur Jheel",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Kabartal Wetland (Kanwar Jheel) was Bihar's FIRST Ramsar site, designated in 2020 -- it predates, rather than belongs to, the 2023-2024 wave of new designations (Nagi and Nakti in 2023; Gokul Jalashay and Udaipur Jheel in 2024).",
+      "concept_group_id": "bs3-geo-not-newest-ramsar-kabartal",
+      "source_citation": "Cross-verified via MoEF's official Ramsar Sites of India PDF",
+      "status": "draft"
+    }
+  ]
+}

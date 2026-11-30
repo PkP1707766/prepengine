@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "batch": "Polity Batch 03 -- Union & State Executive",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 17,
+    "target_cells": {
+      "Polity_Union & State Executive_easy_mcq": 3,
+      "Polity_Union & State Executive_medium_mcq": 10,
+      "Polity_Union & State Executive_medium_statement_based": 2,
+      "Polity_Union & State Executive_hard_mcq": 2
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "No overlap risk found vs. Bihar-Specific Polity & Governance -- none of the 30 live Bihar rows cover national/general Executive provisions (President, VP, PM, Attorney General, Governor's constitutional powers); the only adjacent Bihar row, bs2-pol-first-governor-daulatram-1947, is a Bihar-specific historical name/date fact, not a constitutional-provision fact, so no angle collision.",
+      "marks_correct=1, marks_wrong=0.33 throughout. Answer position cycled 0/1/2/3 from the start; verified via validator before delivery."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "pol-exec-001",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "Under Article 56, what is the normal term of office of the President of India from the date of entering office?",
+      "options": [
+        {
+          "body": "6 years",
+          "isCorrect": false
+        },
+        {
+          "body": "4 years",
+          "isCorrect": false
+        },
+        {
+          "body": "5 years",
+          "isCorrect": true
+        },
+        {
+          "body": "There is no fixed term -- the President serves at Parliament's pleasure",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 56(1) fixes the President's term at 5 years from the date of entering office, though the President can resign earlier (in writing, to the Vice-President), be removed through impeachment, or continue in office beyond 5 years until a successor assumes charge.",
+      "concept_group_id": "pol-exec-president-term-5-years",
+      "source_citation": "Article 56(1); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-002",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "What is the minimum age prescribed under Article 58 for a person to be eligible for election as President of India?",
+      "options": [
+        {
+          "body": "30 years",
+          "isCorrect": false
+        },
+        {
+          "body": "40 years",
+          "isCorrect": false
+        },
+        {
+          "body": "25 years",
+          "isCorrect": false
+        },
+        {
+          "body": "35 years",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 58(1)(b) requires a presidential candidate to have completed 35 years of age. The same eligibility criteria clause also requires the candidate to be a citizen of India and qualified for election as a member of the Lok Sabha.",
+      "concept_group_id": "pol-exec-president-min-age-35",
+      "source_citation": "Article 58(1)(b); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-003",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "easy",
+      "body": "What is the minimum age prescribed under Article 66 for election as Vice-President of India?",
+      "options": [
+        {
+          "body": "30 years",
+          "isCorrect": false
+        },
+        {
+          "body": "40 years",
+          "isCorrect": false
+        },
+        {
+          "body": "30 years, since the office is considered subordinate to the Presidency",
+          "isCorrect": false
+        },
+        {
+          "body": "35 years -- the same threshold as for the President",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 66(3)(c) sets the minimum age for the Vice-President at 35 years, identical to the presidential threshold under Article 58 -- reflecting that the Vice-President must be qualified to step in as Acting President if a vacancy arises in that office.",
+      "concept_group_id": "pol-exec-vice-president-min-age-35",
+      "source_citation": "Article 66(3)(c); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-004",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The electoral college that elects the President of India consists of elected members of Parliament and of State Legislative Assemblies. Which of the following is correctly included in, or excluded from, this electoral college?",
+      "options": [
+        {
+          "body": "Nominated members of the Rajya Sabha are included, since they bring valuable specialized expertise",
+          "isCorrect": false
+        },
+        {
+          "body": "Elected members of State Legislative Councils are included generally, alongside Assembly members",
+          "isCorrect": false
+        },
+        {
+          "body": "Elected Delhi and Puducherry Assembly members are included, following the 70th Amendment Act, 1992",
+          "isCorrect": true
+        },
+        {
+          "body": "Elected members of Panchayats and Municipalities are included, to reflect grassroots representation directly",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The presidential electoral college (Article 54) comprises elected members of both Houses of Parliament and elected members of State Legislative Assemblies -- excluding nominated MPs, nominated MLAs, and Legislative Council members entirely. The 70th Amendment Act, 1992 extended this college to also include elected members of the Delhi and Puducherry Assemblies, recognizing their status as Union Territories with their own legislatures.",
+      "concept_group_id": "pol-exec-presidential-electoral-college-delhi-puducherry",
+      "source_citation": "Article 54; 70th Amendment Act, 1992; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-005",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "By what specific electoral method is the President of India elected, as prescribed under Article 55?",
+      "options": [
+        {
+          "body": "First-past-the-post voting, with a simple majority of the electoral college deciding the winner",
+          "isCorrect": false
+        },
+        {
+          "body": "Proportional representation by means of the single transferable vote, through secret ballot",
+          "isCorrect": true
+        },
+        {
+          "body": "Direct nomination by the outgoing President, subject to ratification by a joint sitting of Parliament",
+          "isCorrect": false
+        },
+        {
+          "body": "A simple voice vote conducted at a special joint sitting of both Houses of Parliament",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 55(3) prescribes election by proportional representation using the single transferable vote, with voting by secret ballot. This system, combined with a value assigned to each MP's and MLA's vote based on population and assembly size, is designed to give roughly proportionate representative weight to both Parliament and every state's legislature.",
+      "concept_group_id": "pol-exec-president-election-method-stv",
+      "source_citation": "Article 55(3); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-006",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 61, on what ground alone can the President of India be removed from office through impeachment?",
+      "options": [
+        {
+          "body": "Proven corruption in the discharge of official duties",
+          "isCorrect": false
+        },
+        {
+          "body": "Loss of majority support in the electoral college that originally elected the President",
+          "isCorrect": false
+        },
+        {
+          "body": "Violation of the Constitution",
+          "isCorrect": true
+        },
+        {
+          "body": "Physical or mental incapacity, as certified by a medical board",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 61 provides that the President may be removed only for 'violation of the Constitution', a ground the Constitution itself leaves undefined. The impeachment process can be initiated in either House, requires a resolution with 14 days' advance notice signed by at least one-fourth of that House's members, and must be passed by that House with a two-thirds majority of its total membership before the charge is investigated by the other House.",
+      "concept_group_id": "pol-exec-president-impeachment-ground-art61",
+      "source_citation": "Article 61; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-007",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 72, the President's power to grant pardons extends to which category of sentence that a state Governor's parallel power under Article 161 does NOT cover?",
+      "options": [
+        {
+          "body": "Sentences awarded by a court martial (military court)",
+          "isCorrect": true
+        },
+        {
+          "body": "Sentences for any offence against a law made by the state legislature",
+          "isCorrect": false
+        },
+        {
+          "body": "Sentences of simple imprisonment for a term of less than one year",
+          "isCorrect": false
+        },
+        {
+          "body": "Sentences suspended pending an appeal before a High Court",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 72 gives the President pardoning power over sentences by court martial and over death sentences, in addition to sentences for offences against Union law -- both of which lie outside the Governor's Article 161 power. Since defence is a Union subject, only the President's pardoning power reaches court-martial sentences, and a Governor may suspend, remit, or commute a death sentence but cannot grant an outright pardon for it.",
+      "concept_group_id": "pol-exec-president-pardon-court-martial-exclusive",
+      "source_citation": "Article 72; Article 161; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-008",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The President may promulgate an Ordinance under Article 123 when Parliament is not in session. What happens to such an Ordinance once Parliament reassembles?",
+      "options": [
+        {
+          "body": "It automatically becomes a permanent Act without requiring any Parliamentary approval",
+          "isCorrect": false
+        },
+        {
+          "body": "It remains valid indefinitely as long as the President does not personally withdraw it",
+          "isCorrect": false
+        },
+        {
+          "body": "It is automatically referred to the Supreme Court for a binding ruling on its constitutionality before Parliament can act on it",
+          "isCorrect": false
+        },
+        {
+          "body": "It must be laid before both Houses and ceases to operate six weeks after reassembly unless approved by resolutions of both Houses before then",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 123(2) requires an Ordinance to be laid before both Houses of Parliament when they reassemble. It ceases to operate at the expiry of six weeks from reassembly unless disapproved earlier by resolutions of both Houses, or unless Parliament enacts a corresponding Act before that period lapses -- an Ordinance can never become a permanent law by itself.",
+      "concept_group_id": "pol-exec-ordinance-six-week-expiry",
+      "source_citation": "Article 123(2); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-009",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 64 makes the Vice-President the ex-officio Chairman of the Rajya Sabha. What is a key consequence of this arrangement?",
+      "options": [
+        {
+          "body": "The Vice-President, despite presiding over it, is not a member of the Rajya Sabha",
+          "isCorrect": true
+        },
+        {
+          "body": "The Vice-President must resign the Chairmanship immediately upon being elected President",
+          "isCorrect": false
+        },
+        {
+          "body": "The Vice-President can vote on any motion in the Rajya Sabha, exactly like any other member",
+          "isCorrect": false
+        },
+        {
+          "body": "The Vice-President's Chairmanship automatically lapses if the Rajya Sabha is adjourned sine die",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Although Article 64 designates the Vice-President as the Rajya Sabha's ex-officio Chairman, this does not make the Vice-President a member of that House. Consequently, the Vice-President has no ordinary voting right in the House and may only exercise a casting vote in the case of a tie -- the same limited voting role the Speaker holds in the Lok Sabha.",
+      "concept_group_id": "pol-exec-vp-chairman-not-member-rajya-sabha",
+      "source_citation": "Article 64; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-010",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "How does the electoral college for the Vice-President under Article 66 differ from the electoral college for the President under Article 54?",
+      "options": [
+        {
+          "body": "It is the same as the presidential electoral college, including the inclusion of State Legislative Assembly members",
+          "isCorrect": false
+        },
+        {
+          "body": "It consists only of members of both Houses of Parliament (including nominated members), with no participation by State Legislative Assemblies",
+          "isCorrect": true
+        },
+        {
+          "body": "It consists only of members of State Legislative Assemblies, with no participation by Parliament",
+          "isCorrect": false
+        },
+        {
+          "body": "It consists of the outgoing Vice-President and the Chief Justice of India, acting jointly",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Unlike the presidential electoral college, the Vice-President is elected solely by members of both Houses of Parliament -- and notably, this college includes nominated MPs as well as elected ones, a group excluded entirely from the presidential college. State Legislative Assemblies play no role in the Vice-Presidential election at all.",
+      "concept_group_id": "pol-exec-vp-electoral-college-parliament-only",
+      "source_citation": "Article 66; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-011",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Article 76, what is the essential eligibility qualification for appointment as Attorney General for India?",
+      "options": [
+        {
+          "body": "The person must be a sitting Member of Parliament at the time of appointment",
+          "isCorrect": false
+        },
+        {
+          "body": "The person must have previously served as a High Court Chief Justice",
+          "isCorrect": false
+        },
+        {
+          "body": "The person must hold a law degree from a university within India, with no minimum practice requirement",
+          "isCorrect": false
+        },
+        {
+          "body": "The person must be qualified to be appointed a Judge of the Supreme Court",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 76(1) requires the Attorney General to be a person qualified to be appointed a Judge of the Supreme Court -- the same qualification threshold applicable to Supreme Court judges themselves. The Attorney General is appointed by the President and, while entitled to speak and take part in proceedings of both Houses of Parliament, is not thereby a member of either House and has no right to vote.",
+      "concept_group_id": "pol-exec-attorney-general-qualification-art76",
+      "source_citation": "Article 76; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-012",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 153 states that there shall be a Governor for each state. How did the 7th Constitutional Amendment Act, 1956 modify the practical application of this Article?",
+      "options": [
+        {
+          "body": "It allowed the same person to be appointed as Governor for two or more states simultaneously",
+          "isCorrect": true
+        },
+        {
+          "body": "It made the office of Governor directly elected rather than appointed",
+          "isCorrect": false
+        },
+        {
+          "body": "It fixed a mandatory 5-year term for each Governor, removing the President's discretion over tenure",
+          "isCorrect": false
+        },
+        {
+          "body": "It abolished the office of Governor in Union Territories with a legislature",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The 7th Amendment Act, 1956 added an explanation to Article 153 clarifying that nothing prevents the appointment of the same person as Governor for two or more states -- a practice used at various times to manage administrative needs, especially for smaller states or Union Territories functioning without their own separate Governor.",
+      "concept_group_id": "pol-exec-governor-common-two-states-7th-caa",
+      "source_citation": "Article 153; 7th Amendment Act, 1956; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-013",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Article 75(3) fixes the Council of Ministers' collective responsibility to a specific House. Which House is it, and what does this imply for a minister drawn from the other House?",
+      "options": [
+        {
+          "body": "Collective responsibility runs to the Rajya Sabha alone, since it is the permanent House of Parliament",
+          "isCorrect": false
+        },
+        {
+          "body": "Collective responsibility runs to the Lok Sabha alone, though a minister may still be drawn from the Rajya Sabha",
+          "isCorrect": true
+        },
+        {
+          "body": "Collective responsibility runs jointly to both Houses, so a minister must belong to both simultaneously",
+          "isCorrect": false
+        },
+        {
+          "body": "Collective responsibility applies only to the Prime Minister personally, not to the Council of Ministers as a body",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 75(3) makes the Council of Ministers collectively responsible to the Lok Sabha specifically, since a no-confidence motion (which tests that responsibility) can be moved only there. This does not bar a Rajya Sabha member from holding a ministerial post -- collective responsibility is about the body answering to the Lok Sabha's confidence, not about every minister's own House membership.",
+      "concept_group_id": "pol-exec-collective-responsibility-lok-sabha-art75-3",
+      "source_citation": "Article 75(3); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-014",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the President's Ordinance-making power under Article 123:\n1. An Ordinance can be promulgated only when both Houses of Parliament are not in session.\n2. An Ordinance has the same force and effect as an Act of Parliament from the moment it is promulgated.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 123(1) permits an Ordinance only when neither House of Parliament is in session (or when circumstances require immediate action that cannot await both Houses reassembling), and Article 123(2) explicitly gives an Ordinance the same force and effect as an Act of Parliament from the date of promulgation -- though, as a temporary law, it remains subject to the six-week reassembly limit and to Parliament's power to disapprove it.",
+      "concept_group_id": "pol-exec-ordinance-power-statements",
+      "source_citation": "Article 123; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-015",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "statement_based",
+      "difficulty": "medium",
+      "body": "Consider the following statements about the Governor's discretionary powers under Article 163:\n1. The Governor is generally required to act on the aid and advice of the Council of Ministers headed by the Chief Minister.\n2. The Constitution itself allows the Governor to act in their own discretion in certain specified situations, without being bound by ministerial advice.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "body": "1 only",
+          "isCorrect": false
+        },
+        {
+          "body": "2 only",
+          "isCorrect": false
+        },
+        {
+          "body": "Both 1 and 2",
+          "isCorrect": true
+        },
+        {
+          "body": "Neither 1 nor 2",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Both statements are correct. Article 163(1) makes aid-and-advice from the Council of Ministers the Governor's general rule of conduct, but qualifies this with 'except in so far as he is by or under this Constitution required to exercise his functions...in his discretion' -- situations such as reserving a bill for the President's consideration, or recommending President's Rule, where the Governor is not bound to follow ministerial advice.",
+      "concept_group_id": "pol-exec-governor-discretion-art163-statements",
+      "source_citation": "Article 163; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-016",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Article 161 gives a Governor the power to grant pardons, reprieves, respites, or remissions of punishment. In which respect is this power narrower than the President's parallel power under Article 72, beyond the court-martial exclusion?",
+      "options": [
+        {
+          "body": "The Governor cannot grant an outright pardon for a death sentence, though the Governor may suspend, remit, or commute it",
+          "isCorrect": true
+        },
+        {
+          "body": "The Governor's power extends only to fines, never to imprisonment of any duration",
+          "isCorrect": false
+        },
+        {
+          "body": "The Governor's power requires prior concurrence of the President before it can be exercised in any case",
+          "isCorrect": false
+        },
+        {
+          "body": "The Governor's power can be exercised only during a Proclamation of Emergency in that state",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Beyond court-martial sentences, the Governor's Article 161 power is also narrower than the President's in respect of death sentences: a Governor may suspend, remit, or commute a death sentence, but cannot grant a full pardon that would completely absolve the convict, since that power (along with the court-martial power) is reserved exclusively for the President under Article 72.",
+      "concept_group_id": "pol-exec-governor-pardon-death-sentence-limit",
+      "source_citation": "Article 161; Article 72; M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "pol-exec-017",
+      "subject": "Polity",
+      "topic": "Union & State Executive",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Article 75(5) allows a person who is not a member of either House of Parliament to be appointed a Union Minister. What condition does this provision attach to such an appointment?",
+      "options": [
+        {
+          "body": "The person must contest and win a by-election within 3 months, or the appointment is automatically void from the outset",
+          "isCorrect": false
+        },
+        {
+          "body": "The person ceases to be a minister at the expiration of six months unless, in that period, they become a member of either House",
+          "isCorrect": true
+        },
+        {
+          "body": "The person may continue as minister indefinitely through periodic six-month renewals approved by the Prime Minister",
+          "isCorrect": false
+        },
+        {
+          "body": "The person can hold the post only in an acting or caretaker capacity, without full ministerial powers",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Article 75(5) permits a non-member to be appointed minister, but that person ceases to hold office at the end of six consecutive months unless they secure membership of either House (by election or, for the Rajya Sabha, nomination/election) within that window. This same six-month rule applies in parallel to state ministers under Article 164(4).",
+      "concept_group_id": "pol-exec-minister-non-member-six-month-rule",
+      "source_citation": "Article 75(5); M. Laxmikanth, Indian Polity",
+      "status": "draft"
+    }
+  ]
+}

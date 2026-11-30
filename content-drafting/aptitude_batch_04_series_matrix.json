@@ -1,0 +1,664 @@
+{
+  "meta": {
+    "batch": "Aptitude & Reasoning Batch 04 -- Number Series & Number/Matrix Puzzles",
+    "generated_at": "2026-09-12",
+    "generator": "Claude Code, human-drafted",
+    "total_questions": 20,
+    "target_cells": {
+      "Reasoning & Aptitude_Number Series_medium_mcq": 10,
+      "Reasoning & Aptitude_Number & Matrix Puzzles_medium_mcq": 10
+    },
+    "status_all": "draft",
+    "notes_for_sme": [
+      "All 10 Number Series rules and all 10 Number & Matrix Puzzle rules were verified with a Python script (not hand arithmetic) before being written into this batch -- each rule was applied programmatically to confirm the stated missing value, and for the matrix puzzles the 'check' rows/values were also verified against the stated rule (e.g. apt-mp-003's a/b solve was checked against Row 1 and Row 2 as well as Row 3).",
+      "10 distinct series-generating rules are used across apt-ns-001..010 (constant difference, squares, x2+1, increasing difference, alternating two operations, cubes, Fibonacci-style sum, primes, interleaved dual series, x3-4) and 10 distinct grid/pair rules across apt-mp-001..010 (row-scaling ratio, r*c+1 formula, algebraic sum/diff/product solve, r^2+c^2 formula, digit reversal, square-of-difference, diagonal cross-product, grid-read-as-one-sequence, number-squared analogy, classic magic square) so no two questions in this batch share the same underlying rule with only the numbers changed."
+    ],
+    "flagged_for_extra_review": [],
+    "skipped_topics_worth_considering_for_future_batches": [],
+    "instructions_for_bulk_import": [
+      "Insert fields map 1:1 to public.questions columns (subject, topic, type, difficulty, body, options, marks_correct, marks_wrong, explanation, concept_group_id, source_citation, status)."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "apt-ns-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 7, 12, 17, 22, 27, ?",
+      "options": [
+        {
+          "body": "33",
+          "isCorrect": false
+        },
+        {
+          "body": "32",
+          "isCorrect": true
+        },
+        {
+          "body": "30",
+          "isCorrect": false
+        },
+        {
+          "body": "37",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Each term increases by a constant 5: 7+5=12, 12+5=17, 17+5=22, 22+5=27, 27+5=32. Wrongly using a common difference of 3 gives 30; wrongly using 6 gives 33; doubling the actual common difference (using 10 instead of 5) gives 37.",
+      "concept_group_id": "apt-ns-arithmetic-plus5",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 4, 9, 16, 25, 36, ?",
+      "options": [
+        {
+          "body": "42",
+          "isCorrect": false
+        },
+        {
+          "body": "64",
+          "isCorrect": false
+        },
+        {
+          "body": "45",
+          "isCorrect": false
+        },
+        {
+          "body": "49",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The series is the squares of consecutive integers starting from 2: 2^2=4, 3^2=9, 4^2=16, 5^2=25, 6^2=36, 7^2=49. A plausible near-miss that isn't a perfect square at all gives 42; another non-square near-miss gives 45; wrongly skipping ahead to 8^2 instead of 7^2 (an off-by-one error in the index) gives 64.",
+      "concept_group_id": "apt-ns-squares-2to7",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 3, 7, 15, 31, 63, ?",
+      "options": [
+        {
+          "body": "62",
+          "isCorrect": false
+        },
+        {
+          "body": "126",
+          "isCorrect": false
+        },
+        {
+          "body": "127",
+          "isCorrect": true
+        },
+        {
+          "body": "128",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Each term follows the rule (previous x 2) + 1: 3x2+1=7, 7x2+1=15, 15x2+1=31, 31x2+1=63, 63x2+1=127. The mistake of forgetting the '+1' step and only doubling gives 126; wrongly adding 1 twice gives 128; wrongly halving instead of doubling (applying the reverse operation) gives 62.",
+      "concept_group_id": "apt-ns-double-plus1",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 2, 3, 5, 8, 12, 17, ?",
+      "options": [
+        {
+          "body": "23",
+          "isCorrect": true
+        },
+        {
+          "body": "21",
+          "isCorrect": false
+        },
+        {
+          "body": "22",
+          "isCorrect": false
+        },
+        {
+          "body": "24",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The differences between consecutive terms increase by 1 each time: +1, +2, +3, +4, +5, so the next difference is +6, giving 17+6=23. The mistake of wrongly continuing with the previous difference of +5 gives 22; wrongly jumping to a difference of +7 gives 24; a generic arithmetic slip gives 21.",
+      "concept_group_id": "apt-ns-increasing-difference",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 4, 7, 14, 17, 34, 37, ?",
+      "options": [
+        {
+          "body": "40",
+          "isCorrect": false
+        },
+        {
+          "body": "74",
+          "isCorrect": true
+        },
+        {
+          "body": "111",
+          "isCorrect": false
+        },
+        {
+          "body": "71",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The series alternates between two operations: +3, then x2, repeating: 4+3=7, 7x2=14, 14+3=17, 17x2=34, 34+3=37, 37x2=74. The mistake of wrongly applying +3 instead of x2 for the final step gives 40; wrongly adding the previous term instead of doubling (37+34=71) gives 71; wrongly tripling instead of doubling gives 111.",
+      "concept_group_id": "apt-ns-alternating-plus3-times2",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 1, 8, 27, 64, 125, ?",
+      "options": [
+        {
+          "body": "343",
+          "isCorrect": false
+        },
+        {
+          "body": "200",
+          "isCorrect": false
+        },
+        {
+          "body": "216",
+          "isCorrect": true
+        },
+        {
+          "body": "196",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The series is the cubes of consecutive integers: 1^3=1, 2^3=8, 3^3=27, 4^3=64, 5^3=125, 6^3=216. Confusing this with the squares pattern gives 14^2=196; a generic round-number guess gives 200; wrongly skipping ahead to 7^3 instead of 6^3 (an off-by-one error in the index) gives 343.",
+      "concept_group_id": "apt-ns-cubes-1to6",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 2, 3, 5, 8, 13, 21, ?",
+      "options": [
+        {
+          "body": "29",
+          "isCorrect": false
+        },
+        {
+          "body": "26",
+          "isCorrect": false
+        },
+        {
+          "body": "34",
+          "isCorrect": true
+        },
+        {
+          "body": "42",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Each term is the sum of the two preceding terms (a Fibonacci-style rule): 2+3=5, 3+5=8, 5+8=13, 8+13=21, 13+21=34. The mistake of wrongly summing 21 and 8 instead of 21 and 13 gives 29; wrongly summing 21 and 5 gives 26; a generic round-number guess gives 42.",
+      "concept_group_id": "apt-ns-fibonacci-like-sum",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 2, 3, 5, 7, 11, 13, ?",
+      "options": [
+        {
+          "body": "19",
+          "isCorrect": false
+        },
+        {
+          "body": "16",
+          "isCorrect": false
+        },
+        {
+          "body": "15",
+          "isCorrect": false
+        },
+        {
+          "body": "17",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The series lists consecutive prime numbers: 2, 3, 5, 7, 11, 13, 17. The common trap of picking 15 -- which looks like it could fit numerically but is not prime (15=3x5) -- is a frequent mistake; picking the even number 16 ignores that no prime after 2 is even; wrongly skipping ahead to the next prime after 17 (19) is an off-by-one error in the sequence.",
+      "concept_group_id": "apt-ns-consecutive-primes",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-009",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Two series are interleaved in this sequence: 10, 21, 15, 18, 20, 15, 25, 12, ?. The 1st, 3rd, 5th and 7th terms form one series, and the 2nd, 4th, 6th and 8th terms form another. Find the missing (9th) term.",
+      "options": [
+        {
+          "body": "22",
+          "isCorrect": false
+        },
+        {
+          "body": "30",
+          "isCorrect": true
+        },
+        {
+          "body": "27",
+          "isCorrect": false
+        },
+        {
+          "body": "9",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The odd-position terms (1st, 3rd, 5th, 7th) are 10, 15, 20, 25 -- increasing by 5 each time, so the 9th term (the next odd-position term) is 25+5=30. The even-position series (21, 18, 15, 12) decreases by 3 each time and is already complete at 4 terms, so it does not extend to a 9th term; the mistake of wrongly continuing that series instead (12-3=9) gives 9; wrongly using a common difference of 2 instead of 5 for the odd-position series gives 27; a generic miscount gives 22.",
+      "concept_group_id": "apt-ns-interleaved-two-series",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-ns-010",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number Series",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Find the missing number: 5, 11, 29, 83, 245, ?",
+      "options": [
+        {
+          "body": "241",
+          "isCorrect": false
+        },
+        {
+          "body": "731",
+          "isCorrect": true
+        },
+        {
+          "body": "735",
+          "isCorrect": false
+        },
+        {
+          "body": "727",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Each term follows the rule (previous x 3) - 4: 5x3-4=11, 11x3-4=29, 29x3-4=83, 83x3-4=245, 245x3-4=731. The mistake of forgetting the '-4' adjustment and only tripling gives 735; wrongly doubling the adjustment to '-8' gives 727; using a completely wrong operation gives 241.",
+      "concept_group_id": "apt-ns-times3-minus4",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-001",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the following set of rows, the numbers follow the same rule: Row 1: 2, 3, 5. Row 2: 4, 6, 10. Row 3: 6, 9, ?. What is the missing number?",
+      "options": [
+        {
+          "body": "15",
+          "isCorrect": true
+        },
+        {
+          "body": "9",
+          "isCorrect": false
+        },
+        {
+          "body": "10",
+          "isCorrect": false
+        },
+        {
+          "body": "20",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Row 2 is exactly double Row 1 (4=2x2, 6=2x3, 10=2x5), and Row 3 is exactly triple Row 1 (6=3x2, 9=3x3), so the missing number is 3x5=15. The mistake of copying Row 1's value for that column instead of scaling it gives 10; wrongly using a multiplier of 4 instead of 3 gives 20; a plain subtraction slip gives 9.",
+      "concept_group_id": "apt-mp-row-scaling-ratio",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-002",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a 3x3 grid, the number in row r and column c equals (r x c) + 1. The grid so far is: Row 1: 2, 3, 4. Row 2: 3, 5, 7. Row 3: 4, 7, ?. What is the missing number?",
+      "options": [
+        {
+          "body": "10",
+          "isCorrect": true
+        },
+        {
+          "body": "12",
+          "isCorrect": false
+        },
+        {
+          "body": "7",
+          "isCorrect": false
+        },
+        {
+          "body": "9",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using the rule (r x c) + 1 for row 3, column 3: (3 x 3) + 1 = 10. The mistake of forgetting the '+1' step gives (3x3)=9; wrongly computing the formula as (r+1) x (c+1) instead gives 12; copying an adjacent cell's value by mistake gives 7.",
+      "concept_group_id": "apt-mp-formula-rxc-plus1",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-003",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In each row, the three numbers are: (a+b), (a-b), and (a x b) for some pair of numbers a and b. Row 1: 10, 4, 21. Row 2: 13, 5, 36. Row 3: 8, 4, ?. What is the missing number?",
+      "options": [
+        {
+          "body": "16",
+          "isCorrect": false
+        },
+        {
+          "body": "8",
+          "isCorrect": false
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        },
+        {
+          "body": "12",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For Row 3, a+b=8 and a-b=4, so solving gives a=6 and b=2 (check: Row 1 has a=7,b=3 since 7+3=10 and 7-3=4, confirming the pattern; Row 2 has a=9,b=4). The missing product is a x b = 6 x 2 = 12. The mistake of copying the sum column value instead of computing the product gives 8; the mistake of copying the difference column value instead gives 4; solving for the wrong pair of values (e.g. a=4,b=4) and multiplying gives 16.",
+      "concept_group_id": "apt-mp-solve-sum-diff-product",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-004",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a 3x3 grid, the number in row r and column c equals r^2 + c^2. The grid so far is: Row 1: 2, 5, 10. Row 2: 5, 8, 13. Row 3: 10, 13, ?. What is the missing number?",
+      "options": [
+        {
+          "body": "18",
+          "isCorrect": true
+        },
+        {
+          "body": "13",
+          "isCorrect": false
+        },
+        {
+          "body": "20",
+          "isCorrect": false
+        },
+        {
+          "body": "15",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Using the rule r^2+c^2 for row 3, column 3: 3^2+3^2 = 9+9 = 18. A generic arithmetic slip in adding the two squares gives 15; wrongly computing (r+c)^2 instead of r^2+c^2 gives (3+3)^2=36, rounded down by mistake to 20 in this option set; copying an adjacent cell's value by mistake gives 13.",
+      "concept_group_id": "apt-mp-formula-r2-plus-c2",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-005",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In each of the following pairs, the second number is the first number with its digits reversed: 12-21, 34-43, 56-?. What is the missing number?",
+      "options": [
+        {
+          "body": "66",
+          "isCorrect": false
+        },
+        {
+          "body": "60",
+          "isCorrect": false
+        },
+        {
+          "body": "65",
+          "isCorrect": true
+        },
+        {
+          "body": "56",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Reversing the digits of 56 gives 65 (matching the pattern: 12 reversed is 21, 34 reversed is 43). The mistake of simply repeating the original number instead of reversing it gives 56; a digit-copying slip while reversing gives 66; wrongly dropping the last digit gives 60.",
+      "concept_group_id": "apt-mp-digit-reversal-pairs",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-006",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In each row, the third number is the square of the difference between the first two numbers. Row 1: 9, 5, 16. Row 2: 8, 3, 25. Row 3: 11, 4, ?. What is the missing number?",
+      "options": [
+        {
+          "body": "81",
+          "isCorrect": false
+        },
+        {
+          "body": "7",
+          "isCorrect": false
+        },
+        {
+          "body": "49",
+          "isCorrect": true
+        },
+        {
+          "body": "36",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "For Row 3, the difference is 11-4=7, and squaring it gives 7^2=49 (check: Row 1's difference 9-5=4, squared is 16; Row 2's difference 8-3=5, squared is 25). The mistake of forgetting to square the difference and stopping at 7 gives 7; miscounting the difference as 9 instead of 7 before squaring gives 81; miscounting the difference as 6 instead of 7 before squaring gives 36.",
+      "concept_group_id": "apt-mp-square-of-difference",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-007",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In a grid, the top-left number is 6, the top-right number is 9, and the bottom-left number is 4. If the product of the two diagonally-opposite corners is the same in both diagonals, what is the bottom-right number?",
+      "options": [
+        {
+          "body": "9",
+          "isCorrect": false
+        },
+        {
+          "body": "36",
+          "isCorrect": false
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        },
+        {
+          "body": "6",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The two diagonals must have equal products: (top-left x bottom-right) = (top-right x bottom-left), so 6 x bottom-right = 9 x 4 = 36, giving bottom-right = 36/6 = 6. The mistake of copying the bottom-left value instead of solving gives 4; the mistake of copying the top-right value instead gives 9; forgetting to divide by the top-left value and leaving the unsimplified product gives 36.",
+      "concept_group_id": "apt-mp-diagonal-product-corners",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-008",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "A 3x3 grid is filled left-to-right, top-to-bottom with numbers that increase by a constant amount: Row 1: 2, 5, 8. Row 2: 11, 14, 17. Row 3: 20, 23, ?. What is the missing number?",
+      "options": [
+        {
+          "body": "29",
+          "isCorrect": false
+        },
+        {
+          "body": "26",
+          "isCorrect": true
+        },
+        {
+          "body": "23",
+          "isCorrect": false
+        },
+        {
+          "body": "24",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Reading the grid as one continuous sequence, each number increases by 3: 2,5,8,11,14,17,20,23,26. The mistake of repeating the previous term instead of adding 3 again gives 23; wrongly adding 3 twice (an overshoot of one extra step) gives 29; a generic arithmetic slip gives 24.",
+      "concept_group_id": "apt-mp-grid-as-sequence-plus3",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-009",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "If 8 is related to 64 in a certain way, 12 is related to a number in the same way. Given that 8:64 follows 'the number is related to its own square', what is the missing number for 12:?",
+      "options": [
+        {
+          "body": "144",
+          "isCorrect": true
+        },
+        {
+          "body": "96",
+          "isCorrect": false
+        },
+        {
+          "body": "156",
+          "isCorrect": false
+        },
+        {
+          "body": "24",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The relation is 'square of the number': 8^2=64, so 12^2=144. The mistake of wrongly multiplying by 8 instead of squaring gives 12x8=96; the mistake of doubling instead of squaring gives 24; a generic round-number guess gives 156.",
+      "concept_group_id": "apt-mp-number-analogy-square",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "apt-mp-010",
+      "subject": "Reasoning & Aptitude",
+      "topic": "Number & Matrix Puzzles",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In the grid below, every row, every column, and both diagonals add up to the same total. Row 1: 4, 9, 2. Row 2: 3, ?, 7. Row 3: 8, 1, 6. What is the missing number?",
+      "options": [
+        {
+          "body": "7",
+          "isCorrect": false
+        },
+        {
+          "body": "6",
+          "isCorrect": false
+        },
+        {
+          "body": "4",
+          "isCorrect": false
+        },
+        {
+          "body": "5",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Every row sums to 15 (check Row 1: 4+9+2=15; Row 3: 8+1+6=15), so Row 2 must also sum to 15: 3+?+7=15, giving ?=5. Wrongly copying Row 2's last given value gives 7; wrongly copying Row 1's last value gives 4; wrongly copying Row 3's first value gives 6.",
+      "concept_group_id": "apt-mp-magic-square-missing-center",
+      "source_citation": "R.S. Aggarwal, A Modern Approach to Verbal & Non-Verbal Reasoning",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "batch": "Bihar Special Paper III, Batch 02 (Recent Developments topic) -- reduced from a reconciled 33 to 10 after Papers I+II drew 40 facts from this topic already",
+    "generated_at": "2026-09-04",
+    "generator": "Claude Code, human-drafted from targeted web research",
+    "total_questions": 10,
+    "target_cells": {
+      "Bihar_Recent Developments_medium_mcq": 9,
+      "Bihar_Recent Developments_hard_mcq": 1
+    },
+    "status_all": "draft",
+    "rebalance_note": [
+      "See content-drafting/bihar_special_3paper_plan.json meta.known_gaps.paper_3_final_deviation for the full capacity-check writeup. Unlike Economy, RD's source is ongoing current-affairs research rather than a fixed book chapter, so its Paper III ceiling (10) came in meaningfully higher than Economy's (4) once checked category-by-category rather than assumed equally thin.",
+      "Checked against all 40 RD facts already live from Papers I+II (24 DBT/Saat-Nischay schemes in Paper I, 16 infrastructure/GI-tag/sports facts in Paper II) before drafting -- none of the 10 facts here overlap."
+    ],
+    "sourcing_note": [
+      "The 7 central-institution facts (AIIMS Patna, Central University of South Bihar, Mahatma Gandhi Central University, NIPER Hajipur, IIM Bodh Gaya, NIFT Patna, IIT Patna's Bihta campus) are each corroborated by the institution's own site plus independent reference sources (Wikipedia, admissions/ranking portals), and are dated, settled facts (an Act's assent, an inauguration date) rather than ongoing situations.",
+      "Purnia Airport's inauguration date was cross-checked specifically because an earlier (July 2025) news report projected a 15 August 2025 opening that was later superseded -- Swarajya and Wikipedia both confirm the airport's actual first commercial flight and PM inauguration took place on 15 September 2025, so that is the date used here; the superseded 15 August projection is not used.",
+      "A candidate fact considered but DROPPED: the Namami Gange-funded Patna riverfront (variously reported as 5.7km/16 ghats by 2020 wire coverage, or as a ~4.5km/20-ghat component of the separate, larger Loknayak Ganga Path project). These read as two distinct, only partially-overlapping projects reported inconsistently across sources, and no single authoritative figure could be pinned down -- rather than draft a question hinging on a contested number, this fact was dropped entirely and replaced by a hard discriminator question (bs3-rd-810) built from the already-verified institution set instead. This is a stricter resolution than a mere flagged_for_extra_review, since the ambiguity extends to which physical project is even being described, not just one figure."
+    ],
+    "flagged_for_extra_review": [],
+    "instructions_for_bulk_import": [
+      "1. SME reviews every row for factual accuracy.",
+      "2. Fields map 1:1 to public.questions columns (subject='Bihar-Specific', topic='Recent Developments', type='mcq', difficulty, body, options, marks_correct=1, marks_wrong=0.33, explanation, concept_group_id, source_citation, status='draft')."
+    ]
+  },
+  "questions": [
+    {
+      "batch_ref": "bs3-rd-801",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "AIIMS Patna became operational on 25 September 2012, established as an Institute of National Importance under a 2012 Act of Parliament. It was one of how many AIIMS created in the first round of this expansion?",
+      "options": [
+        {
+          "body": "One of the original 6 new AIIMS sanctioned under PMSSY (alongside Bhopal, Bhubaneswar, Jodhpur, Raipur, and Rishikesh)",
+          "isCorrect": true
+        },
+        {
+          "body": "One of a pair of pilot AIIMS, the other being set up simultaneously in Ranchi",
+          "isCorrect": false
+        },
+        {
+          "body": "The sole AIIMS sanctioned for the entire eastern and north-eastern region in that round",
+          "isCorrect": false
+        },
+        {
+          "body": "One of 3 AIIMS created specifically for states then without any central medical college",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "AIIMS Patna was one of the original 6 new AIIMS sanctioned under the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY) -- alongside Bhopal, Bhubaneswar, Jodhpur, Raipur, and Rishikesh -- and became operational on 25 September 2012, with its Institute-of-National-Importance status conferred by a 2012 Act of Parliament.",
+      "concept_group_id": "bs3-rd-aiims-patna-2012-pmssy-six",
+      "source_citation": "Cross-verified via AIIMS Patna's institutional references and independent public sources on the PMSSY AIIMS expansion",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-802",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Central University of South Bihar, headquartered in Gaya, was established in which year?",
+      "options": [
+        {
+          "body": "2016",
+          "isCorrect": false
+        },
+        {
+          "body": "2009",
+          "isCorrect": true
+        },
+        {
+          "body": "2012",
+          "isCorrect": false
+        },
+        {
+          "body": "2002",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Central University of South Bihar was established in 2009 under the Central Universities Act, 2009, and is headquartered at Gaya -- distinct from the newer Mahatma Gandhi Central University at Motihari, which serves North Bihar and was established later, in 2016.",
+      "concept_group_id": "bs3-rd-cusb-gaya-2009",
+      "source_citation": "Cross-verified via the university's institutional references and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-803",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Mahatma Gandhi Central University at Motihari became functional on 3 February 2016. Under which legislation was it created?",
+      "options": [
+        {
+          "body": "A standalone Bihar state legislature Act, later granted central-university status by the UGC",
+          "isCorrect": false
+        },
+        {
+          "body": "An executive order of the Ministry of Education, without a specific parliamentary Act",
+          "isCorrect": false
+        },
+        {
+          "body": "The Central Universities (Amendment) Act, 2014",
+          "isCorrect": true
+        },
+        {
+          "body": "The original Central Universities Act, 2009, under the same provision that created the Central University of South Bihar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Mahatma Gandhi Central University was created under the Central Universities (Amendment) Act, 2014 (which received presidential assent on 17 December 2014), and became functional on 3 February 2016 at Motihari -- a separate legislative act from the 2009 Act that established the Central University of South Bihar at Gaya.",
+      "concept_group_id": "bs3-rd-mgcu-motihari-2016-amendment-act-2014",
+      "source_citation": "Cross-verified via the university's institutional references and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-804",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The National Institute of Pharmaceutical Education and Research (NIPER), Hajipur, functional since November 2007, falls under the administrative control of which central ministry?",
+      "options": [
+        {
+          "body": "Ministry of Health and Family Welfare",
+          "isCorrect": false
+        },
+        {
+          "body": "Ministry of Science and Technology",
+          "isCorrect": false
+        },
+        {
+          "body": "Ministry of Education",
+          "isCorrect": false
+        },
+        {
+          "body": "Ministry of Chemicals and Fertilizers",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NIPER Hajipur, located in Vaishali district and functional since November 2007, is an autonomous institution under the Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, Government of India, established under the NIPER Act, 1998 -- one of seven NIPERs nationally.",
+      "concept_group_id": "bs3-rd-niper-hajipur-2007-chemicals-ministry",
+      "source_citation": "Cross-verified via NIPER Hajipur's institutional site and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-805",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "IIM Bodh Gaya, established in 2015, was mentored in its early years by which existing IIM?",
+      "options": [
+        {
+          "body": "IIM Ahmedabad",
+          "isCorrect": false
+        },
+        {
+          "body": "IIM Bangalore",
+          "isCorrect": false
+        },
+        {
+          "body": "IIM Lucknow",
+          "isCorrect": false
+        },
+        {
+          "body": "IIM Calcutta",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "IIM Bodh Gaya, the 16th Indian Institute of Management, was established in 2015 and was mentored in its formative years by IIM Calcutta, which provided academic and administrative guidance until the new institute built up its own independent capacity.",
+      "concept_group_id": "bs3-rd-iim-bodhgaya-2015-mentor-calcutta",
+      "source_citation": "Cross-verified via IIM Bodh Gaya's institutional references and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-806",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "NIFT Patna's own campus history has two distinct dates. Which pair correctly matches them?",
+      "options": [
+        {
+          "body": "Began 2008 from a transit campus at Gandhi Maidan; moved to its own permanent Mithapur Farms campus in 2014",
+          "isCorrect": true
+        },
+        {
+          "body": "Began 2014 from a transit campus at Gandhi Maidan; moved to its own permanent Mithapur Farms campus in 2019",
+          "isCorrect": false
+        },
+        {
+          "body": "Began 2008 directly at its own Mithapur Farms campus; a separate Gandhi Maidan extension centre opened in 2014",
+          "isCorrect": false
+        },
+        {
+          "body": "Began 2002 from a transit campus at Gandhi Maidan; moved to its own permanent Mithapur Farms campus in 2008",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "NIFT Patna began in June 2008 from a transit campus at Udyog Bhavan, Gandhi Maidan, and has functioned from its own permanent campus at Mithapur Farms, Patna since July 2014 -- two distinct milestones rather than a single establishment date.",
+      "concept_group_id": "bs3-rd-nift-patna-2008-transit-2014-permanent",
+      "source_citation": "Cross-verified via NIFT's institutional site and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-807",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "IIT Patna's Bihta campus, its permanent home, became fully operational with an inauguration in July 2015 performed by:",
+      "options": [
+        {
+          "body": "The then Union Minister for Human Resource Development",
+          "isCorrect": false
+        },
+        {
+          "body": "The Governor of Bihar",
+          "isCorrect": false
+        },
+        {
+          "body": "Prime Minister Narendra Modi",
+          "isCorrect": true
+        },
+        {
+          "body": "The Chief Minister of Bihar",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "IIT Patna operated from a transit campus for several years before its permanent campus at Bihta became fully operational, inaugurated by Prime Minister Narendra Modi on 25 July 2015.",
+      "concept_group_id": "bs3-rd-iit-patna-bihta-2015-modi",
+      "source_citation": "Cross-verified via IIT Patna's institutional references and independent public sources",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-808",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Purnia Airport, inaugurated by the Prime Minister on 15 September 2025 with its first commercial flights, is Bihar's:",
+      "options": [
+        {
+          "body": "2nd operational airport, after Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "4th operational airport, after Patna, Gaya, and Darbhanga",
+          "isCorrect": true
+        },
+        {
+          "body": "3rd operational airport, after Patna and Gaya",
+          "isCorrect": false
+        },
+        {
+          "body": "5th operational airport, after Patna, Gaya, Darbhanga, and Bihta",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Purnia Airport, near Chunapur close to Purnia town, became Bihar's 4th operational airport (after Patna, Gaya, and Darbhanga) when it opened with UDAN-scheme commercial flights to Delhi and Kolkata following its 15 September 2025 inauguration, strengthening connectivity for the Seemanchal and Kosi regions.",
+      "concept_group_id": "bs3-rd-purnia-airport-2025-4th",
+      "source_citation": "Cross-verified via Swarajya, India TV News, and Wikipedia, which converge on the 15 September 2025 inauguration date after an earlier 15 August 2025 target date reported in July 2025 was superseded",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-809",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "In 2025, which three Bihar handicraft/craft traditions were granted the Geographical Indication (GI) tag through the joint efforts of NABARD and the Bihar government?",
+      "options": [
+        {
+          "body": "Bawan Buti Saree and Fabric (Nalanda), Patharkatti Stone Craft (Gaya), and Pidiya Painting (Bhojpur)",
+          "isCorrect": true
+        },
+        {
+          "body": "Madhubani Painting, Sikki Grass Craft, and Manjusha Art",
+          "isCorrect": false
+        },
+        {
+          "body": "Zardalu Mango, Magahi Paan, and Katarni Rice",
+          "isCorrect": false
+        },
+        {
+          "body": "Bhagalpuri Silk, Patna Kalamkari, and Sujani Embroidery",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "In 2025, Bawan Buti Saree and Fabric (Nalanda, involving 52 hand-woven cultural motifs), Patharkatti Stone Craft (Gaya), and Pidiya Painting (Bhojpur) jointly received the GI tag, a NABARD-Bihar government collaboration distinct from the earlier August 2024 GI-tag trio (Zardalu Mango, Magahi Paan, and their companion) already recognised in an earlier batch.",
+      "concept_group_id": "bs3-rd-gi-tags-2025-bawan-buti-trio",
+      "source_citation": "Cross-verified via Drishti IAS's state current-affairs coverage of the 2025 GI-tag announcement",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "bs3-rd-810",
+      "subject": "Bihar-Specific",
+      "topic": "Recent Developments",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Among Bihar's recently-established central institutions, which pair are BOTH Central Universities (as opposed to autonomous Institutes of National Importance under their own dedicated Acts)?",
+      "options": [
+        {
+          "body": "AIIMS Patna and IIT Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "The Central University of South Bihar and Mahatma Gandhi Central University",
+          "isCorrect": true
+        },
+        {
+          "body": "IIM Bodh Gaya and NIFT Patna",
+          "isCorrect": false
+        },
+        {
+          "body": "NIPER Hajipur and IIT Patna",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Central University of South Bihar (Gaya, 2009) and Mahatma Gandhi Central University (Motihari, 2016) are both Central Universities, created under Central Universities Act legislation. AIIMS Patna, IIT Patna, IIM Bodh Gaya, NIFT Patna, and NIPER Hajipur are each, instead, autonomous Institutes of National Importance (or equivalent) established under their own separate, subject-specific Acts -- a structurally different category from a Central University.",
+      "concept_group_id": "bs3-rd-central-university-vs-ini-distinction",
+      "source_citation": "Derived from cross-verified establishment details of each institution listed above",
+      "status": "draft"
+    }
+  ]
+}

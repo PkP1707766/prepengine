@@ -1,0 +1,842 @@
+{
+  "meta": {
+    "batch": "history_batch_05_medieval",
+    "purpose": "Fresh History questions (Task 1) to support 8 Full-Length GS papers; targets underrepresented Medieval-era sub-topics (Sultanate administration depth, Mughal depth, Bhakti-Sufi movements, regional kingdoms, Maratha administration, medieval art) not covered in history_batch_01/02/03.",
+    "difficulty_policy": "moderate-to-tough only, zero easy",
+    "excluded_unverifiable": []
+  },
+  "questions": [
+    {
+      "batch_ref": "hb05-001",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Sultan Ghiyasuddin Balban is chiefly credited with breaking the power of an influential group of Turkish nobles inherited from Iltutmish's reign, popularly known as the:",
+      "options": [
+        {
+          "body": "the Ulema (clergy class)",
+          "isCorrect": false
+        },
+        {
+          "body": "the Amir-i-Kohi corps",
+          "isCorrect": false
+        },
+        {
+          "body": "the Turkan-i-Chihalgani",
+          "isCorrect": true
+        },
+        {
+          "body": "the Ashraf nobility",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Balban systematically curbed the power of the Turkan-i-Chihalgani (Corps/Group of Forty), a clique of influential Turkish nobles who had wielded outsized influence over royal succession since Iltutmish's time, as part of his broader effort to strengthen royal authority.",
+      "concept_group_id": "hist-medieval-balban-chihalgani",
+      "source_citation": "NCERT Old NCERT, Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-002",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Firoz Shah Tughlaq is particularly noted for extending the Jizya tax, for the first time in the Delhi Sultanate, to a group that had previously been exempted from it:",
+      "options": [
+        {
+          "body": "women",
+          "isCorrect": false
+        },
+        {
+          "body": "traders",
+          "isCorrect": false
+        },
+        {
+          "body": "soldiers",
+          "isCorrect": false
+        },
+        {
+          "body": "Brahmanas",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Firoz Shah Tughlaq, keen to align administration more closely with Islamic law, imposed Jizya on Brahmanas as well, who had earlier been exempted -- a notable departure from prior Sultanate practice, recorded in his own memoir Futuhat-i-Firozshahi.",
+      "concept_group_id": "hist-medieval-firoz-tughlaq-jizya-brahmins",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-003",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Lodi dynasty, the last ruling house of the Delhi Sultanate before the establishment of Mughal rule, was of which ethnic origin?",
+      "options": [
+        {
+          "body": "Afghan (Pathan)",
+          "isCorrect": true
+        },
+        {
+          "body": "Turkish",
+          "isCorrect": false
+        },
+        {
+          "body": "Persian",
+          "isCorrect": false
+        },
+        {
+          "body": "Mongol",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Lodis, unlike the preceding Turkish and Sayyid dynasties, were of Afghan (Pathan) origin, ruling Delhi from 1451 until Ibrahim Lodi's defeat by Babur at the First Battle of Panipat in 1526.",
+      "concept_group_id": "hist-medieval-lodi-dynasty-afghan-origin",
+      "source_citation": "NCERT Old NCERT, Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-004",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The city of Agra, which later served as a major Mughal capital, is generally credited as having been founded (or substantially refounded) around 1504 by the Delhi Sultan:",
+      "options": [
+        {
+          "body": "Bahlul Lodi",
+          "isCorrect": false
+        },
+        {
+          "body": "Sikandar Lodi",
+          "isCorrect": true
+        },
+        {
+          "body": "Ibrahim Lodi",
+          "isCorrect": false
+        },
+        {
+          "body": "Firoz Shah Tughlaq",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Sikandar Lodi is credited with founding (or substantially developing) Agra around 1504 and shifting his capital there, laying groundwork for the city's later importance under the Mughals.",
+      "concept_group_id": "hist-medieval-sikandar-lodi-agra-founding",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-005",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Akbar's syncretic religious order, the Din-i-Ilahi (Tauhid-i-Ilahi), attracted very few actual disciples; among the earliest and most prominent recorded converts was:",
+      "options": [
+        {
+          "body": "Abul Fazl",
+          "isCorrect": false
+        },
+        {
+          "body": "Faizi",
+          "isCorrect": false
+        },
+        {
+          "body": "Birbal",
+          "isCorrect": true
+        },
+        {
+          "body": "Todar Mal",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Birbal is recorded as one of the very few non-Muslim nobles to formally accept Akbar's Din-i-Ilahi; the order in fact gained only a small number of disciples during Akbar's own lifetime and did not survive him.",
+      "concept_group_id": "hist-medieval-din-i-ilahi-birbal-disciple",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-006",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Akbar's policy of matrimonial alliances with Rajput houses began with his marriage into the ruling family of:",
+      "options": [
+        {
+          "body": "Mewar",
+          "isCorrect": false
+        },
+        {
+          "body": "Marwar",
+          "isCorrect": false
+        },
+        {
+          "body": "Amber",
+          "isCorrect": true
+        },
+        {
+          "body": "Bikaner",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Akbar's Rajput matrimonial policy began with his marriage to a princess of the Kachhwaha house of Amber (daughter of Raja Bharmal), an alliance that brought prominent Rajput generals such as Raja Man Singh into Mughal service; Mewar, by contrast, remained the most persistent Rajput holdout against Mughal suzerainty.",
+      "concept_group_id": "hist-medieval-akbar-rajput-marriage-amber",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-007",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "'Tuzuk-i-Jahangiri', an unusually candid autobiographical memoir covering the Mughal emperor's own reign, was authored by:",
+      "options": [
+        {
+          "body": "Jahangir himself",
+          "isCorrect": true
+        },
+        {
+          "body": "Abul Fazl",
+          "isCorrect": false
+        },
+        {
+          "body": "Nur Jahan",
+          "isCorrect": false
+        },
+        {
+          "body": "Khwaja Kamgar Husaini",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Tuzuk-i-Jahangiri (or Jahangirnama) was personally authored by Emperor Jahangir himself in Persian, offering an unusually frank first-person account of his reign, observations on nature, and court affairs -- distinct from Abul Fazl's Akbarnama, written about (not by) his emperor.",
+      "concept_group_id": "hist-medieval-tuzuk-i-jahangiri-self-authored",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-008",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Empress Nur Jahan, one of the most influential figures at the Mughal court during Jahangir's reign, was born with the given name:",
+      "options": [
+        {
+          "body": "Arjumand Banu Begum",
+          "isCorrect": false
+        },
+        {
+          "body": "Mehr-un-Nissa",
+          "isCorrect": true
+        },
+        {
+          "body": "Jahanara Begum",
+          "isCorrect": false
+        },
+        {
+          "body": "Ruqaiya Sultan Begum",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nur Jahan was born Mehr-un-Nissa; she married Jahangir in 1611 and came to wield exceptional political influence at court. Arjumand Banu Begum, by contrast, was the birth name of Mumtaz Mahal, Shah Jahan's wife, for whom the Taj Mahal was built.",
+      "concept_group_id": "hist-medieval-nur-jahan-birth-name",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-009",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Shah Jahan shifted the Mughal capital from Agra to a newly constructed city on the Yamuna, featuring the Red Fort and Jama Masjid, which came to be known as:",
+      "options": [
+        {
+          "body": "Fatehpur Sikri",
+          "isCorrect": false
+        },
+        {
+          "body": "Akbarabad",
+          "isCorrect": false
+        },
+        {
+          "body": "Sikandarabad",
+          "isCorrect": false
+        },
+        {
+          "body": "Shahjahanabad",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Shah Jahan founded Shahjahanabad (the walled core of present-day Old Delhi), centred on the Red Fort and Jama Masjid, shifting the Mughal capital there from Agra -- distinct from Fatehpur Sikri, which had briefly served as Akbar's capital a generation earlier.",
+      "concept_group_id": "hist-medieval-shahjahanabad-capital-shift",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-010",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Aurangzeb reversed Akbar's earlier policy of religious accommodation by reimposing the Jizya tax on non-Muslim subjects in the year:",
+      "options": [
+        {
+          "body": "1658",
+          "isCorrect": false
+        },
+        {
+          "body": "1669",
+          "isCorrect": false
+        },
+        {
+          "body": "1679",
+          "isCorrect": true
+        },
+        {
+          "body": "1707",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aurangzeb reimposed Jizya on non-Muslims in 1679, roughly a century after Akbar had abolished the tax, marking a significant reversal in Mughal religious policy.",
+      "concept_group_id": "hist-medieval-aurangzeb-jizya-reimposition-1679",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-011",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Aurangzeb's prolonged Deccan campaigns culminated in the annexation of two major Deccan sultanates in the 1680s. These were:",
+      "options": [
+        {
+          "body": "Ahmadnagar and Berar",
+          "isCorrect": false
+        },
+        {
+          "body": "Bijapur and Golconda",
+          "isCorrect": true
+        },
+        {
+          "body": "Bidar and Khandesh",
+          "isCorrect": false
+        },
+        {
+          "body": "Berar and Golconda",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Aurangzeb annexed the Adil Shahi kingdom of Bijapur (1686) and the Qutb Shahi kingdom of Golconda (1687), extending direct Mughal control over the Deccan even as prolonged warfare against the Marathas continued to drain imperial resources.",
+      "concept_group_id": "hist-medieval-aurangzeb-bijapur-golconda-annexation",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-012",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Persian invader Nadir Shah plundered Delhi and carried away the Peacock Throne in 1739, during the reign of the Mughal emperor:",
+      "options": [
+        {
+          "body": "Bahadur Shah I",
+          "isCorrect": false
+        },
+        {
+          "body": "Shah Alam II",
+          "isCorrect": false
+        },
+        {
+          "body": "Ahmad Shah Bahadur",
+          "isCorrect": false
+        },
+        {
+          "body": "Muhammad Shah 'Rangila'",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Nadir Shah's devastating sack of Delhi in 1739, in which the Peacock Throne and the Koh-i-Noor diamond were carried off to Persia, occurred during the reign of the weak later Mughal emperor Muhammad Shah, known as 'Rangila'.",
+      "concept_group_id": "hist-medieval-nadir-shah-1739-muhammad-shah",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-013",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bhakti saint Chaitanya Mahaprabhu, whose devotional teachings centred on ecstatic worship of Krishna, is chiefly associated with the founding of which Vaishnava tradition in Bengal?",
+      "options": [
+        {
+          "body": "Gaudiya Vaishnavism",
+          "isCorrect": true
+        },
+        {
+          "body": "Pushtimarg",
+          "isCorrect": false
+        },
+        {
+          "body": "Varkari sect",
+          "isCorrect": false
+        },
+        {
+          "body": "Ramanandi sect",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Chaitanya Mahaprabhu founded Gaudiya Vaishnavism in 16th-century Bengal, centred on ecstatic bhakti (kirtan and sankirtan) devoted to Krishna; Pushtimarg is associated with Vallabhacharya and the Varkari sect with Maharashtra.",
+      "concept_group_id": "hist-medieval-chaitanya-gaudiya-vaishnavism",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-014",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Bhakti poet-saint Mirabai, renowned for her devotional songs to Krishna, was by marriage a member of the royal household of:",
+      "options": [
+        {
+          "body": "Marwar",
+          "isCorrect": false
+        },
+        {
+          "body": "Amber",
+          "isCorrect": false
+        },
+        {
+          "body": "Mewar",
+          "isCorrect": true
+        },
+        {
+          "body": "Bundi",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mirabai was married into the Sisodia royal family of Mewar; her intense personal devotion to Krishna, expressed through widely sung bhajans, made her one of the most enduring figures of the North Indian Bhakti tradition.",
+      "concept_group_id": "hist-medieval-mirabai-mewar-household",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-015",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Bhakti teacher Ramananda is historically significant chiefly for having:",
+      "options": [
+        {
+          "body": "translated the Bhagavad Gita into Persian for the first time",
+          "isCorrect": false
+        },
+        {
+          "body": "carried Vaishnava bhakti teachings northward, preaching in the vernacular tongue",
+          "isCorrect": true
+        },
+        {
+          "body": "founded the Sikh religion and compiled its foundational scripture",
+          "isCorrect": false
+        },
+        {
+          "body": "led the Warkari bhakti tradition centred on the Pandharpur pilgrimage",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Ramananda is credited with bringing the Vaishnava devotional teachings of the South Indian philosopher Ramanuja to North India, and with teaching in the vernacular (Hindi) rather than Sanskrit, opening devotion to disciples across caste lines; his followers reportedly included Kabir and Ravidas.",
+      "concept_group_id": "hist-medieval-ramananda-vernacular-teaching",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-016",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Chishti Sufi order, one of the most influential Sufi silsilas in medieval India, was introduced to the subcontinent by Khwaja Moinuddin Chishti, whose dargah (shrine) is located at:",
+      "options": [
+        {
+          "body": "Ajmer",
+          "isCorrect": true
+        },
+        {
+          "body": "Delhi",
+          "isCorrect": false
+        },
+        {
+          "body": "Multan",
+          "isCorrect": false
+        },
+        {
+          "body": "Gulbarga",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Khwaja Moinuddin Chishti settled in Ajmer and introduced the Chishti order to India; his dargah at Ajmer remains one of the subcontinent's most important Sufi shrines and a major pilgrimage site to this day.",
+      "concept_group_id": "hist-medieval-chishti-order-ajmer-moinuddin",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-017",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Compared with the Chishti silsila, the Suhrawardi Sufi order in medieval India -- prominent in the region around Multan under figures such as Bahauddin Zakariya -- was generally distinguished by:",
+      "options": [
+        {
+          "body": "stricter avoidance of any contact with state authority or wealth",
+          "isCorrect": false
+        },
+        {
+          "body": "closer engagement with the state and greater acceptance of wealth and official positions",
+          "isCorrect": true
+        },
+        {
+          "body": "an exclusive focus on converting Hindu ascetics",
+          "isCorrect": false
+        },
+        {
+          "body": "the practice of celibacy for all its adherents",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Unlike the Chishtis, who generally kept a deliberate distance from state power and worldly wealth, the Suhrawardi silsila -- centred in Multan under figures like Bahauddin Zakariya -- was comparatively more willing to accept state patronage, wealth and official positions.",
+      "concept_group_id": "hist-medieval-suhrawardi-silsila-state-engagement",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-018",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The Hussain Shahi dynasty of the independent Bengal Sultanate, under rulers such as Alauddin Husain Shah, is particularly noted for its patronage of:",
+      "options": [
+        {
+          "body": "Sanskrit astronomical treatises",
+          "isCorrect": false
+        },
+        {
+          "body": "Bengali literature and epic translations",
+          "isCorrect": false
+        },
+        {
+          "body": "the earliest Urdu poetry in North India",
+          "isCorrect": false
+        },
+        {
+          "body": "Tamil devotional hymns and temple music",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Hussain Shahi rulers of independent Bengal, notably Alauddin Husain Shah, extended patronage to Bengali literature, including translations of Sanskrit epics such as the Mahabharata, marking a significant phase in the growth of vernacular Bengali literary culture.",
+      "concept_group_id": "hist-medieval-bengal-sultanate-husain-shahi-patronage",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-019",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Bahadur Shah, the powerful ruler of the independent Gujarat Sultanate, came into conflict during the 1530s with both the Mughal emperor Humayun and:",
+      "options": [
+        {
+          "body": "the Portuguese",
+          "isCorrect": true
+        },
+        {
+          "body": "the Dutch East India Company",
+          "isCorrect": false
+        },
+        {
+          "body": "the Ahom kingdom",
+          "isCorrect": false
+        },
+        {
+          "body": "the Bahmani Sultanate",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Bahadur Shah of Gujarat faced conflict on two fronts in the 1530s -- against Humayun's Mughal forces, and against Portuguese naval power along the Gujarat coast, ultimately dying in a confrontation with the Portuguese in 1537.",
+      "concept_group_id": "hist-medieval-gujarat-sultanate-bahadur-shah-portuguese",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-020",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Battle of Saraighat (1671), in which the Ahom kingdom decisively repelled a major Mughal naval-military offensive in Assam, was won under the generalship of:",
+      "options": [
+        {
+          "body": "Chilarai",
+          "isCorrect": false
+        },
+        {
+          "body": "Lachit Borphukan",
+          "isCorrect": true
+        },
+        {
+          "body": "Momai Tamuli",
+          "isCorrect": false
+        },
+        {
+          "body": "Gadadhar Singha",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Ahom general Lachit Borphukan led the decisive defence at the Battle of Saraighat (1671) on the Brahmaputra, repelling a major Mughal offensive and helping preserve Ahom independence in Assam.",
+      "concept_group_id": "hist-medieval-saraighat-lachit-borphukan",
+      "source_citation": "NCERT Old NCERT; standard histories of medieval Assam",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-021",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Rana Sanga (Sangram Singh) of Mewar, who had assembled a large Rajput confederacy to confront the newly established Mughal power, was defeated by Babur at the Battle of:",
+      "options": [
+        {
+          "body": "Panipat (1526)",
+          "isCorrect": false
+        },
+        {
+          "body": "Ghaghra (1529)",
+          "isCorrect": false
+        },
+        {
+          "body": "Chanderi (1528)",
+          "isCorrect": false
+        },
+        {
+          "body": "Khanwa (1527)",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Rana Sanga's Rajput confederacy was defeated by Babur at the Battle of Khanwa in 1527, a year after Babur's initial victory over Ibrahim Lodi at the First Battle of Panipat -- consolidating early Mughal power against the era's most formidable Rajput challenge.",
+      "concept_group_id": "hist-medieval-rana-sanga-khanwa-1527",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-022",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "Under the Vijayanagara Empire's administrative arrangements, military commanders were assigned land in return for maintaining troops and remitting revenue to the state, under a system known as:",
+      "options": [
+        {
+          "body": "the Iqta system",
+          "isCorrect": false
+        },
+        {
+          "body": "the Mansabdari system",
+          "isCorrect": false
+        },
+        {
+          "body": "the Nayankara system",
+          "isCorrect": true
+        },
+        {
+          "body": "the Jagirdari system",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Under Vijayanagara's Nayankara system, military chiefs (Nayakas) were granted land (amaram) in exchange for maintaining troops for the king and remitting a share of revenue -- a distinct system from the Delhi Sultanate's Iqta or the later Mughal Mansabdari arrangements.",
+      "concept_group_id": "hist-medieval-vijayanagara-nayankara-system",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-023",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The 15th-century Persian traveller who visited the Vijayanagara capital and left a detailed account of the city's prosperity and grandeur under Devaraya II was:",
+      "options": [
+        {
+          "body": "Abdur Razzaq",
+          "isCorrect": true
+        },
+        {
+          "body": "Ibn Battuta",
+          "isCorrect": false
+        },
+        {
+          "body": "Marco Polo",
+          "isCorrect": false
+        },
+        {
+          "body": "Nicolo de' Conti",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Abdur Razzaq, a Persian envoy, visited the Vijayanagara capital during Devaraya II's reign (mid-15th century) and recorded a detailed, admiring account of its wealth and splendour -- distinct from Ibn Battuta's earlier 14th-century travels under the Delhi Sultanate.",
+      "concept_group_id": "hist-medieval-abdur-razzaq-vijayanagara-account",
+      "source_citation": "NCERT Old NCERT; Satish Chandra, Medieval India",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-024",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "Under Balaji Vishwanath, the office of Peshwa (originally the chief minister of the Maratha king) began evolving into what would eventually become a hereditary, de facto seat of Maratha political power. Balaji Vishwanath served as Peshwa under which Maratha ruler?",
+      "options": [
+        {
+          "body": "Shivaji",
+          "isCorrect": false
+        },
+        {
+          "body": "Sambhaji",
+          "isCorrect": false
+        },
+        {
+          "body": "Rajaram",
+          "isCorrect": false
+        },
+        {
+          "body": "Shahu",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Balaji Vishwanath became Peshwa under Chhatrapati Shahu in the early 18th century, and it was under his and his successors' stewardship that the Peshwaship evolved from an appointed ministerial office into a hereditary position wielding effective political power in the Maratha confederacy.",
+      "concept_group_id": "hist-medieval-peshwa-balaji-vishwanath-shahu",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-025",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "medium",
+      "body": "The Third Battle of Panipat (1761), in which the Maratha confederacy suffered a heavy defeat, was fought against the invading forces of:",
+      "options": [
+        {
+          "body": "Nadir Shah",
+          "isCorrect": false
+        },
+        {
+          "body": "Ahmad Shah Abdali",
+          "isCorrect": true
+        },
+        {
+          "body": "Timur Lang",
+          "isCorrect": false
+        },
+        {
+          "body": "Muhammad Ghori",
+          "isCorrect": false
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "The Third Battle of Panipat (1761) was fought between the Maratha confederacy and the Afghan ruler Ahmad Shah Abdali, resulting in a severe Maratha defeat that significantly checked their northward expansion for over a decade.",
+      "concept_group_id": "hist-medieval-third-panipat-1761-abdali",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Old NCERT",
+      "status": "draft"
+    },
+    {
+      "batch_ref": "hb05-026",
+      "subject": "History",
+      "topic": "Medieval",
+      "type": "mcq",
+      "difficulty": "hard",
+      "body": "The imperial Mughal painting atelier was substantially shaped in its formative phase by two Persian master-painters who accompanied Emperor Humayun back to India. These were:",
+      "options": [
+        {
+          "body": "Bihzad and Sultan Muhammad",
+          "isCorrect": false
+        },
+        {
+          "body": "Basawan and Daswanth",
+          "isCorrect": false
+        },
+        {
+          "body": "Mansur and Manohar",
+          "isCorrect": false
+        },
+        {
+          "body": "Mir Sayyid Ali and Abdus Samad",
+          "isCorrect": true
+        }
+      ],
+      "marks_correct": 1,
+      "marks_wrong": 0.33,
+      "explanation": "Mir Sayyid Ali and Abdus Samad, two Persian master-painters, accompanied Humayun to India and were instrumental in establishing the imperial Mughal painting atelier, whose distinctive style was later further developed under Akbar with Indian artists such as Basawan and Daswanth.",
+      "concept_group_id": "hist-medieval-mughal-painting-persian-masters",
+      "source_citation": "Satish Chandra, Medieval India; NCERT Fine Arts textbook",
+      "status": "draft"
+    }
+  ]
+}
