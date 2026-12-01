@@ -256,6 +256,15 @@ export function SubjectEmblem({ code, size = 44 }) {
       <path d="M39 3.5v1.2M39 13.3v1.2M33.5 9h1.2M43.3 9h1.2" opacity=".55" />
     </svg>
   );
+  if (code === "ir-ca") return ( // a globe on its stand, with a small flag planted on top
+    <svg {...p}>
+      <circle cx="24" cy="22" r="13" />
+      <ellipse cx="24" cy="22" rx="5.5" ry="13" opacity=".55" />
+      <path d="M11 22h26M13 15.5h22M13 28.5h22" opacity=".55" />
+      <path d="M33.5 12.5a13 13 0 0 1-19 18.5M24 35v6M17 41h14" />
+      <path d="M24 9V3l6 2-6 2" opacity=".55" />
+    </svg>
+  );
   if (code === "csat-quant") return ( // a set square and a pair of dividers over a ruler, with + and ×
     <svg {...p}>
       <path d="M5 41h38M10 41v-3M16 41v-2M22 41v-3M28 41v-2M34 41v-3M40 41v-2" opacity=".55" />
@@ -1617,7 +1626,7 @@ const CSS = `
 .pq-ar div{padding:12px 14px;border-radius:12px;background:var(--cream-100);border:1px solid var(--line)}
 .pq-ar-tag{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-600)}
 .pq-ar p{margin:4px 0 0;font-size:15.5px;line-height:1.6}
-.pq-closing{margin:0;font-weight:600;font-size:15.5px;color:var(--ink-900)}
+.pq-closing{margin:0;font-weight:600;font-size:15.5px;color:var(--ink-900);white-space:pre-line}
 .pq-opts{display:flex;flex-direction:column;gap:10px}
 .pq-opt{display:flex;align-items:center;gap:14px;text-align:left;font:inherit;cursor:pointer;padding:14px 16px;border-radius:14px;
   border:1.5px solid var(--line);background:var(--cream-50);color:var(--ink-900);font-size:15.5px;line-height:1.5;
@@ -1788,6 +1797,7 @@ const SHORT = {
   modern: ["Modern History", "आधुनिक इतिहास"], "art-culture": ["Art & Culture", "कला-संस्कृति"],
   polity: ["Polity", "राजव्यवस्था"], economy: ["Economy", "अर्थव्यवस्था"], geography: ["Geography", "भूगोल"],
   science: ["Science & Tech", "विज्ञान-तकनीक"], environment: ["Environment", "पर्यावरण"],
+  "ir-ca": ["Intl Relations & CA", "अंतरराष्ट्रीय संबंध"],
   "csat-quant": ["CSAT Maths", "सीसैट गणित"], "csat-reasoning": ["CSAT Reasoning", "सीसैट तर्कशक्ति"],
   "csat-rc": ["CSAT Reading", "सीसैट बोधगम्यता"],
 };
