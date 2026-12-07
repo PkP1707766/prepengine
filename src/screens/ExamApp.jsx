@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useMemo } from "react";
-import { AlertCircle, Trophy } from "lucide-react";
+import { AlertCircle, Trophy, X, RotateCcw, Maximize2, Minimize2, Keyboard, Clock } from "lucide-react";
 import { RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell, LabelList } from "recharts";
 import { DiyaLogo } from "../ui/Brand.jsx";
 import { ChromeControls } from "../lib/i18n.jsx";
@@ -52,6 +52,48 @@ const gradeFor = (p) => {
   return { g: "D", c: "#c0392b" };
 };
 const SEM = { strong: "#1f8a4c", average: "#b8923a", weak: "#c0392b" };
+
+/* ---- Autosave -------------------------------------------------------------
+   A paper in progress is written to this device as the student goes, keyed by
+   student and test. Closing the tab, a crash or a dead battery no longer costs
+   the attempt: reopening the test offers to resume it. The clock is stored as
+   an end time, not a remaining count, so it keeps running while the page is
+   closed -- exactly as it would in the hall. Nothing here reaches the server;
+   scoring still happens only on submit. */
+const SAVE_V = 1;
+const readSave = (key) => {
+  if (!key) return null;
+  try {
+    const s = JSON.parse(localStorage.getItem(key) || "null");
+    return s && s.v === SAVE_V && typeof s.endsAt === "number" ? s : null;
+  } catch { return null; }
+};
+const writeSave = (key, s) => { if (!key) return; try { localStorage.setItem(key, JSON.stringify({ v: SAVE_V, ...s })); } catch { /* storage full or blocked: the paper still works */ } };
+const dropSave = (key) => { if (!key) return; try { localStorage.removeItem(key); } catch { /* ignore */ } };
+
+/* Reading-size steps for the question card, remembered per device. */
+const SCALES = [0.9, 1, 1.12, 1.25, 1.4];
+const SCALE_KEY = "jn:exam:scale";
+const CONF_LEVELS = ["sure", "fifty", "guess"];
+
+/** Counts a number up from 0 on first render; instant under reduced motion. */
+function useCountUp(target, ms = 1100) {
+  const [v, setV] = useState(0);
+  useEffect(() => {
+    const reduce = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !Number.isFinite(target)) { setV(target); return; }
+    let raf, t0;
+    const step = (now) => {
+      if (!t0) t0 = now;
+      const p = Math.min(1, (now - t0) / ms);
+      setV(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [target, ms]);
+  return v;
+}
 
 /* The paper carries both languages, so switching mid-attempt is a re-render
    and not a re-fetch — the question order the student is halfway through never
@@ -409,6 +451,123 @@ const CSS = `
 .trend-chip b{font-weight:800;margin-right:5px}
 .trend-up{color:#1f8a4c;font-weight:800}
 .trend-down{color:#c0392b;font-weight:800}
+/* ---------- RESUME + TOOLS (instructions) ---------- */
+.resume-card{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 18px;margin-bottom:22px;border-radius:12px;
+  background:linear-gradient(135deg,#fff7e3,#fbeccb);border:1.5px solid #e2c27a;box-shadow:0 6px 18px rgba(184,146,58,.16);animation:q-in .35s ease}
+.resume-ic{width:42px;height:42px;border-radius:11px;background:#8a2222;color:#fff;display:grid;place-items:center;flex:0 0 auto}
+.resume-txt{display:flex;flex-direction:column;gap:3px;flex:1 1 260px;font-size:13.5px;color:#4a3322;line-height:1.5}
+.resume-txt b{font-size:15px;color:var(--ink)}
+.resume-acts{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.link-btn{font-size:13px;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:3px;padding:4px}
+.link-btn:hover{color:var(--red)}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.tool{display:flex;gap:11px;align-items:flex-start;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fffaef;font-size:13.5px;color:#4a3322;line-height:1.5}
+.tool-ic{width:28px;height:28px;border-radius:8px;background:#f6ecd2;color:#7a1f1f;display:grid;place-items:center;flex:0 0 auto;font-weight:800;font-size:12px}
+[data-theme="dark"] .resume-card{background:linear-gradient(135deg,#3a2410,#2e1a10);border-color:#6b4a1c}
+[data-theme="dark"] .resume-txt,[data-theme="dark"] .tool{color:var(--ink)}
+[data-theme="dark"] .tool{background:var(--hair)}
+
+/* ---------- HEADER TOOLS, PACE, TOAST ---------- */
+.hd-tools{display:flex;gap:6px}
+.hd-tool{min-width:34px;height:34px;padding:0 8px;border-radius:9px;background:rgba(255,255,255,.14);color:#fff;font-weight:800;font-size:12.5px;
+  display:grid;place-items:center;border:1px solid rgba(255,255,255,.22);transition:.15s}
+.hd-tool:hover:not(:disabled){background:rgba(255,255,255,.26)}
+.hd-tool:disabled{opacity:.4;cursor:default}
+@media(max-width:640px){.hd-hide-sm{display:none}.hd-tool{min-width:30px;height:30px;padding:0 6px}}
+@media(max-width:420px){.hd-tools{display:none}}
+.pace-bar{position:relative;height:4px;background:rgba(91,20,20,.55)}
+.pace-fill{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#d4a64a,#f2dcae);transition:width .4s ease}
+.pace-notch{position:absolute;top:-3px;width:3px;height:10px;margin-left:-1px;border-radius:2px;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.8);transition:left 1s linear}
+.pal-pace{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--line);flex:0 0 auto}
+.pace-chip{font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:20px}
+.pace-chip.ok{background:var(--grn-bg);color:var(--green)}
+.pace-chip.slow{background:var(--amb-bg);color:#9a6a14}
+.pace-txt{font-size:11px;color:var(--muted);font-weight:600}
+.ex-toast{position:fixed;top:118px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:12px;
+  background:#5b1414;color:#fff;padding:12px 14px 12px 16px;border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.3);
+  animation:toast-in .35s cubic-bezier(.2,.9,.3,1.2);max-width:calc(100vw - 24px)}
+.ex-toast div{display:flex;flex-direction:column;font-size:12.5px;color:#f1e4c4;line-height:1.35}
+.ex-toast b{font-size:14.5px;color:#fff}
+.ex-toast button{color:#f1e4c4;padding:4px;border-radius:6px}
+@keyframes toast-in{from{opacity:0;transform:translate(-50%,-12px)}to{opacity:1;transform:translate(-50%,0)}}
+
+/* ---------- QUESTION: entrance, reading size, strike-out, confidence ---------- */
+.q-card{animation:q-in .28s ease}
+@keyframes q-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.q-text{font-size:calc(16px * var(--qs,1))}
+.opt-txt{font-size:calc(15px * var(--qs,1))}
+.stmt-list,.ar-block,.stem-closing{font-size:calc(15px * var(--qs,1))}
+.match-grid{font-size:calc(14.5px * var(--qs,1))}
+.series-line{font-size:calc(16px * var(--qs,1))}
+.opt-row{display:flex;align-items:stretch;gap:8px}
+.opt-row .opt{flex:1 1 auto;min-width:0}
+.opt.sel{animation:opt-pop .22s ease}
+@keyframes opt-pop{0%{transform:scale(1)}50%{transform:scale(1.012)}100%{transform:scale(1)}}
+.opt-x{flex:0 0 auto;width:38px;border-radius:10px;border:1.5px dashed #e3d4ad;color:#b5a17a;display:grid;place-items:center;transition:.15s}
+.opt-x:hover{border-style:solid;border-color:#c0392b;color:#c0392b;background:var(--red-bg)}
+.opt-row.struck .opt{opacity:.5;background:repeating-linear-gradient(135deg,transparent 0 9px,rgba(192,57,43,.05) 9px 11px)}
+.opt-row.struck .opt-txt{text-decoration:line-through;text-decoration-color:#c0392b;text-decoration-thickness:2px}
+.opt-row.struck .opt-x{border-style:solid;border-color:#c0392b;color:#c0392b;background:var(--red-bg)}
+.conf-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:-6px 20px 18px;padding:10px 12px;border-radius:10px;background:#fffaef;border:1px dashed var(--line);animation:q-in .25s ease}
+.conf-q{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.03em;margin-right:4px}
+.conf-chip{font-size:12.5px;font-weight:700;padding:6px 14px;border-radius:20px;border:1.5px solid #e6d6b2;color:#5c4636;background:#fff;transition:.14s}
+.conf-chip:hover{border-color:#d8c79c}
+.conf-chip.c-sure.on{background:var(--green);border-color:var(--green);color:#fff}
+.conf-chip.c-fifty.on{background:#b8923a;border-color:#b8923a;color:#fff}
+.conf-chip.c-guess.on{background:#8a2727;border-color:#8a2727;color:#fff}
+[data-theme="dark"] .conf-row{background:var(--hair)}
+[data-theme="dark"] .conf-chip,[data-theme="dark"] .opt{background:var(--card);color:var(--ink)}
+[data-theme="dark"] .opt{border-color:var(--line)}
+[data-theme="dark"] .opt:hover{background:var(--hair);border-color:#5a3a22}
+[data-theme="dark"] .opt.sel{background:#3a2712}
+[data-theme="dark"] .opt-txt,[data-theme="dark"] .rev-q{color:var(--ink)}
+[data-theme="dark"] .opt-key,[data-theme="dark"] .lg,[data-theme="dark"] .inst-list,[data-theme="dark"] .legend-row,
+[data-theme="dark"] .consent label,[data-theme="dark"] .topic-name,[data-theme="dark"] .plan-txt p{color:#d9c6a6}
+[data-theme="dark"] .opt-mark{border-color:#6b5238}
+[data-theme="dark"] .q-top,[data-theme="dark"] .pal-user,[data-theme="dark"] .pal-summary,[data-theme="dark"] .q-actions,
+[data-theme="dark"] .pal-foot,[data-theme="dark"] .modal-foot,[data-theme="dark"] .rev-bar:hover{background:var(--hair)}
+[data-theme="dark"] .rev-bar,[data-theme="dark"] .expl{background:var(--card);color:var(--ink)}
+[data-theme="dark"] .foot-btn{background:var(--card)}
+[data-theme="dark"] .expl{border-color:var(--line)}
+[data-theme="dark"] .pal-summary{border-color:var(--line)}
+[data-theme="dark"] .tag-type,[data-theme="dark"] .tag-topic{background:#3a2712;color:var(--gold)}
+[data-theme="dark"] .btn-ghost,[data-theme="dark"] .btn-mark,[data-theme="dark"] .rev-f{background:var(--card);border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] .btn-ghost:hover,[data-theme="dark"] .rev-f:hover:not(.active){background:var(--hair)}
+[data-theme="dark"] .rev-f.active{background:var(--navy);color:#2a160c}
+
+/* ---------- FOCUS MODE ---------- */
+.exam-wrap.is-full{min-height:100vh;background:var(--bg)}
+.exam-wrap.is-full .exam-body{max-width:1400px}
+
+/* ---------- SHORTCUT SHEET ---------- */
+.sc-modal{max-width:440px}
+.sc-list{padding:10px 24px 16px;display:flex;flex-direction:column}
+.sc-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.sc-row:last-child{border-bottom:none}
+.sc-row kbd{font-family:ui-monospace,Consolas,monospace;font-size:12px;font-weight:700;background:#f7efdd;border:1px solid #e3d4ad;border-bottom-width:3px;border-radius:7px;padding:3px 9px;white-space:nowrap;color:var(--ink)}
+
+/* ---------- RESULTS: confidence + sparks ---------- */
+.conf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:620px){.conf-grid{grid-template-columns:1fr}}
+.conf-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fffdf7}
+.conf-card-top{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.conf-dot{width:10px;height:10px;border-radius:50%}
+.conf-big{font-size:30px;font-weight:800;line-height:1.1;margin-top:8px}
+.conf-sub{font-size:12px;color:var(--muted);font-weight:600}
+.conf-empty{padding:18px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.6}
+.conf-untagged{margin-top:10px;font-size:12px;color:var(--muted)}
+[data-theme="dark"] .conf-card{background:var(--hair)}
+.sparks{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none;z-index:0}
+.sparks span{position:absolute;width:7px;height:7px;border-radius:50%;opacity:0;box-shadow:0 0 10px 2px rgba(255,210,122,.7);
+  animation:spark 1.6s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes spark{0%{opacity:0;transform:translate(0,0) scale(.4)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.2)}}
+.ring-wrap{z-index:1}
+@media (prefers-reduced-motion: reduce){
+  .sparks{display:none}
+  .q-card,.resume-card,.conf-row,.ex-toast,.opt.sel{animation:none}
+  .pace-notch,.pace-fill{transition:none}
+}
+
 `;
 
 /* palette status colors */
@@ -427,6 +586,7 @@ function ScoreRing({ score, max, grade }) {
   const pct = max > 0 ? Math.max(0, score) / max : 0;
   const R = 76, C = 2 * Math.PI * R;
   const off = C * (1 - Math.min(1, pct));
+  const shown = useCountUp(score);
   return (
     <div className="ring-wrap">
       <svg width="172" height="172" viewBox="0 0 172 172" style={{ transform: "rotate(-90deg)" }}>
@@ -435,7 +595,7 @@ function ScoreRing({ score, max, grade }) {
           strokeDasharray={C} strokeDashoffset={off} style={{ transition: "stroke-dashoffset 1s ease" }} />
       </svg>
       <div className="ring-center">
-        <div className="ring-score">{score.toFixed(score % 1 === 0 ? 0 : 2)}</div>
+        <div className="ring-score">{shown.toFixed(score % 1 === 0 ? 0 : 2)}</div>
         <div className="ring-max">out of {max}</div>
         <div className="ring-grade" style={{ color: grade.c }}>Grade {grade.g}</div>
       </div>
@@ -446,10 +606,12 @@ function ScoreRing({ score, max, grade }) {
 /* ============================================================
    INSTRUCTIONS SCREEN
    ============================================================ */
-function Instructions({ onStart, onExit }) {
+function Instructions({ onStart, onExit, saved, onResume, onDiscard }) {
   const EXAM = useExam();
   const { t, lang } = useLang();
   const [agree, setAgree] = useState(false);
+  const savedLeft = saved ? Math.max(0, Math.ceil((saved.endsAt - Date.now()) / 1000)) : 0;
+  const savedAnswered = saved ? Object.values(saved.answers || {}).filter(hasAnswer).length : 0;
   const totalQ = EXAM.sections.reduce((s, x) => s + x.questions.length, 0);
   const maxMarks = EXAM.sections.reduce((s, x) => s + x.questions.reduce((a, q) => a + q.marks, 0), 0);
 
@@ -478,6 +640,19 @@ function Instructions({ onStart, onExit }) {
           </div>
         </div>
         <div className="inst-body">
+          {saved && (
+            <div className="resume-card" role="status">
+              <div className="resume-ic"><Clock size={20} /></div>
+              <div className="resume-txt">
+                <b>{t("ex_resume_t")}</b>
+                <span>{t("ex_resume_d").replace("{a}", savedAnswered).replace("{t}", fmt(savedLeft))}</span>
+              </div>
+              <div className="resume-acts">
+                <button className="begin-btn" onClick={onResume}>{savedLeft > 0 ? t("ex_resume_btn") : t("ex_resume_submit")} →</button>
+                <button className="link-btn" onClick={onDiscard}>{t("ex_resume_discard")}</button>
+              </div>
+            </div>
+          )}
           <div className="inst-h">{t("ex_gen_inst")}</div>
           <ol className="inst-list">
             <li>{t("ex_i1a")}<b>{t("ex_i1b")}</b>.</li>
@@ -498,6 +673,14 @@ function Instructions({ onStart, onExit }) {
             ))}
             <li><b>{t("ex_multi_t")}</b> {t("ex_multi_d")}</li>
           </ul>
+
+          <div className="inst-h">{t("ex_tools_h")}</div>
+          <div className="tools-grid">
+            <div className="tool"><span className="tool-ic"><X size={15} /></span><span>{t("ex_tool_1")}</span></div>
+            <div className="tool"><span className="tool-ic">?!</span><span>{t("ex_tool_2")}</span></div>
+            <div className="tool"><span className="tool-ic"><Keyboard size={15} /></span><span>{t("ex_tool_3")}</span></div>
+            <div className="tool"><span className="tool-ic"><Clock size={15} /></span><span>{t("ex_tool_4")}</span></div>
+          </div>
 
           <div className="inst-h">{t("ex_legend")}</div>
           <div className="legend-grid">
@@ -529,12 +712,36 @@ function Instructions({ onStart, onExit }) {
 function ExamScreen({ state, actions, candidateName, candidateId }) {
   const { t, lang } = useLang();
   const EXAM = useExam();
-  const { secIdx, qIdx, answers, visited, marked, timeLeft } = state;
+  const { secIdx, qIdx, answers, visited, marked, timeLeft, elim, conf } = state;
   const sec = EXAM.sections[secIdx];
   const q = sec.questions[qIdx];
   const danger = timeLeft <= 60;
   const candidate = candidateName || t("ex_candidate");
   const initials = candidate.split(" ").map((w) => w[0]).slice(0, 2).join("");
+
+  /* Reading size, focus (full-screen) mode, the shortcut sheet and the
+     time-alert toast are presentation only -- none of it touches the attempt. */
+  const [scaleIdx, setScaleIdx] = useState(() => {
+    try { const i = SCALES.indexOf(Number(localStorage.getItem(SCALE_KEY))); return i >= 0 ? i : 1; } catch { return 1; }
+  });
+  const setScale = (i) => {
+    const n = Math.max(0, Math.min(SCALES.length - 1, i));
+    setScaleIdx(n);
+    try { localStorage.setItem(SCALE_KEY, String(SCALES[n])); } catch { /* ignore */ }
+  };
+  const [isFull, setIsFull] = useState(() => typeof document !== "undefined" && !!document.fullscreenElement);
+  useEffect(() => {
+    const on = () => setIsFull(!!document.fullscreenElement);
+    document.addEventListener("fullscreenchange", on);
+    return () => document.removeEventListener("fullscreenchange", on);
+  }, []);
+  const canFull = typeof document !== "undefined" && !!document.documentElement.requestFullscreen;
+  const toggleFull = () => {
+    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    else document.documentElement.requestFullscreen?.().catch(() => {});
+  };
+  const [help, setHelp] = useState(false);
+  const [toast, setToast] = useState(null);
 
   const getStatus = (qid) => {
     if (!visited.has(qid)) return "notVisited";
@@ -558,10 +765,66 @@ function ExamScreen({ state, actions, candidateName, candidateId }) {
     return { total, answered };
   }, [EXAM.sections, answers]);
 
+  /* Pace: share of the clock used against share of the paper seen. Seeing
+     the paper (not answering it) is the fair yardstick -- a deliberate skip is
+     a good decision, not a slow one. */
+  const usedPct = EXAM.durationSec > 0 ? Math.min(100, Math.max(0, (1 - timeLeft / EXAM.durationSec) * 100)) : 0;
+  const seenPct = counts.total ? (visited.size / counts.total) * 100 : 0;
+  const answeredPct = counts.total ? (counts.answered / counts.total) * 100 : 0;
+  const onPace = seenPct >= usedPct - 4;
+
+  /* Time alerts at 30, 10 and 5 minutes left -- each fires once, as the clock
+     crosses it, and only when the paper is long enough for it to mean something. */
+  const prevLeft = useRef(timeLeft);
+  useEffect(() => {
+    const before = prevLeft.current;
+    prevLeft.current = timeLeft;
+    const hit = [1800, 600, 300].find((th) => th < EXAM.durationSec && before > th && timeLeft <= th);
+    if (!hit) return;
+    setToast({ m: hit / 60 });
+    const id = setTimeout(() => setToast(null), 6000);
+    return () => clearTimeout(id);
+  }, [timeLeft, EXAM.durationSec]);
+
+  /* Keyboard. One listener, reading the latest state through a ref, so it is
+     bound once instead of on every keystroke-driven render. Typing into the
+     numerical answer box is left alone. */
+  const keyRef = useRef(null);
+  keyRef.current = (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = (e.target?.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || tag === "select") return;
+    const k = e.key;
+    if (k === "?" ) { setHelp((h) => !h); e.preventDefault(); return; }
+    if (k === "Escape") { if (help) { setHelp(false); e.preventDefault(); } return; }
+    if (help) return;
+    const lower = k.length === 1 ? k.toLowerCase() : k;
+    let idx = -1;
+    if (/^[1-9]$/.test(k)) idx = Number(k) - 1;
+    else if (/^[a-h]$/.test(lower)) idx = lower.charCodeAt(0) - 97;
+    if (idx >= 0 && q.type !== "numerical" && idx < q.options.length) {
+      const opt = q.options[idx];
+      if (e.shiftKey) actions.toggleElim(q.id, opt.id);
+      else if (q.type === "multiple") actions.toggleMulti(q.id, opt.id);
+      else actions.selectMcq(q.id, opt.id);
+      e.preventDefault(); return;
+    }
+    if (k === "ArrowRight" || lower === "n") { actions.saveNext(); e.preventDefault(); return; }
+    if (k === "ArrowLeft" || lower === "p") { actions.prev(); e.preventDefault(); return; }
+    if (lower === "m") { actions.markNext(q.id); e.preventDefault(); return; }
+    if (k === "Delete" || k === "Backspace") { actions.clear(q.id); e.preventDefault(); return; }
+  };
+  useEffect(() => {
+    const on = (e) => keyRef.current?.(e);
+    window.addEventListener("keydown", on);
+    return () => window.removeEventListener("keydown", on);
+  }, []);
+
   const optLetter = (i) => String.fromCharCode(65 + i);
+  const struckHere = elim[q.id] || [];
 
   return (
-    <div>
+    <div className={"exam-wrap" + (isFull ? " is-full" : "")}>
       {/* HEADER */}
       <div className="exam-head">
         <div className="exam-head-in">
@@ -577,7 +840,21 @@ function ExamScreen({ state, actions, candidateName, candidateId }) {
               only on the instructions page, so they were stuck for the whole
               two hours. Changing language re-renders; it does not remount the
               runner, so answers and the clock survive. */}
-          <div style={{ display: "flex", alignItems: "center", gap: 12, marginLeft: "auto" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 10, marginLeft: "auto" }}>
+            <div className="hd-tools">
+              <button className="hd-tool" onClick={() => setScale(scaleIdx - 1)} disabled={scaleIdx === 0}
+                      title={t("ex_text_smaller")} aria-label={t("ex_text_smaller")}>A−</button>
+              <button className="hd-tool" onClick={() => setScale(scaleIdx + 1)} disabled={scaleIdx === SCALES.length - 1}
+                      title={t("ex_text_larger")} aria-label={t("ex_text_larger")}>A+</button>
+              <button className="hd-tool hd-hide-sm" onClick={() => setHelp(true)} title={t("ex_shortcuts") + " (?)"} aria-label={t("ex_shortcuts")}>
+                <Keyboard size={16} />
+              </button>
+              {canFull && (
+                <button className="hd-tool" onClick={toggleFull} title={t(isFull ? "ex_focus_exit" : "ex_focus")} aria-label={t(isFull ? "ex_focus_exit" : "ex_focus")}>
+                  {isFull ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
+                </button>
+              )}
+            </div>
             <ChromeControls />
             <div className={"timer-box" + (danger ? " danger" : "")}>
               <div>
@@ -595,12 +872,30 @@ function ExamScreen({ state, actions, candidateName, candidateId }) {
             ))}
           </div>
         </div>
+        {/* Answered share fills the bar; the notch is where the clock is. */}
+        <div className="pace-bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(answeredPct)}
+             aria-label={t("ex_pace_d").replace("{t}", Math.round(usedPct)).replace("{s}", Math.round(seenPct))}>
+          <div className="pace-fill" style={{ width: answeredPct + "%" }} />
+          <div className="pace-notch" style={{ left: usedPct + "%" }} />
+        </div>
       </div>
+
+      {toast && (
+        <div className="ex-toast" role="alert">
+          <Clock size={18} />
+          <div>
+            <b>{t("ex_alert_min").replace("{m}", toast.m)}</b>
+            <span>{t("ex_alert_sub").replace("{a}", counts.answered).replace("{n}", counts.total)}</span>
+          </div>
+          <button onClick={() => setToast(null)} aria-label={t("ex_close")}><X size={15} /></button>
+        </div>
+      )}
 
       {/* BODY */}
       <div className="exam-body">
-        {/* QUESTION */}
-        <div className="q-card">
+        {/* QUESTION -- keyed on the question so each one arrives with a short
+            fade instead of the text swapping in place. */}
+        <div className="q-card" key={q.id} style={{ "--qs": SCALES[scaleIdx] }}>
           <div className="q-top">
             <span className="q-no">{t("ex_question_n")} {qIdx + 1}</span>
             <div className="q-tags">
@@ -631,14 +926,32 @@ function ExamScreen({ state, actions, candidateName, candidateId }) {
                 const selected = q.type === "multiple"
                   ? Array.isArray(answers[q.id]) && answers[q.id].includes(opt.id)
                   : answers[q.id] === opt.id;
+                const struck = struckHere.includes(opt.id);
                 return (
-                  <button key={opt.id} className={"opt" + (selected ? " sel" : "")}
-                    onClick={() => q.type === "multiple" ? actions.toggleMulti(q.id, opt.id) : actions.selectMcq(q.id, opt.id)}>
-                    <span className={"opt-mark" + (q.type === "multiple" ? " sq" : "")}>{selected ? "✓" : ""}</span>
-                    <span className="opt-txt"><span className="opt-key">{optLetter(i)}.</span> {inLang(lang, opt.body, opt.body_hi)}</span>
-                  </button>
+                  <div key={opt.id} className={"opt-row" + (struck ? " struck" : "")}>
+                    <button className={"opt" + (selected ? " sel" : "")}
+                      onClick={() => q.type === "multiple" ? actions.toggleMulti(q.id, opt.id) : actions.selectMcq(q.id, opt.id)}
+                      onContextMenu={(e) => { e.preventDefault(); actions.toggleElim(q.id, opt.id); }}>
+                      <span className={"opt-mark" + (q.type === "multiple" ? " sq" : "")}>{selected ? "✓" : ""}</span>
+                      <span className="opt-txt"><span className="opt-key">{optLetter(i)}.</span> {inLang(lang, opt.body, opt.body_hi)}</span>
+                    </button>
+                    <button className="opt-x" onClick={() => actions.toggleElim(q.id, opt.id)} aria-pressed={struck}
+                            title={t(struck ? "ex_unstrike" : "ex_strike")} aria-label={t(struck ? "ex_unstrike" : "ex_strike") + " " + optLetter(i)}>
+                      {struck ? <RotateCcw size={14} /> : <X size={15} />}
+                    </button>
+                  </div>
                 );
               })}
+            </div>
+          )}
+
+          {hasAnswer(answers[q.id]) && (
+            <div className="conf-row">
+              <span className="conf-q">{t("ex_conf_q")}</span>
+              {CONF_LEVELS.map((k) => (
+                <button key={k} className={"conf-chip c-" + k + (conf[q.id] === k ? " on" : "")} aria-pressed={conf[q.id] === k}
+                        onClick={() => actions.setConf(q.id, conf[q.id] === k ? null : k)}>{t("ex_conf_" + k)}</button>
+              ))}
             </div>
           )}
 
@@ -659,6 +972,10 @@ function ExamScreen({ state, actions, candidateName, candidateId }) {
               <div style={{ fontSize: 11, color: "var(--muted)" }}>{t("ex_in_progress")}</div>
             </div>
             <div className="pal-summary" title={t("ex_answered")}>{counts.answered}/{counts.total}</div>
+          </div>
+          <div className="pal-pace">
+            <span className={"pace-chip" + (onPace ? " ok" : " slow")}>{t(onPace ? "ex_pace_ok" : "ex_pace_slow")}</span>
+            <span className="pace-txt">{t("ex_pace_d").replace("{t}", Math.round(usedPct)).replace("{s}", Math.round(seenPct))}</span>
           </div>
           <div className="pal-legend">
             <div className="lg"><span className="lg-box" style={{ background: STATUS.answered.bg }} /> {t("ex_answered")}</div>
@@ -702,6 +1019,21 @@ function ExamScreen({ state, actions, candidateName, candidateId }) {
           </div>
         </div>
       </div>
+
+      {help && (
+        <div className="overlay" onClick={() => setHelp(false)}>
+          <div className="modal sc-modal" onClick={(e) => e.stopPropagation()} role="dialog" aria-label={t("ex_shortcuts")}>
+            <div className="modal-head"><h3><Keyboard size={18} style={{ verticalAlign: -3, marginRight: 8 }} />{t("ex_shortcuts")}</h3></div>
+            <div className="sc-list">
+              {[["A – D  ·  1 – 4", "ex_sc_choose"], ["Shift + A – D", "ex_sc_strike"], ["→  ·  N", "ex_sc_next"], ["←  ·  P", "ex_sc_prev"],
+                ["M", "ex_sc_mark"], ["Delete  ·  Backspace", "ex_sc_clear"], ["?", "ex_sc_help"]].map(([k, l]) => (
+                <div className="sc-row" key={l}><kbd>{k}</kbd><span>{t(l)}</span></div>
+              ))}
+            </div>
+            <div className="modal-foot"><button className="btn btn-ghost" onClick={() => setHelp(false)}>{t("ex_close")}</button></div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -788,7 +1120,97 @@ function TrendStrip({ data }) {
   );
 }
 
-function Results({ data, onRetake, onExit }) {
+/**
+ * Confidence vs accuracy. During the paper the student can tag an answer
+ * Sure / 50-50 / Guess; here each tag is set against how often it was right.
+ * The guessing verdict uses this paper's own marking scheme: a guess pays only
+ * when it is right more often than wrong/(right+wrong) of the time.
+ */
+function ConfidencePanel({ data, conf }) {
+  const EXAM = useExam();
+  const { t } = useLang();
+  const marks = useMemo(() => {
+    const m = new Map();
+    EXAM.sections.forEach((s) => s.questions.forEach((q) => m.set(q.id, { pos: q.marks, neg: q.negative || 0 })));
+    return m;
+  }, [EXAM.sections]);
+  const attempted = data.review.filter((r) => r.attempted);
+  const rows = CONF_LEVELS.map((k) => {
+    const rs = attempted.filter((r) => conf[r.id] === k);
+    const c = rs.filter((r) => r.correct).length;
+    return { k, n: rs.length, c, acc: rs.length ? Math.round((c / rs.length) * 100) : null, rs };
+  });
+  const tagged = rows.reduce((x, r) => x + r.n, 0);
+  const untagged = attempted.length - tagged;
+  const sureWrong = rows[0].rs.filter((r) => !r.correct);
+  const guess = rows[2];
+  const be = (() => {
+    const ms = guess.rs.map((r) => marks.get(r.id)).filter(Boolean);
+    if (!ms.length) return null;
+    const pos = ms.reduce((x, m) => x + m.pos, 0) / ms.length, neg = ms.reduce((x, m) => x + m.neg, 0) / ms.length;
+    return neg > 0 ? Math.round((neg / (pos + neg)) * 100) : 0;
+  })();
+  const COL = { sure: SEM.strong, fifty: SEM.average, guess: "#8a2727" };
+
+  return (
+    <div className="panel full">
+      <div className="panel-eyebrow">{t("ex_conf_eyebrow")}</div>
+      <div className="panel-title">{t("ex_conf_title")}</div>
+      <p className="panel-note">{t("ex_conf_note")}</p>
+      {tagged === 0 ? (
+        <div className="conf-empty">{t("ex_conf_none")}</div>
+      ) : (
+        <>
+          <div className="conf-grid">
+            {rows.map((r) => (
+              <div className={"conf-card c-" + r.k} key={r.k}>
+                <div className="conf-card-top"><span className="conf-dot" style={{ background: COL[r.k] }} />{t("ex_conf_" + r.k)}</div>
+                <div className="conf-big" style={{ color: r.acc == null ? "var(--muted)" : COL[r.k] }}>{r.acc == null ? "—" : r.acc + "%"}</div>
+                <div className="conf-sub">{r.n ? t("ex_conf_row").replace("{c}", r.c).replace("{n}", r.n) : "0"}</div>
+                <div className="topic-track" style={{ marginTop: 8 }}><div className="topic-fill" style={{ width: (r.acc || 0) + "%", background: COL[r.k] }} /></div>
+              </div>
+            ))}
+          </div>
+          <div className="plan-list" style={{ marginTop: 14 }}>
+            {sureWrong.length > 0 && (
+              <div className="plan-item weak">
+                <div className="plan-ic" style={{ background: SEM.weak }}>!</div>
+                <div className="plan-txt"><p>{t(sureWrong.length === 1 ? "ex_conf_over1" : "ex_conf_over").replace("{n}", sureWrong.length).replace("{q}", sureWrong.map((r) => "Q" + (r.num ?? "?")).join(", "))}</p></div>
+              </div>
+            )}
+            {guess.n > 0 && be != null && (
+              <div className={"plan-item " + (be === 0 || guess.acc > be ? "good" : "avg")}>
+                <div className="plan-ic" style={{ background: be === 0 || guess.acc > be ? SEM.strong : SEM.average }}>?</div>
+                <div className="plan-txt"><p>{be === 0 ? t("ex_conf_guess_free")
+                  : t(guess.acc > be ? "ex_conf_guess_ok" : "ex_conf_guess_bad").replace("{p}", guess.acc).replace("{b}", be)}</p></div>
+              </div>
+            )}
+          </div>
+          {untagged > 0 && <div className="conf-untagged">{t("ex_untagged").replace("{n}", untagged)}</div>}
+        </>
+      )}
+    </div>
+  );
+}
+
+/* A short burst of diya sparks behind a strong score. Purely decorative,
+   and absent under reduced motion (see the CSS). */
+function Sparks() {
+  const sparks = useMemo(() => Array.from({ length: 22 }, (_, i) => {
+    const a = (i / 22) * Math.PI * 2 + (i % 3) * 0.2;
+    const d = 90 + ((i * 37) % 70);
+    return { dx: Math.cos(a) * d, dy: Math.sin(a) * d - 20, delay: (i % 6) * 0.06, hue: i % 2 ? "#f2dcae" : "#ffd27a" };
+  }), []);
+  return (
+    <div className="sparks" aria-hidden="true">
+      {sparks.map((p, i) => (
+        <span key={i} style={{ "--dx": p.dx + "px", "--dy": p.dy + "px", animationDelay: p.delay + "s", background: p.hue }} />
+      ))}
+    </div>
+  );
+}
+
+function Results({ data, onRetake, onExit, conf = {} }) {
   const EXAM = useExam();
   const { t, lang } = useLang();
   /* The topic rows below bind each row to a variable called t, which shadows
@@ -831,7 +1253,10 @@ function Results({ data, onRetake, onExit }) {
     <div className="res">
       {/* HERO SCORECARD */}
       <div className="res-hero">
-        <ScoreRing score={data.score} max={data.maxScore} grade={grade} />
+        <div style={{ position: "relative" }}>
+          {data.scorePct >= 60 && <Sparks />}
+          <ScoreRing score={data.score} max={data.maxScore} grade={grade} />
+        </div>
         <div>
           <div className="hero-eyebrow">{t("ex_report")}</div>
           <div className="hero-title">{inLang(lang, EXAM.title, EXAM.title_hi)}</div>
@@ -1001,6 +1426,8 @@ function Results({ data, onRetake, onExit }) {
           </div>
         )}
 
+        <ConfidencePanel data={data} conf={conf} />
+
         {/* TIME PER QUESTION */}
         <div className="panel full">
           <div className="panel-eyebrow">{t("ex_timemgmt")}</div>
@@ -1109,7 +1536,7 @@ function Results({ data, onRetake, onExit }) {
 /* ============================================================
    APP (state machine + scoring)
    ============================================================ */
-function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
+function ExamRunner({ onExit, candidateName, candidateId, onSubmitted, storageKey }) {
   const EXAM = useExam();
   const { t } = useLang();
   const [screen, setScreen] = useState("instructions"); // instructions | exam | result
@@ -1123,6 +1550,11 @@ function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
   const [results, setResults] = useState(null);
   const [submitting, setSubmitting] = useState(false);
   const [submitErr, setSubmitErr] = useState("");
+  const [elim, setElim] = useState({});   // qid -> option ids struck out
+  const [conf, setConf] = useState({});   // qid -> "sure" | "fifty" | "guess"
+  const [saved, setSaved] = useState(() => readSave(storageKey));
+  const endsAt = useRef(0);
+  const autoFired = useRef(false);
   const timeSpent = useRef({});
   const enteredAt = useRef(0);
   const startedAt = useRef(new Date().toISOString());
@@ -1146,12 +1578,40 @@ function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
   };
 
   const start = () => {
+    dropSave(storageKey); setSaved(null);
     const firstId = order[0].id;
     setVisited(new Set([firstId]));
     enteredAt.current = Date.now();
     startedAt.current = new Date().toISOString();
+    endsAt.current = Date.now() + EXAM.durationSec * 1000;
+    autoFired.current = false;
+    setTimeLeft(EXAM.durationSec);
     setScreen("exam");
   };
+
+  /* Pick an unfinished attempt back up. Only ids still on this paper are
+     restored, so a paper edited in between cannot smuggle in stale answers. */
+  const resume = () => {
+    const sv = saved;
+    if (!sv) return;
+    const ids = new Set(order.map((o) => o.id));
+    const keep = (obj) => Object.fromEntries(Object.entries(obj || {}).filter(([k]) => ids.has(k)));
+    const pos = order.find((o) => o.id === sv.curId) || order[0];
+    setSecIdx(pos.si); setQIdx(pos.qi);
+    setAnswers(keep(sv.answers));
+    setVisited(new Set([...(sv.visited || []).filter((x) => ids.has(x)), pos.id]));
+    setMarked(new Set((sv.marked || []).filter((x) => ids.has(x))));
+    setElim(keep(sv.elim)); setConf(keep(sv.conf));
+    timeSpent.current = keep(sv.timeSpent);
+    if (sv.startedAt) startedAt.current = sv.startedAt;
+    endsAt.current = sv.endsAt;
+    autoFired.current = false;
+    enteredAt.current = Date.now();
+    setTimeLeft(Math.max(0, Math.ceil((sv.endsAt - Date.now()) / 1000)));
+    setSaved(null);
+    setScreen("exam");
+  };
+  const discard = () => { dropSave(storageKey); setSaved(null); };
 
   const goTo = (si, qi) => {
     flush(curId());
@@ -1169,14 +1629,27 @@ function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
     goTo,
     prev: () => goByOffset(-1),
     saveNext: () => goByOffset(1),
-    selectMcq: (qid, optId) => { setAnswers((a) => ({ ...a, [qid]: optId })); setVisited((v) => new Set(v).add(qid)); },
+    selectMcq: (qid, optId) => {
+      setAnswers((a) => ({ ...a, [qid]: optId }));
+      setVisited((v) => new Set(v).add(qid));
+      // Choosing an option you had struck out means you changed your mind about it.
+      setElim((e) => (e[qid] || []).includes(optId) ? { ...e, [qid]: e[qid].filter((x) => x !== optId) } : e);
+    },
+    toggleElim: (qid, optId) => setElim((e) => {
+      const cur = e[qid] || [];
+      return { ...e, [qid]: cur.includes(optId) ? cur.filter((x) => x !== optId) : [...cur, optId] };
+    }),
+    setConf: (qid, level) => setConf((c) => { const n = { ...c }; if (level) n[qid] = level; else delete n[qid]; return n; }),
     toggleMulti: (qid, optId) => setAnswers((a) => {
       const cur = Array.isArray(a[qid]) ? a[qid] : [];
       const next = cur.includes(optId) ? cur.filter((x) => x !== optId) : [...cur, optId];
       return { ...a, [qid]: next };
     }),
     setNumerical: (qid, v) => { setAnswers((a) => ({ ...a, [qid]: v })); setVisited((vv) => new Set(vv).add(qid)); },
-    clear: (qid) => setAnswers((a) => { const c = { ...a }; delete c[qid]; return c; }),
+    clear: (qid) => {
+      setAnswers((a) => { const c = { ...a }; delete c[qid]; return c; });
+      setConf((c) => { if (!(qid in c)) return c; const n = { ...c }; delete n[qid]; return n; });
+    },
     markNext: (qid) => { setMarked((m) => new Set(m).add(qid)); goByOffset(1); },
     openSubmit: () => { flush(curId()); setShowSubmit(true); },
   };
@@ -1217,6 +1690,7 @@ function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
         marked: [...marked],
       });
       if (!data) throw new Error("Could not score this paper.");
+      dropSave(storageKey);
       setResults(data);
       setScreen("result");
     } catch (e) {
@@ -1234,21 +1708,39 @@ function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
      body runs after the const has initialised. The linter was right to call
      that fragile; it stayed quiet only because the file was big enough for
      the analyser to bail out, and one added line surfaced it. */
-  // timer
+  // timer -- read off the stored end time, so a throttled background tab or
+  // a resumed attempt can never drift from the real clock.
   useEffect(() => {
     if (screen !== "exam") return;
-    if (timeLeft <= 0) { doSubmit(); return; }
-    const t = setTimeout(() => setTimeLeft((x) => x - 1), 1000);
-    return () => clearTimeout(t);
-    // doSubmit is not listed on purpose -- it is redefined every render, and
-    // depending on it would restart the countdown continuously.
+    const tick = () => setTimeLeft(Math.max(0, Math.ceil((endsAt.current - Date.now()) / 1000)));
+    tick();
+    const id = setInterval(tick, 500);
+    return () => clearInterval(id);
+  }, [screen]);
+  useEffect(() => {
+    if (screen !== "exam" || timeLeft > 0 || autoFired.current) return;
+    autoFired.current = true;
+    doSubmit();
+    // doSubmit is not listed on purpose -- it is redefined every render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [screen, timeLeft]);
+
+  // autosave -- a short debounce so a burst of clicks is one write.
+  useEffect(() => {
+    if (screen !== "exam" || !storageKey) return;
+    const id = setTimeout(() => writeSave(storageKey, {
+      endsAt: endsAt.current, curId: EXAM.sections[secIdx]?.questions[qIdx]?.id,
+      answers, visited: [...visited], marked: [...marked], elim, conf,
+      timeSpent: timeSpent.current, startedAt: startedAt.current, savedAt: Date.now(),
+    }), 300);
+    return () => clearTimeout(id);
+  }, [screen, storageKey, secIdx, qIdx, answers, visited, marked, elim, conf, EXAM.sections]);
 
   const retake = () => {
     setScreen("instructions");
     setSecIdx(0); setQIdx(0); setAnswers({}); setVisited(new Set()); setMarked(new Set());
     setTimeLeft(EXAM.durationSec); setResults(null); setShowSubmit(false);
+    setElim({}); setConf({}); dropSave(storageKey); setSaved(null); autoFired.current = false;
     timeSpent.current = {}; enteredAt.current = 0;
   };
 
@@ -1260,9 +1752,9 @@ function ExamRunner({ onExit, candidateName, candidateId, onSubmitted }) {
       {(EXAM.isPreview || results?.isPreview) && (
         <div className="ee-preview" role="status"><b>{t("ex_preview")}</b>{t(EXAM.isPreview ? "ex_preview_draft" : "ex_preview_staff")}</div>
       )}
-      {screen === "instructions" && <Instructions onStart={start} onExit={onExit} />}
-      {screen === "exam" && <ExamScreen state={{ secIdx, qIdx, answers, visited, marked, timeLeft }} actions={actions} candidateName={candidateName} candidateId={candidateId} />}
-      {screen === "result" && results && <Results data={results} onRetake={retake} onExit={onExit} />}
+      {screen === "instructions" && <Instructions onStart={start} onExit={onExit} saved={saved} onResume={resume} onDiscard={discard} />}
+      {screen === "exam" && <ExamScreen state={{ secIdx, qIdx, answers, visited, marked, timeLeft, elim, conf }} actions={actions} candidateName={candidateName} candidateId={candidateId} />}
+      {screen === "result" && results && <Results data={results} onRetake={retake} onExit={onExit} conf={conf} />}
       {showSubmit && <SubmitModal counts={counts} onCancel={() => setShowSubmit(false)} onConfirm={doSubmit} />}
       {submitting && (
         <div className="ee-blocker">
@@ -1380,7 +1872,8 @@ function App({ testId, onExit }) {
     <ExamCtx.Provider value={exam}>
       <ExamRunner onExit={onExit} candidateName={candidateName}
                   candidateId={userId ? "JN-" + userId.replace(/-/g, "").slice(0, 8).toUpperCase() : ""}
-                  onSubmitted={handleSubmitted} />
+                  onSubmitted={handleSubmitted}
+                  storageKey={userId ? `jn:exam:${userId}:${exam.id}` : null} />
     </ExamCtx.Provider>
   );
 }

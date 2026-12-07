@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
-import { ChevronLeft, ChevronRight, ChevronDown, Lock, ExternalLink, BookOpen, Search, X, PenLine, FileText, GraduationCap, Check, Filter, BarChart3 } from "lucide-react";
+import { ChevronLeft, ChevronRight, ChevronDown, Lock, ExternalLink, BookOpen, Search, X, PenLine, FileText, GraduationCap, Check, Filter, BarChart3, Flame, Star, StickyNote, Sparkles, ArrowRight, ListChecks, Lightbulb, Trophy } from "lucide-react";
 import { useLang } from "../lib/contexts.js";
 import { EmptyState, ErrorState, SkeletonCards } from "../ui/Feedback.jsx";
 import CopyViewer from "../ui/CopyViewer.jsx";
@@ -7,7 +7,7 @@ import * as DB from "../lib/db.js";
 import { loadKey, saveKey } from "../lib/storage.js";
 import { GS_TAGS, gsTagsOf } from "../lib/gsTags.js";
 import {
-  STUDY_CSS, StudyStrip, StarButton, NoteButton, DoneButton, NoteModal,
+  STUDY_CSS, StarButton, NoteButton, DoneButton, NoteModal,
   LtwPanel, PyqSnippets, WikiTab, NotesTab,
 } from "./EssayStudy.jsx";
 
@@ -164,6 +164,23 @@ const ES_CSS = `
 .es-text p{font-family:Georgia,"Times New Roman",serif;font-size:16.5px;line-height:1.75;color:var(--ink);margin:0 0 14px}
 .es-text p:last-child{margin-bottom:0}
 .es-text-none{font-size:14px;color:var(--muted)}
+/* The room's hero: progress ring, streak week and the next PYQ to write. */
+.mh-week{display:flex;gap:6px;margin-top:14px;align-items:flex-end}
+.mh-day{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:800;color:#f1e4c4;letter-spacing:.04em}
+.mh-day i{width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;color:#3a0d0d}
+.mh-day.on i{background:linear-gradient(135deg,#ffe3a3,#f0a83a);border-color:transparent;box-shadow:0 0 12px rgba(240,168,58,.55);animation:mh-pop .5s cubic-bezier(.2,.8,.2,1) backwards}
+.mh-day.today b{color:#ffd58a}
+.mh-day.today i{outline:2px solid rgba(255,213,138,.7);outline-offset:2px}
+@keyframes mh-pop{from{transform:scale(.3);opacity:0}}
+.mh-chipbtn{display:inline-flex;align-items:center;gap:6px;color:inherit;font:inherit;font-weight:600;padding:0;border-radius:6px}
+.mh-chipbtn:hover{color:#fff;text-decoration:underline}
+.mh-q{font-size:16.5px;font-weight:800;line-height:1.4;margin-top:6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mh-q.hi{font-family:var(--font-deva,serif)}
+.mh-theme{font-size:12px;color:#f1e4c4;margin-top:12px;font-weight:700;display:flex;align-items:center;gap:6px}
+.mh-tabs{margin-bottom:16px}
+.mh-tabs svg{flex:0 0 auto}
+@media(max-width:560px){.mh-week{gap:4px}.mh-day i{width:20px;height:20px}}
+@media (prefers-reduced-motion: reduce){.mh-day.on i{animation:none}}
 @media(max-width:860px){
   .es-grid{grid-template-columns:minmax(0,1fr)}
   .es-rail{display:none}
@@ -233,6 +250,7 @@ export default function EssayView({ onBrowse: onBrowse0, paper = "essay" }) {
   const [marks, setMarks] = useState(EMPTY_MARKS);
   const [notes, setNotes] = useState([]);
   const [streak, setStreak] = useState(0);
+  const [days, setDays] = useState([]);
   const [noteDraft, setNoteDraft] = useState(null);
 
   useEffect(() => {
@@ -250,7 +268,7 @@ export default function EssayView({ onBrowse: onBrowse0, paper = "essay" }) {
         if (alive) {
           setFree(freeSt && !freeSt.paid ? freeSt : null);
           setData({ themes, pyqs, access, ltwReady });
-          setMarks(myMarks); setNotes(myNotes); setStreak(DB.essayStreak(days)); setErr("");
+          setMarks(myMarks); setNotes(myNotes); setDays(days); setStreak(DB.essayStreak(days)); setErr("");
         }
       } catch (e) {
         console.error("essay load failed", e);
@@ -299,7 +317,7 @@ export default function EssayView({ onBrowse: onBrowse0, paper = "essay" }) {
   }, [gs]);
 
   const refreshStreak = useCallback(() => {
-    DB.essayActivityDays().then((days) => setStreak(DB.essayStreak(days)), () => {});
+    DB.essayActivityDays().then((d) => { setDays(d); setStreak(DB.essayStreak(d)); }, () => {});
   }, []);
 
   /* Star or finish something: shown at once, undone if the save fails. */
@@ -346,11 +364,21 @@ export default function EssayView({ onBrowse: onBrowse0, paper = "essay" }) {
     <div>
       <style>{ES_CSS}</style>
       <style>{STUDY_CSS}</style>
+      {!(tab === "pyqs" && openPyq) && (
+        <MainsHero pyqs={data.pyqs} themes={data.themes} marks={marks} notes={notes} days={days} streak={streak}
+                   onOpen={openPyqAt} onNotes={() => switchTab("notes")} ctx={ctx} t0={t0} />
+      )}
       <div className="es-head">
-        <div className="tabs">
-          {tabs.map(([k, key]) => (
-            <button key={k} className={"tab" + (tab === k ? " active" : "")} onClick={() => switchTab(k)}>{t(key)}</button>
-          ))}
+        <div className="ts-tabs mh-tabs" role="tablist">
+          {tabs.map(([k, key]) => {
+            const Ic = TAB_ICONS[k];
+            const n = k === "pyqs" ? data.pyqs.length : k === "notes" ? notes.length : null;
+            return (
+              <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? "on" : ""} onClick={() => switchTab(k)}>
+                <Ic size={15} />{t(key)}{n ? <span className="ts-n">{n}</span> : null}
+              </button>
+            );
+          })}
         </div>
       </div>
       {!data.access && tab !== "notes" && tab !== "wiki" && (
@@ -372,7 +400,6 @@ export default function EssayView({ onBrowse: onBrowse0, paper = "essay" }) {
                      onSection={(s) => setOpenPyq((o) => ({ ...o, section: s }))} onBack={() => setOpenPyq(null)} ctx={ctx} {...ctx} />
         : (
           <>
-            <StudyStrip pyqs={data.pyqs} marks={marks} streak={streak} notesCount={notes.length} onNotes={() => switchTab("notes")} t={t} />
             <PyqList themes={data.themes} pyqs={data.pyqs} onOpen={openPyqAt} {...ctx} />
           </>
         ))}
@@ -404,6 +431,116 @@ export default function EssayView({ onBrowse: onBrowse0, paper = "essay" }) {
       )}
       {/* Last, so it sits above the text reader it can be opened from. */}
       {noteDraft && <NoteModal draft={noteDraft} t={t} onClose={() => setNoteDraft(null)} onSaved={onNoteSaved} onDeleted={onNoteDeleted} />}
+    </div>
+  );
+}
+
+const TAB_ICONS = { pyqs: ListChecks, copies: GraduationCap, wiki: Lightbulb, notes: StickyNote };
+
+const pickOne = (list) => list[Math.floor(Math.random() * list.length)];
+
+/* The last seven days, oldest first, as IST "YYYY-MM-DD" strings. */
+const lastWeek = () => Array.from({ length: 7 }, (_, i) => new Date(Date.now() + 5.5 * 3600e3 - (6 - i) * 864e5).toISOString().slice(0, 10));
+
+/* ---------------------------------------------------------------- hero -- */
+
+/* The room's front page: how far the student has come in this paper, the
+   week's writing days, and the next PYQ worth opening -- the newest one not
+   yet done that has topper copies to read. */
+function MainsHero({ pyqs, themes, marks, notes, days, streak, onOpen, onNotes, ctx, t0 }) {
+  const { t, gs, paper, themeName, topicOf, lang } = ctx;
+  const isDone = (p) => !!marks.pyq.get(p.id)?.done;
+  const done = pyqs.filter(isDone).length;
+  const total = pyqs.length;
+  const pct = total ? (done / total) * 100 : 0;
+  const todo = pyqs.filter((p) => !isDone(p));
+  const next = todo.find((p) => p.essayCount > 0) || todo[0] || null;
+  const starred = ["pyq", "answer", "snippet"].reduce((n, k) => n + [...marks[k].values()].filter((m) => m.starred).length, 0);
+  const byId = new Map(themes.map((th) => [th.id, th]));
+  // A theme (or GS topic) is mastered once every PYQ filed under it is done.
+  const per = new Map();
+  pyqs.forEach((p) => p.themes.forEach((x) => {
+    const c = per.get(x.id) || { n: 0, d: 0 };
+    c.n += 1; if (isDone(p)) c.d += 1;
+    per.set(x.id, c);
+  }));
+  const mastered = [...per.values()].filter((c) => c.d === c.n).length;
+  const active = new Set(days);
+  const week = lastWeek();
+  const dayL = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { weekday: "narrow", timeZone: "UTC" });
+  const surprise = () => {
+    const pool = todo.filter((p) => p.essayCount > 0);
+    const list = pool.length ? pool : todo;
+    if (list.length) onOpen(pickOne(list), "essays");
+  };
+  const R = 46, C = 2 * Math.PI * R;
+  const paperName = gs ? t0(`gs_p${paper.replace("gs", "")}`) : t0("mh_eb_essay");
+  const head = total && done === total ? t0("mh_h_all")
+    : done === 0 ? (gs ? t0("mh_h_start_gs").replace("{p}", paperName) : t0("mh_h_start_essay"))
+    : t0("mh_h_mid").replace("{d}", done).replace("{n}", total);
+  const nextTheme = next ? byId.get(next.themes[0]?.id) : null;
+  const n = next?.essayCount || 0;
+
+  return (
+    <div className="ts-hero">
+      <span className="hero-embers" aria-hidden="true">{Array.from({ length: 14 }, (_, i) => <i key={i} />)}</span>
+      <div className="ts-hero-in">
+        <div>
+          <div className="ts-eb"><PenLine size={14} />{paperName}</div>
+          <div className="ts-h">{head}</div>
+          <div className="ts-sub">
+            <span><Flame size={14} />{streak > 0 ? t0("mh_streak").replace("{n}", streak) : t0("mh_streak0")}</span>
+            <button className="mh-chipbtn" onClick={onNotes}><Star size={14} />{t0("mh_starred").replace("{n}", starred)}</button>
+            <button className="mh-chipbtn" onClick={onNotes}><StickyNote size={14} />{notes.length === 1 ? t0("mh_note1") : t0("mh_notes").replace("{n}", notes.length)}</button>
+          </div>
+          <div className="ts-ring-row">
+            <div className="ts-ring">
+              <svg viewBox="0 0 108 108" aria-hidden="true">
+                <circle cx="54" cy="54" r={R} fill="none" stroke="rgba(255,255,255,.16)" strokeWidth="9" />
+                <circle cx="54" cy="54" r={R} fill="none" stroke="url(#mhRing)" strokeWidth="9" strokeLinecap="round"
+                        strokeDasharray={`${(C * pct) / 100} ${C}`} transform="rotate(-90 54 54)" />
+                <defs><linearGradient id="mhRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#ffe3a3" /><stop offset="100%" stopColor="#f0a83a" /></linearGradient></defs>
+              </svg>
+              <b>{Math.round(pct)}%</b>
+            </div>
+            <div className="ts-ring-l">
+              <b>{t0("mh_prog")}</b>
+              <span>{t0(gs ? "mh_prog_d_gs" : "mh_prog_d_essay").replace("{t}", mastered).replace("{n}", per.size)}</span>
+              {todo.length > 1 && <button className="ts-dice" onClick={surprise}><Sparkles size={14} />{t0("sd_ts_surprise")}</button>}
+            </div>
+          </div>
+          <div className="mh-week" aria-label={t0("mh_week")}>
+            {week.map((d, i) => (
+              <span key={d} className={"mh-day" + (active.has(d) ? " on" : "") + (i === 6 ? " today" : "")} style={{ animationDelay: i * 60 + "ms" }}>
+                <i style={{ animationDelay: i * 60 + "ms" }}>{active.has(d) && <Check size={12} strokeWidth={3} />}</i><b>{dayL(d)}</b>
+              </span>
+            ))}
+          </div>
+        </div>
+        <div className="ts-next">
+          {next ? (
+            <>
+              <div className="ts-next-eb"><Sparkles size={12} />{t0("mh_next")}</div>
+              <div className="ts-next-m" style={{ marginTop: 12 }}>
+                <span>{pyqTag(next, gs)}</span>
+                {gs && next.marks ? <span>{next.marks}M</span> : null}
+                {n > 0 && <span className="free"><BookOpen size={12} />{n === 1 ? t("es_one_essay") : fill(t("es_n_essays"), { n })}</span>}
+              </div>
+              <div className={"mh-q" + (lang === "hi" && next.topicHi ? " hi" : "")}>{topicOf(next)}</div>
+              {nextTheme && <div className="mh-theme"><FileText size={13} />{themeName(nextTheme)}</div>}
+              <button className="ts-go" onClick={() => onOpen(next, "essays")}>
+                <span className="ts-go-ic"><ArrowRight size={16} /></span>{t0(gs ? "mh_go_gs" : "mh_go_essay")}
+              </button>
+            </>
+          ) : (
+            <div className="ts-next-done">
+              <Trophy size={34} />
+              <b>{t0("mh_done_h")}</b>
+              <span>{t0("mh_done_d")}</span>
+            </div>
+          )}
+        </div>
+      </div>
     </div>
   );
 }
