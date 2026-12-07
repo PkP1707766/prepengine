@@ -86,6 +86,7 @@ export async function ensureProfile(user) {
 }
 
 export async function updateProfile(userId, patch) {
+  if (import.meta.env.DEV && FIXTURES_ON()) return { id: userId, ...patch };
   const sb = await getSupabase();
   // `role` and `id` are deliberately not forwardable — the database rejects a
   // role change anyway, but stripping them here keeps the error out of the
@@ -1035,7 +1036,12 @@ export async function loadExamTest(testId) {
  * `attempts` is no longer writable from the client at all.
  */
 export async function submitAttempt({ testId, answers, timeSpent, timeUsed, startedAt, shownOrder, marked }) {
-  if (import.meta.env.DEV && FIXTURES_ON()) return fx().FX_EXAM_RESULT;
+  if (import.meta.env.DEV && FIXTURES_ON()) {
+    // Dev only: label the canned review rows with the ids actually answered, so
+    // per-question extras keyed by question id (confidence tags) line up.
+    const R = fx().FX_EXAM_RESULT, ids = Object.keys(answers || {});
+    return { ...R, review: R.review.map((r, i) => (ids[i] ? { ...r, id: ids[i] } : r)) };
+  }
   const sb = await getSupabase();
   const { data, error } = await sb.functions.invoke("submit-attempt", {
     body: { testId, answers, timeSpent, timeUsed, startedAt, shownOrder, marked },
@@ -1757,6 +1763,7 @@ export async function subscribeEmail(email, source = "footer") {
  * readable if the account is later deleted.
  */
 export async function submitFeedback({ kind, rating, message, page, testId }) {
+  if (import.meta.env.DEV && FIXTURES_ON()) return { id: "fx-fb-" + Date.now() };
   const sb = await getSupabase();
   const { data: { user } } = await sb.auth.getUser();
   if (!user) throw new Error("not_signed_in");
