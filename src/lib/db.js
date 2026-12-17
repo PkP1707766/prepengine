@@ -1222,11 +1222,11 @@ export function streakFrom(activity) {
 export async function leaderboard({ limit = 50 } = {}) {
   if (import.meta.env.DEV && FIXTURES_ON()) return fx().FX_LEADERBOARD;
   const sb = await getSupabase();
-  const { data, error } = await sb
-    .from("leaderboard_v")
-    .select("*")
-    .order("rank", { ascending: true })
-    .limit(limit);
+  // leaderboard_board() (0059) reads the board as the owner: leaderboard_v on
+  // its own runs under the student's RLS and shows them only themselves.
+  // Rows carry is_me + an opaque row_key instead of anyone's user id, and
+  // the caller's own row is appended when they rank below the cut.
+  const { data, error } = await sb.rpc("leaderboard_board", { p_limit: limit });
   if (error) throw error;
   return data ?? [];
 }

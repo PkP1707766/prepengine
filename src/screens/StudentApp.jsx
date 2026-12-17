@@ -3225,14 +3225,17 @@ function LeaderboardView({ toast }) {
   const [q, setQ] = useState("");
   const colors = ["#dca84a", "#b0a080", "#b8923a"];
 
-  const rows = leaderboard.map((r) => ({ ...r, you: r.student_id === profile.id }));
+  // Live rows come from leaderboard_board(): is_me + row_key, no user ids.
+  // Dev fixtures still carry student_id, hence the fallbacks.
+  const rows = leaderboard.map((r) => ({ ...r, key: r.row_key ?? r.student_id, you: r.is_me ?? r.student_id === profile.id }));
+  const total = Number(rows[0]?.total) || rows.length;
   const me = rows.find((r) => r.you);
   const needle = q.trim().toLowerCase();
   const filtered = needle ? rows.filter((r) => r.name.toLowerCase().includes(needle)) : rows;
 
   const share = async () => {
     if (!me) return;
-    const text = `I'm ranked #${me.rank} of ${rows.length} on JUNOONIAS, preparing for ${profile.target}. 🪔`;
+    const text = `I'm ranked #${me.rank} of ${total} on JUNOONIAS, preparing for ${profile.target}. 🪔`;
     try {
       if (navigator.share) await navigator.share({ text, title: "My JUNOONIAS rank" });
       else { await navigator.clipboard.writeText(text); toast(t("sd_rank_copied")); }
@@ -3250,7 +3253,7 @@ function LeaderboardView({ toast }) {
 
   const above = me && me.rank > 1 ? rows.find((r) => r.rank === me.rank - 1) : null;
   const gap = above ? Math.max(0, Number(above.avg_pct) - Number(me.avg_pct)) : 0;
-  const topPct = me ? Math.max(1, Math.round((me.rank / rows.length) * 100)) : null;
+  const topPct = me ? Math.max(1, Math.round((me.rank / total) * 100)) : null;
   const top3 = [2, 1, 3].map((k) => rows.find((r) => r.rank === k)).filter(Boolean);
   const showPodium = !needle && top3.length === 3;
   const list = showPodium && rows.length > 3 ? filtered.filter((r) => r.rank > 3) : filtered;
@@ -3266,7 +3269,7 @@ function LeaderboardView({ toast }) {
             <div className="ts-eb"><Trophy size={14} />{t("sd_lb_eb")}</div>
             {me ? (
               <>
-                <div className="lb-big"><span>#</span><AnimNum value={me.rank} /><small>/ {rows.length}</small></div>
+                <div className="lb-big"><span>#</span><AnimNum value={me.rank} /><small>/ {total}</small></div>
                 <div className="ts-h lb-h">{t(me.rank <= 3 ? "sd_podium" : me.rank <= 10 ? "sd_top10" : "sd_keep_climb")}</div>
                 <div className="ts-sub">
                   <span><Users size={14} />{t("sd_lb_top").replace("{p}", topPct)}</span>
@@ -3315,7 +3318,7 @@ function LeaderboardView({ toast }) {
       {showPodium && (
         <div className="pod">
           {top3.map((r) => (
-            <div key={r.student_id} className={"pod-col p" + r.rank + (r.you ? " you" : "")}>
+            <div key={r.key} className={"pod-col p" + r.rank + (r.you ? " you" : "")}>
               {r.rank === 1 && <span className="pod-crown" aria-hidden="true">👑</span>}
               <div className="pod-av"><LbAvatar r={r} size={r.rank === 1 ? 64 : 52} /><Medal size={18} className="pod-medal" style={{ color: colors[r.rank - 1] }} /></div>
               <div className="pod-name">{r.name}{r.you && <span className="lb-you-tag">{t("sd_lb_you")}</span>}</div>
@@ -3337,7 +3340,7 @@ function LeaderboardView({ toast }) {
           {list.map((r, i) => {
             const podium = !needle && r.rank <= 3;
             return (
-              <div className={"lb-row lr" + (r.you ? " me" : "") + (podium ? " top3" : "")} key={r.student_id} style={{ animationDelay: Math.min(i, 15) * 40 + "ms" }}>
+              <div className={"lb-row lr" + (r.you ? " me" : "") + (podium ? " top3" : "")} key={r.key} style={{ animationDelay: Math.min(i, 15) * 40 + "ms" }}>
                 <div className="lb-pos" style={{ color: podium ? colors[r.rank - 1] : "var(--muted)" }}>
                   {podium ? <Medal size={18} style={{ color: colors[r.rank - 1] }} /> : r.rank}
                 </div>
