@@ -5,20 +5,20 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   build: {
-    // The dashboard's charting library is heavy and the exam screen doesn't
-    // need it at all. Splitting the vendors keeps the first paint small.
+    // Split the always-needed vendors so they cache across deploys.
     rollupOptions: {
       output: {
         manualChunks(id) {
           if (!id.includes('node_modules')) return
-          if (id.includes('recharts') || id.includes('d3-') || id.includes('victory')) return 'charts'
+          // Charts (recharts, d3) and PDF rendering (pdfjs) are NOT named here
+          // on purpose: they are reached only through lazy imports (the
+          // signed-in screens, the copy viewer), so the bundler gives them
+          // their own lazy chunks. Naming them made the bundler park a shared
+          // helper inside them, and the homepage then preloaded ~820 kB of
+          // charts and PDF code it never runs.
           if (id.includes('@supabase')) return 'supabase'
-          // Only the admin's copy upload renders PDFs. Its own chunk keeps it
-          // out of the shared 'vendor' chunk every student downloads.
-          if (id.includes('pdfjs-dist')) return 'pdfjs'
           if (id.includes('lucide-react')) return 'icons'
           if (id.includes('react-dom') || id.includes('/react/') || id.includes('scheduler')) return 'react'
-          return 'vendor'
         },
       },
     },
