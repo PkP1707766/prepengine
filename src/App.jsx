@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, lazy, Suspense } from "react";
 import { AppProviders } from "./lib/i18n.jsx";
 import { DiyaLogo } from "./ui/Brand.jsx";
 import ErrorBoundary from "./ui/ErrorBoundary.jsx";
@@ -12,9 +12,24 @@ import PublicSite from "./screens/PublicSite.jsx";
 import { PAGE_KEYS } from "./lib/resources.js";
 import LoginScreen from "./screens/LoginScreen.jsx";
 import JoinScreen from "./screens/JoinScreen.jsx";
-import StudentApp from "./screens/StudentApp.jsx";
-import AdminApp from "./screens/AdminApp.jsx";
-import ExamApp from "./screens/ExamApp.jsx";
+
+/* The signed-in screens load only when someone opens them: a visitor on the
+   homepage used to download the admin panel, the dashboard and the exam
+   screen too. After a deploy an open tab can ask for a chunk that no longer
+   exists; it reloads once to pick up the new build instead of crashing. */
+const RELOAD_KEY = "jn_chunk_reload";
+const lazyScreen = (load) => lazy(() => load().then(
+  (m) => { try { sessionStorage.removeItem(RELOAD_KEY); } catch { /* private mode */ } return m; },
+  (e) => {
+    let tried = true;
+    try { tried = !!sessionStorage.getItem(RELOAD_KEY); if (!tried) sessionStorage.setItem(RELOAD_KEY, "1"); } catch { /* private mode */ }
+    if (!tried) { window.location.reload(); return new Promise(() => {}); }
+    throw e;
+  },
+));
+const StudentApp = lazyScreen(() => import("./screens/StudentApp.jsx"));
+const AdminApp = lazyScreen(() => import("./screens/AdminApp.jsx"));
+const ExamApp = lazyScreen(() => import("./screens/ExamApp.jsx"));
 
 /* ============================================================
    Splash — shown while the session is being resolved.
@@ -99,9 +114,13 @@ function DevHarness() {
 
   if (!ready) return <Splash label="DEV HARNESS" />;
   const noop = () => {};
-  if (which === "admin") return <AdminApp onLogout={noop} />;
-  if (which === "exam") return <ExamApp testId="fx-test-0" onExit={noop} />;
-  return <StudentApp onLaunchExam={noop} onBrowse={noop} onLogout={noop} />;
+  return (
+    <Suspense fallback={<Splash label="DEV HARNESS" />}>
+      {which === "admin" ? <AdminApp onLogout={noop} />
+        : which === "exam" ? <ExamApp testId="fx-test-0" onExit={noop} />
+        : <StudentApp onLaunchExam={noop} onBrowse={noop} onLogout={noop} />}
+    </Suspense>
+  );
 }
 
 function Root() {
@@ -320,23 +339,29 @@ function Root() {
     case "student":
       return (
         <ErrorBoundary label="student">
-          <StudentApp
-            onLaunchExam={(testId) => go("exam", { testId })}
-            onBrowse={() => go("public")}
-            onLogout={logout}
-          />
+          <Suspense fallback={<Splash />}>
+            <StudentApp
+              onLaunchExam={(testId) => go("exam", { testId })}
+              onBrowse={() => go("public")}
+              onLogout={logout}
+            />
+          </Suspense>
         </ErrorBoundary>
       );
     case "exam":
       return (
         <ErrorBoundary label="exam">
-          <ExamApp testId={examTestId} onExit={() => go(examReturn)} />
+          <Suspense fallback={<Splash />}>
+            <ExamApp testId={examTestId} onExit={() => go(examReturn)} />
+          </Suspense>
         </ErrorBoundary>
       );
     case "admin":
       return (
         <ErrorBoundary label="admin">
-          <AdminApp onLogout={logout} />
+          <Suspense fallback={<Splash />}>
+            <AdminApp onLogout={logout} />
+          </Suspense>
         </ErrorBoundary>
       );
     default:
