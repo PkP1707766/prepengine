@@ -159,7 +159,10 @@ const S = {
   loading:      { en: "Loading questions…", hi: "प्रश्न लोड हो रहे हैं…" },
   err:          { en: "Couldn't load PYQ Practice. Check your connection and try again.", hi: "PYQ अभ्यास लोड नहीं हुआ। कनेक्शन जाँचें और फिर कोशिश करें।" },
   retry:        { en: "Try again", hi: "फिर कोशिश करें" },
-  en_only:      { en: "", hi: "प्रश्न अभी अंग्रेज़ी में हैं; हिंदी अनुवाद जल्द।" },
+  en_only:      { en: "", hi: "हिंदी अनुवाद जोड़ा जा रहा है। जिन प्रश्नों का अनुवाद अभी नहीं हुआ, वे अंग्रेज़ी में दिखेंगे।" },
+  q_en_only:    { en: "English only", hi: "यह प्रश्न अभी अंग्रेज़ी में है" },
+  lang_to_hi:   { en: "हिंदी में पढ़ें", hi: "हिंदी में पढ़ें" },
+  lang_to_en:   { en: "Read in English", hi: "Read in English" },
   stmt:         { en: "Statement", hi: "कथन" },
   assertion:    { en: "Assertion (A)", hi: "अभिकथन (A)" },
   reason:       { en: "Reason (R)", hi: "कारण (R)" },
@@ -322,9 +325,39 @@ function DataTable({ table }) {
   );
 }
 
+/* Hindi: the row carries bodyHi / explanationHi, parallel "<key>_hi" keys inside
+   data (statements_hi, pairs_hi, closing_hi, ...) and body_hi on each option.
+   In Hindi mode every part that has a translation is swapped in; a part without
+   one stays English, so a half-translated row still reads whole. */
+const pickHi = (en, hi) => {
+  if (hi == null || hi === "") return en;
+  if (Array.isArray(en) && Array.isArray(hi)) return en.map((x, i) => pickHi(x, hi[i]));
+  return hi;
+};
+const hasHindi = (q) => !!(q && q.bodyHi);
+function localizePyq(q, lang) {
+  if (!q || lang !== "hi" || q.locked) return q;
+  const d = q.data || {};
+  const nd = { ...d };
+  for (const k of Object.keys(d)) {
+    if (k.endsWith("_hi")) continue;
+    if (d[k + "_hi"] != null) nd[k] = pickHi(d[k], d[k + "_hi"]);
+  }
+  return {
+    ...q,
+    bodyEn: q.body,
+    body: q.bodyHi || q.body,
+    explanation: q.explanationHi || q.explanation,
+    data: nd,
+    options: (q.options || []).map((o) => ({ ...o, body: o.body_hi || o.body })),
+  };
+}
+
 /** Everything above the options: the question, its statements, pairs, lists or A/R, and the closing line. */
-export function PyqStem({ q }) {
+export function PyqStem({ q: raw }) {
   const t = useT();
+  const { lang } = useLang();
+  const q = useMemo(() => localizePyq(raw, lang), [raw, lang]);
   const d = q.data || {};
   const statements = Array.isArray(d.statements) ? d.statements : [];
   const pairs = Array.isArray(d.pairs) ? d.pairs : [];
@@ -356,7 +389,7 @@ export function PyqStem({ q }) {
         <ol className="pq-stmts">
           {statements.map((s, i) => (
             <li key={i}>
-              <span className="pq-num">{d.numbering === "roman" && /^Statement/.test(q.body) ? `${t("stmt")} ${ROMAN[i]}` : numberOf(i, d.numbering)}.</span>
+              <span className="pq-num">{d.numbering === "roman" && /^Statement/.test(q.bodyEn ?? q.body) ? `${t("stmt")} ${ROMAN[i]}` : numberOf(i, d.numbering)}.</span>
               <span>{s}</span>
             </li>
           ))}
@@ -423,7 +456,9 @@ export function PyqStem({ q }) {
 }
 
 /** The options. state: "open" (pickable), "checked" (show right and wrong), "review" (show both, no picking). */
-export function PyqOptions({ q, chosen, state = "open", onPick }) {
+export function PyqOptions({ q: raw, chosen, state = "open", onPick }) {
+  const { lang } = useLang();
+  const q = useMemo(() => localizePyq(raw, lang), [raw, lang]);
   return (
     <div className="pq-opts" role="radiogroup">
       {(q.options || []).map((o) => {
@@ -1039,6 +1074,7 @@ function Builder({ subj, cat, signedIn, name, progress, onBack, onStart, onUnloc
 /* ------------------------------------------------------------ player -- */
 function Player({ run, subj, signedIn, name, onExit, onDone }) {
   const t = useT();
+  const { lang, setLang } = useLang();
   const [qs, setQs] = useState(null);
   const [err, setErr] = useState("");
   const [i, setI] = useState(0);
@@ -1175,6 +1211,10 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
           <span className={"pq-clock" + (isTest && left < 60 ? " warn" : "")}>
             <Clock size={15} />{isTest ? mmss(left) : mmss(elapsed)}
           </span>
+          <button type="button" className="pq-lang" onClick={() => setLang(lang === "hi" ? "en" : "hi")}
+                  aria-label={lang === "hi" ? t("lang_to_en") : t("lang_to_hi")} title={lang === "hi" ? t("lang_to_en") : t("lang_to_hi")}>
+            <span className={lang === "en" ? "on" : ""}>EN</span><span className={lang === "hi" ? "on" : ""}>हिं</span>
+          </button>
           {isTest && <button className="pq-btn pq-btn-maroon pq-btn-sm" onClick={submit}>{t("submit")}</button>}
         </div>
         <div className="pq-track" aria-hidden="true">
@@ -1193,6 +1233,7 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
           <div className="pq-card-meta">
             <span className="pq-exam-tag" data-e={q.exam}>{q.label}</span>
             <span className="pq-topic-tag">{run.topicName?.[q.topic] || q.topic}</span>
+            {lang === "hi" && !hasHindi(q) && <span className="pq-en-only">{t("q_en_only")}</span>}
             <span className="pq-spacer" />
             <button className={"pq-icon-btn" + (marks[q.id] ? " on" : "")} onClick={toggleMark}
                     aria-pressed={!!marks[q.id]} aria-label={t("bookmark")} title={t("bookmark")}>
@@ -1208,7 +1249,7 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
               {ans[q.id] === q.answer
                 ? <><CheckCircle2 size={18} /><b>{t("correct")}</b></>
                 : <><XCircle size={18} /><b>{t("wrong_ans", { a: q.answer })}</b></>}
-              {q.explanation && <p>{q.explanation}</p>}
+              {(lang === "hi" && q.explanationHi ? q.explanationHi : q.explanation) && <p>{lang === "hi" && q.explanationHi ? q.explanationHi : q.explanation}</p>}
             </div>
           )}
 
@@ -1263,6 +1304,7 @@ function Player({ run, subj, signedIn, name, onExit, onDone }) {
 /* ------------------------------------------------------------ result -- */
 function Result({ result, run, signedIn, onLogin, onRetry, onNew, onUnlock, plan }) {
   const t = useT();
+  const { lang } = useLang();
   const [filter, setFilter] = useState("all");
   const [open, setOpen] = useState(null);
   const { qs, ans } = result;
@@ -1348,7 +1390,7 @@ function Result({ result, run, signedIn, onLogin, onRetry, onNew, onUnlock, plan
             <div key={q.id} className={"pq-rv pq-rv-" + st}>
               <button className="pq-rv-head" onClick={() => setOpen(open === q.id ? null : q.id)} aria-expanded={open === q.id}>
                 <span className="pq-rv-n">{k}</span>
-                <span className="pq-rv-q">{q.body}</span>
+                <span className="pq-rv-q">{lang === "hi" && q.bodyHi ? q.bodyHi : q.body}</span>
                 <span className="pq-rv-a">{mine ? `(${mine})` : "–"} → <b>({q.answer})</b></span>
                 <ChevronRight size={16} className={open === q.id ? "rot" : ""} />
               </button>
@@ -1359,7 +1401,7 @@ function Result({ result, run, signedIn, onLogin, onRetry, onNew, onUnlock, plan
                   <PyqStem q={q} />
                   <PyqOptions q={q} chosen={mine} state="review" />
                   {!mine && <p className="pq-muted">{t("your_ans")}: {t("none_ans")}</p>}
-                  {q.explanation && <p className="pq-expl">{q.explanation}</p>}
+                  {(lang === "hi" && q.explanationHi ? q.explanationHi : q.explanation) && <p className="pq-expl">{lang === "hi" && q.explanationHi ? q.explanationHi : q.explanation}</p>}
                 </div>
               )}
             </div>
@@ -1626,6 +1668,11 @@ const CSS = `
 .pq-ar div{padding:12px 14px;border-radius:12px;background:var(--cream-100);border:1px solid var(--line)}
 .pq-ar-tag{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-600)}
 .pq-ar p{margin:4px 0 0;font-size:15.5px;line-height:1.6}
+.pq-lang{display:inline-flex;border:1px solid var(--line,rgba(0,0,0,.12));border-radius:999px;padding:2px;background:transparent;cursor:pointer;font:600 12px/1 inherit;flex-shrink:0}
+.pq-lang span{padding:5px 8px;border-radius:999px;color:var(--ink-600,#6b5b4b)}
+.pq-lang span.on{background:var(--maroon,#7a1f2b);color:#fff}
+.pq-en-only{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(220,168,74,.18);color:#8a5a12}
+[data-theme="dark"] .pq-en-only{background:rgba(220,168,74,.16);color:#e8c27a}
 .pq-closing{margin:0;font-weight:600;font-size:15.5px;color:var(--ink-900);white-space:pre-line}
 .pq-opts{display:flex;flex-direction:column;gap:10px}
 .pq-opt{display:flex;align-items:center;gap:14px;text-align:left;font:inherit;cursor:pointer;padding:14px 16px;border-radius:14px;
